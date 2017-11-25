@@ -27,7 +27,7 @@ Parameters
   </tr>
 </table>
 
-### Emitter Settings
+### Whitewater Emission Settings
 
 <table>
   <tr>
@@ -77,5 +77,139 @@ Parameters
   <tr>
     <td align="right" width="200"><b><sub>Enable Emission Near Domain Boundary</sub></b></td>
     <td align="left"  width="600px"><sub>Enable whitewater emitters to generate particles at the edges of the domain bounding box.</sub></td>
+  </tr>
+</table>
+
+### Whitewater Particle Settings
+
+#### Foam
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Advection Strength</sub></b></td>
+    <td align="left"  width="600px"><sub>The strength of the advection force that carries the foam with the fluid velocity. High values cause tighter streaks of foam that closely follow the fluid motion. Lower values will cause more diffuse and spread-out foam.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Depth</sub></b></td>
+    <td align="left"  width="600px"><sub>The thickness of the foam layer.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Offset</sub></b></td>
+    <td align="left"  width="600px"><sub>The height offset of the foam layer in relation to the fluid surface. If set to a value of 1.0, the foam layer will rest entirely above the fluid surface. If set to a value of -1.0, the foam layer will rest entirely below the fluid surface.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Preseve Foam</sub></b></td>
+    <td align="left"  width="600px"><sub>Increase the lifespan of foam based on the local density of foam particles, which can help create clumps and streaks of foam on the fluid surface over time.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Preservation Rate</sub></b></td>
+    <td align="left"  width="600px"><sub>Rate to add to the lifetime of preserved foam. This value is the number of seconds to add per second, so if greater than one can effectively preserve high density foam clumps from ever being killed.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Min Foam Density</sub></b></td>
+    <td align="left"  width="600px"><sub>When the local foam density around a foam particle is less than this value, the lifespan of this particle will not increase. Foam density units are in number of foam particles per domain grid cell.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Max Foam Density</sub></b></td>
+    <td align="left"  width="600px"><sub>When the local density around a foam particle lies in the range of <b>Min Foam Density</b> up to this value, proportionally increase the lifespan of the particle up to the <b>Preservation Rate</b>. Foam density units are in number of foam particles per domain grid cell.</sub></td>
+  </tr>
+</table>
+
+#### Bubble
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Drag Coefficient</sub></b></td>
+    <td align="left"  width="600px"><sub>Controls how quickly bubble particles are dragged along with the fluid velocity.
+ If set to 1.0, bubble particles will be immediately dragged into the flow direction of the fluid.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Buoyancy Coefficient</sub></b></td>
+    <td align="left"  width="600px"><sub>Controls how quickly bubble particles float towards the fluid surface against gravity. If set to a negative value, bubbles will sink away from the fluid surface with gravity.</sub></td>
+  </tr>
+</table>
+
+#### Spray
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Drag Coefficient</sub></b></td>
+    <td align="left"  width="600px"><sub>The amount of air resistance on a spray particle.</sub></td>
+  </tr>
+</table>
+
+#### Particle Lifespan Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Min Lifespan</sub></b></td>
+    <td align="left"  width="600px"><sub>Minimum whitewater particle lifespan in seconds.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Max Lifespan</sub></b></td>
+    <td align="left"  width="600px"><sub>Maximum whitewater particle lifespan in seconds.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Lifespan Variance</sub></b></td>
+    <td align="left"  width="600px"><sub>A random number of seconds in this range will be added or subtracted from the whitewater particle lifespan.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Foam Lifespan Modifier</sub></b></td>
+    <td align="left"  width="600px"><sub>Multiply the lifespan of foam particles by this value.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Bubble Lifespan Modifier</sub></b></td>
+    <td align="left"  width="600px"><sub>Multiply the lifespan of bubble particles by this value.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Spray Lifespan Modifier</sub></b></td>
+    <td align="left"  width="600px"><sub>Multiply the lifespan of spray particles by this value.</sub></td>
+  </tr>
+</table>
+
+#### Particle Behaviour at Domain Boundary
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Foam Boundary Behaviour</sub></b></td>
+    <td align="left"  width="600px"><sub>Specifies foam particle behaviour when hitting the domain boundary.<br>
+<b>Collide</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Collide with boundary limits.<br>
+<b>Ballistic</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Make foam particle follow ballistic trajectory when outside of boundary limits.<br>
+<b>Kill</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Kill foam particles when outside of boundary limits.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Bubble Boundary Behaviour</sub></b></td>
+    <td align="left"  width="600px"><sub>Specifies bubble particle behaviour when hitting the domain boundary.<br>
+<b>Collide</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Collide with boundary limits.<br>
+<b>Ballistic</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Make bubble particle follow ballistic trajectory when outside of boundary limits.<br>
+<b>Kill</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Kill bubble particles when outside of boundary limits.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Spray Boundary Behaviour</sub></b></td>
+    <td align="left"  width="600px"><sub>Specifies spray particle behaviour when hitting the domain boundary.<br>
+<b>Collide</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Collide with boundary limits.<br>
+<b>Ballistic</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Make spray particle follow ballistic trajectory when outside of boundary limits.<br>
+<b>Kill</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Kill spray particles when outside of boundary limits.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Active Foam Behaviour Sides</sub></b></td>
+    <td align="left"  width="600px"><sub>Specify the sides of the domain where the <b>Foam Boundary Behaviour</b> is active. When a side is not active, <b>Collide</b> behaviour will be used. This setting only applies to <b>Ballistic</b> and <b>Kill</b> behaviours.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Active Bubble Behaviour Sides</sub></b></td>
+    <td align="left"  width="600px"><sub>Specify the sides of the domain where the <b>Bubble Boundary Behaviour</b> is active. When a side is not active, <b>Collide</b> behaviour will be used. This setting only applies to <b>Ballistic</b> and <b>Kill</b> behaviours.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Active Spray Behaviour Sides</sub></b></td>
+    <td align="left"  width="600px"><sub>Specify the sides of the domain where the <b>Spray Boundary Behaviour</b> is active. When a side is not active, <b>Collide</b> behaviour will be used. This setting only applies to <b>Ballistic</b> and <b>Kill</b> behaviours.</sub></td>
   </tr>
 </table>
