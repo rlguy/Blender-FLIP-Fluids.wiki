@@ -1,0 +1,99 @@
+This page documents the domain settings for the 'FLIP Fluid Display Settings' panel.
+
+Parameters
+---
+
+### Grid Display Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Display Grid</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable to visualize the domain simulation or meshgrid.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Grid Display Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>The type of grid to display in the viewport.<br>
+<b>Simulation</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display the domain simulation grid.<br>
+<b>Mesh</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display the domain mesh grid.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Draw Scale</sub></b></td>
+    <td align="left"  width="600px"><sub>The number of grid cells that a single viewport grid cell represents. For example, if set to 1, the viewport will display a 1:1 mapping of grid cells. If set to 2, each viewport grid cell will represent a 2x2x2 block of grid cells. If set to 3, each viewport grid cell will represent s 3x3x3 block of grid cells.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Grids</sub></b></td>
+    <td align="left"  width="600px"><sub>Select which of the X/Y/Z grids are displayed in the viewport.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Grid Colors</sub></b></td>
+    <td align="left"  width="600px"><sub>Display colors of the X/Y/Z grids.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Grid Offsets</sub></b></td>
+    <td align="left"  width="600px"><sub>The axis draw offsets of each X/Y/Z grid.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Snap Offsets to Grid</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, each of the X/Y/Z grids will be drawn so that they are aligned to the domain grid cell locations.</sub></td>
+  </tr>
+</table>
+
+### Fluid Particle Display Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Fluid Particle Debugging</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable simulator to export fluid particle data and to visualize and debug problems with fluid particles. This setting must be enabled before baking a fluid simulation.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Low Color Speed</sub></b></td>
+    <td align="left"  width="600px"><sub>The low speed value used for visualizing fluid particle velocities. Speed units are in <i>m/s</i>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>High Color Speed</sub></b></td>
+    <td align="left"  width="600px"><sub>The high speed value used for visualizing fluid particle velocities. Speed units are in <i>m/s</i>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Low Speed Color</sub></b></td>
+    <td align="left"  width="600px"><sub>The colour to be used for visualizing low speed fluid particles.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>High Speed Color</sub></b></td>
+    <td align="left"  width="600px"><sub>The colour to be used for visualizing high speed fluid particles.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Gradient Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>The type of gradient to use for visualizing fluid particle velocities.<br>
+<b>No Gradient</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Do not interpolate between colours. Fluid particles with speed less than the <b>High Color Speed</b><br> 
+&nbsp;&nbsp;&nbsp;&nbsp;value will be drawn with the <b>Low Speed Color</b>. Fluid particles with speed greater than or equal to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;the <b>Low Color Speed</b> value will be drawn with the <b>High Speed Color</b>.<br>
+<b>RGB Gradient</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Interpolate between colours in the RGB colourspace.<br>
+<b>HSV Gradient</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Interpolate between colours in the HSV colourspace.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Particle Size</sub></b></td>
+    <td align="left"  width="600px"><sub>Draw size of the fluid particles.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Draw Bounds</sub></b></td>
+    <td align="left"  width="600px"><sub>If an object is set for this parameter, only draw fluid particles that are inside of the object's axis-aligned bounding box.</sub></td>
+  </tr>
+</table>
+
+### Misc. Debug Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Obstacle Debugging</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable simulator to export obstacle data and to visualize and debug problems with obstacle. This setting must be enabled before baking a fluid simulation.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Display Console Output</sub></b></td>
+    <td align="left"  width="600px"><sub>Display simulation info and progress in the Blender system console.</sub></td>
+  </tr>
+</table>
