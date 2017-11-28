@@ -47,8 +47,4 @@ Parameters
     <td align="left"  width="600px"><sub>Export the fluid object mesh as an animated one.<br>
 <b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
   </tr>
-  <tr>
-    <td align="right" width="200"><b><sub></sub></b></td>
-    <td align="left"  width="600px"><sub></sub></td>
-  </tr>
 </table>
