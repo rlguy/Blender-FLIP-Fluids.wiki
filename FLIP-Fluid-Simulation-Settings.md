@@ -1,4 +1,4 @@
-This page documents the domain settings for the 'FLIP Fluid Stats' panel.
+This page documents the domain settings for the 'FLIP Fluid Simulation' panel.
 
 Parameters
 ---
