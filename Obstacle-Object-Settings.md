@@ -1,0 +1,29 @@
+This page documents settings for obstacle objects.
+
+Parameters
+---
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable</sub></b></td>
+    <td align="left"  width="600px"><sub>Whether the object will be present in the simulation.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Friction</sub></b></td>
+    <td align="left"  width="600px"><sub>The amount of friction between the fluid and the surface of the obstacle.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Expand</sub></b></td>
+    <td align="left"  width="600px"><sub>Expand the obstacle mesh by this value. If the obstacle mesh is composed of multiple mesh pieces, each piece will be expanded separately.<br>
+<b><i>TIP:</i></b> This setting can be used to prevent fluid from slipping through small cracks between obstacles, such as in fractured objects. Only a small value should be needed (e.g. <i>0.05</i>).</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Inverse</sub></b></td>
+    <td align="left"  width="600px"><sub>Turn the object 'inside-out' within the simulation. The inside of the object will become hollow while the outside will become solid.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Export Animated Mesh</sub></b></td>
+    <td align="left"  width="600px"><sub>Export the obstacle object mesh as an animated one.<br>
+<b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
+  </tr>
+</table>
