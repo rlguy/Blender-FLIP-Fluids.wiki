@@ -1,0 +1,46 @@
+This page documents settings for inflow objects.
+
+Parameters
+---
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enabled</sub></b></td>
+    <td align="left"  width="600px"><sub>Whether the object is active and emitting fluid into the simulation domain.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Inflow Velocity Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>The method in which the velocity of the emitted fluid will be set.<br>
+<b>Manual</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Set the inflow velocity vector manually.<br>
+<b>Target</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Set the inflow velocity vector towards a target object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Inflow Velocity</sub></b></td>
+    <td align="left"  width="600px"><sub>The inflow velocity vector (in m/s). This setting is only available if the <b>Inflow Velocity Mode</b> is set to <b>Manual</b>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Inflow Speed</sub></b></td>
+    <td align="left"  width="600px"><sub>The inflow fluid speed towards the target object (in m/s). This setting is only available if the <b>Inflow Velocity Mode</b> is set to <b>Target</b>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Target Object</sub></b></td>
+    <td align="left"  width="600px"><sub>The target object that will be used to calculate the fluid velocity direction.
+ This setting is only available if the <b>Inflow Velocity Mode</b> is set to <b>Target</b>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Export Animated Target</sub></b></td>
+    <td align="left"  width="600px"><sub>Export the target object mesh as an animated one. This setting is only available if the <b>Inflow Velocity Mode</b> is set to <b>Target</b>.<br>
+<b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Add Object Velocity to Fluid</sub></b></td>
+    <td align="left"  width="600px"><sub>Add the object velocity to the inflow fluid velocity. The object mesh must be rigid (non-deformable) for this option to work correctly.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Export Animated Mesh</sub></b></td>
+    <td align="left"  width="600px"><sub>Export the inflow object mesh as an animated one.<br>
+<b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
+  </tr>
+</table>
