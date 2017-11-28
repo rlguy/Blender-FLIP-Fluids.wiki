@@ -1,0 +1,88 @@
+This page documents the domain settings for the 'FLIP Fluid Stats' panel.
+
+Parameters
+---
+
+### Bake Operators
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Bake</sub></b></td>
+    <td align="left"  width="600px"><sub>Start running a simulation.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Stop / Pause</sub></b></td>
+    <td align="left"  width="600px"><sub>Stop running the current simulation. The simulation can be resumed at a later time with the <b>Resume Baking</b> operator. This operator is only available if a simulation is currently running.<br>
+<b><i>Notes:</i></b> The simulator must wait until the current frame is finished computing to completely terminate the simulation process. The simulation process can be terminated immediately by exiting Blender. To ensure that the cache does not become corrupted, only terminate the simulation if the operator displays <b><i>Safe to quit Blender</i></b>. Avoid exiting Blender if the operator displays <b><i>Do NOT quit Blender</i></b> as there is a small chance that this could corrupt the simulation cache.
+ </sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Resume Baking</sub></b></td>
+    <td align="left"  width="600px"><sub>Resume running a simulation from the last completed frame. This operator is only available if the last simulation was stopped or terminated after completing at least one frame.<br>
+<b><i>Notes:</i></b> If Blender has crashed or was shut down during a simulation, baking can still be resumed from the last computed frame!</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Reset</sub></b></td>
+    <td align="left"  width="600px"><sub>Reset the simulation and clear the simulation mesh and data cache. This operator is only available if the last simulation was stopped or terminated after completing at least one frame.</sub></td>
+  </tr>
+</table>
+
+### Bake Export Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Settings Export Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>How the simulator will export simulation settings and object mesh data before running the simulation.<br>
+<b>Default</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Only export simulation settings and object mesh data at the start of a bake. Skip re-exportation<br>
+&nbsp;&nbsp;&nbsp;&nbsp;when resuming a paused simulation.<br>
+<b>Skip</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Skip re-exportation if simulation settings and object mesh data from a previous simulation are found.<br>
+<b>Force</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Always re-export simulation settings and object mesh data when starting/resuming a simulation. Use<br>
+&nbsp;&nbsp;&nbsp;&nbsp;this option for changed settings/meshes to take effect when resuming a simulation. </sub></td>
+  </tr>
+</table>
+
+### Domain Resolution Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Resolution</sub></b></td>
+    <td align="left"  width="600px"><sub>The simulation domain resolution. This value is the number of grid cells along the longest side of the domain bounding box.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Preview Resolution</sub></b></td>
+    <td align="left"  width="600px"><sub>The resolution to use for generating lower quality meshes for the preview fluid surface.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Lock Cell Size</sub></b></td>
+    <td align="left"  width="600px"><sub>Lock the current grid cell size. If the domain bounding box is scaled to a different size, the domain <b>Resolution</b> will be automatically updated to maintain the current grid cell size when this option is enabled.<br>
+<b><i>TIP:</i></b> enable this setting to maintain the same level of simulation detail when scaling the domain smaller/larger.</sub></td>
+  </tr>
+</table>
+
+### Time Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Use Frame Rate</sub></b></td>
+    <td align="left"  width="600px"><sub>Calculate the frame timestep using the <b>Frame Rate</b> value. If this setting is disabled, use the <b>Start</b> and <b>End</b> times to calculate the frame timestep.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Frame Rate</sub></b></td>
+    <td align="left"  width="600px"><sub>Frame rate in frames per second. This setting is only available if <b>Use Frame Rate</b> is enabled.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Start</sub></b></td>
+    <td align="left"  width="600px"><sub>The start time of the first simulation frame in seconds. This setting is only available if <b>Use Frame Rate</b> is disabled.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>End</sub></b></td>
+    <td align="left"  width="600px"><sub>The end time of the last simulation frame in seconds. This setting is only available if <b>Use Frame Rate</b> is disabled.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Speed</sub></b></td>
+    <td align="left"  width="600px"><sub>Scale the frame timestep by this value. If set to less than 1.0, the simulation will appear in slow motion. If set to greater than 1.0, the simulation will appear sped up.</sub></td>
+  </tr>
+</table>
