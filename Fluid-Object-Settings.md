@@ -1,0 +1,54 @@
+This page documents settings for fluid objects.
+
+Parameters
+---
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Trigger Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>The frame offset that the fluid object will be added to the simulation domain.<br>
+<b>Frame Offset</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Trigger the fluid object a frame offset from the first frame of the simulation.<br>
+<b>Timeline Offset</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Trigger the fluid object at a frame in the Blender timeline.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Fluid Velocity Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>The method in which the initial fluid velocity will be set.<br>
+<b>Manual</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Set the initial fluid velocity vector manually.<br>
+<b>Target</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Set the initial fluid velocity vector towards a target object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Fluid Velocity</sub></b></td>
+    <td align="left"  width="600px"><sub>The initial fluid velocity vector (in m/s). This setting is only available if the <b>Fluid Velocity Mode</b> is set to <b>Manual</b>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Fluid Speed</sub></b></td>
+    <td align="left"  width="600px"><sub>The initial fluid speed towards the target object (in m/s). This setting is only available if the <b>Fluid Velocity Mode</b> is set to <b>Target</b>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Target Object</sub></b></td>
+    <td align="left"  width="600px"><sub>The target object that will be used to calculate the fluid velocity direction.
+ This setting is only available if the <b>Fluid Velocity Mode</b> is set to <b>Target</b>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Export Animated Target</sub></b></td>
+    <td align="left"  width="600px"><sub>Export the target object mesh as an animated one. This setting is only available if the <b>Fluid Velocity Mode</b> is set to <b>Target</b>.<br>
+<b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Add Object Velocity to Fluid</sub></b></td>
+    <td align="left"  width="600px"><sub>Add the object velocity to the initial velocity of the fluid. The object mesh must be rigid (non-deformable) for this option to work correctly.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Export Animated Mesh</sub></b></td>
+    <td align="left"  width="600px"><sub>Export the fluid object mesh as an animated one.<br>
+<b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub></sub></b></td>
+    <td align="left"  width="600px"><sub></sub></td>
+  </tr>
+</table>
