@@ -67,9 +67,10 @@ Parameters
     <td align="right" width="200"><b><sub>Gradient Mode</sub></b></td>
     <td align="left"  width="600px"><sub>The type of gradient to use for visualizing fluid particle velocities.<br>
 <b>No Gradient</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Do not interpolate between colours. Fluid particles with speed less than the <b>High Color Speed</b><br> 
-&nbsp;&nbsp;&nbsp;&nbsp;value will be drawn with the <b>Low Speed Color</b>. Fluid particles with speed greater than or equal to<br>
-&nbsp;&nbsp;&nbsp;&nbsp;the <b>Low Color Speed</b> value will be drawn with the <b>High Speed Color</b>.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Do not interpolate between colours. Fluid particles with speed less than the<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;<b>High Color Speed</b> value will be drawn with the <b>Low Speed Color</b>. Fluid particles<br>
+&nbsp;&nbsp;&nbsp;&nbsp;with speed greater than or equal to the <b>Low Color Speed</b> value will be drawn<br>
+&nbsp;&nbsp;&nbsp;&nbsp;with the <b>High Speed Color</b>.<br>
 <b>RGB Gradient</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Interpolate between colours in the RGB colourspace.<br>
 <b>HSV Gradient</b><br>
