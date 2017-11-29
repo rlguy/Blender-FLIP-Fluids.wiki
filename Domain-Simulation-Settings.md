@@ -67,7 +67,7 @@ Parameters
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Use Frame Rate</sub></b></td>
-    <td align="left"  width="600px"><sub>Calculate the frame timestep using the <b>Frame Rate</b> value. If this setting is disabled, use the <b>Start</b> and <b>End</b> times to calculate the frame timestep.</sub></td>
+    <td align="left"  width="600px"><sub>Calculate the frame timestep using the <b>Frame Rate</b> value. If this setting is disabled, the <b>Start</b> and <b>End</b> time values will be used to calculate the frame timestep.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Frame Rate</sub></b></td>
