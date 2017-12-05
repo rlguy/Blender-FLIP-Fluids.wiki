@@ -34,13 +34,15 @@ Parameters
     <td align="right" width="200"><b><sub>Settings Export Mode</sub></b></td>
     <td align="left"  width="600px"><sub>How the simulator will export simulation settings and object mesh data before running the simulation.<br>
 <b>Default</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Only export simulation settings and object mesh data at the start of a bake. Skip re-exportation<br>
-&nbsp;&nbsp;&nbsp;&nbsp;when resuming a paused simulation.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Only export simulation settings and object mesh data at the start of a bake. Skip<br>
+&nbsp;&nbsp;&nbsp;&nbsp;re-exportation when resuming a paused simulation.<br>
 <b>Skip</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Skip re-exportation if simulation settings and object mesh data from a previous simulation are found.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Skip re-exportation if simulation settings and object mesh data from a previous<br>
+&nbsp;&nbsp;&nbsp;&nbsp;simulation are found.<br>
 <b>Force</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Always re-export simulation settings and object mesh data when starting/resuming a simulation. Use<br>
-&nbsp;&nbsp;&nbsp;&nbsp;this option for changed settings/meshes to take effect when resuming a simulation. </sub></td>
+&nbsp;&nbsp;&nbsp;&nbsp;Always re-export simulation settings and object mesh data when starting/resuming<br>
+&nbsp;&nbsp;&nbsp;&nbsp;a simulation. Use this option for changed settings/meshes to take effect when<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;resuming a simulation. </sub></td>
   </tr>
 </table>
 
