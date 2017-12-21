@@ -57,40 +57,44 @@ Parameters
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Adjust Display Settings by Particle Type</sub></b></td>
-    <td align="left"  width="600px"><sub>Set separate display settings for each whitewater particle type (foam/bubble/spray).</sub></td>
+    <td align="right" width="200"><b><sub>Display Settings Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>How display settings will be applied to the whitewater particles.<br>
+<b>Whitewater</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Adjust display settings for all whitewater particles.<br>
+<b>Foam Bubble Spray</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Adjust display settings for foam, bubble, and spray particles separately.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Whitewater Display % (Final)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of all whitewater particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Adjust Display Settings by Particle Type</b> is disabled.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of all whitewater particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Whitewater</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Foam Display % (Final)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of foam particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Adjust Display Settings by Particle Type</b> is enabled.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of foam particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Bubble Display % (Final)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of bubble particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Adjust Display Settings by Particle Type</b> is enabled.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of bubble particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Spray Display % (Final)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of spray particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Adjust Display Settings by Particle Type</b> is enabled.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of spray particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Whitewater Display % (Preview)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of all whitewater particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Adjust Display Settings by Particle Type</b> is disabled.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of all whitewater particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Whitewater</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Foam Display % (Preview)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of foam particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Adjust Display Settings by Particle Type</b> is enabled.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of foam particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Bubble Display % (Preview)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of bubble particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Adjust Display Settings by Particle Type</b> is enabled.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of bubble particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is  set to <b>Foam Bubble Spray</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Spray Display % (Preview)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of spray particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Adjust Display Settings by Particle Type</b> is enabled.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of spray particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub></td>
   </tr>
 </table>
 
@@ -98,14 +102,18 @@ Parameters
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Adjust Particle Object Settings by Particle Type</sub></b></td>
-    <td align="left"  width="600px"><sub>Set separate particle object settings for each whitewater particle type (foam/bubble/spray).</sub></td>
+    <td align="right" width="200"><b><sub>Particle Object Settings Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>How particle object settings will be applied to the whitewater particles.<br>
+<b>Whitewater</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Adjust particle object settings for all whitewater particles.<br>
+<b>Foam Bubble Spray</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Adjust particle object settings for foam, bubble, and spray particles separately.</sub></td>
   </tr>
 </table>
 
 ##### Whitewater Object Settings
 
-<sub>The following settings are only active when <b>Adjust Particle Object Settings by Particle Type</b> is disabled.</sub>
+<sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Whitewater</b>.</sub>
 
 <table>
   <tr>
@@ -128,7 +136,7 @@ Parameters
 
 ##### Foam Object Settings
 
-<sub>The following settings are only active when <b>Adjust Particle Object Settings by Particle Type</b> is enabled.</sub>
+<sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub>
 
 <table>
   <tr>
@@ -151,7 +159,7 @@ Parameters
 
 ##### Bubble Object Settings
 
-<sub>The following settings are only active when <b>Adjust Particle Object Settings by Particle Type</b> is enabled.</sub>
+<sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub>
 
 <table>
   <tr>
@@ -174,7 +182,7 @@ Parameters
 
 ##### Spray Object Settings
 
-<sub>The following settings are only active when <b>Adjust Particle Object Settings by Particle Type</b> is enabled.</sub>
+<sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub>
 
 <table>
   <tr>
