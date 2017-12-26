@@ -79,4 +79,8 @@ Parameters
     <td align="right" width="200"><b><sub>Precompute Static Obstacles</sub></b></td>
     <td align="left"  width="600px"><sub>Precompute and save data for static obstacles. If enabled, the simulator will avoid recomputing data for non-animated obstacles. Enabling may increase simulation performance in scenes with both static and animated obstacles, but will use more RAM.</sub></td>
   </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Reserve Temporary Grid Memory</sub></b></td>
+    <td align="left"  width="600px"><sub>Reserve space in memory for temporary grids. If enabled, the simulator will avoid reallocating/deallocating memory for temporary grids. Enabling may increase performance in scenes with animated obstacles, but will use more RAM.</sub></td>
+  </tr>
 </table>
