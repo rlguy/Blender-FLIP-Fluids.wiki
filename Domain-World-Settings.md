@@ -46,3 +46,12 @@ Parameters
 <b><i>TIP:</i></b> The visual 'thickness' of the fluid is dependant on the size of the simulation domain. For example, a viscosity value may appear 'thick' in a small domain size, but if the same value is used in a larger domain, the fluid may appear visually 'thin'.</sub></td>
   </tr>
 </table>
+
+### Boundary Friction
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Friction</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of friction on the domain boundary walls.</sub></td>
+  </tr>
+</table>
