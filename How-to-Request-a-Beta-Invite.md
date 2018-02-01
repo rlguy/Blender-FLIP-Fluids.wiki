@@ -1,0 +1,37 @@
+## How to Request a Beta Invite
+
+Only a limited number of testing slots are available. To become a participant of the **FLIP Fluids** beta, you will need to receive an invite.
+
+### Tester Requirements
+- A system running a Windows operating system
+- An installation of Blender 2.79 (64-bit) or later
+- A [GitHub](http://github.com) account
+- (optional) experience using the Blender internal fluid simulator (Elbeem) or the Blender Mantaflow Branch
+
+### How to Apply
+
+Send an email to [address TBA] with the subject title _**FLIP Fluids Beta Application**_ and include the following information:
+
+<pre>
+<b>GitHub Username:</b>
+<b>Operating System:</b>
+<b>CPU Model:</b>
+<b>GPU/Chip Model:</b>
+<b>RAM Size (GB):</b>
+</pre>
+
+#### Example:
+
+<pre>
+<b>GitHub Username:</b>  rlguy
+<b>Operating System:</b> Windows 10
+<b>CPU Model:</b>        Intel Core i7-7700 @ 3.60GHz
+<b>GPU/Chip Model:</b>   GTX 1070 8GB
+<b>RAM Size (GB):</b>    32GB
+</pre>
+
+Feel free to include any comments, concerns, questions, or just tell us about yourself!
+
+### How will I know if I have been invited?
+
+The first wave of beta invites will be sent through email on [date TBA]. If you do not receive an invite during the first wave, you may be added to the beta at a later date.
