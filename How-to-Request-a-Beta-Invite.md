@@ -1,5 +1,3 @@
-## How to Request a Beta Invite
-
 Only a limited number of testing slots are available. To become a participant of the **FLIP Fluids** beta, you will need to receive an invite.
 
 ### Tester Requirements
