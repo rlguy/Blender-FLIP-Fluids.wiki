@@ -62,8 +62,7 @@ The previous simulation step may have finished to completion, or the simulator m
 Test case results are to be submitted to the [**FLIP Fluids** issues page](../issues).
 1. Log in to your GitHub account and navigate to the [issues page](../issues).
 2. Click the **New issue** button to begin creating an issue.
-3. Title the issue **[Test Case Results] your_github_username**. For example if your GitHub username is _rlguy_, the issue will be titled:  
-**[Test Case Results] rlguy**
+3. Title the issue **[Test Case Results] your_github_username**. For example if your GitHub username is _rlguy_, the issue will be titled: **[Test Case Results] rlguy**
 4. Attach the test case results .zip file. A .zip file may be attached by dragging the file onto the comments textbox. You may attach multiple test case results at a time.
 5. Add any additional info/comments and click **Submit new issue**. This issue will be used to post any future test case results that you run. There is no need to submit duplicate test cases (same scene at same resolution).
 
