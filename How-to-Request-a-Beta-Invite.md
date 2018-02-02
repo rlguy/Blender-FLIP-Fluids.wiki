@@ -35,3 +35,5 @@ Feel free to include any comments, concerns, questions, or just tell us about yo
 ### How will I know if I have been invited?
 
 The first wave of beta invites will be sent through email on [date TBA]. If you do not receive an invite during the first wave, you may be added to the beta at a later date.
+
+Your beta invitation will include a password protected Dropbox folder that will be used to keep you updated with addon builds and other testing material. A Dropbox account is not required to access the folder. You will also receive a link to download the **FLIP Fluids Test Suite** addon.
