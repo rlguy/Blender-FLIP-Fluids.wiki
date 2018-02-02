@@ -1,5 +1,3 @@
-## Running a Test Case
-
 Once you receive an invite to the FLIP Fluids beta, you will be required to run a successful test case before you receive a full version of the **FLIP Fluids Beta** addon for testing. Running a test case involves running a pre-defined fluid simulation scene and submitting your test case results to the GitHub page. The time required to run a test case simulation ranges from a few minutes to many hours depending on your computer specs and which test scene and resolution (level of simulation detail) that you choose.
 
 Running test cases will help us diagnose hardware compatibility issues and make sure that the simulator is running correctly on your computer. Running test cases will also help us improve and optimize the fluid engine to run better on hardware similar to your system. If you are able, please try to run as many of the test cases as you can.
