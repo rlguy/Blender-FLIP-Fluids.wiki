@@ -1,5 +1,9 @@
 * [[Home|Home]]
 <!-- -->
+* [[Beta Information and Resources|FLIP-Fluids-Beta-Information-and-Resources]]
+  * [[How to Request a Beta Invite|How-to-Request-a-Beta-Invite]]
+  * [[How to Run a Test Case|How-to-Run-a-Test-Case]]
+<!-- -->
 * [[FLIP Fluid Objects|FLIP Fluid Object Types]]
   * [[Domain|Domain Object Settings]]
       * [[Simulation|Domain Simulation Settings]]
