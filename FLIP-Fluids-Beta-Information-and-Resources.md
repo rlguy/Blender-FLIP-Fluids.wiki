@@ -1,5 +1,7 @@
 This page will provide information, instructions, and resources on how to be a part of the **FLIP Fluids** beta testing team!
 
+The beta testing phase will begin on **February 13th**!
+
 ### How do I become a _FLIP Fluids_ beta tester?
 
 To become a part of the **FLIP Fluids** beta, you will need to:
