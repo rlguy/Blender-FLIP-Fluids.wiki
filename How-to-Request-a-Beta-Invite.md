@@ -1,3 +1,5 @@
+_**NOTE: The deadline has now been reached for applying for the first wave of beta invites. If you are sending in an application after February 12th, you may need to wait until a later date to receive an invite.**_
+
 Only a limited number of testing slots are available. To become a participant of the **FLIP Fluids** beta, you will need to receive an invite.
 
 ### Tester Requirements
