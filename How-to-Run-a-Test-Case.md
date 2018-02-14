@@ -18,7 +18,7 @@ _Warning: Only one version of the **FLIP Fluids** addon may be installed at a ti
 
 Select a test case simulation scene (.blend file) to run. 
 
-- Minimal 'lite' versions of the test case scenes can be downloaded from the [test_case_scenes folder](../../blob/master/test_case_scenes) on the GitHub project page.
+- Minimal 'lite' versions of the test case scenes can be downloaded from the [test_case_scenes folder](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/tree/master/test_case_scenes) on the GitHub project page.
 - Complete test case scenes that include packed textures and that are ready to be rendered can be downloaded from the [complete_test_case_scenes folder](https://www.dropbox.com/sh/yg3n3ton58zhnkp/AABetTpTjBTiQLbycrAu7VxXa?dl=0) on Dropbox.
 
 Details about each test case scene can be found here: [[Test Suite Scenes|Test-Suite-Scenes]]
