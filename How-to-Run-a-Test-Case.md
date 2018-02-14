@@ -21,6 +21,8 @@ Select a test case simulation scene (.blend file) to run.
 - Minimal 'lite' versions of the test case scenes can be downloaded from the [test_case_scenes folder](../test_case_scenes) on the GitHub project page.
 - Complete test case scenes that include packed textures and that are ready to be rendered can be downloaded from the [complete_test_case_scenes folder](https://www.dropbox.com/sh/yg3n3ton58zhnkp/AABetTpTjBTiQLbycrAu7VxXa?dl=0) on Dropbox.
 
+Details about each test case scene can be found here: [[Test Suite Scenes|Test-Suite-Scenes]]
+
 ### 3. Open and run a test case scene
 
 Open the downloaded test case scene. If the **FLIP Fluids Test Suite** installed correctly, you should see the test case panel on the right side of the screen under the _Blender Physics Properties_ menu.
