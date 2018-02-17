@@ -42,6 +42,8 @@ Parameters
 
 ### Fluid Particle Display Settings
 
+**_TIP:_** If enabling fluid particle debugging, the fluid surface will block your view of the fluid particles. Hide the fluid surface object, or set the object draw type to _wireframe_ to get a better view of the particles.
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Fluid Particle Debugging</sub></b></td>
@@ -91,7 +93,8 @@ Parameters
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Obstacle Debugging</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable simulator to export obstacle data and to visualize and debug problems with obstacle. This setting must be enabled before baking a fluid simulation.</sub></td>
+    <td align="left"  width="600px"><sub>Enable simulator to export obstacle data and to visualize and debug problems with obstacle. This setting must be enabled before baking a fluid simulation.<br>
+<b><i>TIP:</i></b> If enabling obstacle debugging, the obstacle objects will block the view of the obstacle visualization. Hide the obstacle objects to get a better view of the debug visualization.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Display Console Output</sub></b></td>
