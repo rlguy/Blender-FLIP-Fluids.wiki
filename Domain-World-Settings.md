@@ -42,7 +42,7 @@ Parameters
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Viscosity</sub></b></td>
-    <td align="left"  width="600px"><sub>The value of viscosity to use in this simulation.<br>
+    <td align="left"  width="600px"><sub>The value of viscosity to use in this simulation. A higher viscosity value relates to a 'thicker' fluid.<br>
 <b><i>TIP:</i></b> The visual 'thickness' of the fluid is dependant on the size of the simulation domain. For example, a viscosity value may appear 'thick' in a small domain size, but if the same value is used in a larger domain, the fluid may appear visually 'thin'.</sub></td>
   </tr>
 </table>
