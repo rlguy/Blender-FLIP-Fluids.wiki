@@ -20,6 +20,8 @@ Send an email to **_flip.fluids.beta[at]gmail.com_** with the subject title _**F
 <b>RAM Size (GB):</b>
 </pre>
 
+Please include a model number/name for your CPU and include the clock speed if possible. Simply stating _i7_ or _AMD_ does not provide enough information about your system.
+
 #### Example:
 
 <pre>
