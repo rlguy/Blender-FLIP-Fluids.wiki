@@ -3,6 +3,8 @@ This page documents the domain settings for the 'FLIP Fluid Display Settings' pa
 Parameters
 ---
 
+The **Enable Fluid Particle Debugging** and **Enable Obstacle Debugging** parameters in this panel must be set **before** baking for changes in the simulation to take effect.
+
 ### Grid Display Settings
 
 <table>
