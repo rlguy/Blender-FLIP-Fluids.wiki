@@ -31,7 +31,7 @@ Open the downloaded test case scene. If the **FLIP Fluids Test Suite** installed
 <tr>
 <td width="60%" valign="top">
   <ol>
-    <li><b>Select Test Case Cache Directory:</b> Simulation data files such as meshes and logs will be written to this directory. By default, this directory will be located in the same folder as your downloaded test case scene.</li>
+    <li><b>Select Test Case Cache Directory:</b> Simulation data files such as meshes and logs will be written to this directory. By default, this directory will be located in the same folder as your downloaded test case scene.<br><sub><b><i>WARNING: The cache directory should not be set to a location inside of a Dropbox folder. You may get 'Access Denied' errors when the addon attempts to access cache files that the Dropbox application is also accessing.</i></b></sub></li>
     <li><b>Select Test Case Resolution:</b> Select one of the preset simulation resolutions. The resolution is the level of detail of the simulation. Higher resolutions will take longer to compute.</li>
     <li><b>Run Test Case:</b> This operator will begin 'baking' the simulation. This process may take a few minutes to many hours depending on your system and the selected scene and resolution. It is not required run the entire simulation at once. You may pause the simulation, close Blender, and resume the simulation at your convenience.<br>Wait until the simulation is complete before moving on to the next step. While you wait, you may scroll through the Blender timeline to view your generated meshes!</li>
     <li><b>Export Test Case Results:</b> This operator will export a .zip file of your test case results. More on this step is detailed in the next section.</li>
