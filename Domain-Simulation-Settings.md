@@ -46,6 +46,13 @@ Parameters
   </tr>
 </table>
 
+#### Notes on using the _Force_ Settings Export Mode
+
+Setting the _Settings Export Mode_ to _Force_ allows you to change simulation settings before resuming a bake. This will force the addon to export new settings so that your changes will take effect after resuming the simulation. The following are some tips and tricks to keep in mind when using this feature:
+- It is not advised to change the domain resolution. This can lead to unpredictable results.
+- If you want to bake more frames after a simulation ends, you may extend the timeline range. When resuming the baking process, the simulator will finish processing the remaining frames.
+- If you are updating the frame range, make sure to also update the simulation **start** and **end** times so that the simulation continues baking at the correct speed. These times are automatically updated if the **Use Frame Rate** option is enabled.
+
 ### Domain Resolution Settings
 
 <table>
