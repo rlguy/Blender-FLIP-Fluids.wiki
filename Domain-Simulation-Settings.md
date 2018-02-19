@@ -3,6 +3,8 @@ This page documents the domain settings for the 'FLIP Fluid Simulation' panel.
 Parameters
 ---
 
+All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
+
 ### Bake Operators
 
 <table>
