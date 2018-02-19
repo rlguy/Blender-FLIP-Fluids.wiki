@@ -3,6 +3,8 @@ This page documents the domain settings for the 'FLIP Fluid Whitewater' panel.
 Parameters
 ---
 
+All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
+
 <table>
   <tr>
     <td align="right" width="200px"><b><sub>Enable Whitewater Simulation</sub></b></td>
