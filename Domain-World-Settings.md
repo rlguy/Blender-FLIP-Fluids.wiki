@@ -3,6 +3,8 @@ This page documents the domain settings for the 'FLIP Fluid World' panel.
 Parameters
 ---
 
+All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
+
 ### World Size
 
 <table>
