@@ -3,6 +3,8 @@ This page documents the domain settings for the 'FLIP Fluid Surface' panel.
 Parameters
 ---
 
+All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Subdivisions</sub></b></td>
