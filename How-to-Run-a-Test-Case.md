@@ -41,6 +41,10 @@ Open the downloaded test case scene. If the **FLIP Fluids Test Suite** installed
 </tr>
 </table>
 
+#### Troubleshooting: I am getting an "_Unable to load library: pyfluid_" or "_blender.exe - Bad Image_ error". What do I do?
+
+Some testers have reported encountering these errors after clicking the _Run Test Case_ button. This error means that the addon was not able to load the fluid engine library. So far, 100% of these cases have been solved by reinstalling/updating graphics drivers (see issue [#6](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/issues/6)). Please let us know if this fix does not work for you.
+
 ### 4. Export test case results
 
 The previous simulation step may have finished to completion, or the simulator may have stopped with an error. In either case, you should export your test case results.
