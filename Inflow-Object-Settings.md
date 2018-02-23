@@ -35,7 +35,7 @@ Parameters
 <b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Add Object Velocity to Fluid</sub></b></td>
+    <td align="right" width="200"><b><sub>Add Object Velocity to Inflow</sub></b></td>
     <td align="left"  width="600px"><sub>Add the object velocity to the inflow fluid velocity. The object mesh must be rigid (non-deformable) for this option to work correctly.</sub></td>
   </tr>
   <tr>
