@@ -1,6 +1,7 @@
 * [[Home|Home]]
 <!-- -->
 * [[Beta Information|FLIP-Fluids-Beta-Information-and-Resources]]
+  * [[Frequently Asked Questions|Frequently-Asked-Questions]]
   * [[How to Request a Beta Invite|How-to-Request-a-Beta-Invite]]
   * [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
   * [[How to Run a Test Case|How-to-Run-a-Test-Case]]
