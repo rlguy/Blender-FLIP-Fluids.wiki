@@ -22,6 +22,7 @@ What areas of the application are considered valid for testing? At this moment *
 
 #### Quick Links
 
+- [[Frequently Asked Questions|Frequently-Asked-Questions]]
 - [[Installing/Uninstalling the Addon|Addon-Installation-and-Uninstallation]]
 - [[Running Test Cases|How-to-Run-a-Test-Case]]
 - [[FLIP Fluids Object Documentation|FLIP-Fluid-Object-Types]]
