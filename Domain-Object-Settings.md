@@ -50,3 +50,31 @@ Panels
     <td align="left"  width="600px"><sub>View simulation, timing, and mesh statistics.</sub></td>
   </tr>
 </table>
+
+Cache Meshes
+---
+
+The fluid surface and whitewater meshes are loaded into Blender from the simulation cache and are stored into following child objects of the domain:
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>fluid_surface</sub></b></td>
+    <td align="left"  width="600px"><sub>Triangle meshes representing the fluid surface will be stored in this object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>whitewater_foam</sub></b></td>
+    <td align="left"  width="600px"><sub>Vertex only meshes representing the whitewater foam particles will be stored in this object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>whitewater_bubble</sub></b></td>
+    <td align="left"  width="600px"><sub>Vertex only meshes representing the whitewater bubble particles will be stored in this object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>whitewater_pray</sub></b></td>
+    <td align="left"  width="600px"><sub>Vertex only meshes representing the whitewater spray particles will be stored in this object.</sub></td>
+  </tr>
+</table>
+
+### Notes:
+* The _whitewater_foam_, _whitewater_bubble_, and _whitewater_spray_ objects will only be present if the whitewater simulation feature is enabled. See [[Domain Whitewater Settings|Domain-Whitewater-Settings]]
+* To keep a persistent copy of a loaded frame mesh in your .blend file, you may simply copy and paste (CTRL+C, CTRL+V) the loaded mesh to create a separate Blender object. This can be useful for still rendering and for editing a single mesh that won't be reloaded from the simulation cache.
