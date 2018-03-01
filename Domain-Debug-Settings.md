@@ -15,10 +15,12 @@ The **Enable Fluid Particle Debugging** and **Enable Obstacle Debugging** parame
   <tr>
     <td align="right" width="200"><b><sub>Grid Display Mode</sub></b></td>
     <td align="left"  width="600px"><sub>The type of grid to display in the viewport.<br>
-<b>Simulation</b><br>
+<b>Simulation Grid</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Display the domain simulation grid.<br>
-<b>Mesh</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Display the domain mesh grid.</sub></td>
+<b>Final Mesh Grid</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display the final quality domain mesh grid.<br>
+<b>Preview Mesh Grid</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display the preview quality domain mesh grid.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Draw Scale</sub></b></td>
