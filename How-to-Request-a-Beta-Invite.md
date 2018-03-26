@@ -1,4 +1,4 @@
-_**NOTE: The deadline has now been reached for applying for the second wave of beta invites. If you are sending in an application after February 21st, you may need to wait until a later date to receive an invite.**_
+_**NOTE: The application deadline for the third wave of beta invites will be March 29th. If you are sending in an application after March 29th, you may need to wait until a later date to receive an invite.**_
 
 Only a limited number of testing slots are available. To become a participant of the **FLIP Fluids** beta, you will need to receive an invite.
 
@@ -22,6 +22,8 @@ Send an email to **_flip.fluids.beta[at]gmail.com_** with the subject title _**F
 
 Please include a model number/name for your CPU and include the clock speed if possible. Simply stating _i7_ or _AMD_ does not provide enough information about your system.
 
+Please do not send multiple applications and only send applications to the **_flip.fluids.beta[at]gmail.com_** address.
+
 #### Example:
 
 <pre>
@@ -36,6 +38,6 @@ Feel free to include any comments, concerns, questions, or just tell us about yo
 
 ### How will I know if I have been invited?
 
-The second wave of beta invites will be sent through email on **February 22nd** by 10:00am (-8 GMT). If you do not receive an invite for the second wave, you may still be added to the beta at a later date.
+The third wave of beta invites will be sent through email on **April 3rd** by 1:00pm (-8 GMT). If you do not receive an invite for the third wave, you may still be added to the beta at a later date.
 
 Your beta invitation will include a password protected Dropbox folder that will be used to keep you updated with addon builds and other testing material. A Dropbox account is not required to access the folder. You will also receive a link to download the **FLIP Fluids Test Suite** addon.
