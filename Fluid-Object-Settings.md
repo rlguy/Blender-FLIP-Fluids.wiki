@@ -43,6 +43,11 @@ Parameters
     <td align="left"  width="600px"><sub>Add the object velocity to the initial velocity of the fluid. The object mesh must be rigid (non-deformable) for this option to work correctly.</sub></td>
   </tr>
   <tr>
+    <td align="right" width="200"><b><sub>Object Velocity Influence</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of velocity that is added to the fluid. A value of 1.0 is normal, less than 1.0 will dampen the velocity, greater than 1.0 will exaggerate the velocity, negative values will reverse velocity direction. This setting is only available if the <b>Add Object Velocity to Fluid</b> setting is enabled.</sub> 
+    </td>
+  </tr>
+  <tr>
     <td align="right" width="200"><b><sub>Export Animated Mesh</sub></b></td>
     <td align="left"  width="600px"><sub>Export the fluid object mesh as an animated one.<br>
 <b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
