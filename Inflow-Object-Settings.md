@@ -9,6 +9,10 @@ Parameters
     <td align="left"  width="600px"><sub>Whether the object is active and emitting fluid into the simulation domain.</sub></td>
   </tr>
   <tr>
+    <td align="right" width="200"><b><sub>Substep Emissions</sub></b></td>
+    <td align="left"  width="600px"><sub>Number of times fluid is emitted from the inflow per simulation substep. Increase to reduce stuttering fluid artifacts with fast moving keyframed/animated inflow objects.</sub></td>
+  </tr>
+  <tr>
     <td align="right" width="200"><b><sub>Inflow Velocity Mode</sub></b></td>
     <td align="left"  width="600px"><sub>The method in which the velocity of the emitted fluid will be set.<br>
 <b>Manual</b><br>
