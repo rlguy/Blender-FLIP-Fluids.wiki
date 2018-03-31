@@ -39,3 +39,5 @@ Only one version of the addon should be installed at a time. If you are updating
 </p>
 
 5. Click the **_Save User Settings_** button in the lower left area of the addon menu to save your addon preferences.
+
+_Note: If you are updating the addon to a new version, Blender should be restarted after uninstalling the current version. This will ensure that all loaded scripts from the previous version are properly unloaded and do not cause any conflicts with the new version._
