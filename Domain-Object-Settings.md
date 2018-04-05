@@ -70,7 +70,7 @@ The fluid surface and whitewater meshes are loaded into Blender from the simulat
     <td align="left"  width="600px"><sub>Vertex only meshes representing the whitewater bubble particles will be stored in this object.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>whitewater_pray</sub></b></td>
+    <td align="right" width="200"><b><sub>whitewater_spray</sub></b></td>
     <td align="left"  width="600px"><sub>Vertex only meshes representing the whitewater spray particles will be stored in this object.</sub></td>
   </tr>
 </table>
