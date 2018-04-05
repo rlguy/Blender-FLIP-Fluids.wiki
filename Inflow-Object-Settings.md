@@ -47,6 +47,14 @@ Parameters
     <td align="left"  width="600px"><sub>Amount of velocity that is added to the inflow fluid. A value of 1.0 is normal, less than 1.0 will dampen the velocity, greater than 1.0 will exaggerate the velocity, negative values will reverse velocity direction. This setting is only available if the <b>Add Object Velocity to Inflow</b> setting is enabled.</sub></td>
   </tr>
   <tr>
+    <td align="right" width="200"><b><sub>Mesh Type</sub></b></td>
+    <td align="left"  width="600px"><sub>Type of mesh used for the inflow object. Used for calculating object velocities. This setting is only available if the <b>Add Object Velocity to Inflow</b> setting is enabled.<br>
+	<b>Rigid</b><br>
+	&nbsp;&nbsp;&nbsp;&nbsp;Mesh shape does not change/deform during the animation.<br>
+	<b>Deformable</b><br>
+	&nbsp;&nbsp;&nbsp;&nbsp;Mesh shape changes/deforms during the animation. Slower to calculate, only use if really necessary.</sub></td>
+  </tr>
+  <tr>
     <td align="right" width="200"><b><sub>Export Animated Mesh</sub></b></td>
     <td align="left"  width="600px"><sub>Export the inflow object mesh as an animated one.<br>
 <b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
