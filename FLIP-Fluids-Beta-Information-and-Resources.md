@@ -6,7 +6,7 @@ The beta testing phase will begin on **February 13th**! The first wave of invite
 
 To become a part of the **FLIP Fluids** beta, you will need to:
 
-1. [[Request a Beta Invite|How-to-Request-a-Beta-Invite]]: Only a limited number of testing slots are available. To become a participant of the FLIP Fluids beta, you will need to receive an invite.
+1. ~~[[Request a Beta Invite|How-to-Request-a-Beta-Invite]]~~: Only a limited number of testing slots are available. To become a participant of the FLIP Fluids beta, you will need to receive an invite. **_NOTE: Applications are now closed._**
 2. [[Run a Test Case|How-to-Run-a-Test-Case]]: After receiving an invite, you will be required to run a test case before you receive a full version of the FLIP Fluids Beta addon for testing. A test case involves running a pre-defined simulation and will let us know that the simulator is running correctly on your computer.
 
 ### Resources for Beta Testers
