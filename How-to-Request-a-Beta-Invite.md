@@ -1,4 +1,4 @@
-_**NOTE: The application deadline for the third wave of beta invites will be March 29th. If you are sending in an application after March 29th, you may need to wait until a later date to receive an invite.**_
+_**NOTE: Applications are now closed. We are no longer accepting applications for the FLIP Fluids Beta program. The FLIP Fluids addon will be available to the public on release (date to be announced).**_
 
 Only a limited number of testing slots are available. To become a participant of the **FLIP Fluids** beta, you will need to receive an invite.
 
@@ -10,7 +10,7 @@ Only a limited number of testing slots are available. To become a participant of
 
 ### How to Apply
 
-Send an email to **_flip.fluids.beta[at]gmail.com_** with the subject title _**FLIP Fluids Beta Application**_ and include the following information:
+Send an email to ~~**_flip.fluids.beta[at]gmail.com_**~~ with the subject title _**FLIP Fluids Beta Application**_ and include the following information:
 
 <pre>
 <b>GitHub Username:</b>
@@ -22,7 +22,7 @@ Send an email to **_flip.fluids.beta[at]gmail.com_** with the subject title _**F
 
 Please include a model number/name for your CPU and include the clock speed if possible. Simply stating _i7_ or _AMD_ does not provide enough information about your system.
 
-Please do not send multiple applications and only send applications to the **_flip.fluids.beta[at]gmail.com_** address.
+Please do not send multiple applications and only send applications to the ~~**_flip.fluids.beta[at]gmail.com_**~~ address.
 
 #### Example:
 
