@@ -64,11 +64,6 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="right" width="200"><b><sub>GPU Particle Advection</sub></b></td>
     <td align="left"  width="600px"><sub>Enable GPU accelerated particle advection computations. These computations are used for integrating fluid and whitewater particles through the velocity field.</sub></td>
   </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>CPU/GPU Ratio</sub></b></td>
-    <td align="left"  width="600px"><sub>Ratio of CPU to GPU usage for calculations that can be run on both the CPU and GPU simultaneously.<br>
-<b><i>TIP:</i></b> For users with a fast processor and multiple cores (at least 4), settings this value to 1.0 may maximize performance.</sub></td>
-  </tr>
 </table>
 
 ### Performance and Optimization
