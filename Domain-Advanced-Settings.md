@@ -57,12 +57,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 &nbsp;&nbsp;&nbsp;&nbsp;Manually set the number of simulation threads to use.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>GPU Scalar Field</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable GPU accelerated scalar field computations. These computations are used during mesh generation and velocity field advection.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>GPU Particle Advection</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable GPU accelerated particle advection computations. These computations are used for integrating fluid and whitewater particles through the velocity field.</sub></td>
+    <td align="right" width="200"><b><sub>Enable GPU Features</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable simulator to accelerate some computations with your GPU device.<br><b><i>TIP:</i></b> Compare simulation performance with this setting on/off to test what is faster on your hardware setup. You may only notice a difference on higher resolution simulations.</sub></td>
   </tr>
 </table>
 
@@ -80,5 +76,9 @@ All parameters in this panel must be set **before** baking for changes in the si
   <tr>
     <td align="right" width="200"><b><sub>Reserve Temporary Grid Memory</sub></b></td>
     <td align="left"  width="600px"><sub>Reserve space in memory for temporary grids. If enabled, the simulator will avoid reallocating/deallocating memory for temporary grids. Enabling may increase performance in scenes with animated obstacles, but will use more RAM.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Experimental Optimization Features</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable features that may boost performance.<br><b><i>TIP:</i></b> Compare simulation performance with this setting on/off to test what is faster on your hardware setup. You may only notice a difference on higher resolution simulations.</sub></td>
   </tr>
 </table>
