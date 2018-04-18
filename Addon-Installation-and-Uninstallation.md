@@ -41,3 +41,13 @@ Only one version of the addon should be installed at a time. If you are updating
 5. Click the **_Save User Settings_** button in the lower left area of the addon menu to save your addon preferences.
 
 _Note: If you are updating the addon to a new version, Blender should be restarted after uninstalling the previous version. This will ensure that all loaded scripts from the previous version are properly unloaded and do not cause any conflicts with the new version._
+
+## Troubleshooting
+
+#### When I start a simulation, I get an "_Unable to load library: pyfluid_" or "_blender.exe - Bad Image_" error. What do I do?
+
+Some users have reported encountering these errors after clicking the _Bake_ button. This error means that the addon was not able to load the fluid engine library. So far, 100% of these cases have been solved by reinstalling/updating graphics drivers (see issue [#6](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/issues/6)). Please let us know if this fix does not work for you.
+
+#### When uninstalling the addon, I get a "_[WinError 5]_ Access is Denied" error. What do I do?
+
+This error means that the fluid engine is in use and Blender is unable to remove it. Simply restart Blender and try again.
