@@ -2,6 +2,10 @@ This page will provide information, instructions, and resources on how to be a p
 
 The beta testing phase will begin on **February 13th**! The first wave of invites have already been sent out. The second wave of invites will be sent out on February 22nd by 10:00am (GMT -8).
 
+<p align="center">
+<a href="https://www.youtube.com/watch?v=5s7L3ruVaXk"><img src="http://rlguy.com/blender_flip_fluids/images/call_for_beta_testers_youtube.png" width="600px"></a>
+</p>
+
 ### How do I become a _FLIP Fluids_ beta tester?
 
 To become a part of the **FLIP Fluids** beta, you will need to:
