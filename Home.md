@@ -1,19 +1,31 @@
-Welcome to **Blender FLIP Fluids** - a powerful fluid simulation addon for [Blender](http://blender.org).
+Welcome to the **FLIP Fluids** Wiki! Here you will find user documentation for how to use the **FLIP Fluids** addon for Blender.
 
-## FLIP Fluids Beta
+## What is FLIP Fluids?
 
-The core fluid engine, a FLIP-based fluid solver, has been under development for over three years with over a year of development focused on tightly integrating the simulator into Blender as an addon. We are excited to announce that the FLIP Fluids simulator is now ready to enter a beta testing phase! **The beta will begin on February 13th**.
+**FLIP Fluids** is a powerful liquid simulation plugin that gives you the ability to create high quality fluid effects all within [Blender](https://www.blender.org/), the free and open source 3D creation suite. Created by Ryan Guy and Dennis Fassbaender.
 
-Find out more information about the **FLIP Fluids Beta** and how to request and invite here:
+The core fluid engine, a modern FLIP-based fluid solver, has been under development for over three years with over a year of development focused on tightly integrating the simulator into Blender as an addon.
 
-[[FLIP Fluids Beta Information|FLIP-Fluids-Beta-Information-and-Resources]]
+The **FLIP Fluids** simulator was created to improve on many aspects of Blender's internal Elbeem fluid simulation system such as speed, performance, accuracy, customizability, and user experience. We use a familiar and intuitive simulation workflow, so if you have experience with the internal fluid simulator or other fluid simulation software, you will be able to get yourself up and running with **FLIP Fluids** in no time!
 
 ## User Documentation
 
-User documentation is in progress
-
+<!-- -->
+* [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
+<!-- -->
 * [[FLIP Fluid Objects|FLIP Fluid Object Types]]
   * [[Domain|Domain Object Settings]]
+      * [[Simulation|Domain Simulation Settings]]
+      * [[Cache|Domain Cache Settings]]
+      * [[Display|Domain Display Settings]]
+      * [[Surface|Domain Surface Settings]]
+      * [[Whitewater|Domain Whitewater Settings]]
+      * [[World|Domain World Settings]]
+      * [[Presets|Domain Preset Settings]]
+      * [[Materials|Domain Material Settings]]
+      * [[Advanced|Domain Advanced Settings]]
+      * [[Debug|Domain Debug Settings]]
+      * [[Stats|Domain Stats Settings]]
   * [[Fluid|Fluid Object Settings]]
   * [[Obstacle|Obstacle Object Settings]]
   * [[Inflow|Inflow Object Settings]]
