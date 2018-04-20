@@ -1,11 +1,13 @@
 * [[Home|Home]]
 <!-- -->
-* [[Beta Information|FLIP-Fluids-Beta-Information-and-Resources]]
-  * [[Frequently Asked Questions|Frequently-Asked-Questions]]
-  * [[How to Request a Beta Invite|How-to-Request-a-Beta-Invite]]
-  * [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
-  * [[How to Run a Test Case|How-to-Run-a-Test-Case]]
-<!-- -->
+#### Guides and Info
+
+* [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
+* [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]
+* [[Example Scene Descriptions|Example-Scene-Descriptions]]
+
+#### Settings Documentation
+
 * [[FLIP Fluid Objects|FLIP Fluid Object Types]]
   * [[Domain|Domain Object Settings]]
       * [[Simulation|Domain Simulation Settings]]
