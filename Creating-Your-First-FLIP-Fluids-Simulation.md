@@ -4,6 +4,8 @@ In this guide, you will learn how to create a basic fluid simulation scene using
 
 <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/simple_scene.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/simple_scene.jpg" width="500px"></a></p>
 
+The Blend file (```my_first_simulation.blend```) for this scene can be found in the [[example scenes|Example-Scene-Descriptions]] included with your purchase of the **FLIP Fluids** addon.
+
 ### Prerequisites
 
 To follow this guide effectively, you will need:
