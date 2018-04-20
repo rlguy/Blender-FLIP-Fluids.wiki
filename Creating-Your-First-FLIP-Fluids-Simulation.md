@@ -14,7 +14,7 @@ To follow this guide effectively, you will need:
 
 ## Creating Your First FLIP Fluid Simulation
 
-Lets get started! In this guide, we will be mainly focusing on interacting with these two areas of the Blender user interface:
+Lets get started! In this guide, we will mainly be focusing on interacting with the following areas of the Blender user interface:
 1. **The 3D Viewport** - for selecting and manipulating scene objects
 2. **The Physics Properties Panel** - for interacting with the _FLIP Fluids_ simulation settings
 
@@ -81,7 +81,7 @@ Now we have finished creating our Inflow object. We will name this object as 'In
 Next, we will create an **Obstacle** object. Obstacle objects act as solids for the fluid to interact with. In this example, our obstacle object will be spherical dome placed at the domain end opposite to the inflow object.
 
 1. **Create an icosphere object**
-    * We will start by creating a new Blender icosphere object that will act as our obstacle. We will want the icosphere to be fairly smooth, so we will set the subdivisions to **4**. We will place the object at the end opposite of the inflow. We will position the object so only a bit of the top pokes through the domain floor. This will be our dome. In this example we have set the icosphere scale to **2.0**.
+    * We will start by creating a new Blender icosphere object that will act as our obstacle. We will want the icosphere to be fairly smooth, so we will set the subdivisions to **4**. We will place the object at the end opposite to the inflow. We will position the object so only a bit of the top pokes through the domain floor. This will be our dome. In this example we have set the icosphere scale to **2.0**.
 
     <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/create_icosphere_obstacle.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/create_icosphere_obstacle.jpg" width="450px"></a></p>
 
@@ -99,7 +99,7 @@ Now we have finished creating our Obstacle object. We will name this object as '
 Next, we will run our simulation! This process is called '_baking_'. The simulator will '_bake_' the fluid into an animated sequence of meshes that will become our fluid surface. Depending on how complex and detailed a simulation is, the baking time may range from a few minutes to many hours. The simulation we are running in this guide is simple with a low level of detail, so the baking process should not take longer than a few minutes.
 
 1. **Set the frame range**
-    - The simulator will bake the range of frames that is set int he Blender timeline. We will keep this example simulation short and set the _**Start**_ value to **1** and the _**End**_ value to **120**.
+    - The simulator will bake the range of frames that is set in the Blender timeline. We will keep this example simulation short and set the _**Start**_ value to **1** and the _**End**_ value to **120**.
 
     <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/frame_range.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/frame_range.jpg" width="500px"></a></p>
 
@@ -125,14 +125,14 @@ In this section, we will look at ways to improve our simple simulation scene by 
 
 ### Fix mesh banding artifacts
 
-Banding artifacts can been seen in the fluid mesh against the obstacle objects:
+Banding artifacts can been seen in the fluid mesh against the obstacle object:
 
 <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/mesh_grid_artifacts.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/mesh_grid_artifacts.jpg" width="250px"></a></p>
 
 These banding artifacts appear because the mesh generator uses a grid to convert particles to a triangle mesh. When thin layers of fluid are against an obstacle, the particles may not show up well on the meshing grid and may make an appearance as these banding artifacts. There are two simple ways that this can be fixed. The following settings are located in the domain settings under the _**FLIP Fluid Surface**_ panel.
 
 - **Increase particle scale to 1.50** - This will increase particle size when meshing. This will make the particles show up better on the meshing grid. This does not take much more time to compute, but your fluid surface may lose some detail or end up looking 'blobby'. 
-- **Increase surface subdivision level to 1** - This will create a finer mesh grid and generate a higher quality fluid mesh. This will also take more time to compute.
+- **Increase surface subdivision level to 1** - This will create a finer mesh grid and generate a higher quality fluid mesh. This will take more time to compute and increase the mesh filesizes.
 
 <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/mesh_grid_artifacts_fixes.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/mesh_grid_artifacts_fixes.jpg" width="500px"></a></p>
 
@@ -140,7 +140,7 @@ As you can see, the mesh banding artifacts have disappeared! Remember to re-bake
 
 ### Increase simulation detail
 
-Our simple example is quick to compute, but has a low level of detail and does not look very interesting. Increasing the simulation detail can create more interesting and accurate splashes and take your simulation to another level! The amount of detail in your simulation can controlled by adjusting the simulation **Resolution** setting. This setting is located in the domain settings under the _**FLIP Fluid Simulation**_ panel.
+Our simple example is quick to compute, but has a low level of detail and does not look very impressive. Increasing the simulation detail can create more interesting and accurate splashes and take your simulation to another level! The amount of detail in your simulation can be controlled by adjusting the simulation **Resolution** setting. This setting is located in the domain settings under the _**FLIP Fluid Simulation**_ panel.
 
 <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/resolution_setting.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/resolution_setting.jpg" width="350px"></a></p>
 
