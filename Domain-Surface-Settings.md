@@ -30,4 +30,13 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="right" width="200"><b><sub>Smoothing Repetitions</sub></b></td>
     <td align="left"  width="600px"><sub>The number of smoothing repetitions.</sub></td>
   </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Mesh Around Obstacles</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate surface mesh around obstacles by creating a smooth fluid-obstacle interface. If disabled, the surface mesh will be allowed to penetrate through obstacle surfaces.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Invert Fluid-Obstacle Contact Normals</sub></b></td>
+    <td align="left"  width="600px"><sub>Invert surface mesh normals that contact obstacle surfaces. Enable for correct refraction rendering with water-glass interfaces. If enabling this setting, the <b>Mesh Around Obstacles</b> settings should also be enabled.<br>
+See this article for more information about rendering water-glass interfaces: <a href="http://adaptivesamples.com/2013/10/19/fluid-in-a-glass/">Fluid in a Glass</a></sub></td>
+  </tr>
 </table>
