@@ -15,6 +15,8 @@ The **FLIP Fluids** simulator was created to improve on many aspects of Blender'
 * [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
 * [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]
 * [[Example Scene Descriptions|Example-Scene-Descriptions]]
+* [[Video Tutorial Series|Video-Learning-Series]]
+    * [Episode One: Get Started](https://youtu.be/Gg2-cDs6qYk)
 
 #### Settings Documentation
 
