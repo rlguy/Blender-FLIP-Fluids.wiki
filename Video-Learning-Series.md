@@ -4,7 +4,7 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 
 <table>
 <tr>
-<td width="35%"><a href="https://youtu.be/Gg2-cDs6qYk"><b>Episode One: Get Started</b></a></td><td>Learn the basics! How to install the addon and use **FLIP Fluid** objects to create simple simulations.</td>
+<td width="35%"><a href="https://youtu.be/Gg2-cDs6qYk"><b>Episode One: Get Started</b></a></td><td>Learn the basics! How to install the addon and use <b>FLIP Fluid</b> objects to create simple simulations.</td>
 </tr>
 </table>
 
