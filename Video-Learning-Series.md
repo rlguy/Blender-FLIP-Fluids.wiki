@@ -1,0 +1,13 @@
+In this video learning series, Dennis Fassbaender will teach you how to use the **FLIP Fluids** addon for Blender!
+
+### Episodes
+
+<table>
+<tr>
+<td width="25%"><a href="https://youtu.be/Gg2-cDs6qYk"><b>Episode One: Get Started</b></a></td><td>Learn the basics! How to install the addon and use **FLIP Fluid** objects to create simple simulations.</td>
+</tr>
+</table>
+
+### Blender Physics
+
+Visit the <a href="http://blenderphysics.com/#filter=.FLIP-Fluids">Blender Physics Website</a> or the <a href="https://www.youtube.com/channel/UCJlVTm456gRwxt86vfGvyRg">Blender Physics YouTube Channel</a> for more **FLIP Fluids** videos!
