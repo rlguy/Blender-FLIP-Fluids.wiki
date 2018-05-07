@@ -17,6 +17,7 @@ The **FLIP Fluids** simulator was created to improve on many aspects of Blender'
 * [[Example Scene Descriptions|Example-Scene-Descriptions]]
 * [[Video Tutorial Series|Video-Learning-Series]]
     * [Episode One: Get Started](https://youtu.be/Gg2-cDs6qYk)
+    * [Episode Two: Create a Magical Scene](https://youtu.be/RknFvqTlMJQ)
 
 #### Settings Documentation
 
