@@ -4,10 +4,10 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 
 <table>
 <tr>
-<td width="40%"><a href="https://youtu.be/Gg2-cDs6qYk"><b>Episode One: Get Started</b></a></td><td>Learn the basics! How to install the addon and use <b>FLIP Fluid</b> objects to create simple simulations.</td>
+<td width="45%"><a href="https://youtu.be/Gg2-cDs6qYk"><b>Episode One: Get Started</b></a></td><td>Learn the basics! How to install the addon and use <b>FLIP Fluid</b> objects to create simple simulations.</td>
 </tr>
 <tr>
-<td width="40%"><a href="https://youtu.be/RknFvqTlMJQ"><b>Episode Two: Create a Magic Scene</b></a></td><td>In this episode you will learn about using rigid body obstacles and how to make a very magical glowing whitewater effect!</td>
+<td width="45%"><a href="https://youtu.be/RknFvqTlMJQ"><b>Episode Two: Create a Magic Scene</b></a></td><td>In this episode you will learn about using rigid body obstacles and how to make a very magical glowing whitewater effect!</td>
 </tr>
 </table>
 
