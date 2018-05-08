@@ -12,7 +12,7 @@ The **FLIP Fluid Demo** is a specialized version of the addon that will help you
 
 [[How to Install/Uninstall the Addon|Addon-Installation-and-Uninstallation]]
 
-_Warning: Only one version of the **FLIP Fluids** addon may be installed at a time. If you currently have another **FLIP Fluids** addon installed, it must first be uninstalled. This includes full beta versions of the addon._
+_Warning: Only one version of the **FLIP Fluids** addon may be installed at a time. If you currently have another **FLIP Fluids** addon installed, it must first be uninstalled._
 
 ### 2. Select a test case scene
 
