@@ -1,6 +1,6 @@
 The **FLIP Fluids Demo** addon is a very limited version of the full release addon. The demo will only allow you to run predefined scenes at preset resolutions called _**test cases**_. The demo will still allow you to playback and render your test case simulation. This version of the addon was used during the beta to test the simulator on beta testers' machines and diagnose hardware compatibility issues.
 
-The **FLIP Fluids Demo Package** may be downloaded [here](https://www.dropbox.com/s/e5oxjr7rkmyc3hv/flip_fluids_demo_package_v0.0.1d.zip?dl=0). Once you unzip the demo package you will find the **FLIP Fluids Demo** addon file (.zip) and a folder containing the test case scenes.
+The **FLIP Fluids Demo Package** may be downloaded [here](https://www.dropbox.com/s/e5oxjr7rkmyc3hv/flip_fluids_demo_package_v0.0.1d.zip?dl=1). Once you unzip the demo package you will find the **FLIP Fluids Demo** addon file (.zip) and a folder containing the test case scenes.
 
 ## How to Run a Demo Test Case
 
