@@ -1,7 +1,3 @@
-## Requirements
-
-The FLIP Fluids addon requires Blender 2.79 (64-bit) or later. The addon will not run on 32-bit installations of Blender. As of now, only the Windows operating system is supported. Support for other operating systems will be added at a later date.
-
 ## Installing the Addon
 
 The easiest way to install the FLIP Fluids addon is to do so through directly through Blender:
