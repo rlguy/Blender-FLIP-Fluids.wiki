@@ -1,4 +1,4 @@
-This page documents settings for the domain object.
+This page documents settings for the domain object. The domain object should be created from a cube object and must be aligned to the Blender x/y/z axis'.
 
 Panels
 ---
