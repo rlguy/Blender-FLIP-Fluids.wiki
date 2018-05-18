@@ -9,6 +9,9 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 <tr>
 <td width="45%"><a href="https://youtu.be/RknFvqTlMJQ"><b>Episode Two: Create a Magic Scene</b></a></td><td>In this episode you will learn about using rigid body obstacles and how to make a very magical glowing whitewater effect!</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/7_ufHGwhzDA"><b>Episode Three: SlowMotion Sphere</b></a></td><td>In this episode you will learn how to create a very cool slow motion fluid effect of a bullet passing through a sphere of water!</td>
+</tr>
 </table>
 
 ### Blender Physics
