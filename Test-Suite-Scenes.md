@@ -13,7 +13,7 @@ A basic fluid simulation scene. Water cascades over a series of obstacles before
 <tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 @ 3.60GHz CPU<br> GTX 1070 8GB GPU</i></sub></sub></td></tr>
 </table>
 
-<b>Download Scene:&nbsp;&nbsp;&nbsp;</b><a href="https://www.dropbox.com/sh/yg3n3ton58zhnkp/AABetTpTjBTiQLbycrAu7VxXa?dl=0&preview=cascading_water_feature.blend">full</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</b><a href="https://github.com/rlguy/Blender-FLIP-Fluids-Beta/blob/master/test_case_scenes/cascading_water_feature-lite.blend">lite (no textures)</a>
+<b>Download Scene:&nbsp;&nbsp;&nbsp;</b><a href="https://www.dropbox.com/sh/yg3n3ton58zhnkp/AABetTpTjBTiQLbycrAu7VxXa?dl=0&preview=cascading_water_feature.blend"><s>full</s></a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</b><a href="https://github.com/rlguy/Blender-FLIP-Fluids-Beta/blob/master/test_case_scenes/cascading_water_feature-lite.blend"><s>lite (no textures)</s></a>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -36,7 +36,7 @@ An invisible box tumbles over pillar supports while an inflow fills it with wate
 <tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 @ 3.60GHz CPU<br> GTX 1070 8GB GPU</i></sub></sub></td></tr>
 </table>
 
-<b>Download Scene:&nbsp;&nbsp;&nbsp;</b><a href="https://www.dropbox.com/sh/yg3n3ton58zhnkp/AABetTpTjBTiQLbycrAu7VxXa?dl=0&preview=fluid_in_an_invisible_box.blend">full</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</b><a href="https://github.com/rlguy/Blender-FLIP-Fluids-Beta/blob/master/test_case_scenes/fluid_in_an_invisible_box-lite.blend">lite (no textures)</a>
+<b>Download Scene:&nbsp;&nbsp;&nbsp;</b><a href="https://www.dropbox.com/sh/yg3n3ton58zhnkp/AABetTpTjBTiQLbycrAu7VxXa?dl=0&preview=fluid_in_an_invisible_box.blend"><s>full</s></a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</b><a href="https://github.com/rlguy/Blender-FLIP-Fluids-Beta/blob/master/test_case_scenes/fluid_in_an_invisible_box-lite.blend"><s>lite (no textures)</s></a>
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/test_case-fluid_in_an_invisible_box.jpg">
@@ -58,7 +58,7 @@ A sticky grid drapes over a set of floating orbs. The orbs drop to the ground an
 <tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 @ 3.60GHz CPU<br>  GTX 1070 8GB GPU</i></sub></sub></td></tr>
 </table>
 
-<b>Download Scene:&nbsp;&nbsp;&nbsp;</b><a href="https://www.dropbox.com/sh/yg3n3ton58zhnkp/AABetTpTjBTiQLbycrAu7VxXa?dl=0&preview=viscous_net.blend">full</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</b><a href="https://github.com/rlguy/Blender-FLIP-Fluids-Beta/blob/master/test_case_scenes/viscous_net-lite.blend">lite (no textures)</a>
+<b>Download Scene:&nbsp;&nbsp;&nbsp;</b><a href="https://www.dropbox.com/sh/yg3n3ton58zhnkp/AABetTpTjBTiQLbycrAu7VxXa?dl=0&preview=viscous_net.blend"><s>full</s></a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</b><a href="https://github.com/rlguy/Blender-FLIP-Fluids-Beta/blob/master/test_case_scenes/viscous_net-lite.blend"><s>lite (no textures)</s></a>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -82,7 +82,7 @@ A massive wave splashes against a lighthouse. This scene will stress test the si
 <tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 @ 3.60GHz CPU<br>GTX 1070 8GB GPU</i></sub></sub></td></tr>
 </table>
 
-<b>Download Scene:&nbsp;&nbsp;&nbsp;</b><a href="https://www.dropbox.com/sh/yg3n3ton58zhnkp/AABetTpTjBTiQLbycrAu7VxXa?dl=0&preview=lighthouse.blend">full</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</b><a href="https://github.com/rlguy/Blender-FLIP-Fluids-Beta/blob/master/test_case_scenes/lighthouse-lite.blend">lite (no textures)</a>
+<b>Download Scene:&nbsp;&nbsp;&nbsp;</b><a href="https://www.dropbox.com/sh/yg3n3ton58zhnkp/AABetTpTjBTiQLbycrAu7VxXa?dl=0&preview=lighthouse.blend"><s>full</s></a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</b><a href="https://github.com/rlguy/Blender-FLIP-Fluids-Beta/blob/master/test_case_scenes/lighthouse-lite.blend"><s>lite (no textures)</s></a>
 
 </sub></td>
 <td width="60%" valign="top">
