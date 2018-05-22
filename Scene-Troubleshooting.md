@@ -1,0 +1,78 @@
+This document will detail common scene and simulation problems and how they can be resolved.
+
+* [[Thin obstacles, leaking fluid|Scene-Troubleshooting#thin-obstacles-leaking-fluid]]
+* [[Thick obstacles, leaking fluid, unexpected behaviour|Scene-Troubleshooting#thick-obstacles-leaking-fluid-unexpected-behaviour]]
+* [[Animated obstacle is static when running the simulation|Scene-Troubleshooting#animated-obstacle-is-static-when-running-the-simulation]]
+* [[Simulation not generating enough whitewater (foam/bubble/spray)Scene-Troubleshooting|#simulation-not-generating-enough-whitewater-foambubblespray]]
+* [[Whitewater particles are too large/small when rendered|Scene-Troubleshooting#whitewater-particles-are-too-largesmall-when-rendered]]
+* [[Whitewater particles do not show up when viewport shading is set to Rendered|Scene-Troubleshooting#whitewater-particles-do-not-show-up-when-viewport-shading-is-set-to-rendered]]
+* [[Mesh banding artifacts against curved obstacles|Scene-Troubleshooting#mesh-banding-artifacts-against-curved-obstacles]]
+* [[Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]]
+* [[Simulator does not continue baking after increasing frame range|Scene-Troubleshooting#simulator-does-not-continue-baking-after-increasing-frame-range]]
+
+---
+
+### Thin obstacles, leaking fluid
+
+Fluid leaking through thin obstacles is a common issue with FLIP simulations. The simulator uses particles to track where the fluid exists and if particles are moving quickly, they may clip through the walls of a thin obstacles and a collision won't be detected. The simulation works on a grid, and if the obstacle is too thin, it may not show up effectively on the simulation grid. This will cause fluid to slip through the obstacle. Some fixes for this include:
+
+1. **Increase domain resolution ([[Simulation Panel|Domain-Simulation-Settings]])** - This will increase grid detail to help the object show up better on the simulation grid.
+2. **Increase obstacle thickness** - A thicker obstacle will show up better on the simulation grid.
+3. **Use a thick object for simulation and a thin object for rendering** - This will depend on what kind of animation you are trying to achieve.
+4. **Reduce the CFL Safety Factor number ([[Advanced Panel|Domain-Advanced-Settings]])** - This will limit how far fluid can move in a time step and may prevent fluid from passing through the obstacle.
+
+---
+
+### Thick obstacles, leaking fluid, unexpected behaviour
+
+Make sure that your object mesh is **[[Manifold|Manifold-Meshes]]**.
+
+---
+
+### Animated obstacle is static when running the simulation
+
+If your object has animation more complex than keyframed location/rotation/scale, you will need to enable the _Export Animated Mesh_ option (**[[Obstacle Settings|Obstacle-Object-Settings]]**).
+
+---
+
+### Simulation not generating enough whitewater (foam/bubble/spray)
+
+1. **Increase domain resolution ([[Simulation Panel|Domain-Simulation-Settings]])** - In general, higher resolution simulations will produce higher detail and larger quantities of whitewater
+2. **Increase Wavecrest Emission Rate ([[Whitewater Panel|Domain-Whitewater-Settings]])** - This will increase the amount of whitewater at wavecrests and will generally produce more foam particles. Try values in the range of _100 - 1000_.
+3. **Increase Turbulence Emission Rate ([[Whitewater Panel|Domain-Whitewater-Settings]])** - This will increase the amount of whitewater in areas of high turbulence and will generally produce more bubble particles. Note that bubble particles rise to the surface and become foam, so this will also increase the amount of foam over time. Try values in the range of _100 - 1000_.
+4. **Lower Min Energy Speed ([[Whitewater Panel|Domain-Whitewater-Settings]])** - This is the minimum speed of the fluid (in m/s) that will begin triggering whitewater generation. Set this to a value appropriate to your domain size. By default, one Blender unit is equal to one meter. Note that large domains will generally have higher speed fluid and smaller domains will generally have lower speed fluid.
+
+---
+
+### Whitewater particles are too large/small when rendered
+
+Adjust the whitewater particle scale in the **[[Display Settings|Domain-Display-Settings#whitewater-object-settings]]**.
+
+---
+
+### Whitewater particles do not show up when viewport shading is set to _Rendered_
+
+Uncheck the _Render Only_ setting in the **[[Display Settings|Domain-Display-Settings#whitewater-object-settings]]**. This will make the particles visible in the 3D viewport.
+
+---
+
+### Mesh banding artifacts against curved obstacles
+
+The mesh generator uses a grid to convert particles to a triangle mesh. When thin layers of fluid are against an obstacle, the particles may not show up well on the meshing grid. Some fixes for this include:
+
+1. **Increase surface subdivision level ([[Surface Panel|Domain-Surface-Settings]])** - This will create a finer mesh grid and generate a higher quality fluid mesh. This will also take more time to compute but the result is often worth the extra time.
+2. **Increase particle scale ([[Surface Panel|Domain-Surface-Settings]])** - This will increase particle size when meshing. The particles will show up better on the meshing grid. This does not take much more time to compute, but your fluid surface may end up looking 'blobby'. Try values in the range of _1.30 - 1.50_.
+
+---
+
+### Fluid behaviour changes when increasing resolution
+
+The reason for this is due to how fluid calculations are made in a simulation. Calculations are run on a grid where the resolution defines how detailed the grid is. Higher resolutions lead to higher detailed grids. At a higher resolution, more detailed and accurate simulation calculations are made and this is why the simulation ends up being higher quality and more detailed. A higher resolution simulation is able to capture finer detailed splashes that may not appear in lower resolution simulation due to lack of accuracy. In a high resolution sim, these splashes not present in low res sims will affect the future course of the simulation and that is why you will see differences.
+
+A good simulation workflow can be to run a low, medium, and then finally a high resolution simulation and make adjustments as necessary along the way. If a final simulation is going to take a very long time to compute, it may be worth it to run a medium resolution simulation that takes a few hours before committing to the final simulation.
+
+---
+
+### Simulator does not continue baking after increasing frame range
+
+To update the simulation settings, such as frame range, you will need to tell the addon to re-export the settings. This can be done by setting the _Bake Export Mode_ to _Force_ (**[[Simulation Panel|Domain-Simulation-Settings#bake-export-settings]]**).
