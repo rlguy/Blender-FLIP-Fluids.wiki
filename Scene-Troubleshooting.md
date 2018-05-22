@@ -10,6 +10,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]]
 * [[Simulator does not continue baking after increasing frame range|Scene-Troubleshooting#simulator-does-not-continue-baking-after-increasing-frame-range]]
 * [[Difficulty achieving small scale fluid effects with small World Size|Scene-Troubleshooting#difficulty-achieving-small-scale-fluid-effects-with-small-world-size]]
+* [[Blender often crashes suddenly while rendering|Scene-Troubleshooting#blender-often-crashes-suddenly-while-rendering]]
 
 ---
 
@@ -85,3 +86,9 @@ To update the simulation settings, such as frame range, you will need to tell th
 The FLIP simulation method excels at large scale fluid effects, but can lack in realism for small-scale fluid effects. This is due to the lack of surface tension forces in the simulation method, which play a larger role in small scale fluid effects.
 
 There can be issues with running a simulation with a small domain or small [[World Size|Domain-World-Settings#world-size]] setting (less than 1m). It is common in fluid simulation not to use real world scales for small scale effects. This is due to how math is processed in the computer. With computations, there is a limited amount of precision in the math and small scales can lead to very small numbers which require too much precision and cause problems in the fluid physics solver. In fluid simulation, you will often need to work around the limitations of the solver and use scales/values that do not make sense physically. For a small scale effect, it is recommended to use a large domain size and alter the timing or gravity value to achieve the animation speed and look that you want to achieve.
+
+---
+
+### Blender often crashes suddenly while rendering
+
+This can be caused by instability handling large meshes in the 3D viewport. At the moment the cause is unknown, but a workaround that commonly fixes the issue is to set the _Render Display_ to _Full Screen_ ([**Blender Render Properties Documentation**](https://docs.blender.org/manual/en/dev/render/output/render_panel.html#display)).
