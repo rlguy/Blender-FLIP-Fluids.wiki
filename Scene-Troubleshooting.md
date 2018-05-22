@@ -10,7 +10,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]]
 * [[Simulator does not continue baking after increasing frame range|Scene-Troubleshooting#simulator-does-not-continue-baking-after-increasing-frame-range]]
 * [[Difficulty achieving small scale fluid effects with small World Size|Scene-Troubleshooting#difficulty-achieving-small-scale-fluid-effects-with-small-world-size]]
-* [[Blender often crashes suddenly while rendering|Scene-Troubleshooting#blender-often-crashes-suddenly-while-rendering]]
+* [[Blender often crashes suddenly or does not apply transforms while rendering|Scene-Troubleshooting#blender-often-crashes-suddenly-or-does-not-apply-transforms-while-rendering]]
 
 ---
 
@@ -89,6 +89,6 @@ There can be issues with running a simulation with a small domain or small [[Wor
 
 ---
 
-### Blender often crashes suddenly while rendering
+### Blender often crashes suddenly or does not apply transforms while rendering
 
 This can be caused by instability handling large meshes in the 3D viewport. At the moment the cause is unknown, but a workaround that commonly fixes the issue is to set the _Render Display_ to _Full Screen_ ([**Blender Render Properties Documentation**](https://docs.blender.org/manual/en/dev/render/output/render_panel.html#display)).
