@@ -41,6 +41,6 @@ See this article for more information about rendering water-glass interfaces: <a
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Generate Motion Blur Vectors</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate fluid surface speed vectors for Cycles motion blur rendering. Rendering with motion blur enabled in Cycles may drastically increase render times.</sub></td>
+    <td align="left"  width="600px"><sub>Generate fluid surface speed vectors for Cycles motion blur rendering. Rendering with motion blur enabled in Cycles may drastically increase render times. Additional notes on motion blur support can be found <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Motion-Blur-Support">here</a>.</sub></td>
   </tr>
 </table>
