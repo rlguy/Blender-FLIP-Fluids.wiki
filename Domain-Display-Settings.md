@@ -28,7 +28,7 @@ Parameters
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Render Motion Blur</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable surface motion blur rendering in Cycles. Motion blur vector generation must be enabled before baking in order to render motion blur (see [[Surface Settings|Domain-Surface-Settings#parameters]]). Motion blur must also be enabled in the Cycles render properties.<br><b>Note:</b> the Cycles motion blur <i>Shutter</i> value must be less than or equal to 1.0 for surface motion blur to be rendered correctly. Rendering with motion blur enabled may drastically increase render times.</sub></td>
+    <td align="left"  width="600px"><sub>Enable surface motion blur rendering in Cycles. Motion blur vector generation must be enabled before baking in order to render motion blur (see [[Surface Settings|Domain-Surface-Settings#parameters]]). Motion blur must also be enabled in the Cycles render properties.<br><b>Note:</b> the Cycles motion blur <i>Shutter</i> value must be less than or equal to 1.0 for surface motion blur to be rendered correctly. Rendering with motion blur enabled may drastically increase render times. Additional notes on motion blur support can be found <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Motion-Blur-Support">here</a>.</sub></td>
   </tr>
 <tr>
     <td align="right" width="200"><b><sub>Motion Blur Scale</sub></b></td>
