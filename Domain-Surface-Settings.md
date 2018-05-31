@@ -39,4 +39,8 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="left"  width="600px"><sub>Invert surface mesh normals that contact obstacle surfaces. Enable for correct refraction rendering with water-glass interfaces. If enabling this setting, the <b>Mesh Around Obstacles</b> settings should also be enabled.<br>
 See this article for more information about rendering water-glass interfaces: <a href="http://adaptivesamples.com/2013/10/19/fluid-in-a-glass/">Fluid in a Glass</a></sub></td>
   </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate Motion Blur Vectors</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid surface speed vectors for Cycles motion blur rendering. Rendering with motion blur enabled in Cycles may drastically increase render times.</sub></td>
+  </tr>
 </table>
