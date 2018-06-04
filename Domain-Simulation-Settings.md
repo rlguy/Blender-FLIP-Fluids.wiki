@@ -10,7 +10,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Bake</sub></b></td>
-    <td align="left"  width="600px"><sub>Start running a simulation.</sub></td>
+    <td align="left"  width="600px"><sub>Start running a simulation.<br>
+<b><i>Notes: </i></b>Blender will not be able to autosave your scene while the bake process is running. If you make any changes to your scene while the simulator is running, it is advised to save manually and not to rely on the Blender autosave feature. You are not required to save your scene in order to save the simulation progress. If you close your scene without saving, the simulator can be resumed from the last computed frame.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Stop / Pause</sub></b></td>
