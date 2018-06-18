@@ -8,6 +8,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Whitewater particles do not show up when viewport shading is set to Rendered|Scene-Troubleshooting#whitewater-particles-do-not-show-up-when-viewport-shading-is-set-to-rendered]]
 * [[Mesh banding artifacts against curved obstacles|Scene-Troubleshooting#mesh-banding-artifacts-against-curved-obstacles]]
 * [[Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]]
+* [[Fast moving fluid disappears from simulation|Scene-Troubleshooting#fast-moving-fluid-disappears-from-simulation]]
 * [[Simulator does not continue baking after increasing frame range|Scene-Troubleshooting#simulator-does-not-continue-baking-after-increasing-frame-range]]
 * [[Difficulty achieving small scale fluid effects with small World Size|Scene-Troubleshooting#difficulty-achieving-small-scale-fluid-effects-with-small-world-size]]
 * [[Blender often crashes suddenly or does not apply transforms while rendering|Scene-Troubleshooting#blender-often-crashes-suddenly-or-does-not-apply-transforms-while-rendering]]
@@ -72,6 +73,16 @@ The mesh generator uses a grid to convert particles to a triangle mesh. When thi
 The reason for this is due to how fluid calculations are made in a simulation. Calculations are run on a grid where the resolution defines how detailed the grid is. Higher resolutions lead to higher detailed grids. At a higher resolution, more detailed and accurate simulation calculations are made and this is why the simulation ends up being higher quality and more detailed. A higher resolution simulation is able to capture finer detailed splashes that may not appear in lower resolution simulation due to lack of accuracy. In a high resolution sim, these splashes not present in low res sims will affect the future course of the simulation and that is why you will see differences.
 
 A good simulation workflow can be to run a low, medium, and then finally a high resolution simulation and make adjustments as necessary along the way. If a final simulation is going to take a very long time to compute, it may be worth it to run a medium resolution simulation that takes a few hours before committing to the final simulation.
+
+---
+
+### Fast moving fluid disappears from simulation
+
+When fluid is moving quickly across the domain, the simulator may need to remove fluid particles from the domain in order to keep the simulation stable. If fluid is moving very quickly, such as from a high speed inflow, it is possible the the simulator may be required to remove all fluid particles in order to keep a stable simulation.
+
+The fix for this issue is to allow the simulator to take more frame substeps in order to keep the simulation stable and to prevent loss of quick moving fluid. This can be done by **increasing the _Max Frame Substeps_ value in the [Advanced Panel](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#frame-substeps)**. Try setting this to a high value such as 50. The simulator will only take as many substeps as it needs to keep the simulator stable, so setting this to a higher value will not increase baking time more than is necessary.
+
+*Explanation:** In order to keep the fluid simulation stable, the simulator limits the maximum distance a fluid particle can travel in a single substep. A particle is limited to only travelling a certain number of grid cells ([CFL Condition Number](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#simulation-stability)) in a substep. If a particle is moving quickly, the simulator will take additional substeps in a frame to make sure a particle does not exceed the grid cell distance limit. The _Max Frame Substeps_ value limits the total number of substeps the simulator is allowed to take per frame. If particles are moving at a speed that cannot be resolved within the maximum number of substeps, the particles will be removed. Since this 'speed limit' is related to the number of grid cells, the speed will be related to the grid resolution and this issue will become more prevalent in higher resolution simulations. Note that if using a a small domain or world size will also make this issue more prevalent since in general, fluid will move faster across a small domain than a large domain.
 
 ---
 
