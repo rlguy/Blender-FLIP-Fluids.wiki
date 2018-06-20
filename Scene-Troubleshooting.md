@@ -12,6 +12,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Simulator does not continue baking after increasing frame range|Scene-Troubleshooting#simulator-does-not-continue-baking-after-increasing-frame-range]]
 * [[Difficulty achieving small scale fluid effects with small World Size|Scene-Troubleshooting#difficulty-achieving-small-scale-fluid-effects-with-small-world-size]]
 * [[Blender often crashes suddenly or does not apply transforms while rendering|Scene-Troubleshooting#blender-often-crashes-suddenly-or-does-not-apply-transforms-while-rendering]]
+* [[Export to Alembic cache is not exporting animated meshes|Scene-Troubleshooting#export-to-alembic-cache-is-not-exporting-animated-meshes]]
 
 ---
 
@@ -103,3 +104,11 @@ There can be issues with running a simulation with a small domain or small [[Wor
 ### Blender often crashes suddenly or does not apply transforms while rendering
 
 This can be caused by instability handling large meshes in the 3D viewport. At the moment the cause is unknown, but a workaround that commonly fixes the issue is to set the _Render Display_ to _Full Screen_ ([**Blender Render Properties Documentation**](https://docs.blender.org/manual/en/dev/render/output/render_panel.html#display)).
+
+---
+
+### Export to Alembic cache is not exporting animated meshes
+
+Alembic export is not officially supported in the FLIP Fluids addon. The reason for this is that the Blender Alembic exporter can be buggy and unstable with the large meshes produced by the fluid simulator. The Alembic exporter also does not offer much in terms of customizability, so how the cache is imported into other software may be unpredictable.
+
+However, there is a workaround that may help you export the fluid meshes to an Alembic cache. In order for Blender to recognize the fluid object meshes for export (_fluid_surface_, _whitewater_foam_, _whitewater_bubble_, _whitewater_spray_), a modifier must be added to the objects. A modifier which does nothing such as a smooth operator with 0 repeats would be a good choice. The animated meshes can then be exported within Blender (**_Blender > File > Export > Alembic (.abc)_**).
