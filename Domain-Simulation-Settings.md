@@ -65,7 +65,7 @@ Setting the _Settings Export Mode_ to _Force_ allows you to change simulation se
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Preview Resolution</sub></b></td>
-    <td align="left"  width="600px"><sub>The resolution to use for generating lower quality meshes for the preview fluid surface.</sub></td>
+    <td align="left"  width="600px"><sub>The resolution to use for generating lower quality meshes for the preview fluid surface.<br><b><i>Notes:</i></b> If set too low, the preview mesh may not be detailed enough to capture any details of full resolution simulation and may not be a usable representation of the final mesh. It is recommended to use a preview resolution that is half that of the full resolution.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Lock Cell Size</sub></b></td>
