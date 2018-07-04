@@ -4,8 +4,9 @@
 
 * [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
 * [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]
-* [[Example Scene Descriptions|Example-Scene-Descriptions]]
+* [[Frequently Asked Questions|Frequently-Asked-Questions]]
 * [[Scene Troubleshooting|Scene-Troubleshooting]]
+* [[Example Scene Descriptions|Example-Scene-Descriptions]]
 * [[Video Tutorial Series|Video-Learning-Series]]
 
 #### Settings Documentation
