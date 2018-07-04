@@ -38,7 +38,7 @@ Open the selected test case scene. If the **FLIP Fluids Demo** installed correct
 
 ### 4. Export test case results
 
-If you have encountered an error or the simulation stopped unexpectedly, you should export your test case results and let us know that the test case failed. You may let us know by messaging us on the [Blender Market](https://www.blendermarket.com/products/flipfluids) or emailing us at _flip.fluids.beta[at]gmail.com_. If you are unsure if the test case ran successfully, feel free to send us the results and we can look over them for you!
+If you have encountered an error or the simulation stopped unexpectedly, you should export your test case results and let us know that the test case failed. You may let us know by messaging us on the [Blender Market](https://www.blendermarket.com/products/flipfluids) or emailing us at _flip.fluids[at]gmail.com_. If you are unsure if the test case ran successfully, feel free to send us the results and we can look over them for you!
 
 <table>
 <tr>
