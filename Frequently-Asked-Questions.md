@@ -1,51 +1,63 @@
 The purpose of this page is to provide responses to questions that we are frequently asked.
 
-- [Can I share images/animations created with the addon?](#can-i-share-imagesanimations-created-with-the-addon)
-- [Will this be a paid addon? How much will it cost?](#will-this-be-a-paid-addon-how-much-will-it-cost)
-- [Why only support Windows? Do you plan to support OS X and Linux operating systems in the future?](#why-only-support-windows-do-you-plan-to-support-os-x-and-linux-operating-systems-in-the-future)
-- [Will the code be open source?](#will-the-code-be-open-source)
+- [Can I use the addon for commercial purposes?](#can-i-use-the-addon-for-commercial-purposes)
+- [How is the FLIP Fluids addon licensed?](#how-is-the-flip-fluids-addon-licensed)
+- [Is the FLIP Fluids addon supported on Mac OS X and Linux?](#is-the-flip-fluids-addon-supported-on-mac-os-x-and-linux)
+- [How can I tell if the simulator is working in the Demo?](#how-can-i-tell-if-the-simulator-is-working-in-the-demo)
+- [Can the fluid simulation push around rigid body objects?](#can-the-fluid-simulation-push-around-rigid-body-objects)
+- [Does the FLIP Fluids simulator support Blender forces and force fields?](#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
+- [Do you plan to support Blender 2.8](#do-you-plan-to-support-blender-28)
 - [My CPU is running under 100% usage while simulating. Is this normal?](#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal)
 - [My GPU usage is very low. Is this normal?](#my-gpu-usage-is-very-low-is-this-normal)
 
 ***
 
-### Can I share images/animations created with the addon?
+### Can I use the addon for commercial purposes?
 
-Yes! Whatever you create with the addon is yours to do whatever you want with. There are no restrictions on what you can post about the addon so feel free to share your renders. We would love to see what you have created, so consider posting to this discussion thread: [Post your animations and renders here!](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/issues/116)
-
-***
-
-### Will this be a paid addon? How much will it cost?
-
-Yes, this will be a paid addon. When released, we will be selling this addon on the [Blender Market](https://www.blendermarket.com/). Purchasing the addon will entitle you to tool support, updates, and helps ensure the continued development of the addon. 
-
-Our goal is to provide a high quality liquid fluid simulation solution at a price that is affordable to beginners and hobbyists. We do not yet have a set price, but we can say that the addon will cost less than $100 (USD).
+Yes! Everything that you create with the addon is completely owned by you. There are no restrictions for what you can and cannot do with the content that you create.
 
 ***
 
-### Why only support Windows? Do you plan to support OS X and Linux operating systems in the future?
+### How is the FLIP Fluids addon licensed?
 
-At the moment, only the Windows operating system is supported. This is because we are currently developing on the Windows platform and it is easy for us to create and distribute builds of the addon for Windows users.
+The FLIP Fluids addon and content uses multiple licenses: **GPL**, **MIT**, and **Standard Royalty Free**. In general:
 
-We do hope to support OS X and Linux operating systems in the future. The fluid engine code is written to be cross platform and should theoretically run on OS X and Linux, but will require testing to ensure that it does. We also need to find a reliable way of testing and creating builds for OS X and Linux.
-
-**OS X Support**
-
-At the moment we do not have access to a system with the OS X  operating system installed. This will be required to create OS X builds and for testing 
-
-**Linux Support**
-
-In order for us to support Linux, we will need to find a way to reliably test and create builds that will work on the many distributions of Linux.
+- The Blender addon code is licensed under the **GPL**.
+- The fluid engine is licensed under the **MIT license**.
+- Some addon and product content will be using a **Standard Royalty Free** license. This license may cover content such as media (images/textures/videos), Blend files, materials, presets.
+Source code files will state their license at the top of the file. Assets will include a license file and information in their containing directory.
 
 ***
 
-### Will the code be open source?
+### Is the FLIP Fluids addon supported on Mac OS X and Linux?
 
-Yes! After release we will be publishing the code to the GitHub project page. We will be using the following licenses:
+At this moment, support for Mac OS X and Linux is experimental. This means that the addon has not yet undergone extensive testing on OS X and Linux operating systems. For the current status of Mac OS X and Linux support, see this [[document|Operating-System-Support]].
 
-- The Blender addon code, by requirement, will be licensed under the [GPL](https://www.gnu.org/licenses/gpl-3.0.html).
-- The fluid engine will be licensed under the [MIT](https://en.wikipedia.org/wiki/MIT_License) license. This means that you will be free to separate the engine code from the rest of the addon code and use it in your own projects for whatever purpose- even to create commercial plugins for other software!
-- Some addon content will be using a [Standard Royalty Free](https://en.wikipedia.org/wiki/Royalty-free) license. This license may cover content such as media (images/textures/videos), Blend files, materials, presets. This content will only be included within the paid addon and will not be available on the GitHub project page.
+If you are planning to purchase the addon for use on OS X or Linux we first **highly recommend** trying the [[FLIP Fluids Demo|FLIP-Fluids-Demo-Addon]] to test if the simulator will work on your system.
+
+***
+
+### How can I tell if the simulator is working in the Demo?
+
+If you are able to begin baking a simulation and can view the simulation meshes, that is a good indicator that there are no compatibility issues with the simulator and your operating system. Running the [[Fluid in and Invisible Box|Demo-Scene-Descriptions#fluid_in_an_invisible_boxblend]] and [[Viscous Net|Demo-Scene-Descriptions#viscous_netblend]] demo scenes will test all major features of the simulation engine.
+
+***
+
+### Can the FLIP Fluids simulator push around rigid body objects?
+
+The fluid simulator is not able to affect the motion of rigid body objects. Obstacle objects can push around the fluid, but fluid is not able to push around obstacles. This is because there is not a way to communicate fluid forces with Blender's rigid body simulator.
+
+***
+
+### Does the FLIP Fluids simulator support Blender forces and force fields?
+
+At the moment, the simulator does not support Blender forces or force fields. However, this is a popular feature request and we do plan to add this in a future update! See the feature request here: [#269](https://github.com/rlguy/Blender-FLIP-Fluids/issues/269).
+
+***
+
+### Do you plan to support Blender 2.8?
+
+Yes, we do plan to support Blender 2.8. We are waiting until 2.8 becomes more stable until we start implementing the required changes into the addon. There are also some features in 2.8 not yet implemented by the Blender developers that we require for full functionality.
 
 ***
 
