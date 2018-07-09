@@ -22,6 +22,13 @@ The **FLIP Fluids** simulator was created to improve on many aspects of Blender'
     * [Episode Two: Create a Magical Scene](https://youtu.be/RknFvqTlMJQ)
     * [Episode Three: SlowMotion Sphere](https://youtu.be/7_ufHGwhzDA)
 
+#### Technical Support
+* [[Technical Support Guidelines|Technical-Support-Guidelines]]
+  * [[Reporting Bugs/Issues|Guidelines-for-Reporting-Bugs-and-Issues]]
+  * [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]]
+  * [[Feature Requests|Guidelines-for-Feature-Requests]]
+  * [[Questions or Comments|Technical-Support-Guidelines#have-any-questions-or-comments]]
+
 #### Settings Documentation
 
 * [[FLIP Fluid Objects|FLIP Fluid Object Types]]
