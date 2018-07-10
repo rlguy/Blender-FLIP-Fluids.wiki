@@ -1,6 +1,6 @@
-On this page, you will find information and guidelines for how to request technical support for the **FLIP Fluids** addon. We can only provide technical support for versions of the addon that have been distributed on the [Blender Market](https://blendermarket.com/products/flipfluids).
+On this page you will find information and guidelines for how to request technical support for the **FLIP Fluids** addon. We can only provide technical support for versions of the addon that have been distributed on the [Blender Market](https://blendermarket.com/products/flipfluids).
 
-The purpose of these guidelines is to streamline the process of reporting bugs/issues, troubleshooting scene issues, requesting features, and submitting questions/comments so that we have all the necessary information in your request in order to help you as quickly as possible. Before requesting support, please read through the relevant guidelines. If your request for technical support does not adhere to the guidelines, your request may take longer to fulfill, or you may be asked to resubmit your request.
+The purpose of these guidelines is to streamline the process of reporting bugs/issues, troubleshooting scene issues, requesting features, and submitting questions/comments so that we have all of the necessary information in your request in order to help you as quickly as possible. Before requesting support, please read through the relevant guidelines. If your request for technical support does not adhere to the guidelines, your request may take longer to fulfill, or you may be asked to resubmit your request.
 
 ### Reporting Bugs and Issues
 
@@ -24,4 +24,4 @@ Before making a feature request, please read the **[[Guidelines for Feature Requ
 
 Do you have any questions or comments about the **FLIP Fluids** addon? Do not hesitate to let us know! You may submit any questions or comments to us through the [Blender Market messaging system](https://blendermarket.com/products/flipfluids) or by email at **flip.fluids[at]gmail.com**. 
 
-Before submitting a questions, check out our **[[Frequently Asked Questions|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions]]** page - your question may already be answered.
+Before submitting a question, check out our **[[Frequently Asked Questions|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions]]** page - your question may already be answered.
