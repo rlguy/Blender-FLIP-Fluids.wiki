@@ -21,6 +21,7 @@ The **FLIP Fluids** simulator was created to improve on many aspects of Blender'
     * [Episode One: Get Started](https://youtu.be/Gg2-cDs6qYk)
     * [Episode Two: Create a Magical Scene](https://youtu.be/RknFvqTlMJQ)
     * [Episode Three: SlowMotion Sphere](https://youtu.be/7_ufHGwhzDA)
+    * [Episode Four: Splash Around a Path](https://youtu.be/ED1JA6iNs_U)
 
 #### Technical Support
 * [[Technical Support Guidelines|Technical-Support-Guidelines]]
