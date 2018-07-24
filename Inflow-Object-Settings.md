@@ -31,7 +31,8 @@ Parameters
   <tr>
     <td align="right" width="200"><b><sub>Target Object</sub></b></td>
     <td align="left"  width="600px"><sub>The target object that will be used to calculate the fluid velocity direction.
- This setting is only available if the <b>Inflow Velocity Mode</b> is set to <b>Target</b>.</sub></td>
+ This setting is only available if the <b>Inflow Velocity Mode</b> is set to <b>Target</b>.<br>
+<b><i>Notes:</i></b> Target objects may be located outside of the simulation domain. <i>Empty</i> objects may be used as target objects. If the target object has non-zero size, the fluid velocity will be directed towards the center of the target bounding box.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Export Animated Target</sub></b></td>
