@@ -42,6 +42,10 @@ The **Enable Fluid Particle Debugging** and **Enable Obstacle Debugging** parame
     <td align="right" width="200"><b><sub>Snap Offsets to Grid</sub></b></td>
     <td align="left"  width="600px"><sub>If enabled, each of the X/Y/Z grids will be drawn so that they are aligned to the domain grid cell locations.</sub></td>
   </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Display Bounds</sub></b></td>
+    <td align="left"  width="600px"><sub>Display the true bounds of the domain. The outside of the domain object is coated with a thin solid layer. The thickness of this layer depends on the domain resolution. Enabling this option will visualize the actual bounds of the domain fluid region.<br><b>TIP:</b> This visualization is useful for setting an object as a ground/floor for rendering.</sub></td>
+  </tr>
 </table>
 
 ### Fluid Particle Display Settings
