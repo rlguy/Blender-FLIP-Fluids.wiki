@@ -77,8 +77,4 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="right" width="200"><b><sub>Reserve Temporary Grid Memory</sub></b></td>
     <td align="left"  width="600px"><sub>Reserve space in memory for temporary grids. If enabled, the simulator will avoid reallocating/deallocating memory for temporary grids. Enabling may increase performance in scenes with animated obstacles, but will use more RAM.</sub></td>
   </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Enable Experimental Optimization Features</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable features that may boost performance.<br><b><i>TIP:</i></b> Compare simulation performance with this setting on/off to test what is faster on your hardware setup. You may only notice a difference on higher resolution simulations.</sub></td>
-  </tr>
 </table>
