@@ -45,7 +45,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
-### Multithreading and GPU Settings
+### Multithreading Settings
 
 <table>
   <tr>
@@ -55,10 +55,6 @@ All parameters in this panel must be set **before** baking for changes in the si
 &nbsp;&nbsp;&nbsp;&nbsp;Automatically determine the number of threads to use based on CPU.<br>
 <b>Fixed</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Manually set the number of simulation threads to use.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Enable GPU Features</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable simulator to accelerate some computations with your GPU device.<br><b><i>TIP:</i></b> Compare simulation performance with this setting on/off to test what is faster on your hardware setup. You may only notice a difference on higher resolution simulations.</sub></td>
   </tr>
 </table>
 
