@@ -2,7 +2,7 @@ This document details additional notes and applications for the Inflow object [[
 
 ## What does this setting do?
 
-By default (when this option is disable), an inflow object works by filling empty space with fluid. After the fluid is spawned, the simulation immediately takes control of the fluid and drops the fluid according to the force of gravity.
+By default (when this option is disabled), an inflow object works by filling empty space with fluid. After the fluid is spawned, the simulation immediately takes control of the fluid and drops the fluid according to the force of gravity.
 
 When this option is enabled, instead of giving control completely to the simulation, the inflow will force the fluid inside of the object to match the inflow emission velocity. This is what is meant by _constraining_ the fluid velocity.
 
