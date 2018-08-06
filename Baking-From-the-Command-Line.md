@@ -36,7 +36,7 @@ Then your fully formed command to bake the simulation would be:
 
 ## Resetting a Simulation
 
-You can also reset a simulation from the command line! You would run the same command as in the above instruction except that you would use this Python script instead:
+You can also reset a simulation from the command line! You would run the same command as in the above section except that you would use this Python script instead:
 
 ```python
 import bpy
