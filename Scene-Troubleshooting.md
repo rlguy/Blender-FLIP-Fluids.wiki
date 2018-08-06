@@ -6,6 +6,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Simulation not generating enough whitewater (foam/bubble/spray)|Scene-Troubleshooting#simulation-not-generating-enough-whitewater-foambubblespray]]
 * [[Whitewater particles are too large/small when rendered|Scene-Troubleshooting#whitewater-particles-are-too-largesmall-when-rendered]]
 * [[Whitewater particles do not show up when viewport shading is set to Rendered|Scene-Troubleshooting#whitewater-particles-do-not-show-up-when-viewport-shading-is-set-to-rendered]]
+* [[Inflow will not fill up a tank when submerged|Scene-Troubleshooting#inflow-will-not-fill-up-a-tank-when-submerged]]
 * [[Mesh banding artifacts against curved obstacles|Scene-Troubleshooting#mesh-banding-artifacts-against-curved-obstacles]]
 * [[Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]]
 * [[Fast moving fluid disappears from simulation|Scene-Troubleshooting#fast-moving-fluid-disappears-from-simulation]]
@@ -57,6 +58,12 @@ Adjust the whitewater particle scale in the **[[Display Settings|Domain-Display-
 ### Whitewater particles do not show up when viewport shading is set to _Rendered_
 
 Uncheck the _Render Only_ setting in the **[[Display Settings|Domain-Display-Settings#whitewater-object-settings]]**. This will make the particles visible in the 3D viewport.
+
+---
+
+### Inflow will not fill up a tank when submerged
+
+See this document for how to use the Inflow **[[Constrain Fluid Velocity|Inflow-Object-Settings#parameters]]** setting to fill up a tank: **[[Creating a submerged pipe to fill a tank|Inflow-Constrain-Fluid-Velocity-Additional-Notes#creating-a-submerged-pipe-that-fills-a-tank]]**.
 
 ---
 
