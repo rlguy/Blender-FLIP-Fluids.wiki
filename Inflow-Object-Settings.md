@@ -57,7 +57,7 @@ Parameters
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Constrain Fluid Velocity</sub></b></td>
-    <td align="left"  width="600px"><sub>Force fluid inside of the inflow to match the inflow emission velocity. Enabling this option will allow an inflow to push around fluid when submerged and can also be used to fill up a tank when submerged. Setting low fluid velocity values will have the effect of slowing down fluid emission.</sub></td>
+    <td align="left"  width="600px"><sub>Force fluid inside of the inflow to match the inflow emission velocity. Enabling this option will allow an inflow to push around fluid when submerged and can also be used to fill up a tank when submerged. Setting low fluid velocity values will have the effect of slowing down fluid emission. [[See additional notes|Inflow-Constrain-Fluid-Velocity-Additional-Notes]] for applications of this setting.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Export Animated Mesh</sub></b></td>
