@@ -56,6 +56,10 @@ Parameters
 	&nbsp;&nbsp;&nbsp;&nbsp;Mesh shape changes/deforms during the animation. Slower to calculate, only use if really necessary.</sub></td>
   </tr>
   <tr>
+    <td align="right" width="200"><b><sub>Constrain Fluid Velocity</sub></b></td>
+    <td align="left"  width="600px"><sub>Force fluid inside of the inflow to match the inflow emission velocity. Enabling this option will allow an inflow to push around fluid when submerged and can also be used to fill up a tank when submerged. Setting low fluid velocity values will have the effect of slowing down fluid emission.</sub></td>
+  </tr>
+  <tr>
     <td align="right" width="200"><b><sub>Export Animated Mesh</sub></b></td>
     <td align="left"  width="600px"><sub>Export the inflow object mesh as an animated one.<br>
 <b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
