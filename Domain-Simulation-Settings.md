@@ -30,6 +30,10 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
+#### Baking from the Command Line
+
+It is possible to bake a simulation from the command line. See the [[Baking from the Command Line|Baking-from-the-Command-Line]] documentation for details.
+
 ### Bake Export Settings
 
 <table>
