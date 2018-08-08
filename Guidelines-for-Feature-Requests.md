@@ -1,3 +1,5 @@
+<sub><b><i>Notice: As of August 7th, 2018 there will be a hold placed on proposing feature requests. This hold will be lifted once we finish working through some of the current popular feature requests. Feature requests at this time will not be accepted. Thank you for your patience.</i></b></sub>
+
 This document will detail guidelines on how to make a feature request for the **FLIP Fluids** addon. If you have an idea for a useful feature, or would like something changed within the addon, please let us know!
 
 To make a feature request, you must contact us through the Blender Market messaging system.
