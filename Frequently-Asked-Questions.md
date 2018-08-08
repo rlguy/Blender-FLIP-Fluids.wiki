@@ -1,14 +1,14 @@
 The purpose of this page is to provide responses to questions that we are frequently asked.
 
-- [Can I use the addon for commercial purposes?](#can-i-use-the-addon-for-commercial-purposes)
-- [How is the FLIP Fluids addon licensed?](#how-is-the-flip-fluids-addon-licensed)
-- [Is the FLIP Fluids addon supported on Mac OS X and Linux?](#is-the-flip-fluids-addon-supported-on-mac-os-x-and-linux)
-- [How can I tell if the simulator is working in the Demo?](#how-can-i-tell-if-the-simulator-is-working-in-the-demo)
-- [Can the fluid simulation push around rigid body objects?](#can-the-fluid-simulation-push-around-rigid-body-objects)
-- [Does the FLIP Fluids simulator support Blender forces and force fields?](#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
-- [Do you plan to support Blender 2.8](#do-you-plan-to-support-blender-28)
-- [My CPU is running under 100% usage while simulating. Is this normal?](#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal)
-- [My GPU usage is very low. Is this normal?](#my-gpu-usage-is-very-low-is-this-normal)
+- [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
+- [How is the FLIP Fluids addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
+- [Is the FLIP Fluids addon supported on Mac OS X and Linux?](Frequently-Asked-Questions#is-the-flip-fluids-addon-supported-on-mac-os-x-and-linux)
+- [How can I tell if the simulator is working in the Demo?](Frequently-Asked-Questions#how-can-i-tell-if-the-simulator-is-working-in-the-demo)
+- [Can the fluid simulation push around rigid body objects?](Frequently-Asked-Questions#can-the-fluid-simulation-push-around-rigid-body-objects)
+- [Does the FLIP Fluids simulator support Blender forces and force fields?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
+- [Do you plan to support Blender 2.8](Frequently-Asked-Questions#do-you-plan-to-support-blender-28)
+- [My CPU is running under 100% usage while simulating. Is this normal?](Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal)
+- [Is the FLIP Fluids simulator GPU accelerated?](Frequently-Asked-Questions#is-the-flip-fluids-simulator-gpu-accelerated)
 
 ***
 
@@ -71,14 +71,6 @@ Yes, it is normal for your CPU to run under 100% usage on average. CPU usage may
 
 ***
 
-### My GPU usage is very low. Is this normal?
+### Is the FLIP Fluids simulator GPU accelerated?
 
-Yes, low GPU usage is normal in this simulator. GPU usage will generally increase with higher resolutions, but it is normal for the usage to be under 5%.
-
-The simulator uses the GPU to accelerate some calculations but is not used for ALL fluid calculations. Mainly the GPU is used to generate the surface mesh. Some whitewater calculations are also GPU accelerated.
-
-The FLIP simulation method is not very suitable to be run on the GPU. The GPU is used to boost calculations that have been tested to run faster on the GPU rather than CPU. Most calculations are better run on the CPU. It is normal for the GPU usage to be under 5%. The main reason for low GPU usage is that FLIP calculations require traversing a massive amount of memory compared to how many actual calculations are performed. GPUs tend to run better with calculations that use low amounts of memory that require many actual calculations (Cycles rendering for example).
-
-The amount of acceleration provided by the GPU will depend on your hardware. It is possible that switching GPU calculations to CPU could actually be faster. You can test whether the GPU is actually boosting your sim times by disabling the _Enable GPU Features_ option in the [FLIP Fluid Advanced Settings](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/wiki/Domain-Advanced-Settings) settings panel and comparing timing results.
-
-In the future we plan to optimize the GPU code better and find more calculations that can be boosted by GPU processing. Some future planned features have types of calculations that are perfect for being run on the GPU.
+The FLIP Fluids simulator is not GPU accelerated. As of addon version 1.0.4, GPU acceleration features using OpenCL have been removed and all GPU methods have been entirely replaced with higher performance CPU methods.
