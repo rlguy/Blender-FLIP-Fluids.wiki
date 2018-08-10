@@ -12,6 +12,6 @@ If you plan to purchase the addon for use on Mac systems, we **highly recommend*
 
 ### Linux
 
-As of version **1.0.2**, support for Linux is experimental. This means that the addon has not yet undergone extensive testing on OS X systems. Some Linux users have reported issues with the simulator occasionally _halting_ in the middle of simulation calculations on random frames. The simulation may still be resumed by restarting Blender and continuing the baking process.
+As of version **1.0.2**, support for Linux is experimental. This means that the addon has not yet undergone extensive testing on Linux systems. Some Linux users have reported issues with the simulator occasionally _halting_ in the middle of simulation calculations on random frames. The simulation may still be resumed by restarting Blender and continuing the baking process.
 
 If you plan to purchase the addon for use on Linux systems, we **highly recommend** testing for compatibility by trying out the **[[FLIP Fluids Demo|FLIP-Fluids-Demo-Addon]]**.
