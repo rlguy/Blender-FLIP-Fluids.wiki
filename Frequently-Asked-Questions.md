@@ -4,7 +4,7 @@ The purpose of this page is to provide responses to questions that we are freque
 - [How is the FLIP Fluids addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
 - [Is the FLIP Fluids addon supported on Mac OS X and Linux?](Frequently-Asked-Questions#is-the-flip-fluids-addon-supported-on-mac-os-x-and-linux)
 - [How can I tell if the simulator is working in the Demo?](Frequently-Asked-Questions#how-can-i-tell-if-the-simulator-is-working-in-the-demo)
-- [Can the fluid simulation push around rigid body objects?](Frequently-Asked-Questions#can-the-fluid-simulation-push-around-rigid-body-objects)
+- [Can the fluid simulation push around rigid body objects?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-push-around-rigid-body-objects)
 - [Does the FLIP Fluids simulator support Blender forces and force fields?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
 - [Do you plan to support Blender 2.8](Frequently-Asked-Questions#do-you-plan-to-support-blender-28)
 - [My CPU is running under 100% usage while simulating. Is this normal?](Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal)
