@@ -7,6 +7,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Whitewater particles are too large/small when rendered|Scene-Troubleshooting#whitewater-particles-are-too-largesmall-when-rendered]]
 * [[Whitewater particles do not show up when viewport shading is set to Rendered|Scene-Troubleshooting#whitewater-particles-do-not-show-up-when-viewport-shading-is-set-to-rendered]]
 * [[Inflow will not fill up a tank when submerged|Scene-Troubleshooting#inflow-will-not-fill-up-a-tank-when-submerged]]
+* [[Small inflow not emitting fluid (low resolution simulation)|Scene-Troubleshooting#small-inflow-not-emitting-fluid-low-resolution-simulation]]
 * [[Mesh banding artifacts against curved obstacles|Scene-Troubleshooting#mesh-banding-artifacts-against-curved-obstacles]]
 * [[Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]]
 * [[Fast moving fluid disappears from simulation|Scene-Troubleshooting#fast-moving-fluid-disappears-from-simulation]]
@@ -64,6 +65,14 @@ Uncheck the _Render Only_ setting in the **[[Display Settings|Domain-Display-Set
 ### Inflow will not fill up a tank when submerged
 
 See this document for how to use the Inflow **[[Constrain Fluid Velocity|Inflow-Object-Settings#parameters]]** setting to fill up a tank: **[[Creating a submerged pipe to fill a tank|Inflow-Constrain-Fluid-Velocity-Additional-Notes#creating-a-submerged-pipe-that-fills-a-tank]]**.
+
+---
+
+### Small inflow not emitting fluid (low resolution simulation)
+
+If the domain resolution is low and the inflow mesh is small/narrow, fluid may not be emitted when baking the simulation. This is because inflow calculations are run on a grid where the [[domain resolution|Domain-Simulation-Settings#domain-resolution-settings]] defines how detailed the grid is. If the domain resolution is too low, then calculations might not show up effectively on the grid and the inflow will not emit fluid. The solution is to either increase the size of the inflow mesh or increase the the simulation resolution.
+
+The inflow thickness/size should be at least one grid cell large to begin emitting fluid. _Tip_: You can visualize the domain grid by enabling the [[Display Grid setting in the Debug Panel|Domain-Debug-Settings#grid-display-settings]].
 
 ---
 
