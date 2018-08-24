@@ -1,6 +1,8 @@
 ## Installing the Addon
 
-These instructions will detail how to install the [Blender Market](https://www.blendermarket.com/products/flipfluids) version of the FLIP Fluids addon. The latest version of the FLIP Fluids installation file can be found in the _Orders_ section of your Blender Market account. 
+These instructions will detail how to install the [Blender Market](https://www.blendermarket.com/products/flipfluids) version of the FLIP Fluids addon. The latest version of the FLIP Fluids installation file can be found in the _Orders_ section of your Blender Market account.
+
+Only one version of the addon should be installed at a time. If you are updating the addon to a new version, the previous version must be first [[uninstalled|Addon-Installation-and-Uninstallation#uninstalling-the-addon]].
 
 The easiest way to install the FLIP Fluids addon is to do so through directly through Blender:
 
