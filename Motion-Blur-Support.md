@@ -10,6 +10,8 @@ Discussion regarding motion blur support can be found in this issue: [#87](https
 
 Motion blur rendering for the fluid surface is supported. See the [[Surface Settings|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Surface-Settings#parameters]] Documentation for how to enable motion blur vector generation. See the [[Display Setting|Domain-Display-Settings#surface-display-settings]] documentation for how to render the fluid surface motion blur.
 
+Rendering with motion blur enabled creates a large amount of data in the Blender viewport. The Blender viewport can be unstable when handling a large amount of data and can cause errors when rendering with Cycles. It is recommended to close the viewport while rendering in Cycles using this workaround: [[Scene Troubleshooting: Blender often crashes suddenly or does not apply transforms while rendering|Scene-Troubleshooting#blender-often-crashes-suddenly-or-does-not-apply-transforms-while-rendering]].
+
 ### Whitewater Motion Blur
 
 Motion blur rendering for the whitewater particles is not currently supported. The motion blur workaround allows particles to be rendered with motion blur, however Cycles seems to be very unstable during whitewater motion blur rendering. Cycles will often disregard rendering motion blur on random frames and will often quit with the following error:
