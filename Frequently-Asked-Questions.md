@@ -1,14 +1,29 @@
 The purpose of this page is to provide responses to questions that we are frequently asked.
 
+- [Do you plan to support Blender 2.8?](Frequently-Asked-Questions#do-you-plan-to-support-blender-28)
+- [Are future version updates free?](Frequently-Asked-Questions#are-future-version-updates-free)
 - [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
 - [How is the FLIP Fluids addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
 - [Is the FLIP Fluids addon supported on Mac OS X and Linux?](Frequently-Asked-Questions#is-the-flip-fluids-addon-supported-on-mac-os-x-and-linux)
 - [How can I tell if the simulator is working in the Demo?](Frequently-Asked-Questions#how-can-i-tell-if-the-simulator-is-working-in-the-demo)
 - [Can the fluid simulation push around rigid body objects?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-push-around-rigid-body-objects)
 - [Does the FLIP Fluids simulator support Blender forces and force fields?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
-- [Do you plan to support Blender 2.8](Frequently-Asked-Questions#do-you-plan-to-support-blender-28)
 - [My CPU is running under 100% usage while simulating. Is this normal?](Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal)
 - [Is the FLIP Fluids simulator GPU accelerated?](Frequently-Asked-Questions#is-the-flip-fluids-simulator-gpu-accelerated)
+
+***
+
+### Do you plan to support Blender 2.8?
+
+Yes, we do plan to support Blender 2.8. We need to wait for Blender to finalize the Blender Python API for addons before we can begin making the necessary changes to support Blender 2.8. The Blender Python API should be released when the Blender 2.8 beta becomes available.
+
+***
+
+### Are future version updates free?
+
+Yes! All future version updates for the product are provided at no extra cost. 
+
+You will find downloads to the latest addon version in your [Blender Market account orders section](https://blendermarket.com/account/orders). If you purchased the product without a Blender Market account, you will find a link to the downloads in your purchase confirmation email.
 
 ***
 
@@ -52,12 +67,6 @@ The fluid simulator is not able to affect the motion of rigid body objects. Obst
 ### Does the FLIP Fluids simulator support Blender forces and force fields?
 
 At the moment, the simulator does not support Blender forces or force fields. However, this is a popular feature request and we do plan to add this in a future update! See the feature request here: [#269](https://github.com/rlguy/Blender-FLIP-Fluids/issues/269).
-
-***
-
-### Do you plan to support Blender 2.8?
-
-Yes, we do plan to support Blender 2.8. We are waiting until 2.8 becomes more stable until we start implementing the required changes into the addon. There are also some features in 2.8 not yet implemented by the Blender developers that we require for full functionality.
 
 ***
 
