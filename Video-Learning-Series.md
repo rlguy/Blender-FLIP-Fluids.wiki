@@ -15,6 +15,11 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 <tr>
 <td width="45%"><a href="https://youtu.be/ED1JA6iNs_U"><b>Episode Four: Splash Along a Path</b></a></td><td>In this episode, you will learn how to create a splashing, swirling, fluid effect around a soda can using an inflow following a curve!</td>
 </tr>
+<td width="45%"><a href="https://youtu.be/7_ufHGwhzDA"><b>Episode Three: SlowMotion Sphere</b></a></td><td>In this episode you will learn how to create a very cool slow motion fluid effect of a bullet passing through a sphere of water!</td>
+</tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/oU8MFHH6FxE"><b>Episode Five: Fluids and Fracturing</b></a></td><td>In this episode, you will learn how to combine a <a href="http://blenderphysics.com/fracturemodifier/">Fracture Modifier</a> simulation with a FLIP Fluids simulation!</td>
+</tr>
 </table>
 
 ### Blender Physics
