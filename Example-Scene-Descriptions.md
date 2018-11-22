@@ -1,16 +1,8 @@
 On this page you will find details about the example scenes included with the **FLIP Fluids** addon. You may download the example scenes from the **FLIP Fluids** Blender Market page after purchasing the addon. Some scenes include full render setups including textures. Minimal versions of the scenes without textures are also available for download.
 
-## my_first_simulation.blend
+# Test Case Examples
 
-<table>
-<tr>
-<td width="60%" valign="top">
-The simple scene used in the [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]] guide. An inflow emits fluid towards an obstacle.
-</td>
-<td width="60%" valign="top">
-<img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/simple_scene.jpg">
-</sub></td>
-</table>
+The following four example scenes were used during the beta to test performance and features on users' systems. These scenes were created during early development of the simulator and some became popular posts on the Reddit [/r/Simulated](https://reddit.com/r/Simulated/) subreddit.
 
 ## cascading_water_feature.blend
 
@@ -93,5 +85,108 @@ A massive wave splashes against a lighthouse. This scene will stress test the si
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/test_case-lighthouse.jpg">
 <p align="center"><a href="https://youtu.be/5s7L3ruVaXk?t=10s">Example Render (501 frames @ 25fps)</a></p>
+</sub></td>
+</table>
+
+# Surface Tension Examples
+
+The following five scenes showcase the FLIP Fluids surface tension solver, first introduced in version 1.0.5 and in experimental builds.
+
+## daredevil_dripping_wax_effect.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+This example .blend file will recreate a similar effect as seen in the first shot of the <a href="https://youtu.be/KFYFh8w4758">Daredevil television show intro</a>.<br>
+
+Estimated bake time: 6h20m run on an Intel i7-7700 @ 3.60GHz CPU at a resolution of 350.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/surface_tension_example-daredevil.jpg">
+<p align="center"><a href="https://gfycat.com/teemingfrigidchihuahua">Example Render</a></p>
+</sub></td>
+</table>
+
+## strawberry_splash.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+This example .blend file will recreate the strawberry splash effect in the forground of the example render.<br>
+
+Estimated bake time: 1h30m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 320.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/surface_tension_example-strawberry.jpg">
+<p align="center"><a href="https://gfycat.com/BeautifulWealthyFreshwatereel">Example Render</a></p>
+</sub></td>
+</table>
+
+## surface_tension_zero_gravity_splash.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+This example .blend file will recreate the surface tension splash effect in the forground of the example render.<br>
+
+Estimated bake time: 1h50m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 400.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/surface_tension_example-zerog_splash.jpg">
+<p align="center"><a href="https://gfycat.com/AnimatedOccasionalGlassfrog">Example Render</a></p>
+</sub></td>
+</table>
+
+## surface_tension_pour.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+This example .blend file will recreate the pouring effect with dripping strands as seen in the example render.<br>
+
+Estimated bake time: 3h00m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 350.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/surface_tension_example-pour.jpg">
+<p align="center"><a href="https://gfycat.com/ScaredMediumHydra">Example Render</a></p>
+</sub></td>
+</table>
+
+## zero_gravity_blobs.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+This example .blend file will recreate the high surface tension zero gravity effect as seen in the example render.<br>
+
+Estimated bake time: 11h30m run on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 180.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/surface_tension_example-blobgrid.jpg">
+<p align="center"><a href="https://gfycat.com/AdorableAffectionateInsect">Example Render</a></p>
+</sub></td>
+</table>
+
+# Miscellaneous Examples
+
+## my_first_simulation.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+The simple scene used in the [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]] guide. An inflow emits fluid towards an obstacle.
+</td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/simple_scene.jpg">
 </sub></td>
 </table>
