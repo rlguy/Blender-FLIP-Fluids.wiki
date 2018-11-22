@@ -15,7 +15,9 @@ The purpose of this page is to provide responses to questions that we are freque
 
 ### Do you plan to support Blender 2.8?
 
-Yes, we do plan to support Blender 2.8. We need to wait for Blender to finalize the Blender Python API for addons before we can begin making the necessary changes to support Blender 2.8. The Blender Python API should be released when the Blender 2.8 beta becomes available.
+Yes, we do plan to support Blender 2.8. We have already begun the process of updating the addon but need to wait for Blender to finalize the Blender Python API until we can finish making the necessary changes. The Blender Python API should be released when the Blender 2.8 beta becomes available.
+
+_Edit: as of Nov 22nd 2018, it sounds like the Blender 2.80 beta could be released very soon!_
 
 ***
 
