@@ -1,7 +1,9 @@
 The purpose of this page is to provide responses to questions that we are frequently asked.
 
 - [Do you plan to support Blender 2.8?](Frequently-Asked-Questions#do-you-plan-to-support-blender-28)
+- [How do I download the FLIP Fluids addon from the Blender Market?](Frequently-Asked-Questions##how-do-i-download-the-flip-fluids-addon-from-the-blender-market)
 - [Are future version updates free?](Frequently-Asked-Questions#are-future-version-updates-free)
+- [How do I update the FLIP Fluids addon to a new version?](Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version)
 - [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
 - [How is the FLIP Fluids addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
 - [Is the FLIP Fluids addon supported on Mac OS X and Linux?](Frequently-Asked-Questions#is-the-flip-fluids-addon-supported-on-mac-os-x-and-linux)
@@ -21,11 +23,30 @@ _Edit: as of Nov 22nd 2018, it sounds like the Blender 2.80 beta could be releas
 
 ***
 
+### How do I download the FLIP Fluids addon from the Blender Market?
+
+Upon purchase you’ll be given download links and receive an email receipt containing download links. If you need to download at a later time then you will find product downloads in your Blender Market account 'Orders' page: [https://blendermarket.com/account/orders](https://blendermarket.com/account/orders)
+
+If you have purchased the addon without an account, then you can simply create a Blender Market account using the same email used to purchase the product and your account should be automatically loaded with your purchases.
+
+***
+
 ### Are future version updates free?
 
-Yes! All future version updates for the product are provided at no extra cost. 
+Yes! All future version updates for the product are provided at no extra cost.
 
-You will find downloads to the latest addon version in your [Blender Market account orders section](https://blendermarket.com/account/orders). If you purchased the product without a Blender Market account, you will find a link to the downloads in your purchase confirmation email.
+***
+
+### How do I update the FLIP Fluids addon to a new version?
+
+Before updating to a new version, you must first uninstall the previous version. In short, the safest way to update to a new version is to:
+1. Restart Blender
+2. Uninstall previous version
+3. Restart Blender
+4. Install new version
+5. Restart Blender
+
+For detailed instructions on how to install or uninstall the addon, see: [[Addon Installation and Uninstallation|Addon-Installation-and-Uninstallation]].
 
 ***
 
