@@ -21,6 +21,8 @@ Yes, we do plan to support Blender 2.8. We have already begun the process of upd
 
 _Edit: as of Nov 22nd 2018, it sounds like the Blender 2.80 beta could be released very soon!_
 
+_Edit: as of Dec 10th 2018, we plan to have a working build compatible with Blender 2.80 available on Dec 14th!_
+
 ***
 
 ### How do I download the FLIP Fluids addon from the Blender Market?
