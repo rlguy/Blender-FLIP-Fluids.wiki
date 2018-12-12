@@ -125,6 +125,8 @@ _**Note:** This workaround will only work if your are running a scene within a s
 
 The most stable way to render large simulations is to render from the command line. See this document for instructions: **[[Rendering from the Command Line|Rendering-from-the-Command-Line]]**.
 
+_**Note:** For Blender 2.80, see this issue: [#403](https://github.com/rlguy/Blender-FLIP-Fluids/issues/403)_
+
 ---
 
 ### Export to Alembic cache is not exporting animated meshes
