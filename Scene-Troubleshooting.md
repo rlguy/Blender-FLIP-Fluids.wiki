@@ -125,7 +125,11 @@ _**Note:** This workaround will only work if your are running a scene within a s
 
 The most stable way to render large simulations is to render from the command line. See this document for instructions: **[[Rendering from the Command Line|Rendering-from-the-Command-Line]]**.
 
-_**Note:** For Blender 2.80, see this issue: [#403](https://github.com/rlguy/Blender-FLIP-Fluids/issues/403)_
+#### Blender 2.80
+
+When rendering in Blender 2.80 with EEVEE, locking the viewport during render can improve stability during render and will also make more memory available to the renderer (**Blender > Render > Lock Interface**). This should always be done when rendering large amounts of whitewater particles since loading the renderable particle geometry in the viewport can greatly impact performance.
+
+For discussion of render crashes in Blender 2.80, see this issue: [#403](https://github.com/rlguy/Blender-FLIP-Fluids/issues/403)
 
 ---
 
