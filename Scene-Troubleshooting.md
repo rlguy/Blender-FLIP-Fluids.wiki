@@ -46,7 +46,7 @@ If your object has animation more complex than keyframed location/rotation/scale
 1. **Increase domain resolution ([[Simulation Panel|Domain-Simulation-Settings]])** - In general, higher resolution simulations will produce higher detail and larger quantities of whitewater
 2. **Increase Wavecrest Emission Rate ([[Whitewater Panel|Domain-Whitewater-Settings]])** - This will increase the amount of whitewater at wavecrests and will generally produce more foam particles. Try values in the range of _100 - 1000_.
 3. **Increase Turbulence Emission Rate ([[Whitewater Panel|Domain-Whitewater-Settings]])** - This will increase the amount of whitewater in areas of high turbulence and will generally produce more bubble particles. Note that bubble particles rise to the surface and become foam, so this will also increase the amount of foam over time. Try values in the range of _100 - 1000_.
-4. **Lower Min Energy Speed ([[Whitewater Panel|Domain-Whitewater-Settings]])** - This is the minimum speed of the fluid (in m/s) that will begin triggering whitewater generation. Set this to a value appropriate to your domain size. By default, one Blender unit is equal to one meter. Note that large domains will generally have higher speed fluid and smaller domains will generally have lower speed fluid.
+4. **Lower Min/Max Energy Speed ([[Whitewater Panel|Domain-Whitewater-Settings]])** - These are the minimum and maximum speeds of the fluid (in m/s) that will trigger whitewater generation. Set these to values appropriate to your domain size. By default, one Blender unit is equal to one meter. Note that large domains will generally have higher speed fluid and smaller domains will generally have lower speed fluid.
 
 ---
 
