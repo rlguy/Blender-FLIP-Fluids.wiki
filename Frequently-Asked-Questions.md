@@ -1,7 +1,7 @@
 The purpose of this page is to provide responses to questions that we are frequently asked.
 
 - [Do you plan to support Blender 2.8?](Frequently-Asked-Questions#do-you-plan-to-support-blender-28)
-- [How do I download the FLIP Fluids addon from the Blender Market?](Frequently-Asked-Questions##how-do-i-download-the-flip-fluids-addon-from-the-blender-market)
+- [How do I download the FLIP Fluids addon from the Blender Market?](Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market)
 - [Are future version updates free?](Frequently-Asked-Questions#are-future-version-updates-free)
 - [How do I update the FLIP Fluids addon to a new version?](Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version)
 - [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
