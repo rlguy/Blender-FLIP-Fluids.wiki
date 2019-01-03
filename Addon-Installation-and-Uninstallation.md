@@ -1,6 +1,9 @@
-## Installing the Addon
+These instructions will detail how to install or uninstall the [Blender Market](https://www.blendermarket.com/products/flipfluids) version of the FLIP Fluids addon. 
 
-These instructions will detail how to install the [Blender Market](https://www.blendermarket.com/products/flipfluids) version of the FLIP Fluids addon. The latest version of the FLIP Fluids installation file can be found in the _Orders_ section of your Blender Market account.
+- [[How do I download the FLIP Fluids addon from the Blender Market?|Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market]]
+- [[What is available in the FLIP Fluids product downloads?|FLIP-Fluids-Downloads]]
+
+## Installing the Addon
 
 Only one version of the addon should be installed at a time. If you are updating the addon to a new version, the previous version must be first [[uninstalled|Addon-Installation-and-Uninstallation#uninstalling-the-addon]].
 
@@ -41,6 +44,16 @@ Only one version of the addon should be installed at a time. If you are updating
 5. Click the **_Save User Settings_** button in the lower left area of the addon menu to save your addon preferences.
 
 _Note: If you are updating the addon to a new version, Blender should be restarted after uninstalling the previous version. This will ensure that all loaded scripts from the previous version are properly unloaded and do not cause any conflicts with the new version._
+
+## Updating the Addon
+
+Before updating to a new version, you must first uninstall the previous version. The safest way to update to a new version is to:
+
+1. Restart Blender
+2. Uninstall previous version
+3. Restart Blender
+4. Install new version
+5. Restart Blender
 
 ## Troubleshooting
 
