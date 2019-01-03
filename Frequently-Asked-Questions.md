@@ -25,7 +25,9 @@ A release with support for Blender 2.80 is available in experimental version **v
 
 ### How do I download the FLIP Fluids addon from the Blender Market?
 
-Upon purchase you’ll be given download links and receive an email receipt containing download links. If you need to download at a later time then you will find product downloads in your Blender Market account 'Orders' page: [https://blendermarket.com/account/orders](https://blendermarket.com/account/orders)
+Upon purchase you will be given download links and receive an email receipt containing download links. If you need to download at a later time then you will find product downloads in your Blender Market account 'Orders' page: https://blendermarket.com/account/orders
+
+![Blender Market Account Orders](http://rlguy.com/blender_flip_fluids/images/blender_market_account_orders.jpg "Blender Market Account Orders")
 
 If you have purchased the addon without an account, then you can simply create a Blender Market account using the same email used to purchase the product and your account should be automatically loaded with your purchases.
 
