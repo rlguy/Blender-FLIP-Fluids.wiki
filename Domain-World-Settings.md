@@ -49,6 +49,25 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
+### Sheeting Effects
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Sheeting Effects</sub></b></td>
+    <td align="left"  width="600px"><sub>Enables sheeting/gap-filling feature. Fluid sheeting fills in gaps between particles to help preserve this fluid sheets and splashes.<br>
+<b><i>TIP:</i></b> Fluid sheeting in combination with surface tension can help create beautiful splashing effects!</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Sheeting Strength</sub></b></td>
+    <td align="left"  width="600px"><sub>The rate at which new sheeting particles are added. A higher value will add sheeting particles more often and fill in gaps more quickly.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Sheeting Thickness</sub></b></td>
+    <td align="left"  width="600px"><sub>How thick to fill in gaps.<br>
+<b><i>TIP:</i></b> Using a thickness that is too low may reduce how well the simulator is able to fill in gaps. Values less than <b>0.05</b> are not recommended.</sub></td>
+  </tr>
+</table>
+
 ### Boundary Friction
 
 <table>
