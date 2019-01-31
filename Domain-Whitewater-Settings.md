@@ -227,3 +227,7 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="left"  width="600px"><sub>Specify the sides of the domain where the <b>Spray Boundary Behaviour</b> is active. When a side is not active, <b>Collide</b> behaviour will be used. This setting only applies to <b>Ballistic</b> and <b>Kill</b> behaviours.</sub></td>
   </tr>
 </table>
+
+### Obstacle Settings
+
+This UI section lists the [[FLIP Fluid Obstacle|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings]] objects present in the scene with their corresponding [[Whitewater Influence|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings#parameters]] parameters.
