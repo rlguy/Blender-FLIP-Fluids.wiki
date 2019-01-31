@@ -10,21 +10,33 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="right" width="200px"><b><sub>Enable Whitewater Simulation</sub></b></td>
     <td align="left"  width="600px"><sub>Enable the whitewater foam/bubble/spray particle solver</sub></td>
   </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Settings View Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>How to display the settings in the panel UI.<br>
+<b>Basic</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display only the basic and most important whitewater settings. Most simulation scenarios will only need to adjust these parameters.<br>
+<b>Advanced</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display all parameters for full customization of whitewater behaviour. Settings in this documentation will denote an advanced setting with an <sup>(A)</sup> symbol next to the parameter name.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200px"><b><sub>Highlight Advanced Settings</sub></b></td>
+    <td align="left"  width="600px"><sub>Enabling this option will highlight advanced settings with a red color in the UI. This setting is only available if <b>Settings View Mode</b> is set to <b>Advanced</b>. Settings in this documentation will denote an advanced setting with an <sup>(A)</sup> symbol next to the parameter name.</sub></td>
+  </tr>
 </table>
 
 ### Whitewater Particles
 
 <table>
   <tr>
-    <td align="right" width="200px"><b><sub>Foam</sub></b></td>
+    <td align="right" width="200px"><b><sub>Foam<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Enable solving for foam particles. Foam particles form a layer on the fluid surface and are advected with the fluid velocity. If disabled, any particles that enter the foam layer will be destroyed.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200px"><b><sub>Bubble</sub></b></td>
+    <td align="right" width="200px"><b><sub>Bubble<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Enable solving for bubble particles. Bubble particles below the foam layer are advected with the fluid velocity and float towards the foam layer against gravity. If disabled, any particles that move below the foam layer will be destroyed.<br> <i><b>TIP:</b> Bubble particles are a large contributor to the foam layer and disabling may severely limit the amount of generated foam</i></sub></td>
   </tr>
   <tr>
-    <td align="right" width="200px"><b><sub>Spray</sub></b></td>
+    <td align="right" width="200px"><b><sub>Spray<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Enable solving for spray particles. Spray particles above the foam layer are simulated ballistically with gravity. If disabled, any particles that move above the foam layer will be destroyed.</sub></td>
   </tr>
 </table>
@@ -37,7 +49,7 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="left"  width="600px"><sub>Allow whitewater emitters to generate new foam/bubble/spray particles</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Emitter Generation Rate</sub></b></td>
+    <td align="right" width="200"><b><sub>Emitter Generation Rate<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Amount of whitewater emitters that the solver may generate. Emitters are generated within the fluid at wavecrests and in areas of high turbulence.</sub></td>
   </tr>
   <tr>
@@ -49,19 +61,19 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="left"  width="600px"><sub>Maximum number of whitewater particles that a turbulence emitter may generate per simulation second.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Min Curvature</sub></b></td>
+    <td align="right" width="200"><b><sub>Min Curvature<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>When the wavecrest curvature around an emitter is less than this value, the emitter will generate no whitewater particles.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Max Curvature</sub></b></td>
+    <td align="right" width="200"><b><sub>Max Curvature<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>When the wavecrest curvature around an emitter lies in the range of <b>Min Wavecrest Curvature</b> up to this value, proportionally increase the rate of generated whitewater particles up to the <b>Wavecrest Emission Rate.</b></sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Min Turbulence</sub></b></td>
+    <td align="right" width="200"><b><sub>Min Turbulence<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>When the fluid turbulence around an emitter is less than this value, the emitter will generate no whitewater particles.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Max Turbulence</sub></b></td>
+    <td align="right" width="200"><b><sub>Max Turbulence<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>When the fluid turbulence around an emitter lies in the range of <b>Min Turbulence</b> up to this value, proportionally increase the rate of generated whitewater particles up to the <b>Turbulence Emission Rate.</sub></td>
   </tr>
   <tr>
@@ -77,7 +89,7 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="left"  width="600px"><sub>Maximum number of particles (in millions) that the whitewater solver is allowed to simulate. The solver will stop generating new whitewater particles to prevent exceeding this limit.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Enable Emission Near Domain Boundary</sub></b></td>
+    <td align="right" width="200"><b><sub>Enable Emission Near Domain Boundary<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Enable whitewater emitters to generate particles at the edges of the domain bounding box.</sub></td>
   </tr>
 </table>
@@ -92,11 +104,11 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="left"  width="600px"><sub>The strength of the advection force that carries the foam with the fluid velocity. High values cause tighter streaks of foam that closely follow the fluid motion. Lower values will cause more diffuse and spread-out foam.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Depth</sub></b></td>
+    <td align="right" width="200"><b><sub>Depth<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>The thickness of the foam layer.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Offset</sub></b></td>
+    <td align="right" width="200"><b><sub>Offset<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>The height offset of the foam layer in relation to the fluid surface. If set to a value of 1.0, the foam layer will rest entirely above the fluid surface. If set to a value of -1.0, the foam layer will rest entirely below the fluid surface.</sub></td>
   </tr>
   <tr>
@@ -104,15 +116,15 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="left"  width="600px"><sub>Increase the lifespan of foam based on the local density of foam particles, which can help create clumps and streaks of foam on the fluid surface over time.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Preservation Rate</sub></b></td>
+    <td align="right" width="200"><b><sub>Preservation Rate<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Rate to add to the lifetime of preserved foam. This value is the number of seconds to add per second, so if greater than one can effectively preserve high density foam clumps from ever being killed.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Min Foam Density</sub></b></td>
+    <td align="right" width="200"><b><sub>Min Foam Density<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>When the local foam density around a foam particle is less than this value, the lifespan of this particle will not increase. Foam density units are in number of foam particles per domain grid cell.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Max Foam Density</sub></b></td>
+    <td align="right" width="200"><b><sub>Max Foam Density<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>When the local density around a foam particle lies in the range of <b>Min Foam Density</b> up to this value, proportionally increase the lifespan of the particle up to the <b>Preservation Rate</b>. Foam density units are in number of foam particles per domain grid cell.</sub></td>
   </tr>
 </table>
@@ -173,7 +185,7 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Foam Boundary Behaviour</sub></b></td>
+    <td align="right" width="200"><b><sub>Foam Boundary Behaviour<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Specifies foam particle behaviour when hitting the domain boundary.<br>
 <b>Collide</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Collide with boundary limits.<br>
@@ -183,7 +195,7 @@ All parameters in this panel must be set **before** baking for changes in the si
 &nbsp;&nbsp;&nbsp;&nbsp;Kill foam particles when outside of boundary limits.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Bubble Boundary Behaviour</sub></b></td>
+    <td align="right" width="200"><b><sub>Bubble Boundary Behaviour<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Specifies bubble particle behaviour when hitting the domain boundary.<br>
 <b>Collide</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Collide with boundary limits.<br>
@@ -193,7 +205,7 @@ All parameters in this panel must be set **before** baking for changes in the si
 &nbsp;&nbsp;&nbsp;&nbsp;Kill bubble particles when outside of boundary limits.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Spray Boundary Behaviour</sub></b></td>
+    <td align="right" width="200"><b><sub>Spray Boundary Behaviour<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Specifies spray particle behaviour when hitting the domain boundary.<br>
 <b>Collide</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Collide with boundary limits.<br>
@@ -203,15 +215,15 @@ All parameters in this panel must be set **before** baking for changes in the si
 &nbsp;&nbsp;&nbsp;&nbsp;Kill spray particles when outside of boundary limits.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Active Foam Behaviour Sides</sub></b></td>
+    <td align="right" width="200"><b><sub>Active Foam Behaviour Sides<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Specify the sides of the domain where the <b>Foam Boundary Behaviour</b> is active. When a side is not active, <b>Collide</b> behaviour will be used. This setting only applies to <b>Ballistic</b> and <b>Kill</b> behaviours.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Active Bubble Behaviour Sides</sub></b></td>
+    <td align="right" width="200"><b><sub>Active Bubble Behaviour Sides<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Specify the sides of the domain where the <b>Bubble Boundary Behaviour</b> is active. When a side is not active, <b>Collide</b> behaviour will be used. This setting only applies to <b>Ballistic</b> and <b>Kill</b> behaviours.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Active Spray Behaviour Sides</sub></b></td>
+    <td align="right" width="200"><b><sub>Active Spray Behaviour Sides<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Specify the sides of the domain where the <b>Spray Boundary Behaviour</b> is active. When a side is not active, <b>Collide</b> behaviour will be used. This setting only applies to <b>Ballistic</b> and <b>Kill</b> behaviours.</sub></td>
   </tr>
 </table>
