@@ -14,6 +14,10 @@ Parameters
     <td align="left"  width="600px"><sub>The amount of friction between the fluid and the surface of the obstacle.</sub></td>
   </tr>
   <tr>
+    <td align="right" width="200"><b><sub>Whitewater Influence</sub></b></td>
+    <td align="left"  width="600px"><sub>Scale the amount of whitewater generated near this obstacle by this value. A value of 1.0 will generate the normal amount of whitewater, a value greater than 1.0 will generate more, a value less than 1.0 will generate less. This parameter is also displayed in the [[Whitewater Panel|Domain-Whitewater-Settings]].</sub></td>
+  </tr>
+  <tr>
     <td align="right" width="200"><b><sub>Expand</sub></b></td>
     <td align="left"  width="600px"><sub>Expand the obstacle mesh by this value. If the obstacle mesh is composed of multiple mesh pieces, each piece will be expanded separately.<br>
 <b><i>TIP:</i></b> This setting can be used to prevent fluid from slipping through small cracks between obstacles, such as in fractured objects. Only a small value should be needed (e.g. <i>0.05</i>).</sub></td>
