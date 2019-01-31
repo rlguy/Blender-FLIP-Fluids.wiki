@@ -45,7 +45,33 @@ All parameters in this panel must be set **before** baking for changes in the si
   <tr>
     <td align="right" width="200"><b><sub>Viscosity</sub></b></td>
     <td align="left"  width="600px"><sub>The value of viscosity to use in this simulation. A higher viscosity value relates to a 'thicker' fluid.<br>
-<b><i>TIP:</i></b> The visual 'thickness' of the fluid is dependant on the size of the simulation domain. For example, a viscosity value may appear 'thick' in a small domain size, but if the same value is used in a larger domain, the fluid may appear visually 'thin'.</sub></td>
+<b><i>TIP:</i></b> The visual 'thickness' of the fluid is dependant on the size of the simulation domain. For example, a viscosity value may appear 'thick' in a small domain size, but if the same value is used in a larger domain, the fluid may appear visually 'thin'.<br>
+<b><i>NOTE:</i></b> The viscosity value does not correspond to any real-life physical quantity. It is just a number that specifies the amount of viscosity.</sub></td>
+  </tr>
+</table>
+
+### Surface Tension
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Surface Tension</sub></b></td>
+    <td align="left"  width="600px"><sub>Enabled the surface tension solver. Surface tensions forces help create realistic small-scale effects by simulating the natural cohesion of surface molecules that cause fluids to form into beads, drip, and add an elastic look to splashes.<br>
+<b><i>TIP:</i></b> Fluid sheeting in combination with surface tension can help create beautiful splashing effects!<br>
+<b><i>NOTE:</i></b> The visual amount of tension on the fluid is dependant on the size of the simulation domain. For example, a surface tension value may appear large in a small domain size, but if the same value is used in a larger domain, the fluid may appear with a visually low amount of surface tension.<br>
+<b><i>NOTE:</i></b> The surface tension value does not correspond to any real-life physical quantity. It is just a number that specifies the amount of surface tension.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Accuracy</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of accuracy when calculating surface tension. Increasing accuracy will produce more accurate simulation results and can help eliminating surface 'oscillation' artifacts but will require more simulation substeps which will lead to longer baking times.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Stability</sub></b></td>
+    <td align="left"  width="600px"><sub>Increasing this value may improve stability and reduce odd simulation behaviour, but will reduce detail of fluid motion. This is a parameter for development and testing purposes and will be removed in the future.<br>
+<b><i>TIP:</i></b> High surface tension simulations may be vulnerable to instabilities. This value may need to be raised for these types of simulations.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Estimated Substeps (Info)</sub></b></td>
+    <td align="left"  width="600px"><sub>Displays the estimated number of substeps per frame that the simulator will run in order to keep simulation stable during surface tension computation. This number will depend on domain resolution and size, framerate, amount of surface tension, and surface tension accuracy.</sub></td>
   </tr>
 </table>
 
