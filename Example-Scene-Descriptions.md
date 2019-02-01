@@ -109,6 +109,23 @@ Estimated bake time: 6h20m run on an Intel i7-7700 @ 3.60GHz CPU at a resolution
 </sub></td>
 </table>
 
+## flip_text_sheeting_splash.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+This example .blend file will recreate a similar text-splash effect as seen in our sheeting effects announcement video.<br>
+
+Estimated bake time: 40m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 320.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/surface_tension_example-flip_sheet.jpg">
+<p align="center"><a href="https://twitter.com/FlipFluids/status/1089914805761331205">Example Render</a></p>
+</sub></td>
+</table>
+
 ## strawberry_splash.blend
 
 <table>
