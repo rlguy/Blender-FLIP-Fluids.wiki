@@ -117,7 +117,7 @@ Estimated bake time: 6h20m run on an Intel i7-7700 @ 3.60GHz CPU at a resolution
 
 This example .blend file will recreate a similar text-splash effect as seen in our sheeting effects announcement video.<br>
 
-Estimated bake time: 40m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 320.<br>
+Estimated bake time: 40m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 520.<br>
 
 </sub></td>
 <td width="60%" valign="top">
