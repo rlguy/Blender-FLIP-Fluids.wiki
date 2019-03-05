@@ -2,6 +2,7 @@ The purpose of this page is to provide responses to questions that we are freque
 
 - [Do you plan to support Blender 2.8?](Frequently-Asked-Questions#do-you-plan-to-support-blender-28)
 - [How do I download the FLIP Fluids addon from the Blender Market?](Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market)
+- [I have purchase the FLIP Fluids addon but the product is not in my account orders.](Frequently-Asked-Questions#i-have-purchased-the-flip-fluids-addon-but-the-product-is-not-in-my-account-orders)
 - [Are future version updates free?](Frequently-Asked-Questions#are-future-version-updates-free)
 - [How do I update the FLIP Fluids addon to a new version?](Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version)
 - [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
@@ -30,6 +31,12 @@ Upon purchase you will be given download links and receive an email receipt cont
 ![Blender Market Account Orders](http://rlguy.com/blender_flip_fluids/images/blender_market_account_orders.jpg "Blender Market Account Orders")
 
 If you have purchased the addon without an account, then you can simply create a Blender Market account using the same email used to purchase the product and your account should be automatically loaded with your purchases.
+
+***
+
+### I have purchased the FLIP Fluids addon, but the product is not in my account orders.
+
+For issues related to purchase orders, you will need to contact the Blender Market to resolve these problems. You may contact the Blender Market at https://support.blendermarket.com/ by clicking the orange chat icon at the bottom right of the screen.
 
 ***
 
