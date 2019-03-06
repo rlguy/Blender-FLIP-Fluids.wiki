@@ -36,7 +36,7 @@ If you have purchased the addon without an account, then you can simply create a
 
 ### I have purchased the FLIP Fluids addon, but the product is not in my account orders.
 
-For issues related to purchase orders, you will need to contact the Blender Market to resolve these problems. You may contact the Blender Market at https://support.blendermarket.com/ by clicking the orange chat icon at the bottom right of the screen.
+For issues related to purchase orders and product downloads, you will need to contact the Blender Market administrators to resolve these problems. You may contact the Blender Market administrators at https://support.blendermarket.com/ by clicking the orange chat icon at the bottom right of the screen.
 
 ***
 
