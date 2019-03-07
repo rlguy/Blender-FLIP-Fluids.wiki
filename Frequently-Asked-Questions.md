@@ -32,13 +32,15 @@ Upon purchase you will be given download links and receive an email receipt cont
 
 A list of the current product downloads can be found [[here|FLIP-Fluids-Downloads]]
 
-If you have purchased the addon without an account, then you can simply create a Blender Market account using the same email used to purchase the product and your account should be automatically loaded with your purchases.
+If you have purchased the addon without an account, then you can use the Blender Market [Order Retrieval System](https://support.blendermarket.com/buying/how-to-retrieve-your-purchase).
 
 ***
 
 ### I have purchased the FLIP Fluids addon, but the product is not in my account orders.
 
-For issues related to purchase orders and product downloads, you will need to contact the Blender Market administrators to resolve these problems. You may contact the Blender Market administrators at https://support.blendermarket.com/ by clicking the orange chat icon at the bottom right of the screen.
+See this help topic for how to retrieve your product purchase: [Blender Market Support: How to retrieve your purchase](https://support.blendermarket.com/buying/how-to-retrieve-your-purchase).
+
+If you are still experiencing issues related to purchase orders or product downloads, you will need to contact the Blender Market administrators to resolve the problem. You may contact the Blender Market administrators at https://support.blendermarket.com/ by clicking the orange chat icon at the bottom right of the screen.
 
 ***
 
