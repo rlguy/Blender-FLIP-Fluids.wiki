@@ -1,6 +1,6 @@
-In this video learning series, Dennis Fassbaender will teach you how to use the **FLIP Fluids** addon for Blender!
-
 ### Episodes
+
+In this video learning series, Dennis Fassbaender will teach you how to use the **FLIP Fluids** addon for Blender!
 
 <table>
 <tr>
@@ -22,7 +22,7 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 </tr>
 </table>
 
-### Tips and Tricks
+#### Tips and Tricks
 
 <table>
 <tr>
@@ -30,6 +30,18 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 </tr>
 </table>
 
-### Blender Physics
+#### Blender Physics
 
 Visit the <a href="http://blenderphysics.com/#filter=.FLIP-Fluids">Blender Physics Website</a> or the <a href="https://www.youtube.com/channel/UCJlVTm456gRwxt86vfGvyRg">Blender Physics YouTube Channel</a> for more **FLIP Fluids** videos!
+
+### Community Videos and Resources:
+
+Check out these excellent videos and resources from the FLIP Fluids community!
+
+- [Creating Curling Waves in Blender](https://youtu.be/SWhPJmfLzNo) - A video overview by Grant Wilk of Remington Graphics
+- [The Future of Fluid Simulations](https://youtu.be/XENN7cE-77c) - Grant Wilk, host of CGC Weekly explains the FLIP simulation method
+- [FLIP Fluids Spring Sale 2018 Demo Reel](https://youtu.be/Jxeil4XOtGw) - Animations created by the the FLIP Fluids Beta Team and Developers
+- [Creating Wave Simulations with FLIP Fluids](https://80.lv/articles/creating-wave-simulations-with-blenders-flip-fluids/) - an interview with Lucas Veber
+- Rigid Body Dynamics + FLIP Fluids workflow ([Part 1](https://youtu.be/3EfgsciQ5rM) | [Part 2](https://youtu.be/xLe3KosGGvU)) - Tutorial by Lawrence Jaeger
+- [Combining FLIP Fluids with an endless ocean workflow](https://youtu.be/8_aPHD9qe74) - An in-depth tutorial series by Tom Allen
+- [Fluid Hoomans, how to use animated characters with FLIP Fluids](https://youtu.be/aWxUC1HC8No) - Tutorial by Defaced Productions
