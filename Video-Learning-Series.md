@@ -22,6 +22,14 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 </tr>
 </table>
 
+### Tips and Tricks
+
+<table>
+<tr>
+<td width="45%"><a href="https://youtu.be/TK94_SvbvnQ"><b>10 tips and tricks to improve your FLIP Fluids workflow in Blender</b></a></td><td>Our favourite tips and tricks! Also available as a <a href="https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow">written article</a>.</td>
+</tr>
+</table>
+
 ### Blender Physics
 
 Visit the <a href="http://blenderphysics.com/#filter=.FLIP-Fluids">Blender Physics Website</a> or the <a href="https://www.youtube.com/channel/UCJlVTm456gRwxt86vfGvyRg">Blender Physics YouTube Channel</a> for more **FLIP Fluids** videos!
