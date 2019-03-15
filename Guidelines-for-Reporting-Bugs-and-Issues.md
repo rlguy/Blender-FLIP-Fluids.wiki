@@ -35,7 +35,7 @@ If your bug/issue is related to a scene, you **must** attach a .blend file. Desc
 
 - Provide descriptive instructions for how to reproduce the issue or how to use your .blend file. 
 - Be descriptive of what the actual bug/issue is that you are experiencing. Describe what you expected to happen, and what actually happened. 
-- If you receive any error messages, please attach these to the bug report. **Tip:** you may retrieve the full error message by opening the Blender System Console (in Windows: **Blender > Window > Toggle System Console**).
+- If you receive any error messages, please attach these to the bug report. **Tip:** you may retrieve the full error message by opening the Blender System Console. You can open this in Windows with **Blender > Window > Toggle System Console** or on Linux/MacOS by running Blender from the terminal.
 
 When submitting a bug report, you must _**always**_ provide the following information in your report:
 
