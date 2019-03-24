@@ -1,4 +1,4 @@
-A mesh is manifold if it has a clearly defined inside. A manifold mesh is watertight and contains no holes that would cause 'leaks'. For a mesh to be manifold, every edge must have exactly two adjacent faces.
+A mesh is manifold if it has a clearly defined inside and outside. A manifold mesh is watertight and contains no holes or missing faces that would cause leaks into the interior of the shapes volume. For a mesh to be manifold, every edge must have exactly two adjacent faces.
 
 A non-manifold mesh is a mesh that cannot exist in real life. All real life objects have a volume that can be considered the inside of that object.
 
