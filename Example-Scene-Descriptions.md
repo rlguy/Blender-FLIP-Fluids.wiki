@@ -1,5 +1,9 @@
 On this page you will find details about the example scenes included with the **FLIP Fluids** addon. You may download the example scenes from the **FLIP Fluids** Blender Market page after purchasing the addon. Some scenes include full render setups including textures. Minimal versions of the scenes without textures are also available for download.
 
+### Blender 2.80 Support
+
+The example scenes were created in Blender 2.79. You may experience problems when loading or running these scenes within Blender 2.80. Blender 2.80 is constantly changing and it is now known that some recent changes have caused some example scenes to no longer work. We will need to wait until Blender 2.80 is more stable until we can guarantee that these scenes will work within Blender 2.80.
+
 # Test Case Examples
 
 The following four example scenes were used during the beta to test performance and features on users' systems. These scenes were created during early development of the simulator and some became popular posts on the Reddit [/r/Simulated](https://reddit.com/r/Simulated/) subreddit.
