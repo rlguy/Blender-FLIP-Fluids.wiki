@@ -28,6 +28,8 @@ The easiest way to install the FLIP Fluids addon is to do so through directly th
   <img src="http://rlguy.com/blender_flip_fluids/images/addon_save_user_settings.jpg" width="600px">
 </p>
 
+6. Restart Blender. A Blender restart is required to complete the installation.
+
 ## Uninstalling the Addon
 
 Only one version of the addon should be installed at a time. If you are updating the addon to a new version, the previous version must be first uninstalled. The easiest way to uninstall the addon is to do do directly through Blender:
