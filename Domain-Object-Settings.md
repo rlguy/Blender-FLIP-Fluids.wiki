@@ -38,8 +38,7 @@ Panels
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Advanced-Settings">Advanced Settings</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Configure frame substeps, stability, multithreading,
- GPU, performance, and optimization settings.</sub></td>
+    <td align="left"  width="600px"><sub>Configure frame substeps, stability, multithreading, performance, and optimization settings.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Debug-Settings">Debug Settings</a></sub></b></td>
