@@ -52,6 +52,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 ### Surface Tension
 
+Note: surface tension is only available in the latest experimental version of the addon. Experimental versions can be found in the [FLIP Fluids Product Downloads](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Downloads).
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Surface Tension</sub></b></td>
@@ -76,6 +78,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 </table>
 
 ### Sheeting Effects
+
+Note: sheeting effects is only available in the latest experimental version of the addon. Experimental versions can be found in the [FLIP Fluids Product Downloads](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Downloads).
 
 <table>
   <tr>
