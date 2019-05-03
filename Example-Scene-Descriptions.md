@@ -104,7 +104,9 @@ The following five scenes showcase the FLIP Fluids surface tension solver, first
 
 This example .blend file will recreate a similar effect as seen in the first shot of the <a href="https://youtu.be/KFYFh8w4758">Daredevil television show intro</a>.<br>
 
-Estimated bake time: 6h20m run on an Intel i7-7700 @ 3.60GHz CPU at a resolution of 350.<br>
+Estimated bake time: 2h30m run on an Intel i7-7700 @ 3.60GHz CPU at a resolution of 320.<br><br>
+
+Estimated cache size: 5.5 GB.<br>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -121,7 +123,9 @@ Estimated bake time: 6h20m run on an Intel i7-7700 @ 3.60GHz CPU at a resolution
 
 This example .blend file will recreate a similar text-splash effect as seen in our sheeting effects announcement video.<br>
 
-Estimated bake time: 40m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 520.<br>
+Estimated bake time: 10m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 350.<br><br>
+
+Estimated cache size: 1.2 GB.<br>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -138,7 +142,9 @@ Estimated bake time: 40m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution
 
 This example .blend file will recreate the strawberry splash effect in the forground of the example render.<br>
 
-Estimated bake time: 1h30m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 320.<br>
+Estimated bake time: 1h00m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 320.<br><br>
+
+Estimated cache size: 3.3 GB.<br>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -153,7 +159,7 @@ Estimated bake time: 1h30m on an Intel i7-7700 @ 3.60GHz CPU at a final resoluti
 <tr>
 <td width="60%" valign="top">
 
-This example .blend file will recreate the surface tension splash effect in the forground of the example render.<br>
+This example .blend file will recreate the surface tension splash effect in the forground of the example render.<br><br>
 
 Estimated bake time: 1h50m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 400.<br>
 
@@ -172,7 +178,8 @@ Estimated bake time: 1h50m on an Intel i7-7700 @ 3.60GHz CPU at a final resoluti
 
 This example .blend file will recreate the pouring effect with dripping strands as seen in the example render.<br>
 
-Estimated bake time: 3h00m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 350.<br>
+Estimated bake time: 2h15m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 350.<br><br>
+Estimated cache size: 4.5 GB.<br>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -181,6 +188,8 @@ Estimated bake time: 3h00m on an Intel i7-7700 @ 3.60GHz CPU at a final resoluti
 </sub></td>
 </table>
 
+<!--
+Comment: file needs to be reworked to be compatible with latest surface tension changes
 ## zero_gravity_blobs.blend
 
 <table>
@@ -197,6 +206,7 @@ Estimated bake time: 11h30m run on an Intel i7-7700 @ 3.60GHz CPU at a final res
 <p align="center"><a href="https://gfycat.com/AdorableAffectionateInsect">Example Render</a></p>
 </sub></td>
 </table>
+-->
 
 # Miscellaneous Examples
 
