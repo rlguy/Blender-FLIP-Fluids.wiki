@@ -104,9 +104,9 @@ The following five scenes showcase the FLIP Fluids surface tension solver, first
 
 This example .blend file will recreate a similar effect as seen in the first shot of the <a href="https://youtu.be/KFYFh8w4758">Daredevil television show intro</a>.<br>
 
-Estimated bake time: 2h30m run on an Intel i7-7700 @ 3.60GHz CPU at a resolution of 320.<br><br>
+Estimated bake time: 2h30m run on an Intel i7-7700 @ 3.60GHz CPU at a resolution of 320.<br>
 
-Estimated cache size: 5.5 GB.<br>
+Estimated cache size: 5.5 GB.
 
 </sub></td>
 <td width="60%" valign="top">
@@ -123,9 +123,9 @@ Estimated cache size: 5.5 GB.<br>
 
 This example .blend file will recreate a similar text-splash effect as seen in our sheeting effects announcement video.<br>
 
-Estimated bake time: 10m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 350.<br><br>
+Estimated bake time: 10m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 350.<br>
 
-Estimated cache size: 1.2 GB.<br>
+Estimated cache size: 1.2 GB.
 
 </sub></td>
 <td width="60%" valign="top">
@@ -142,9 +142,9 @@ Estimated cache size: 1.2 GB.<br>
 
 This example .blend file will recreate the strawberry splash effect in the forground of the example render.<br>
 
-Estimated bake time: 1h00m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 320.<br><br>
+Estimated bake time: 1h00m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 320.<br>
 
-Estimated cache size: 3.3 GB.<br>
+Estimated cache size: 3.3 GB.
 
 </sub></td>
 <td width="60%" valign="top">
@@ -159,9 +159,11 @@ Estimated cache size: 3.3 GB.<br>
 <tr>
 <td width="60%" valign="top">
 
-This example .blend file will recreate the surface tension splash effect in the forground of the example render.<br><br>
+This example .blend file will recreate the surface tension splash effect in the forground of the example render.<br>
 
-Estimated bake time: 1h50m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 400.<br>
+Estimated bake time: 57m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 300.<br>
+
+Estimated cache size: 1.5 GB.
 
 </sub></td>
 <td width="60%" valign="top">
