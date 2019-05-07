@@ -66,6 +66,7 @@ The features and improvements in the experimental releases will be included in t
     - Added settings and option to set a custom baking frame range instead of using the timeline start/end values
     - Added a savestates feature which gives the ability to rollback a simulation and resimulate from an earlier frame
     - Added functionality to set a sheeting effect strength multiplier against individual obstacles
+    - Added a 'Beginner Friendly Mode' to preferences that limits UI to only show the most basic and commonly used parameters
     - Fixed bug where custom particle drawing would not be reset after a cache reset ([issue #422](https://github.com/rlguy/Blender-FLIP-Fluids/issues/422))
     - Fixed bug that could cause a sudden Blender crash when using 'Enable Sheeting Effects' ([issue #425](https://github.com/rlguy/Blender-FLIP-Fluids/issues/425))
     - Fixed bug where custom logo icon would not be loaded ([issue #427](https://github.com/rlguy/Blender-FLIP-Fluids/issues/427))
