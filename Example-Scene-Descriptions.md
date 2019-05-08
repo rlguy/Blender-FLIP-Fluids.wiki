@@ -104,9 +104,9 @@ The following five scenes showcase the FLIP Fluids surface tension solver, first
 
 This example .blend file will recreate a similar effect as seen in the first shot of the <a href="https://youtu.be/KFYFh8w4758">Daredevil television show intro</a>.<br>
 
-Estimated bake time: 2h30m run on an Intel i7-7700 @ 3.60GHz CPU at a resolution of 320.<br>
+Estimated bake time: 1h40m run on an Intel i7-7700 @ 3.60GHz CPU at a resolution of 220.<br>
 
-Estimated cache size: 5.5 GB.
+Estimated cache size: 7.7 GB.
 
 </sub></td>
 <td width="60%" valign="top">
