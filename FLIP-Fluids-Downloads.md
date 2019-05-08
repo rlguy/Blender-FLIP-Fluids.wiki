@@ -15,3 +15,4 @@ _Last updated May 09, 2019_
 - [[How do I download the FLIP Fluids addon from the Blender Market?|Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market]]
 - [[How do I install the FLIP Fluids addon?|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-and-Uninstallation]]
 - [[How do I update the FLIP Fluids addon?|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version]]
+- [[Release Notes|release-notes]]
