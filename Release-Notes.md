@@ -55,6 +55,9 @@ Experimental releases will give you access to the latest updates and features, b
 
 The features and improvements in the experimental releases will be included in the next stable release. The next stable release (1.0.5) will coincide with the official stable release of Blender 2.80 planned for July 2019.
 
+- **version 9.0.5.5 (May 17 2019)**
+    - Try it out! This version is considered stable and 'production ready' as long as you are using Blender 2.79. [See Blender 2.80 known issues](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#known-issues).
+    - Fixed addon errors in Blender 2.80 due to recent API change ([issue #448](https://github.com/rlguy/Blender-FLIP-Fluids/issues/448))
 - **version 9.0.5.4 (May 09 2019)**
     - Try it out! This version is considered stable and 'production ready' as long as you are using Blender 2.79. [See Blender 2.80 known issues](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#known-issues).
     - This versions is NOT compatible with older FLIP Fluids cache directories. Please use a newly create cache directory when testing this version.
