@@ -59,10 +59,22 @@ Before updating to a new version, you must first uninstall the previous version.
 
 ## Troubleshooting
 
-#### When I start a simulation, I get an "_Unable to load library: pyfluid_" or "_blender.exe - Bad Image_" error. What do I do?
+#### Installation error: 'RNA_Types' object has no attribute 'PHYSICS_PT_add'
 
-Some users have reported encountering these errors after clicking the _Bake_ button. This error means that the addon was not able to load the fluid engine library. So far, 100% of these cases have been solved by reinstalling/updating graphics drivers (see issue [#6](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/issues/6)). Please let us know if this fix does not work for you.
+This error is caused by a conflict with the Blend4Web addon. You will need to disable the Blend4Web addon to use the FLIP Fluids addon. This error has been reported to the Blend4Web developers [here](https://github.com/TriumphLLC/Blend4Web/issues/21).
 
-#### When uninstalling the addon, I get a "_[WinError 5]_ Access is Denied" error. What do I do?
+#### Installation error: 'cannot import name MappingProxyType'
+
+This error can be caused by placing the FLIP Fluids addon files in the incorrect location, such as directly in the ```scripts/addons``` directory instead of in the correct ```scripts/addons/flip_fluids_addon``` subfolder. To fix this error, delete the file ```scripts/addons/types.py``` which is causing a conflict with Blender's script files.
+
+#### Installation errors or simulation errors in Blender 2.80
+
+Update to a newer version of Blender 2.80.  Blender 2.80 is constantly changing and we try to keep up with these changes to continue supporting Blender 2.80. Sometimes a version of the FLIP Fluids addon is only compatible with newer versions of of Blender 2.80.
+
+If you still receive the error, please contact us at flip.fluids@gmail.com or [file a bug report](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Guidelines-for-Reporting-Bugs-and-Issues) with the error message.
+
+Tip: you may retrieve the full error message by opening the Blender System Console. You can open this in Windows with Blender > Window > Toggle System Console or on Linux/MacOS by running Blender from the terminal.
+
+#### Uninstallation error: '_[WinError 5]_ Access is Denied'
 
 This error means that the fluid engine is in use and Blender is unable to remove it. Simply restart Blender and try again.
