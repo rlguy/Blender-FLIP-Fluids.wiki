@@ -69,7 +69,7 @@ This error can be caused by placing the FLIP Fluids addon files in the incorrect
 
 #### Installation errors or simulation errors in Blender 2.80
 
-Update to a newer version of Blender 2.80.  Blender 2.80 is constantly changing and we try to keep up with these changes to continue supporting Blender 2.80. Sometimes a version of the FLIP Fluids addon is only compatible with newer versions of of Blender 2.80.
+Update to a newer version of Blender 2.80.  Blender 2.80 is constantly changing and we try to keep up with these changes to continue supporting Blender 2.80. Sometimes a version of the FLIP Fluids addon is only compatible with newer versions of Blender 2.80.
 
 If you still receive the error, please contact us at flip.fluids@gmail.com or [file a bug report](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Guidelines-for-Reporting-Bugs-and-Issues) with the error message.
 
