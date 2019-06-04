@@ -3,7 +3,7 @@
 
 ## Stable Releases
 
-The release of the next stable version 1.0.6 is in development. For access to the latest features and improvements, try out the [Experimental Releases](Release-Notes#experimental-releases)!
+The next stable version 1.0.6 is in development. For access to the latest features and improvements, try out the [Experimental Releases](Release-Notes#experimental-releases)!
 
 - **version 1.0.5 (Jun 04 2019)**
     - Added support for Blender 2.80 (Experimental until official release. [[See known issues|Frequently-Asked-Questions#known-issues]].)
