@@ -10,13 +10,6 @@
 * [[Example Scene Descriptions|Example-Scene-Descriptions]]
 * [[Video Tutorial Series and Learning Resources|Video-Learning-Series]]
 
-#### Technical Support
-* [[Technical Support Guidelines|Technical-Support-Guidelines]]
-  * [[Reporting Bugs/Issues|Guidelines-for-Reporting-Bugs-and-Issues]]
-  * [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]]
-  * [[Feature Requests|Guidelines-for-Feature-Requests]]
-  * [[Questions or Comments|Technical-Support-Guidelines#have-any-questions-or-comments]]
-
 #### Settings Documentation
 
 * [[FLIP Fluid Objects|FLIP Fluid Object Types]]
@@ -35,3 +28,10 @@
   * [[Obstacle|Obstacle Object Settings]]
   * [[Inflow|Inflow Object Settings]]
   * [[Outflow|Outflow Object Settings]]
+
+#### Technical Support
+* [[Technical Support Guidelines|Technical-Support-Guidelines]]
+  * [[Reporting Bugs/Issues|Guidelines-for-Reporting-Bugs-and-Issues]]
+  * [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]]
+  * [[Feature Requests|Guidelines-for-Feature-Requests]]
+  * [[Questions or Comments|Technical-Support-Guidelines#have-any-questions-or-comments]]
