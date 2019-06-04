@@ -6,18 +6,14 @@ The Windows operating systems are officially supported.
 
 ### Mac
 
-The macOS operating systems are officially supported. However, there is a rare known compatibility issue:
-
-#### Known Issues
-- Some Mac users have reported issues with the simulator occasionally halting in the middle of simulation calculations on random frames. The simulation may still be resumed by restarting Blender and continuing the baking process. This issue is also present on Linux.
-
-    Update: This issue has been fixed and the fix is included in the experimental versions as of v9.0.5.4. Huge thanks to Christian Schwarz for helping us solve this issue!
+The MacOS operating systems are officially supported.
 
 ### Linux
 
-The Linux operating system is officially supported. However, there is a known compatibility issue (see known issue bellow). Due to the wide variety of Linux distributions, we recommend testing for compatibility by trying out the **[[FLIP Fluids Demo|FLIP-Fluids-Demo-Addon]]**. 
+The Linux operating systems are officially supported. Due to the wide variety of Linux distributions, we recommend testing for compatibility by trying out the **[[FLIP Fluids Demo|FLIP-Fluids-Demo-Addon]]**. 
 
-#### Known Issues
-- Some Linux users have reported issues with the simulator occasionally halting in the middle of simulation calculations on random frames. The simulation may still be resumed by restarting Blender and continuing the baking process. This issue is also present on Mac, although encounters are more rare.
+### Known Issues
 
-    Update: This issue has been fixed and the fix is included in the experimental versions as of v9.0.5.4. Huge thanks to Christian Schwarz for helping us solve this issue!
+At the moment, there are no known compatibility issues for the Windows, MacOS, and Linux operating systems.
+
+A previous known issue with MacOS and Linux was that a simulation could occasionally halting in the middle of simulation calculations on random frames. This has been fixed in version 1.0.5. Huge thanks to Christian Schwarz for helping us solve this issue!
