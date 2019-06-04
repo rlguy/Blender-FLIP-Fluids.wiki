@@ -21,7 +21,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Resume Baking</sub></b></td>
-    <td align="left"  width="600px"><sub>Resume running a simulation from the last completed frame. This operator is only available if the last simulation was stopped or terminated after completing at least one frame.<br>
+    <td align="left"  width="600px"><sub>Resume running a simulation from the last completed frame. If the <b>Enable Savestates</b> checkbox is enabled, you will be able to select the frame to resume the simulation from. This operator is only available if the last simulation was stopped or terminated after completing at least one frame.<br>
 <b><i>Notes:</i></b> If Blender has crashed or was shut down during a simulation, baking can still be resumed from the last computed frame!</sub></td>
   </tr>
   <tr>
@@ -34,31 +34,72 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 It is possible to bake a simulation from the command line. See the [[Baking from the Command Line|Baking-from-the-Command-Line]] documentation for details.
 
-### Bake Export Settings
+### Frame Range
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Settings Export Mode</sub></b></td>
-    <td align="left"  width="600px"><sub>How the simulator will export simulation settings and object mesh data before running the simulation.<br>
-<b>Default</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Only export simulation settings and object mesh data at the start of a bake. Skip<br>
-&nbsp;&nbsp;&nbsp;&nbsp;re-exportation when resuming a paused simulation.<br>
-<b>Skip</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Skip re-exportation if simulation settings and object mesh data from a previous<br>
-&nbsp;&nbsp;&nbsp;&nbsp;simulation are found.<br>
-<b>Force</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Always re-export simulation settings and object mesh data when starting/resuming<br>
-&nbsp;&nbsp;&nbsp;&nbsp;a simulation. Use this option for changed settings/meshes to take effect when<br> 
-&nbsp;&nbsp;&nbsp;&nbsp;resuming a simulation. </sub></td>
+    <td align="right" width="200"><b><sub>Frame Range Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>Frame range to use for baking/caching the simulation.<br>
+<b>Timeline</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use the start and end frame range from the timeline.<br>
+<b>Custom</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use a custom start and end frame range.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Start Frame</sub></b></td>
+    <td align="left"  width="600px"><sub>First frame of the simulation cache.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>End Frame</sub></b></td>
+    <td align="left"  width="600px"><sub>Final frame of the simulation cache.</sub></td>
   </tr>
 </table>
 
-#### Notes on using the _Force_ Settings Export Mode
+### Settings and Mesh Export
 
-Setting the _Settings Export Mode_ to _Force_ allows you to change simulation settings before resuming a bake. This will force the addon to export new settings so that your changes will take effect after resuming the simulation. The following are some tips and tricks to keep in mind when using this feature:
+Before a simulation starts running, the addon exports all simulation settings and mesh data into files that the fluid engine can use to run the simulation.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Update Settings on Resume</sub></b></td>
+    <td align="left"  width="600px"><sub>Update Simulation settings and meshes when resuming a bake. If Aenabled, the addon will re-export all simulation settings and mesh data. If disabled, the simulator will use the original settings and meshes from when the bake was last started.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Skip animated mesh re-export</sub></b></td>
+    <td align="left"  width="600px"><sub>This section will list all objects that have their <b>Export Animated Mesh</b> checkbox enabled. When the <i>skip</i> option is enabled, the addon will skip re-exporting this mesh when starting or resuming a bake. If this mesh has not been exported or is missing files, the addon will automatically export the required files.<br>
+<b><i>Notes:</i></b> Animated mesh export can slow down the export stage if the mesh is complex and contains a lot of geometry. Skipping mesh export for animated meshes will speed up export and help your simulation start quicker. If your animated mesh geometry or motion has changed, you will need to disable this option so that the addon will re-export the mesh geometry.</sub></td>
+  </tr>
+</table>
+
+#### Notes on updating setting on resume
+
 - It is not advised to change the domain resolution. This can lead to unpredictable results.
 - If you want to bake more frames after a simulation ends, you may extend the timeline range. When resuming the baking process, the simulator will finish processing the remaining frames.
 - If you are updating the frame range, make sure to also update the simulation **start** and **end** times so that the simulation continues baking at the correct speed. These times are automatically updated if the **Use Frame Rate** option is enabled.
+
+### Savestates
+
+A **Savestate** is a set of files that stores the current state of a simulation at the end of a frame. Savestate files are used inside the addon to resume a simulation instead of starting from the beginning. The addon will always store the savestate for the last computed frame. This is how the addon is able resume a simulation where you last left off.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Savestates</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate savestates/checkpoints as the simulation progresses. Savestates will allow you to rollback the simulation to an earlier point so that you can re-simulate from a previous frame.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Savestate Interval</sub></b></td>
+    <td align="left"  width="600px"><sub>The number of frames between each generated savestate.<br>
+<b><i>Notes:</i></b> The size of a savestate file is proportional to the amount of fluid/whitewater particles. Saving state every frame can create a large cache if there is a lot of fluid. Specifically, each million fluid particles requires 24MB to store, and each million whitewater particles requires 30MB to store. The number of fluid/whitewater particles can be found in the [[Domain Stats Panel|Domain-Stats-Settings]].</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Delete Outdated Savestates on Resume</sub></b></td>
+    <td align="left"  width="600px"><sub>When resuming a simulation from a previous frame, delete all savestates that are ahead in the timeline.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Delete Outdated Meshes on Resume</sub></b></td>
+    <td align="left"  width="600px"><sub>hen resuming a simulation from a previous frame, delete all cached meshes that are ahead in the timeline.</sub></td>
+  </tr>
+</table>
 
 ### Domain Resolution Settings
 
