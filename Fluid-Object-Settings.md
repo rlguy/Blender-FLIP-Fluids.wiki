@@ -3,6 +3,8 @@
 Parameters
 ---
 
+### Fluid Trigger
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Trigger Mode</sub></b></td>
@@ -12,6 +14,11 @@ Parameters
 <b>Timeline Offset</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Trigger the fluid object at a frame in the Blender timeline.</sub></td>
   </tr>
+</table>
+
+### Fluid Velocity
+
+<table>
   <tr>
     <td align="right" width="200"><b><sub>Fluid Velocity Mode</sub></b></td>
     <td align="left"  width="600px"><sub>The method in which the initial fluid velocity will be set.<br>
@@ -48,9 +55,19 @@ Parameters
     <td align="left"  width="600px"><sub>Amount of velocity that is added to the fluid. A value of 1.0 is normal, less than 1.0 will dampen the velocity, greater than 1.0 will exaggerate the velocity, negative values will reverse velocity direction. This setting is only available if the <b>Add Object Velocity to Fluid</b> setting is enabled.</sub> 
     </td>
   </tr>
+</table>
+
+### Animated Mesh Export
+
+<table>
   <tr>
     <td align="right" width="200"><b><sub>Export Animated Mesh</sub></b></td>
     <td align="left"  width="600px"><sub>Export the fluid object mesh as an animated one.<br>
 <b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Skip re-export</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, the addon will skip re-exporting this mesh when starting or resuming a bake. If this mesh has not been exported or is missing files, the addon will automatically export the required files.<br>
+<b><i>Notes:</i></b> Animated mesh export can slow down the export stage if the mesh is complex and contains a lot of geometry. Skipping mesh export for animated meshes will speed up export and help your simulation start quicker. If your animated mesh geometry or motion has changed, you will need to disable this option so that the addon will re-export the mesh geometry.</sub></td>
   </tr>
 </table>
