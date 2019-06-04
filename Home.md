@@ -2,9 +2,9 @@ Welcome to the **FLIP Fluids** Wiki! Here you will find user documentation for h
 
 ## What is FLIP Fluids?
 
-**FLIP Fluids** is a powerful liquid simulation plugin that gives you the ability to create high quality fluid effects all within [Blender](https://www.blender.org/), the free and open source 3D creation suite. Created by Ryan Guy and Dennis Fassbaender.
+**FLIP Fluids** is a powerful liquid simulation plugin that gives you the ability to create high quality fluid effects all within [Blender](https://www.blender.org/), the free and open source 3D creation suite. Created by Ryan Guy and Dennis Fassbaender ([Check out our interview with the Blender Market!](https://blendermarket.com/posts/flip-fluids-creators-blender-is-becoming-incredibly-powerful)).
 
-The core fluid engine, a modern FLIP-based fluid solver, has been under development for over three years with over a year of development focused on tightly integrating the simulator into Blender as an addon.
+The core fluid engine, a modern FLIP-based fluid solver, has been under development for over four years with over two years of development focused on tightly integrating the simulator into Blender as an addon. Thanks to the amazing support of the Blender community, we have been able to further develop the addon on a full-time basis for over a year!
 
 The **FLIP Fluids** simulator was created to improve on many aspects of Blender's internal Elbeem fluid simulation system such as speed, performance, accuracy, customizability, and user experience. We use a familiar and intuitive simulation workflow, so if you have experience with the internal fluid simulator or other fluid simulation software, you will be able to get yourself up and running with **FLIP Fluids** in no time!
 
@@ -23,13 +23,6 @@ The **FLIP Fluids** simulator was created to improve on many aspects of Blender'
     * [Episode Three: SlowMotion Sphere](https://youtu.be/7_ufHGwhzDA)
     * [Episode Four: Splash Along a Path](https://youtu.be/ED1JA6iNs_U)
     * [Episode Five: Fluids and Fracturing](https://youtu.be/oU8MFHH6FxE)
-
-#### Technical Support
-* [[Technical Support Guidelines|Technical-Support-Guidelines]]
-  * [[Reporting Bugs/Issues|Guidelines-for-Reporting-Bugs-and-Issues]]
-  * [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]]
-  * [[Feature Requests|Guidelines-for-Feature-Requests]]
-  * [[Questions or Comments|Technical-Support-Guidelines#have-any-questions-or-comments]]
 
 #### Settings Documentation
 
@@ -50,3 +43,10 @@ The **FLIP Fluids** simulator was created to improve on many aspects of Blender'
   * [[Obstacle|Obstacle Object Settings]]
   * [[Inflow|Inflow Object Settings]]
   * [[Outflow|Outflow Object Settings]]
+
+#### Technical Support
+* [[Technical Support Guidelines|Technical-Support-Guidelines]]
+  * [[Reporting Bugs/Issues|Guidelines-for-Reporting-Bugs-and-Issues]]
+  * [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]]
+  * [[Feature Requests|Guidelines-for-Feature-Requests]]
+  * [[Questions or Comments|Technical-Support-Guidelines#have-any-questions-or-comments]]
