@@ -12,6 +12,11 @@ Parameters
     <td align="right" width="200"><b><sub>Substep Emissions</sub></b></td>
     <td align="left"  width="600px"><sub>Number of times fluid is emitted from the inflow per simulation substep. Increase to reduce stuttering fluid artifacts with fast moving keyframed/animated inflow objects.</sub></td>
   </tr>
+<table>
+
+### Inflow Velocity
+
+<table>
   <tr>
     <td align="right" width="200"><b><sub>Inflow Velocity Mode</sub></b></td>
     <td align="left"  width="600px"><sub>The method in which the velocity of the emitted fluid will be set.<br>
@@ -41,7 +46,7 @@ Parameters
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Add Object Velocity to Inflow</sub></b></td>
-    <td align="left"  width="600px"><sub>Add the object velocity to the inflow fluid velocity. The object mesh must be rigid (non-deformable) for this option to work correctly.</sub></td>
+    <td align="left"  width="600px"><sub>Add the object velocity to the inflow fluid velocity.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Object Velocity Influence</sub></b></td>
@@ -59,9 +64,19 @@ Parameters
     <td align="right" width="200"><b><sub>Constrain Fluid Velocity</sub></b></td>
     <td align="left"  width="600px"><sub>Force fluid inside of the inflow to match the inflow emission velocity. Enabling this option will allow an inflow to push around fluid when submerged and can also be used to fill up a tank when submerged. Setting low fluid velocity values will have the effect of slowing down fluid emission. [[See additional notes|Inflow-Constrain-Fluid-Velocity-Additional-Notes]] for applications of this setting.</sub></td>
   </tr>
+</table>
+
+### Animated Mesh Export
+
+<table>
   <tr>
     <td align="right" width="200"><b><sub>Export Animated Mesh</sub></b></td>
     <td align="left"  width="600px"><sub>Export the inflow object mesh as an animated one.<br>
 <b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Skip re-export</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, the addon will skip re-exporting this mesh when starting or resuming a bake. If this mesh has not been exported or is missing files, the addon will automatically export the required files.<br>
+<b><i>Notes:</i></b> Animated mesh export can slow down the export stage if the mesh is complex and contains a lot of geometry. Skipping mesh export for animated meshes will speed up export and help your simulation start quicker. If your animated mesh geometry or motion has changed, you will need to disable this option so that the addon will re-export the mesh geometry.</sub></td>
   </tr>
 </table>
