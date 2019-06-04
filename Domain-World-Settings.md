@@ -52,8 +52,6 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 ### Surface Tension
 
-Note: surface tension is only available in the latest experimental version of the addon. Experimental versions can be found in the [FLIP Fluids Product Downloads](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Downloads).
-
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Surface Tension</sub></b></td>
@@ -66,11 +64,6 @@ Note: surface tension is only available in the latest experimental version of th
     <td align="right" width="200"><b><sub>Accuracy</sub></b></td>
     <td align="left"  width="600px"><sub>Amount of accuracy when calculating surface tension. Increasing accuracy will produce more accurate simulation results and can help eliminating surface 'oscillation' artifacts but will require more simulation substeps which will lead to longer baking times.</sub></td>
   </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Stability</sub></b></td>
-    <td align="left"  width="600px"><sub>Increasing this value may improve stability and reduce odd simulation behaviour, but will reduce detail of fluid motion. This is a parameter for development and testing purposes and will be removed in the future.<br>
-<b><i>TIP:</i></b> High surface tension simulations may be vulnerable to instabilities. This value may need to be raised for these types of simulations.</sub></td>
-  </tr>
 <tr>
     <td align="right" width="200"><b><sub>Estimated Substeps (Info)</sub></b></td>
     <td align="left"  width="600px"><sub>Displays the estimated number of substeps per frame that the simulator will run in order to keep simulation stable during surface tension computation. This number will depend on domain resolution and size, framerate, amount of surface tension, and surface tension accuracy.</sub></td>
@@ -78,8 +71,6 @@ Note: surface tension is only available in the latest experimental version of th
 </table>
 
 ### Sheeting Effects
-
-Note: sheeting effects is only available in the latest experimental version of the addon. Experimental versions can be found in the [FLIP Fluids Product Downloads](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Downloads).
 
 <table>
   <tr>
@@ -102,7 +93,7 @@ Note: sheeting effects is only available in the latest experimental version of t
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Friction</sub></b></td>
+    <td align="right" width="200"><b><sub>Boundary Friction</sub></b></td>
     <td align="left"  width="600px"><sub>Amount of friction on the domain boundary walls.</sub></td>
   </tr>
 </table>
