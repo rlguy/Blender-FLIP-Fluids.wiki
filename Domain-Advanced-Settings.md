@@ -27,7 +27,11 @@ All parameters in this panel must be set **before** baking for changes in the si
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Particle Jitter</sub></b></td>
-    <td align="left"  width="600px"><sub>The amount of random jitter that is added to newly spawned fluid particles. Higher values may improve simulation accuracy. Lower values may introduce symmetric artefacts into the resulting simulation.</sub></td>
+    <td align="left"  width="600px"><sub>The amount of random jitter that is added to newly spawned fluid particles. Higher values may improve simulation accuracy. Lower values may introduce symmetric artifacts into the resulting simulation.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Jitter Surface Particles</sub></b></td>
+    <td align="left"  width="600px"><sub>If disabled, only fluid that is within the interior of the fluid or inflow object will be jittered. Enabling this object will jitter both surface and interior particles and may cause bumpy mesh artifacts.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>PIC/FLIP Ratio</sub></b></td>
