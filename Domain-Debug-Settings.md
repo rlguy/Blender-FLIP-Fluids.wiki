@@ -102,7 +102,8 @@ The **Enable Fluid Particle Debugging** and **Enable Obstacle Debugging** parame
   <tr>
     <td align="right" width="200"><b><sub>Enable Obstacle Debugging</sub></b></td>
     <td align="left"  width="600px"><sub>Enable simulator to export obstacle data and to visualize and debug problems with obstacle. This setting must be enabled before baking a fluid simulation.<br>
-<b><i>TIP:</i></b> If enabling obstacle debugging, the obstacle objects will block the view of the obstacle visualization. Hide the obstacle objects to get a better view of the debug visualization.</sub></td>
+<b><i>TIP:</i></b> If enabling obstacle debugging, the obstacle objects will block the view of the obstacle visualization. Hide the obstacle objects to get a better view of the debug visualization.<br>
+See the first tip in our <a href="https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow">10 Tips to Improve Your FLIP Fluids Workflow</a> article/video for how to effectively use this feature to debug issues with obstacles.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Display Console Output</sub></b></td>
