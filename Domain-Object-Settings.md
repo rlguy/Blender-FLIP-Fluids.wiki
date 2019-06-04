@@ -29,10 +29,6 @@ Panels
     <td align="left"  width="600px"><sub>Adjust world size, gravity, and viscosity settings.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub><a href="Domain-Preset-Settings">Preset Settings</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Apply presets and create your own with the preset manager.</sub></td>
-  </tr>
-  <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Material-Settings">Material Settings</a></sub></b></td>
     <td align="left"  width="600px"><sub>Apply Blender materials to the fluid surface and whitewater particles</sub></td>
   </tr>
