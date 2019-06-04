@@ -8,7 +8,7 @@
 * [[Frequently Asked Questions|Frequently-Asked-Questions]]
 * [[Scene Troubleshooting|Scene-Troubleshooting]]
 * [[Example Scene Descriptions|Example-Scene-Descriptions]]
-* [[Video Tutorial Series|Video-Learning-Series]]
+* [[Video Tutorial Series and Learning Resources|Video-Learning-Series]]
 
 #### Technical Support
 * [[Technical Support Guidelines|Technical-Support-Guidelines]]
@@ -27,7 +27,6 @@
       * [[Surface|Domain Surface Settings]]
       * [[Whitewater|Domain Whitewater Settings]]
       * [[World|Domain World Settings]]
-      * [[Presets|Domain Preset Settings]]
       * [[Materials|Domain Material Settings]]
       * [[Advanced|Domain Advanced Settings]]
       * [[Debug|Domain Debug Settings]]
