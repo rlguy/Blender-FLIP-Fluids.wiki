@@ -26,6 +26,7 @@ A release with support for Blender 2.80 is available in experimental version **v
 #### Known Issues
 
 Blender 2.80 is in beta and is constantly changing. It is possible that a change in Blender 2.80 could break the addon in a daily build and we cannot guarantee that the addon will work in every daily build. A stable release of Blender 2.80 is planned for July 2019. Here are the current known issues:
+- The FLIP Fluids addon requires a build of Blender 2.80 more recent than May 16th 2019. The FLIP Fluids addon will not work in older versions of Blender 2.80.
 - A bug in Blender 2.80 will cause Cycles/EEVEE crashes for most users. This bug has been reported to the developers here: [T60094](https://developer.blender.org/T60094). This bug has been confirmed and set as a _high priority_ which should be fixed before the official release in July 2019.
 - A bug in Blender 2.80 will prevent other simulations (rigid body, cloth) from running if there is a FLIP Fluids simulation present in the scene. This bug has been reported to the developers here: [T60136](https://developer.blender.org/T60136). This bug is related to the issue above and has been confirmed as _medium priority_.
 
