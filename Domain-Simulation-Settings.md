@@ -71,7 +71,7 @@ Before a simulation starts running, the addon exports all simulation settings an
   </tr>
 </table>
 
-#### Notes on updating setting on resume
+#### Notes on updating settings on resume
 
 - It is not advised to change the domain resolution. This can lead to unpredictable results.
 - If you want to bake more frames after a simulation ends, you may extend the timeline range. When resuming the baking process, the simulator will finish processing the remaining frames.
@@ -97,7 +97,7 @@ A **Savestate** is a set of files that stores the current state of a simulation 
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Delete Outdated Meshes on Resume</sub></b></td>
-    <td align="left"  width="600px"><sub>hen resuming a simulation from a previous frame, delete all cached meshes that are ahead in the timeline.</sub></td>
+    <td align="left"  width="600px"><sub>When resuming a simulation from a previous frame, delete all cached meshes that are ahead in the timeline.</sub></td>
   </tr>
 </table>
 
