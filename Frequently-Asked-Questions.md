@@ -19,9 +19,7 @@ The purpose of this page is to provide responses to questions that we are freque
 
 ### Do you plan to support Blender 2.8?
 
-Yes, we do plan to support Blender 2.8!
-
-A release with support for Blender 2.80 is available in experimental version **v9.0.5.1** or greater. You can find the latest experimental releases in the product downloads.
+Yes, we do plan to support Blender 2.8! We have added support for Blender 2.8 in versions 1.0.5 or later. You can find the latest releases in the product downloads.
 
 #### Known Issues
 
