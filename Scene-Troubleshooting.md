@@ -105,7 +105,7 @@ The fix for this issue is to allow the simulator to take more frame substeps in 
 
 ### Simulator does not continue baking after increasing frame range
 
-To update the simulation settings, such as frame range, you will need to tell the addon to re-export the settings. This can be done by setting the _Bake Export Mode_ to _Force_ (**[[Simulation Panel|Domain-Simulation-Settings#bake-export-settings]]**).
+To update the simulation settings, such as frame range, you will need to tell the addon to re-export the settings. This can be done by enabling the _Update Settings on Resume_ checkbox (**[[Simulation Panel|Domain-Simulation-Settings#settings-and-mesh-export]]**).
 
 ---
 
