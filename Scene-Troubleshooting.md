@@ -142,10 +142,14 @@ For discussion of render crashes in Blender 2.80, see this issue: [#403](https:/
 
 ### Export to Alembic cache is not exporting animated meshes
 
-Alembic export is not officially supported in the FLIP Fluids addon. The reason for this is that the Blender Alembic exporter can be buggy and unstable with the large meshes produced by the fluid simulator. The Alembic exporter also does not offer much in terms of customizability, so how the cache is imported into other software may be unpredictable.
+When exporting to Alembic, the Blender Alembic exporter checks if there are any modifiers on the object to determine if the object is animated. 
 
-However, there is a workaround that may help you export the fluid meshes to an Alembic cache. In order for Blender to recognize the fluid object meshes for export (_fluid_surface_, _whitewater_foam_, _whitewater_bubble_, _whitewater_spray_), a modifier must be added to the objects. A modifier which does nothing such as a smooth operator with 0 repeats would be a good choice. The animated meshes can then be exported within Blender (**_Blender > File > Export > Alembic (.abc)_**).
+To export a fluid simulation as an Alembic cache, you will need to use a workaround of adding a modifier to the _**fluid_surface**_ object (and whitewater objects if applicable) so that they are recognized as an animated mesh. For example, a smooth modifier with 0 repeats can be used. The animated meshes can then be exported within Blender (**_Blender > File > Export > Alembic (.abc)_**).
+
+Alembic export is not officially supported in the FLIP Fluids addon. The reason for this is that the Blender Alembic exporter can be unstable with the large meshes produced by the fluid simulator. The Alembic exporter also does not offer much in terms of customizability, so how the cache is imported into other software may be unpredictable. However, many users have had success in exporting a FLIP Fluids simulation to Alembic.
 
 #### Alembic Export in Blender 2.80 Beta
 
-This workaround has stopped working in recent versions of Blender 2.8. We are not sure when this will be fixed. The only workaround at the moment is to export your Blender 2.80 FLIP Fluids cache within Blender 2.79. This can be done by creating a new Blender 2.79 scene, creating a new domain, and loading the FLIP Fluids cache by setting the cache directory int he FLIP Fluids Cache panel.
+This workaround has stopped working in recent versions of Blender 2.8. We have reported this to the Blender developers here: https://developer.blender.org/T65816
+
+The only known workaround at the moment is to export your Blender 2.80 FLIP Fluids cache within Blender 2.79. This can be done by creating a new Blender 2.79 scene, creating a new domain, and loading the FLIP Fluids cache by setting the cache directory int he FLIP Fluids Cache panel.
