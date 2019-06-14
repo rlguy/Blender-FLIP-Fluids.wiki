@@ -146,7 +146,7 @@ When exporting to Alembic, the Blender Alembic exporter checks if there are any 
 
 To export a fluid simulation as an Alembic cache, you will need to use a workaround of adding a modifier to the _**fluid_surface**_ object (and whitewater objects if applicable) so that they are recognized as an animated mesh. For example, a smooth modifier with 0 repeats can be used. The animated meshes can then be exported within Blender (**_Blender > File > Export > Alembic (.abc)_**).
 
-Alembic export is not officially supported in the FLIP Fluids addon. The reason for this is that the Blender Alembic exporter can be unstable with the large meshes produced by the fluid simulator. The Alembic exporter also does not offer much in terms of customizability, so how the cache is imported into other software may be unpredictable. However, many users have had success in exporting a FLIP Fluids simulation to Alembic.
+Alembic export is not officially supported in the FLIP Fluids addon. The reason for this is that the Blender Alembic exporter can be unstable with the large meshes produced by the fluid simulator. The resulting Alembic cache works well for importing back into Blender, but we cannot guarantee that this will work for importing into other software that use different standards for how the Alembic cache is structured. However, many users have had success in exporting a FLIP Fluids simulation to Alembic for use in other software.
 
 #### Alembic Export in Blender 2.80 Beta
 
