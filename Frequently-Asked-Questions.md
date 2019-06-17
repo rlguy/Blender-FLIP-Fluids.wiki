@@ -27,6 +27,7 @@ Blender 2.80 is in beta and is constantly changing. It is possible that a change
 - The FLIP Fluids addon requires a build of Blender 2.80 more recent than May 16th 2019. The FLIP Fluids addon will not work in older versions of Blender 2.80.
 - A bug in Blender 2.80 will cause Cycles/EEVEE crashes for most users. This bug has been reported to the developers here: [T60094](https://developer.blender.org/T60094). This bug has been confirmed and set as a _high priority_ which should be fixed before the official release in July 2019.
 - A bug in Blender 2.80 will prevent other simulations (rigid body, cloth) from running if there is a FLIP Fluids simulation present in the scene. This bug has been reported to the developers here: [T60136](https://developer.blender.org/T60136). This bug is related to the issue above and has been confirmed as _medium priority_.
+- A bug in Blender 2.80 will make it not possible to export a FLIP Fluids simulation to Alembic. This bug has been reported to the developers here: [T65816](https://developer.blender.org/T65816) 
 
 ***
 
