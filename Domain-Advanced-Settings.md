@@ -36,7 +36,8 @@ All parameters in this panel must be set **before** baking for changes in the si
   <tr>
     <td align="right" width="200"><b><sub>PIC/FLIP Ratio</sub></b></td>
     <td align="left"  width="600px"><sub>The ratio of PIC velocity to FLIP velocity to use when updating particle velocities.
- The PIC method is not very accurate, but stable. The FLIP velocity method is very accurate, but less stable. Using a value of 0.0 results in a completely FLIP simulation, while using a value of 1.0 results in a completely PIC simulation.</sub></td>
+ The PIC method is not very accurate, but stable. The FLIP velocity method is very accurate, but less stable. Using a value of 0.0 results in a completely FLIP simulation, while using a value of 1.0 results in a completely PIC simulation.<br>
+<b><i>TIP:</i></b> If you are simulating a very low viscosity fluid, try increasing this value instead of using the [[viscosity solver in the World Panel|Domain-World-Settings#viscosity]]. For very low viscosity or thin fluids, enabling the viscosity solver can be overkill. A trick to bypass the solver for very low viscosity fluids is to instead increase the PIC/FLIP Ratio. This will lower the accuracy of the simulation which naturally results in a more viscous looking fluid. Try comparing the default value of 0.05 with a value of 1.0 to get an idea for how this changes the behaviour of the fluid.<br></sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>CFL Condition Number (Safety Factor)</sub></b></td>
