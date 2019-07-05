@@ -1,3 +1,7 @@
+**_Notice: RLGUY will be on vacation July 6th - July 22nd 2019. I will be away from a desktop computer and will have limited internet access so I will not be able to handle support requests and respond to issues during this time. If you have any questions or issues, you may contact Dennis Fassbaender by sending a message to our [Facebook Page](https://www.facebook.com/FLIPFluids) or through email at info[at]blenderphysics.com._**
+
+---
+
 <sub><b><i>Notice: As of August 7th, 2018 there will be a hold placed on proposing feature requests. This hold will be lifted once we finish working through some of the current popular feature requests. Feature requests at this time will not be accepted. Thank you for your patience.</i></b></sub>
 
 This document will detail guidelines on how to make a feature request for the **FLIP Fluids** addon. If you have an idea for a useful feature, or would like something changed within the addon, please let us know!
