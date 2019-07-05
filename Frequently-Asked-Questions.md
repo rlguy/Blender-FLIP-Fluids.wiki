@@ -12,6 +12,7 @@ The purpose of this page is to provide responses to questions that we are freque
 - [Can the fluid simulation push around rigid body objects?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-push-around-rigid-body-objects)
 - [Can the FLIP Fluids simulator be used to produce scientific/engineering simulations?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-be-used-to-produce-scientificengineering-simulations)
 - [Does the FLIP Fluids simulator support Blender forces and force fields?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
+- [Does the FLIP Fluids simulator support mixing multiple fluids and materials?](Frequently-Asked-Questions##does-the-flip-fluids-simulator-support-mixing-multiple-fluids-and-materials)
 - [My CPU is running under 100% usage while simulating. Is this normal?](Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal)
 - [Is the FLIP Fluids simulator GPU accelerated?](Frequently-Asked-Questions#is-the-flip-fluids-simulator-gpu-accelerated)
 
@@ -118,6 +119,16 @@ Some of the features/parameters in the simulator are not physically based, do no
 ### Does the FLIP Fluids simulator support Blender forces and force fields?
 
 At the moment, the simulator does not support Blender forces or force fields. However, this is a popular feature request and we do plan to add this in a future update! See the feature request here: [#269](https://github.com/rlguy/Blender-FLIP-Fluids/issues/269).
+
+_Update: as of June 4th 2019, this feature has become the focus of our development and is the next large feature that we will add to the addon._
+
+***
+
+### Does the FLIP Fluids simulator support mixing multiple fluids and materials?
+
+There is no support for multiple fluid and mixing fluids. This included simulating multiple fluids with different viscosities.
+
+We do plan to support multi fluids in the future as it is one of the most popular requests. Simulating multiple mixing fluids is a complex subject in fluid simulation, so it will take some time to research and develop. We plan to begin experimenting with this after implementing support for Blender force fields.
 
 ***
 
