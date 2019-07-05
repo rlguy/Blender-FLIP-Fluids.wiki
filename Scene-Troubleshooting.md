@@ -2,6 +2,7 @@ This document will detail common scene and simulation problems and how they can 
 
 * [[Thin obstacles, leaking fluid|Scene-Troubleshooting#thin-obstacles-leaking-fluid]]
 * [[Thick obstacles, leaking fluid, unexpected behaviour|Scene-Troubleshooting#thick-obstacles-leaking-fluid-unexpected-behaviour]]
+* [[Large domain with a high resolution takes a long time to bake|Scene-Troubleshooting#large-domain-with-a-high-resolution-takes-a-long-time-to-bake]]
 * [[Animated obstacle is static when running the simulation|Scene-Troubleshooting#animated-obstacle-is-static-when-running-the-simulation]]
 * [[Simulation not generating enough whitewater (foam/bubble/spray)|Scene-Troubleshooting#simulation-not-generating-enough-whitewater-foambubblespray]]
 * [[Whitewater particles are too large/small when rendered|Scene-Troubleshooting#whitewater-particles-are-too-largesmall-when-rendered]]
@@ -32,6 +33,12 @@ Fluid leaking through thin obstacles is a common issue with FLIP simulations. Th
 ### Thick obstacles, leaking fluid, unexpected behaviour
 
 Make sure that your object mesh is **[[Manifold|Manifold-Meshes]]**.
+
+---
+
+### Large domain with a high resolution takes a long time to bake
+
+Consider making your domain smaller to fit tightly around your fluid effect. See this topic on [[how large your domain should be|Domain-Object-Settings#how-large-should-i-make-my-domain-object]].
 
 ---
 
