@@ -1,3 +1,7 @@
+**_Notice: RLGUY will be on vacation July 6th - July 22nd 2019. I will be away from a desktop computer and will have limited internet access so I will not be able to handle support requests and respond to issues during this time. If you have any questions or issues, you may contact Dennis Fassbaender by sending a message to our [Facebook Page](https://www.facebook.com/FLIPFluids) or through email at info[at]blenderphysics.com._**
+
+---
+
 This document will detail guidelines on how to request help with troubleshooting simulation and scene issues in the **FLIP Fluids** addon. We can only support versions of the addon that have been distributed on the [Blender Market](https://blendermarket.com/products/flipfluids). Contact us for support with scene troubleshooting if you are having trouble with a simulation setup, need guidance on simulation settings, or require advice on how to execute an idea. 
 
 To get support for scene troubleshooting issues, you must contact us through the Blender Market messaging system. If you think that your scene issue is actually a bug, please [[submit a bug report|Guidelines-for-Reporting-Bugs-and-Issues]].
