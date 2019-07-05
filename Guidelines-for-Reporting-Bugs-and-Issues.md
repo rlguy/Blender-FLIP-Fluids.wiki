@@ -1,3 +1,7 @@
+**_Notice: RLGUY will be on vacation July 6th - July 22nd 2019. I will be away from a desktop computer and will have limited internet access so I will not be able to handle support requests and respond to issues during this time. If you have any questions or issues, you may contact Dennis Fassbaender by sending a message to our [Facebook Page](https://www.facebook.com/FLIPFluids) or through email at info[at]blenderphysics.com._**
+
+---
+
 This document will detail guidelines on how to report bugs and issues found within the **FLIP Fluids** addon. We only support versions of the addon that have been distributed on the [Blender Market](https://blendermarket.com/products/flipfluids).
 
 To get support for a bug or issue, a bug report must be filed to us either through the Blender Market messaging system or through the [GitHub Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues).
