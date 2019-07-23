@@ -1,7 +1,3 @@
-**_Notice: RLGUY will be on vacation July 6th - July 22nd 2019. I will be away from a desktop computer and will have limited internet access so I will not be able to handle support requests and respond to issues during this time. If you have any questions or issues, you may contact Dennis Fassbaender by sending a message to our [Facebook Page](https://www.facebook.com/FLIPFluids) or through email at info[at]blenderphysics.com._**
-
----
-
 On this page you will find information and guidelines for how to request technical support for the **FLIP Fluids** addon. We can only provide technical support for versions of the addon that have been distributed on the [Blender Market](https://blendermarket.com/products/flipfluids).
 
 The purpose of these guidelines is to streamline the process of reporting bugs/issues, troubleshooting scene issues, requesting features, and submitting questions/comments so that we have all of the necessary information in your request in order to help you as quickly as possible. Before requesting support, please read through the relevant guidelines. If your request for technical support does not adhere to the guidelines, your request may take longer to fulfill, or you may be asked to resubmit your request.
