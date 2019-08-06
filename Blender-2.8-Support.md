@@ -1,0 +1,34 @@
+This documentation will detail the current status of FLIP Fluids support in Blender 2.8 and the current known issues.
+
+We are fully committed to supporting FLIP Fluids within Blender 2.80. Unfortunately there are some serious issues within Blender 2.80 that prevent us from fully supporting the addon in Blender 2.80. These issues can cause crashes during render and Alembic export. We will need to be patient and wait for the Blender developers to fix these issues. 
+
+### Known Issues
+
+These are the current known issues in Blender 2.8.
+
+#### Render Crashes
+
+A bug in Blender 2.80 will cause Cycles/EEVEE crashes for most users. This bug has been reported to the developers here: [T60094](https://developer.blender.org/T60094). This bug has been confirmed and set as a _high priority_. The developers stated that they will fix all high priority bugs before the release of Blender 2.80, but these issues have not yet been fixed.
+
+A possible workaround for this bug is to lock the interface during render (**Blender > Render > Lock Interface**). This workaround does not work for all FLIP Fluids users, unfortunately.
+
+Here is a timeline of the progress of this bug:
+
+- **January 3rd** - I reported this bug on the Blender issue tracker [here](https://developer.blender.org/T60094).
+- **January 25th** - The bug was confirmed and set to a _**medium priority**_. [Source](https://developer.blender.org/T60094#606702).
+- **March 18th** - The bug was raised to _**high priority**_ after multiple reports in commonly used addons (FLIP Fluids and Animation Nodes). [Source](https://developer.blender.org/T60094#642672).
+- **April 15th** - According to the [Blender Developer Meeting notes](https://devtalk.blender.org/t/15-april-2019/6481), Blender 2.80 will see a release in July and fixing all bugs listed as high priority is a requirement for release.
+- **July 30th** - Blender 2.80 has been released and this bug has not yet been fixed.
+- **August 1st** - A Blender developer has responded that this issue can and will be fixed. [Source](https://developer.blender.org/T60094#741710).
+
+#### Incorrect Alembic export and crashes
+
+A bug in Blender 2.80 will make it not possible to export a FLIP Fluids simulation to Alembic. This bug has been reported to the developers here: [T65816](https://developer.blender.org/T65816) 
+
+A bug in Blender 2.80 may cause crashes when attempting to export a FLIP Fluids simulation to Alembic. This bug has been reported to the developers here: : [T67627](https://developer.blender.org/T67627)
+
+### Send me a notification when Blender 2.80 issues are fixed!
+
+Don't want to constantly check back on this page to check that status of these issues? We will send you a notification for when all Blender 2.80 issues are fixed and we have confirmed the fixed. How to receive these notifications:
+- **I have already purchased the FLIP Fluids product:** We will send a notification through the Blender Market email system. You will need to be subsribed to receive notifications of the Blender Market.
+- **I have not purchased the FLIP Fluids product:** Simply send us an email to **_flip.fluids@gmail.com_** requesting that you be notified of these fixes. For example, just send us an email with the subject _Subscribe to Blender 2.80 fixes_.
