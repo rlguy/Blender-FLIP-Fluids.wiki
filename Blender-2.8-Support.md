@@ -1,10 +1,10 @@
-This documentation will detail the current status of FLIP Fluids support in Blender 2.8 and the current known issues.
+_**Current Status:** Not fully supported (August 6th, 2019)_
 
 We are fully committed to supporting FLIP Fluids within Blender 2.80. Unfortunately there are some serious issues within Blender 2.80 that prevent us from fully supporting the addon in Blender 2.80. These issues can cause crashes during render and Alembic export. We will need to be patient and wait for the Blender developers to fix these issues. 
 
 ### Known Issues
 
-These are the current known issues in Blender 2.8.
+The FLIP Fluids addon and simulator will correctly install and run in Blender 2.8, but you may run into issues. These are the current known issues in Blender 2.8.
 
 #### Render Crashes
 
