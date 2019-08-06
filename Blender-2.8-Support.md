@@ -2,11 +2,11 @@ _**Current Status:** Not fully supported (August 6th, 2019)_
 
 We are fully committed to supporting FLIP Fluids within Blender 2.80. Unfortunately there are some serious issues within Blender 2.80 that prevent us from fully supporting the addon in Blender 2.80. These issues can cause crashes during render and Alembic export. We will need to be patient and wait for the Blender developers to fix these issues. 
 
-### Known Issues
+## Known Issues
 
 The FLIP Fluids addon and simulator will correctly install and run in Blender 2.8, but you may run into issues. These are the current known issues in Blender 2.8.
 
-#### Render Crashes
+### Render Crashes
 
 A bug in Blender 2.80 will cause Cycles/EEVEE crashes for most users. This bug has been reported to the developers here: [T60094](https://developer.blender.org/T60094). This bug has been confirmed and set as a _high priority_. The developers stated that they will fix all high priority bugs before the release of Blender 2.80, but these issues have not yet been fixed.
 
@@ -21,13 +21,13 @@ Here is a timeline of the progress of this bug:
 - **July 30th** - Blender 2.80 has been released and this bug has not yet been fixed.
 - **August 1st** - A Blender developer has responded that this issue can and will be fixed. [Source](https://developer.blender.org/T60094#741710).
 
-#### Incorrect Alembic export and crashes
+### Incorrect Alembic export and crashes
 
 A bug in Blender 2.80 will make it not possible to export a FLIP Fluids simulation to Alembic. This bug has been reported to the developers here: [T65816](https://developer.blender.org/T65816) 
 
 A bug in Blender 2.80 may cause crashes when attempting to export a FLIP Fluids simulation to Alembic. This bug has been reported to the developers here: : [T67627](https://developer.blender.org/T67627)
 
-### Send me a notification when Blender 2.80 issues are fixed!
+## Send me a notification when Blender 2.80 issues are fixed!
 
 Don't want to constantly check back on this page to check that status of these issues? We will send you a notification for when all Blender 2.80 issues are fixed and we have confirmed the fixes. How to receive these notifications:
 - **I have already purchased the FLIP Fluids product:** We will send a notification through the Blender Market email system. You will need to be subscribed to receive notifications from your products. This option is provided at checkout and can be modified in the [Blender Market Privacy Center](https://blendermarket.com/account/privacy-center/consents).
