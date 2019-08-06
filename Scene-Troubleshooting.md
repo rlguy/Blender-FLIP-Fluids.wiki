@@ -133,7 +133,7 @@ There can be issues with running a simulation with a small domain or small [[Wor
 - Very large whitewater particles (icospheres)
 - Rendering artifacts, animation flickering, incorrect shading
 
-These can be caused by instability handling large meshes in the 3D viewport. At the moment the cause is unknown, but a workaround that commonly fixes the issue is to set the _Render Display_ to _Full Screen_ ([**Blender Render Properties Documentation**](https://docs.blender.org/manual/en/dev/render/output/render_panel.html#display)).
+These can be caused by instability handling large meshes in the 3D viewport. At the moment the cause is understood to be a [design problem in Blender](https://developer.blender.org/T60094#723914), but a workaround that commonly fixes the issue is to set the _Render Display_ to _Full Screen_ ([**Blender Render Properties Documentation**](https://docs.blender.org/manual/en/2.79/render/output/render_panel.html#display)).
 
 _**Note:** This workaround will only work if your are running a scene within a single window. If you are running a Blender scene on multiple windows/monitors, any extra windows should be closed before beginning a render. You will still be able to run multiple instances of Blender while rendering._ 
 
@@ -143,7 +143,7 @@ The most stable way to render large simulations is to render from the command li
 
 When rendering in Blender 2.80 with EEVEE, locking the viewport during render can improve stability during render and will also make more memory available to the renderer (**Blender > Render > Lock Interface**). This should always be done when rendering large amounts of whitewater particles since loading the renderable particle geometry in the viewport can greatly impact performance.
 
-For discussion of render crashes in Blender 2.80, see this issue: [#403](https://github.com/rlguy/Blender-FLIP-Fluids/issues/403)
+For the current status of Blender 2.8 support and known issues, see this documentation: [[Blender 2.8 Support|Blender-2.8-Support]].
 
 ---
 
