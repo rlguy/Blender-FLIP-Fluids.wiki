@@ -2,10 +2,6 @@ It is possible to render a FLIP Fluids simulation from the command line without 
 
 Rendering from the command line has been found to be the most stable way to render large amounts of simulation data and can prevent crashes, issues involving missing transformations and incorrect display, and other odd rendering behaviour.
 
-_For instructions on how to bake a simulation from the command line, see this document: **[[Baking from the Command Line|Baking-from-the-Command-Line]]**_
-
-_For more information on using Blender from the command line, see the [**Blender Command Line documentation**](https://docs.blender.org/manual/de/dev/render/workflows/command_line.html)_.
-
 ## Rendering a Simulation
 
 This method will render your .blend file exactly as if you had pressed the _Animation_ operator within the Blender render properties panel.
@@ -30,3 +26,8 @@ Then your fully formed command to render the scene would be:
 ```
 "C:\Program Files\Blender Foundation\Blender\blender.exe" -b "C:\Users\Ryan\Documents\my_simulation.blend" -a
 ```
+
+## Related Links
+- For instructions on how to bake a simulation from the command line, see this document: **[[Baking from the Command Line|Baking-from-the-Command-Line]]**.
+- For more information on using Blender from the command line, see the [**Blender Command Line documentation**](https://docs.blender.org/manual/en/latest/advanced/command_line/render.html).
+- Article by Tudor Nikolav: **[Blender – improve render stability 100% by rendering from the command line](https://todornikolov.com/blender-improve-render-stability-100-by-rendering-from-the-command-line/)**.
