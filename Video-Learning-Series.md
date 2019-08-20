@@ -48,3 +48,4 @@ Check out these excellent videos and resources from the FLIP Fluids community!
 - Rigid Body Dynamics + FLIP Fluids workflow ([Part 1](https://youtu.be/3EfgsciQ5rM) | [Part 2](https://youtu.be/xLe3KosGGvU)) - Tutorial by Lawrence Jaeger
 - [Combining FLIP Fluids with an endless ocean workflow](https://youtu.be/8_aPHD9qe74) - An in-depth tutorial series by Tom Allen
 - [Fluid Hoomans, how to use animated characters with FLIP Fluids](https://youtu.be/aWxUC1HC8No) - Tutorial by Defaced Productions
+- [Blender – improve render stability 100% by rendering from the command line](https://todornikolov.com/blender-improve-render-stability-100-by-rendering-from-the-command-line/) - Tutorial by Todor Nikolov
