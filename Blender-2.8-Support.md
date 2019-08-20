@@ -6,11 +6,15 @@ We are fully committed to supporting FLIP Fluids within Blender 2.80. Unfortunat
 
 The FLIP Fluids addon and simulator will correctly install and run in Blender 2.8, but you may run into issues. These are the current known issues in Blender 2.8.
 
-### Render Crashes
+### Bug: Render Crashes
 
 A bug in Blender 2.80 will cause Cycles/EEVEE crashes for most users. This bug has been reported to the developers here: [T60094](https://developer.blender.org/T60094). This bug has been confirmed and set as a _high priority_. The developers stated that they will fix all high priority bugs before the release of Blender 2.80, but these issues have not yet been fixed.
 
-A possible workaround for this bug is to lock the interface during render (**Blender > Render > Lock Interface**). This workaround does not work for all FLIP Fluids users, unfortunately.
+#### Workarounds
+- A possible workaround for this bug is to lock the interface during render (**Blender > Render > Lock Interface**). This workaround does not work for all FLIP Fluids users, unfortunately.
+- The best known workaround is to render from the command line. This does not work for all FLIP Fluids users, but has a high rate of success. See this documentation for [[How to Render from the Command Line|Rendering-from-the-Command-Line]].
+
+#### Bug status
 
 Here is a timeline of the progress of this bug:
 
@@ -21,7 +25,7 @@ Here is a timeline of the progress of this bug:
 - **July 30th** - Blender 2.80 has been released and this bug has not yet been fixed.
 - **August 1st** - A Blender developer has responded that this issue can and will be fixed. [Source](https://developer.blender.org/T60094#741710).
 
-### Incorrect Alembic export and crashes
+### Bug: Incorrect Alembic export and crashes
 
 A bug in Blender 2.80 will make it not possible to export a FLIP Fluids simulation to Alembic. This bug has been reported to the developers here: [T65816](https://developer.blender.org/T65816) 
 
