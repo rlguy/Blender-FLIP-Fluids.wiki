@@ -20,6 +20,9 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 <tr>
 <td width="45%"><a href="https://youtu.be/oU8MFHH6FxE"><b>Episode Five: Fluids and Fracturing</b></a></td><td>In this episode, you will learn how to combine a <a href="http://blenderphysics.com/fracturemodifier/">Fracture Modifier</a> simulation with a FLIP Fluids simulation!</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/GYGNoTmZSN0"><b>Episode Six: Wetmaps in Blender 2.8</b></a></td><td>Now you have your liquid flowing, but how do you make your surfaces look 'wet'? With wetmaps! In this episode, you will learn how to use Blender's dynamic paint features to realistically wet the surfaces that your fluid touches.</td>
+</tr>
 </table>
 
 #### Misc. Videos
