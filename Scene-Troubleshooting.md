@@ -159,4 +159,4 @@ Alembic export is not officially supported in the FLIP Fluids addon. The reason 
 
 This workaround has stopped working in recent versions of Blender 2.8. We have reported this to the Blender developers here: https://developer.blender.org/T65816
 
-The only known workaround at the moment is to export your Blender 2.80 FLIP Fluids cache within Blender 2.79. This can be done by creating a new Blender 2.79 scene, creating a new domain, and loading the FLIP Fluids cache by setting the cache directory int he FLIP Fluids Cache panel.
+The only known workaround at the moment is to export your Blender 2.80 FLIP Fluids cache within Blender 2.79. This can be done by creating a new Blender 2.79 scene, creating a new domain, and loading the FLIP Fluids cache by setting the cache directory in the FLIP Fluids Cache panel.
