@@ -36,7 +36,7 @@ Upon purchase you will be given download links and receive an email receipt cont
 
 A list of the current product downloads can be found [[here|FLIP-Fluids-Downloads]]
 
-If you have purchased the addon without an account, then you can use the Blender Market [Order Retrieval System](https://support.blendermarket.com/buying/how-to-retrieve-your-purchase).
+If you have purchased the addon without an account, then you can use the Blender Market [Order Retrieval System](https://support.blendermarket.com/article/16-how-to-retrieve-your-purchase).
 
 ***
 
