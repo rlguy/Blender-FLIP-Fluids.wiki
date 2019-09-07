@@ -7,8 +7,6 @@ The purpose of this page is to provide responses to questions that we are freque
 - [How do I update the FLIP Fluids addon to a new version?](Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version)
 - [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
 - [How is the FLIP Fluids addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
-- [Is the FLIP Fluids addon supported on Mac OS X and Linux?](Frequently-Asked-Questions#is-the-flip-fluids-addon-supported-on-mac-os-x-and-linux)
-- [How can I tell if the simulator is working in the Demo?](Frequently-Asked-Questions#how-can-i-tell-if-the-simulator-is-working-in-the-demo)
 - [Can the fluid simulation push around rigid body objects?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-push-around-rigid-body-objects)
 - [Can the FLIP Fluids simulator be used to produce scientific/engineering simulations?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-be-used-to-produce-scientificengineering-simulations)
 - [Does the FLIP Fluids simulator support Blender forces and force fields?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
@@ -81,20 +79,6 @@ The FLIP Fluids addon and content uses multiple licenses: **GPL**, **MIT**, and 
 - The fluid engine is licensed under the **MIT license**.
 - Some addon and product content will be using a **Standard Royalty Free** license. This license may cover content such as media (images/textures/videos), Blend files, materials, presets.
 Source code files will state their license at the top of the file. Assets will include a license file and information in their containing directory.
-
-***
-
-### Is the FLIP Fluids addon supported on Mac OS X and Linux?
-
-At this moment, support for Mac OS X and Linux is experimental. This means that the addon has not yet undergone extensive testing on OS X and Linux operating systems. For the current status of Mac OS X and Linux support, see this [[document|Operating-System-Support]].
-
-If you are planning to purchase the addon for use on OS X or Linux we first **highly recommend** trying the [[FLIP Fluids Demo|FLIP-Fluids-Demo-Addon]] to test if the simulator will work on your system.
-
-***
-
-### How can I tell if the simulator is working in the Demo?
-
-If you are able to begin baking a simulation and can view the simulation meshes, that is a good indicator that there are no compatibility issues with the simulator and your operating system. Running the [[Fluid in and Invisible Box|Demo-Scene-Descriptions#fluid_in_an_invisible_boxblend]] and [[Viscous Net|Demo-Scene-Descriptions#viscous_netblend]] demo scenes will test all major features of the simulation engine.
 
 ***
 
