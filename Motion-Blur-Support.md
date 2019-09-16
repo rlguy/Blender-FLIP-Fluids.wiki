@@ -1,16 +1,28 @@
-This document will detail the current state of the FLIP Fluids motion blur feature. As of version **1.0.3**, motion blur rendering is experimental and has not yet undergone extensive testing.
+_**Notice: As of version **1.0.5**, motion blur rendering is no longer supported due to limitations of the Blender software and large complications with using this feature in practice.**_
+
+This document will detail the current state of the FLIP Fluids motion blur feature.
 
 At this moment, the Blender Python API does not offer a simple method to send motion blur data to cycles for rendering. FLIP Fluids motion blur support was implemented using the following workaround:
 
 > The feature works by having the simulator export speed vector data for each vertex of the mesh. In the addon, a shapekey is added to the next frame of the fluid using the exported vector data so that the mesh can _transform_ into the shape of the next frame and this is what Cycles uses to render motion blur for the fluid surface.
 
+Note: This workaround only works in Blender 2.79 and is not supported in Blender 2.8x
+
 Discussion regarding motion blur support can be found in this issue: [#87](https://github.com/rlguy/Blender-FLIP-Fluids/issues/87)
 
 ### Fluid Surface Motion Blur
 
-Motion blur rendering for the fluid surface is supported. See the [[Surface Settings|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Surface-Settings#parameters]] Documentation for how to enable motion blur vector generation. See the [[Display Setting|Domain-Display-Settings#surface-display-settings]] documentation for how to render the fluid surface motion blur.
+Motion blur rendering for the fluid surface is not currently supported. The motion blur workaround allows the surface to be rendered with motion blur, however Cycles seems to be very unstable during surface motion blur rendering. Cycles will often disregard rendering motion blur on random frames.
 
-Rendering with motion blur enabled creates a large amount of data in the Blender viewport. The Blender viewport can be unstable when handling a large amount of data and can cause errors when rendering with Cycles. It is recommended to close the viewport while rendering in Cycles using this workaround: [[Scene Troubleshooting: Blender often crashes suddenly or does not apply transforms while rendering|Scene-Troubleshooting#blender-often-crashes-suddenly-or-does-not-apply-transforms-while-rendering]].
+If you still want to try it out and enable motion blur for the fluid surface, you may due so by running the following script in the Blender text editor:
+
+```python
+import bpy
+domain_properties = bpy.context.scene.flip_fluid.get_domain_properties()
+domain_properties.surface.generate_motion_blur_data = True
+domain_properties.render.render_surface_motion_blur = True
+domain_properties.render.surface_motion_blur_scale = 1.0
+```
 
 ### Whitewater Motion Blur
 
