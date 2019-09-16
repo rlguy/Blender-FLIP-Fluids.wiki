@@ -99,12 +99,3 @@ The mesh generator creates a smooth interface between the fluid and obstacles, a
 #### Mesh Smoothing Tips
 - To produce a smoother mesh surface, rather than increasing these settings, try adding a [Blender Smooth Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/smooth.html) to the fluid surface object. The benefit of using a smooth modifier is that you can increase/decrease the amount of smoothing after simulation.
 - When the meshing subdivision level is set higher than 0, you might start seeing bumps in the surface mesh. This is caused by individual fluid particles being defined due to higher mesh quality. To smooth out these bumps, increase the number of repetitions using a smooth modifier.
-
-### Motion Blur
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Generate Motion Blur Vectors</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate fluid surface speed vectors for Cycles motion blur rendering. Rendering with motion blur enabled in Cycles may drastically increase render times and may render incorrectly if there is a lot of fluid geometry. Additional notes on motion blur support can be found <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Motion-Blur-Support">here</a>.</sub></td>
-  </tr>
-</table>
