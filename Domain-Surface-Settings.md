@@ -66,6 +66,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 The mesh generator creates a smooth interface between the fluid and obstacles, a nice improvement over the voxelization of the built-in Elbeem fluid simulator. For most cases, the default settings will generate the desired mesh result.
 
+See this image post for a comparison between meshing modes: [Twitter: FLIPFluids](https://twitter.com/FlipFluids/status/1113907615271145480).
+
 <table>
 <tr>
     <td align="right" width="200"><b><sub>Enable</sub></b></td>
