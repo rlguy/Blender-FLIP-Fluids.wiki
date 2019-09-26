@@ -87,6 +87,21 @@ The next stable version 1.0.6 is in development. For access to the latest featur
 
 Experimental releases will give you access to the latest updates and features, but these builds may contain bugs and lack documentation. Please let us know what you think of the experimental builds or notice any problems, we love to hear your feedback! 
 
+- **version 9.0.6.1 (Sep 27 2019)**
+    - Added support for Blender 2.81
+    - Added reminder in the addon installation/preferences menu to complete installation by restarting Blender. [See Installation Instructions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-and-Uninstallation).
+    - Added warning about Blender 2.80 bugs to the addon installation/preferences menu and system console output. [See Blender 2.80 known issues](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#known-issues).
+    - Added a reminder to prevent render crashes by locking interface in Blender 2.8x to addon installation/preferences menu and system console output
+    - Added monochromatic FLIP Fluids icon for Blender 2.8x
+    - Fixed issue that could cause frequent Blender 2.8x crashes during render, Alembic export, and rigid/cloth simulation baking ([issue #403](https://github.com/rlguy/Blender-FLIP-Fluids/issues/403))
+    - Fixed bug where Inflow 'Substep Emissions' value could not be keyframed
+    - Fixed TypeError that could be triggered at the end of simulation baking ([issue #469](https://github.com/rlguy/Blender-FLIP-Fluids/issues/469))
+    - Fixed bug where console output would still be displayed during mesh export when the 'Display Console Output' option was disabled
+    - Reduced amount of particle meshing artifacts on boundary of domain
+    - Addon no longer automatically deletes the FLIP Fluids cache when closing an unsaved .blend file
+    - Addon now automatically adds a smooth modifier (set to 0 iterations) to the fluid mesh objects
+    - Addon will now display an error if a user attempts to bake a simulation before completing installation
+
 - **version 9.0.6.0 (Jun 05 2019)**
     - This is the initial version of the 9.0.6 experimental branch. This branch will eventually be merged into the next stable 1.0.6 version.
     - Added operators to toolbox menu to automatically launch command line baking and rendering processes (Feature only supported on Windows)
