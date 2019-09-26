@@ -2,13 +2,13 @@ This document will detail the current FLIP Fluids product downloads available on
 
 ## Downloads
 
-- **flip_fluids_addon-1.0.5_stable_04-jun-2019.zip** - Installation file for the current stable release of the FLIP Fluids addon.
-- **flip_fluids_addon-9.0.6.0_experimental_05-jun-2019.zip** - Installation file for the most recent experimental release of the FLIP Fluids addon. Install this version if you want to try out the latest features.
+- **flip_fluids_addon-1.0.5_stable_04-jun-2019.zip** - Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.79, 2.80.
+- **flip_fluids_addon-9.0.6.1_experimental_27-sep-2019.zip** - Installation file for the most recent experimental release of the FLIP Fluids addon. Supported in Blender 2.79, 2.80, 2.81. Install this version if you want to try out the latest features. This version adds full support [Blender 2.81 Alpha](https://builder.blender.org/download/) that fixes render, Alembic, and baking crashes.
 - **older_flip_fluids_versions.zip** - Older releases of the FLIP Fluids addon including experimental versions (unzip this file).
 - **example_scenes_full.zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] including textures and render setups. [[Currently only officially supported on Blender 2.79|Example-Scene-Descriptions#blender-280-support]].
 - **example_scenes_lite.zip** - Example scenes with textures and and render setups removed to minimize download size. [[Currently only officially supported on Blender 2.79|Example-Scene-Descriptions#blender-280-support]].
 
-_Last updated Jun 04, 2019_
+_Last updated Sep 26, 2019_
 
 ### Related Topics
 
