@@ -52,3 +52,4 @@ Check out these excellent videos and resources from the FLIP Fluids community!
 - [Combining FLIP Fluids with an endless ocean workflow](https://youtu.be/8_aPHD9qe74) - An in-depth tutorial series by Tom Allen
 - [Fluid Hoomans, how to use animated characters with FLIP Fluids](https://youtu.be/aWxUC1HC8No) - Tutorial by Defaced Productions
 - [Blender – improve render stability 100% by rendering from the command line](https://todornikolov.com/blender-improve-render-stability-100-by-rendering-from-the-command-line/) - Tutorial by Todor Nikolov
+- [FLIP Fluids common settings compilation (resolution, smoothing, surface tension, sheeting, PIC/FLIP ratio, viscosity)](https://youtu.be/jKOfsg6TUZ4) - A comprehensive comparison by Steve E Miller.
