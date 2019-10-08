@@ -5,7 +5,7 @@
 
 The next stable version 1.0.7 is in development. For access to the latest features and improvements, try out the [Experimental Releases](Release-Notes#experimental-releases)!
 
-- **version 1.0.6 (Oct 10 2019, coming soon!)**
+- **version 1.0.6 (Oct 10 2019)**
     - Added support for Blender 2.81
     - Added reminder in the addon installation/preferences menu and Physics panel to complete installation by restarting Blender. [See Installation Instructions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-and-Uninstallation).
     - Added warning about Blender 2.80 bugs to the addon installation/preferences menu and system console output. [See Blender 2.80 known issues](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#known-issues).
