@@ -3,8 +3,25 @@
 
 ## Stable Releases
 
-The next stable version 1.0.6 is in development. For access to the latest features and improvements, try out the [Experimental Releases](Release-Notes#experimental-releases)!
+The next stable version 1.0.7 is in development. For access to the latest features and improvements, try out the [Experimental Releases](Release-Notes#experimental-releases)!
 
+- **version 1.0.6 (Oct 10 2019, coming soon!)**
+    - Added support for Blender 2.81
+    - Added reminder in the addon installation/preferences menu and Physics panel to complete installation by restarting Blender. [See Installation Instructions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-and-Uninstallation).
+    - Added warning about Blender 2.80 bugs to the addon installation/preferences menu and system console output. [See Blender 2.80 known issues](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#known-issues).
+    - Added a reminder to prevent render crashes by locking interface in Blender 2.8x to addon installation/preferences menu and system console output
+    - Added an operator to the FLIP Fluid Display Settings panel and toolshelf menu to automatically lock the interface (Blender 2.8x)
+    - Added an operator to the FLIP Fluid Display Settings panel and toolshelf menu to automatically set the render display mode to Fullscreen (Blender 2.79)
+    - Added operators to toolbox menu to automatically launch command line baking and rendering processes (Feature only supported on Windows)
+    - Added monochromatic FLIP Fluids icon for Blender 2.8x
+    - Fixed issue that could cause frequent Blender 2.8x crashes during render, Alembic export, and rigid/cloth simulation baking ([issue #403](https://github.com/rlguy/Blender-FLIP-Fluids/issues/403))
+    - Fixed bug where Inflow 'Substep Emissions' value could not be keyframed
+    - Fixed TypeError that could be triggered at the end of simulation baking ([issue #469](https://github.com/rlguy/Blender-FLIP-Fluids/issues/469))
+    - Fixed bug where console output would still be displayed during mesh export when the 'Display Console Output' option was disabled
+    - Reduced amount of particle meshing artifacts on boundary of domain
+    - Addon no longer automatically deletes the FLIP Fluids cache when closing an unsaved .blend file
+    - Addon now automatically adds a smooth modifier (set to 0 iterations) to the fluid mesh objects
+    - Addon will now display an error if a user attempts to bake a simulation before completing installation
 - **version 1.0.5 (Jun 04 2019)**
     - Added support for Blender 2.80 (Experimental until official release. [[See known issues|Frequently-Asked-Questions#known-issues]].)
     - Added a surface tension solver ([issue #388](https://github.com/rlguy/Blender-FLIP-Fluids/issues/388))
@@ -86,6 +103,8 @@ The next stable version 1.0.6 is in development. For access to the latest featur
 ## Experimental Releases
 
 Experimental releases will give you access to the latest updates and features, but these builds may contain bugs and lack documentation. Please let us know what you think of the experimental builds or notice any problems, we love to hear your feedback! 
+
+_**Notice:** There are no current experimental releases. The most up-to-date release is stable version 1.0.6. The next experimental release will be labeled version 9.0.7.0 (Release date TBA)._
 
 - **version 9.0.6.1 (Sep 27 2019)**
     - Added support for Blender 2.81
