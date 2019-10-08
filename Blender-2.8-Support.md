@@ -1,8 +1,16 @@
-_**Current Status:** (October 7th, 2019)_
-- _Not fully supported in Blender 2.80._
-- _Fully supported in Blender 2.81 Alpha in the latest FLIP Fluids experimental release. Fixes will be released in a new stable version of the FLIP Fluids addon (v1.0.6) on October 10th._
+_**Current Status:** (October 8th, 2019)_
+- _**Fully supported in Blender 2.81**_
+- _Not fully supported in Blender 2.80_
 
-We are fully committed to supporting FLIP Fluids within Blender 2.8x. Unfortunately there are some serious issues within Blender 2.80 that prevent us from fully supporting the addon in Blender 2.80. These issues can cause crashes during render and Alembic export. We will need to be patient and wait for the Blender developers to fix these issues. 
+# Blender 2.81 support
+
+The FLIP Fluids addon is fully supported in Blender 2.81. Blender version 2.81 or higher is recommended.
+
+# Blender 2.80 support
+
+Blender 2.80 is not fully supported and will never be fully supported due to severe bugs present in Blender 2.80. The Blender developers have fixed these bugs in Blender 2.81. We recommend using FLIP Fluids with Blender 2.81 or higher.
+
+The following topics will detail the known issues in Blender 2.80
 
 ## Known Issues
 
@@ -38,7 +46,7 @@ A bug in Blender 2.80 may cause crashes when attempting to export a FLIP Fluids 
 
 These bugs have been fixed in Blender 2.81 and the fixes are available in the latest experimental release of FLIP Fluids.
 
-## Send me a notification when Blender 2.80 issues are fixed!
+## Send me a notification when Blender 2.8 issues are fixed!
 
 Don't want to constantly check back on this page to check the status of these issues? We will send you a notification for when all Blender 2.80 issues are fixed and we have confirmed the fixes. How to receive these notifications:
 - **I have already purchased the FLIP Fluids product:** We will send a notification through the Blender Market email system. You will need to be subscribed to receive notifications from your products. This option is provided at checkout and can be modified in the [Blender Market Privacy Center](https://blendermarket.com/account/privacy-center/consents).
