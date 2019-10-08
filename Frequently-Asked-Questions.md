@@ -18,11 +18,9 @@ The purpose of this page is to provide responses to questions that we are freque
 
 ### Do you plan to support Blender 2.8?
 
-Yes, we do plan to support Blender 2.8! We have added support for Blender 2.8 in versions 1.0.5 or later. You can find the latest releases in the product downloads.
+Yes, the latest version of the FLIP Fluids addon is fully supported in Blender version 2.81 or higher. Blender 2.80 was released with severe bugs that could cause frequent crashes. For this reason, we recommend using Blener 2.81 or higher.
 
-We are fully committed to supporting FLIP Fluids within Blender 2.80. Unfortunately there are some serious issues within Blender 2.80 that prevent us from fully supporting the addon in Blender 2.80. These issues can cause crashes during render and Alembic export. We will need to be patient and wait for the Blender developers to fix these issues.
-
-See this documentation for the current status of FLIP Fluids support in Blender 2.8: [[Blender 2.8 Support|Blender-2.8-Support]].
+See this documentation for the known issues in Blender 2.80: [[Blender 2.8 Support|Blender-2.8-Support]].
 
 ***
 
