@@ -1,6 +1,6 @@
-_**Current Status:** (September 26th, 2019)_
+_**Current Status:** (October 7th, 2019)_
 - _Not fully supported in Blender 2.80._
-- _Fully supported in Blender 2.81 in the latest FLIP Fluids experimental release._
+- _Fully supported in Blender 2.81 Alpha in the latest FLIP Fluids experimental release. Fixes will be released in a new stable version of the FLIP Fluids addon (v1.0.6) on October 10th._
 
 We are fully committed to supporting FLIP Fluids within Blender 2.8x. Unfortunately there are some serious issues within Blender 2.80 that prevent us from fully supporting the addon in Blender 2.80. These issues can cause crashes during render and Alembic export. We will need to be patient and wait for the Blender developers to fix these issues. 
 
@@ -28,6 +28,7 @@ Here is a timeline of the progress of this bug:
 - **August 1st** - A Blender developer has responded that this issue can and will be fixed. [Source](https://developer.blender.org/T60094#741710).
 - **September 11th** - This issue has been marked as [fixed on the Blender issue tracker](https://developer.blender.org/T60094#773491)! We will focus our time testing and confirming the fix. We will need to make some changes to the addon. [Detailed progress on this task will be posted in this thread](https://github.com/rlguy/Blender-FLIP-Fluids/issues/403#issuecomment-532015575).
 - **September 26th** - Full support for Blender 2.81 including crash fixes has been added in experimental FLIP Fluids v9.0.6.1. These fixes will shortly be added to a stable FLIP Fluids release after public testing.
+- **October 7th** - After extensive testing, we can confirm the fixes and will include the fixes in the next stable FLIP Fluids release (v1.0.6 available October 10th).
 
 ### Bug: Incorrect Alembic export and crashes
 
