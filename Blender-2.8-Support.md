@@ -6,6 +6,8 @@ _**Current Status:** (October 8th, 2019)_
 
 The FLIP Fluids addon is fully supported in Blender 2.81. Blender version 2.81 or higher is recommended.
 
+**Important note:** A requirement to prevent render crashes in Blender 2.81 is to lock the interface during render (**Blender > Render > Lock Interface**). This can also be done automatically by [[activating the Enable Stable Rendering operator in the FLIP Fluid Display panel|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Display-Settings#render-tools]].
+
 # Blender 2.80 support
 
 Blender 2.80 is not fully supported and will never be fully supported due to severe bugs present in Blender 2.80. The Blender developers have fixed these bugs in Blender 2.81. We recommend using FLIP Fluids with Blender 2.81 or higher.
