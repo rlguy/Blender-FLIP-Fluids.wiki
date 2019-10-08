@@ -139,17 +139,27 @@ There can be issues with running a simulation with a small domain or small [[Wor
 - Very large whitewater particles (icospheres)
 - Rendering artifacts, animation flickering, incorrect shading
 
-These can be caused by instability handling large meshes in the 3D viewport. At the moment the cause is understood to be a [design problem in Blender](https://developer.blender.org/T60094#723914), but a workaround that commonly fixes the issue is to set the _Render Display_ to _Full Screen_ ([**Blender Render Properties Documentation**](https://docs.blender.org/manual/en/2.79/render/output/render_panel.html#display)).
+These issues can be caused by instability handling large meshes in the 3D viewport. At the moment the cause is understood to be a [design problem in Blender](https://developer.blender.org/T60094#723914).
 
-_**Note:** This workaround will only work if your are running a scene within a single window. If you are running a Blender scene on multiple windows/monitors, any extra windows should be closed before beginning a render. You will still be able to run multiple instances of Blender while rendering._ 
+See the following workarounds for your Blender version. These workarounds can be automatically set by activating the **[[Enable Stable Rendering|Domain-Display-Settings#render-tools]]** operator in the FLIP Fluid Display panel.
 
-The most stable way to render large simulations is to render from the command line. See this document for instructions: **[[Rendering from the Command Line|Rendering-from-the-Command-Line]]**.
+#### Blender 2.81 or later
+
+The Blender interface **must be locked** during render to prevent render crashes (**Blender > Render > Lock Interface**). This is a requirement according to the Blender developers.
 
 #### Blender 2.80
 
-When rendering in Blender 2.80 with EEVEE, locking the viewport during render can improve stability during render and will also make more memory available to the renderer (**Blender > Render > Lock Interface**). This should always be done when rendering large amounts of whitewater particles since loading the renderable particle geometry in the viewport can greatly impact performance.
+Stable and crash-free rendering is not possible due to a severe bug in Blender 2.80. Blender version 2.81 or higher is recommended. A workaround that can help improve stability is to lock the Blender interface during render (**Blender > Render > Lock Interface**).
 
-For the current status of Blender 2.8 support and known issues, see this documentation: [[Blender 2.8 Support|Blender-2.8-Support]].
+#### Blender 2.79
+
+Set the _Render Display_ to _Full Screen_ ([**Blender Render Properties Documentation**](https://docs.blender.org/manual/en/2.79/render/output/render_panel.html#display)).
+
+_**Note:** This workaround will only work if your are running a scene within a single window. If you are running a Blender scene on multiple windows/monitors, any extra windows should be closed before beginning a render. You will still be able to run multiple instances of Blender while rendering._ 
+
+#### Rendering from the command line
+
+The most stable way to render large simulations is to render from the command line. See this document for instructions: **[[Rendering from the Command Line|Rendering-from-the-Command-Line]]**.
 
 ---
 
