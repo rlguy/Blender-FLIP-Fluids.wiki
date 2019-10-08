@@ -171,8 +171,6 @@ To export a fluid simulation as an Alembic cache, you will need to use a workaro
 
 Alembic export is not officially supported in the FLIP Fluids addon. The reason for this is that the Blender Alembic exporter can be unstable with the large meshes produced by the fluid simulator. The resulting Alembic cache works well for importing back into Blender, but we cannot guarantee that this will work for importing into other software that use different standards for how the Alembic cache is structured. However, many users have had success in exporting a FLIP Fluids simulation to Alembic for use in other software.
 
-#### Alembic Export in Blender 2.80 Beta
+#### Alembic Export in Blender 2.80
 
-This workaround has stopped working in recent versions of Blender 2.8. We have reported this to the Blender developers here: https://developer.blender.org/T65816
-
-The only known workaround at the moment is to export your Blender 2.80 FLIP Fluids cache within Blender 2.79. This can be done by creating a new Blender 2.79 scene, creating a new domain, and loading the FLIP Fluids cache by setting the cache directory in the FLIP Fluids Cache panel.
+Alembic export of a FLIP Fluids simulation is not possible due to a [severe bug in Blender 2.80](https://developer.blender.org/T60094). The bug has been fixed in Blender 2.81 or higher.
