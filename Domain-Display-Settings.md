@@ -202,3 +202,18 @@ Parameters
     <td align="left"  width="600px"><sub>If enabled, only show spray particle objects during render.</sub></td>
   </tr>
 </table>
+
+### Render Tools
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Stable Rendering</sub></b></td>
+    <td align="left"  width="600px"><sub>When activated, this operator will automatically configure Blender settings to ensure stable rendering and prevent incorrect render results and crashes.<br>
+<b>Blender 2.79</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Activation will automatically set the <b>Render Display Mode</b> to <b>Full Screen</b> (<i>Properties > Render > Display</i>) and is a recommendation to prevent issues related to viewport instability.<br>
+<b>Blender 2.80</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Activation will automatically lock the Blender interface during render (<i>Blender > Render > Lock Interface</i>) and is highly recommended to prevent crashes. Note: due to severe bugs in Blender 2.80, stable rendering may not be possible. Blender version 2.81 or higher is recommended.<br>
+<b>Blender 2.81 or higher</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Activation will automatically lock the Blender interface during render (<i>Blender > Render > Lock Interface</i>) and is highly recommended to prevent crashes.</sub></td>
+  </tr>
+</table>
