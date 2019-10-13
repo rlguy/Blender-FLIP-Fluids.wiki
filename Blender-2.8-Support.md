@@ -51,6 +51,8 @@ These bugs have been fixed in Blender 2.81 and the fixes are available in the la
 
 ## Send me a notification when Blender 2.8 issues are fixed!
 
+_**Notice: All issues have been fixed in Blender 2.81. Notifications have been sent out.**_
+
 Don't want to constantly check back on this page to check the status of these issues? We will send you a notification for when all Blender 2.80 issues are fixed and we have confirmed the fixes. How to receive these notifications:
-- **I have already purchased the FLIP Fluids product:** We will send a notification through the Blender Market email system. You will need to be subscribed to receive notifications from your products. This option is provided at checkout and can be modified in the [Blender Market Privacy Center](https://blendermarket.com/account/privacy-center/consents).
-- **I have not purchased the FLIP Fluids product:** Simply send us an email to **_flip.fluids@gmail.com_** requesting that you be notified of these fixes. For example, just send us an email with the subject _Subscribe to Blender 2.80 fixes_.
+- **I have already purchased the FLIP Fluids product:** ~We will send a notification through the Blender Market email system. You will need to be subscribed to receive notifications from your products. This option is provided at checkout and can be modified in the [Blender Market Privacy Center](https://blendermarket.com/account/privacy-center/consents).~
+- **I have not purchased the FLIP Fluids product:** ~Simply send us an email to **_flip.fluids@gmail.com_** requesting that you be notified of these fixes. For example, just send us an email with the subject _Subscribe to Blender 2.80 fixes_~.
