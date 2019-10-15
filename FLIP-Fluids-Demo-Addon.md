@@ -7,6 +7,19 @@ Want to try FLIP Fluids addon before buying the full [Blender Market Product](ht
 - Limited to one of each type of simulation object: Fluid, Inflow, Outflow, Obstacle
 - Material library and preset library features are not included
 
+### System Requirements
+- Windows, MacOS, or Linux operating system
+- Blender 2.79, 2.80*, 2.81 (64-bit)
+- CPU 64-bit Intel® or AMD® multi-core processor
+- 8 GB RAM minimum, 16 GB or more of RAM memory is highly recommended
+
+
+#### *Blender 2.80 is not fully supported
+
+Blender 2.80 is not fully supported due to severe bugs within Blender 2.80. These bugs can cause frequent crashes when using the FLIP Fluids addon. [Blender version 2.81](https://builder.blender.org/download/) or later is recommended.
+
+[[See this topic for the known issues in Blender 2.80|Blender-2.8-Support]]
+
 ### Getting Started
 
 Download the latest FLIP Fluids Demo installation file here: [flip_fluids_addon-0.0.6_demo_10-oct-2019.zip](https://github.com/rlguy/Blender-FLIP-Fluids/releases/download/v0.06/flip_fluids_addon-0.0.6_demo_10-oct-2019.zip)
