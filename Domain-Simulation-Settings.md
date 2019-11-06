@@ -106,11 +106,11 @@ A **Savestate** is a set of files that stores the current state of a simulation 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Resolution</sub></b></td>
-    <td align="left"  width="600px"><sub>The simulation domain resolution. This value is the number of grid cells along the longest side of the domain bounding box.</sub></td>
+    <td align="left"  width="600px"><sub>The simulation domain resolution. This value is the number of grid cells along the longest side of the domain bounding box. See the [[Debug Panel for grid visualization tools|Domain-Debug-Settings#grid-display-settings]].</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Preview Resolution</sub></b></td>
-    <td align="left"  width="600px"><sub>The resolution to use for generating lower quality meshes for the preview fluid surface.<br><b><i>Notes:</i></b> If set too low, the preview mesh may not be detailed enough to capture any details of full resolution simulation and may not be a usable representation of the final mesh. It is recommended to use a preview resolution that is half that of the full resolution.</sub></td>
+    <td align="left"  width="600px"><sub>The resolution to use for generating lower quality meshes for the preview fluid surface.<br><b><i>Notes:</i></b> If set too low, the preview mesh may not be detailed enough to capture any details of full resolution simulation and may not be a usable representation of the final mesh. In most cases, it is recommended to use a preview resolution that is half that of the full resolution. Increasing preview resolution will not take longer to simulate, but will increase cache size.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Lock Cell Size</sub></b></td>
