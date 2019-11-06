@@ -174,3 +174,5 @@ Alembic export is not officially supported in the FLIP Fluids addon. The reason 
 #### Alembic Export in Blender 2.80
 
 Alembic export of a FLIP Fluids simulation is not possible due to a [severe bug in Blender 2.80](https://developer.blender.org/T60094). The bug has been fixed in Blender 2.81 or higher.
+
+_**Important Note:** To prevent crashes during Alembic export in Blender 2.81, the Blender interface must be locked (**Blender > Render > Lock Interface**)._
