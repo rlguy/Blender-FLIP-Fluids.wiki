@@ -1,6 +1,5 @@
 **Obstacle** objects are solid objects for the fluid to interact with. Obstacle objects must be Blender mesh objects and must be [[Manifold|Manifold-Meshes]] in order to work correctly and predictably within the FLIP Fluids simulator. If the mesh object is animated, the mesh must not change topology between frames. This means that the mesh vertices are always connected to the same neighbouring vertices.
 
-
 Parameters
 ---
 
@@ -46,3 +45,7 @@ Parameters
 <b><i>TIP:</i></b> This setting can be used to prevent fluid from slipping through small cracks between obstacles, such as in fractured objects. Only a small value should be needed (e.g. <i>0.05</i>).</sub></td>
   </tr>
 </table>
+
+## Debugging problems with obstacles
+
+Is your obstacle not behaving as expected? See the first tip in our [10 Tips to Improve Your FLIP Fluids Workflow in Blender](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow) article/video.
