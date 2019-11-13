@@ -123,3 +123,7 @@ Yes, it is normal for your CPU to run under 100% usage on average. CPU usage may
 ### Is the FLIP Fluids simulator GPU accelerated?
 
 The FLIP Fluids simulator is not GPU accelerated. As of addon version 1.0.4, GPU acceleration features using OpenCL have been removed and all GPU methods have been entirely replaced with higher performance CPU methods.
+
+The FLIP (**FL**uid **I**mplicit **P**article) simulation method is not very suitable for GPU processing. This is due to the nature of the types of calculations that the simulator runs. Many calculations require traversing large amounts of memory which is slow for GPU processing and some calculations are not parallelizable enough to benefit from running on a GPU. 
+
+GPU acceleration features may be added in future development if there are methods found that show large benefits in performance.
