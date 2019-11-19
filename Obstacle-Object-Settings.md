@@ -36,8 +36,8 @@ Parameters
     <td align="left"  width="600px"><sub>Scale the amount of whitewater generated near this obstacle by this value. A value of 1.0 will generate the normal amount of whitewater, a value greater than 1.0 will generate more, a value less than 1.0 will generate less. This parameter is also displayed in the [[Whitewater Panel|Domain-Whitewater-Settings#obstacle-settings]].</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Sheeting Strength Multiple</sub></b></td>
-    <td align="left"  width="600px"><sub>Scale the amount of fluid sheeting strength against this obstacle by this value. This parameter will only take effect if the [[sheeting effects feature|Domain-World-Settings#sheeting-effects]] is enabled.</sub></td>
+    <td align="right" width="200"><b><sub>Sheeting Strength Multiplier</sub></b></td>
+    <td align="left"  width="600px"><sub>Scale the amount of fluid sheeting strength against this obstacle by this value. The resulting sheeting strength after scaling will be clamped at a maximum of 1.0. This parameter will only take effect if the [[sheeting effects feature|Domain-World-Settings#sheeting-effects]] is enabled.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Expand</sub></b></td>
