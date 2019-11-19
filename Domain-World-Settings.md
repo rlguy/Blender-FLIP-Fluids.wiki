@@ -82,7 +82,8 @@ All parameters in this panel must be set **before** baking for changes in the si
   <tr>
     <td align="right" width="200"><b><sub>Sheeting Strength</sub></b></td>
     <td align="left"  width="600px"><sub>The rate at which new sheeting particles are added. A higher value will add sheeting particles more often and fill in gaps more quickly.<br>
-<b><i>TIP:</i></b> The sheeting effects feature is an artificial simulation technique that fills in gaps by adding more fluid to the domain. Prolonged use of sheeting in a simulation can result in an increased volume of generated fluid. Sheeting effects should be used sparingly and only when needed. A technique of keyframing the <i>Sheeting Strength</i> parameter down to 0.0 after the sheeting effect is no longer needed (such as after a splash) can be used to reduce the amount of newly generated fluid.</sub></td>
+<b><i>TIP:</i></b> The sheeting effects feature is an artificial simulation technique that fills in gaps by adding more fluid to the domain. Prolonged use of sheeting in a simulation can result in an increased volume of generated fluid. Sheeting effects should be used sparingly and only when needed. A technique of keyframing the <i>Sheeting Strength</i> parameter down to 0.0 after the sheeting effect is no longer needed (such as after a splash) can be used to reduce the amount of newly generated fluid.<br>
+<b><i>TIP:</i></b> The amount of sheeting strength against an obstacle object can be scaled by setting the sheeting strength multiplier in the [[Obstacle Properties|Obstacle-Object-Settings#obstacle-properties]].</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Sheeting Thickness</sub></b></td>
