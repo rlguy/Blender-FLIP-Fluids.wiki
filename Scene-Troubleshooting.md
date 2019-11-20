@@ -6,7 +6,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Animated obstacle is static when running the simulation|Scene-Troubleshooting#animated-obstacle-is-static-when-running-the-simulation]]
 * [[Simulation not generating enough whitewater (foam/bubble/spray)|Scene-Troubleshooting#simulation-not-generating-enough-whitewater-foambubblespray]]
 * [[Whitewater particles are too large/small when rendered|Scene-Troubleshooting#whitewater-particles-are-too-largesmall-when-rendered]]
-* [[Whitewater particles do not show up when viewport shading is set to Rendered|Scene-Troubleshooting#whitewater-particles-do-not-show-up-when-viewport-shading-is-set-to-rendered]]
+* [[Whitewater particles are not rendered when viewport shading is set to Rendered|Scene-Troubleshooting#whitewater-particles-are-not-rendered-when-viewport-shading-is-set-to-rendered]]
 * [[Inflow will not fill up a tank when submerged|Scene-Troubleshooting#inflow-will-not-fill-up-a-tank-when-submerged]]
 * [[Small inflow not emitting fluid (low resolution simulation)|Scene-Troubleshooting#small-inflow-not-emitting-fluid-low-resolution-simulation]]
 * [[Mesh banding artifacts against curved obstacles|Scene-Troubleshooting#mesh-banding-artifacts-against-curved-obstacles]]
@@ -69,7 +69,9 @@ Adjust the whitewater particle scale in the **[[Display Settings|Domain-Display-
 
 ---
 
-### Whitewater particles do not show up when viewport shading is set to _Rendered_
+### Whitewater particles are not rendered when viewport shading is set to _Rendered_
+
+Whitewater particles are rendered using instanced particle geometry and are not loaded in the 3D viewport by default to keep the viewport responsive. 
 
 Uncheck the _Render Only_ setting in the **[[Display Settings|Domain-Display-Settings#whitewater-object-settings]]**. This will make the particles visible in the 3D viewport.
 
