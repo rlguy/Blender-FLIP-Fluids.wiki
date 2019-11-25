@@ -90,14 +90,6 @@ The FLIP Fluids addon contains a lot of different settings to customize how the 
 
 With all of these settings, the UI can be intimidating to a new user of the addon. For beginners, we suggest enabling the _Beginner Friendly Mode_ in the addon preferences. This option will hide all but the most basic and commonly used settings.
 
-### But what settings do you usually change, _RLGUY_?
-
-I mainly stick to the defaults, but there are some settings I often change
-- I increase domain resolution to increase simulation and physics quality. This will be different for every scene, but I usually do a final simulation between 250 to 500 resolution.
-- I often simulate a higher framerate of 50 or 60 fps. 
-- I almost always set the mesh subdivision value to 1 for a final simulation [[Surface Panel|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Surface-Settings#mesh-generation-quality]]. This generates a higher quality mesh and will take some extra time to compute, but I think the results are worth it. While testing a scene, I will often leave this value at 0 to speed up my workflow. I will usually also add a smooth modifier to the _fluid_surface_ object to create a smoother surface.
-- If I have whitewater enabled, I will usually only ever change the wavecrest/turbulence emission rates to increase/decrease amount of whitewater [[Whitewater Panel|Domain-Whitewater-Settings#whitewater-emission-settings]]. These are usually set to the same value. For a high quality ocean simulation, I usually try to generate enough whitewater so that there is around 4 to 7 million particles. You can see the number of particles in the [[Stats Panel|Domain-Stats-Settings#frame-info]] under the frame info tab.
-
 ### What settings need to be set before baking?
 
 In general, all panels except the [[Display Panel|Domain-Display-Settings]] and [[Material Panel|Domain-Material-Settings]] need to be set before baking. The display and material panel all contain settings for viewport display and render setup which can be changed after baking a simulation. The exception is the [[Debug Panel|Domain-Debug-Settings]] which contains a mixture of simulation and display settings.
