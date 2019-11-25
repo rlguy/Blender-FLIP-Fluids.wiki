@@ -26,7 +26,12 @@ High quality fluid simulations are known to take a long time to compute, but the
 - Does your domain have a lot of empty space? Try resizing your domain to fit tightly around your fluid effect to maximize simulation detail and performance. This is the most common problem we see in simulation setups that are running slowly. See this documentation topic: [How large should I make my domain object?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Object-Settings#how-large-should-i-make-my-domain-object)
 - Does your simulation contain a large volume of fluid? More fluid will lead to longer baking times. Reducing the volume of fluid in your domain will help speed up simulation times. Is simulating a deep pool of liquid necessary? Simulating a more shallow body of liquid is a common way to speed up your fluid simulation.
 - Do your keyframe/animated objects contain a lot of geometry? Moving objects need to be re-computed every frame and substep of the simulation. If your moving objects contain a lot of geometry, this can greatly slow down simulation. Often we see animated objects that contain way more geometry detail than is necessary. A common workflow in simulation is to use simpler low detail objects for simulation and high detail objects for rendering.
-- Are you able to lower your domain resolution? Not all simulation effects need to be incredible detailed. If you can get away with simulating at a lower resolution, this will help speed up baking.
+- Are all of the enabled features necessary? Enabling the following features can add a lot to the simulation time
+  - **Mesh Generation Subdivisions** - We usually recommend increasing the mesh subdivision level to 1 for a final simulation. This will take longer to generate but will result in a higher detail mesh. If you are just testing your simulation setup, set the subdivisions to 0 to speed up testing and iteration.
+  - **Whitewater Solver** - Enabling whitewater simulation can often double the base simulation time.
+  - **Viscosity solver** - There is a trick to simulate low viscosity fluids at no extra cost using the [[PIC/FLIP Ratio setting|Domain-Advanced-Settings#simulation-stability]].
+  - **Surface tension and sheeting solver** - These features are usually only applicable to small scale fluid effects. Enabling these features in large scale fluid effects will add a lot of simulation time and the effect on the simulation will often not be very noticeable.
+- Are you able to lower your domain resolution? Not all simulation effects need to be incredibly detailed. If you can get away with simulating at a lower resolution, this will help speed up baking.
 
 ---
 
