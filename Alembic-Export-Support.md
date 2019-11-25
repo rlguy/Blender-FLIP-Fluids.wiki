@@ -10,6 +10,6 @@ To export a fluid simulation as an Alembic cache, you will need to use a workaro
 
 ## Alembic Export in Blender 2.8x
 
-Alembic export of a FLIP Fluids simulation is not possible due to a [severe bug in Blender 2.80](https://developer.blender.org/T60094). The bug has been fixed in Blender 2.81 or higher.
+Alembic export of a FLIP Fluids simulation is not possible in Blender 2.80 due to a [severe bug in the Blender 2.80 release](https://developer.blender.org/T60094). Blender version 2.81 or later is required for Alembic export.
 
-_**Important Note:** To prevent crashes during Alembic export in Blender 2.81, the Blender interface must be locked (**Blender > Render > Lock Interface**)._
+_**Important Note:** To prevent crashes during Alembic export in Blender 2.81 or later, the Blender interface must be locked (**Blender > Render > Lock Interface**)._
