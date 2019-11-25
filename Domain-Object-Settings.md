@@ -78,6 +78,8 @@ The fluid surface and whitewater meshes are loaded into Blender from the simulat
 
 We suggest starting with small simple experiments and not to get too ambitious with your first project. You might have the urge to recreate that scene from Pirates of the Caribbean: Dead Man's Chest where there is a ship rising out of the water and an animated octopus with a full crew of monsters and also the ropes need to splash the water too and it's all in an infinite ocean and it's going to be great, but we suggest scaling back and learning the basics. Learning a new tool can take a bit of time and jumping into a large project right away can lead to frustration.
 
+_**Tip:** For beginners, we recommend turning on the **Beginner Friendly Mode** in the FLIP Fluids addon preferences menu. This mode will hide the more advanced settings so that you can focus on the common settings that used the most!_
+
 To learn what a setting does, start by creating a basic scene. Maybe just a ball of fluid dropping, or an inflow pouring into a cube. Read along with the documentation to get an idea of what the parameter does and try only adjusting a single parameter at a time to test how it works. Lowering the resolution to speed up simulation will help you test and compare different parameter values quickly.
 
 In addition to learning through experimentation and documentation, you can check out our [[Video Tutorial Series and Learning Resources|Video-Learning-Series]] page.
