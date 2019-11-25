@@ -3,8 +3,37 @@
 
 ## Stable Releases
 
-The next stable version 1.0.7 is in development. For access to the latest features and improvements, try out the [Experimental Releases](Release-Notes#experimental-releases)!
+The next stable version 1.0.8 is in development. For access to the latest features and improvements, try out the [Experimental Releases](Release-Notes#experimental-releases)!
 
+- **version 1.0.7 (Coming soon!)**
+    - Version 1.0.7 is fully supported in Blender 2.79 and Blender 2.81. Blender 2.80 is not fully supported due to severe bugs that affect the FLIP Fluids addon (See [Blender 2.8 Support](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Blender-2.8-Support#blender-280-support)).
+    - Updated addon to use new Blender 2.81 features that improve rendering and baking stability
+    - Added a new Dust particle type to the whitewater simulator. Dust particles are generated near obstacles that are marked as dust emitters. Dust particles are advected with the fluid velocity similar to bubble particles and sink towards the ground.
+    - Added a 'Dust Emission Strength' parameter to the Obstacle properties section that controls how much whitewater dust the object will generate
+    - Added 'Spray Emission Speed' parameter to the whitewater simulator that will scale the speed of emitted spray particles. Increase to generate larger and more exaggerated spray effects.
+    - Added option to FLIP Fluid Advanced panel to disable changing topology warning for animated meshes that change topology between frames. Warning: vertex velocities will not be computed for topology changing meshes.
+    - Added option to FLIP Fluid Simulation panel to automatically set domain preview resolution based on recommendation
+    - Surface and whitewater mesh objects can now be renamed and are no longer required to be child objects of the Domain
+    - Fixed misc compile errors and warnings for Linux/MacOS
+    - Fixed bug that could cause baking crashes when using the whitewater simulator
+    - Fixed bug that could prevent whitewater foam particles from transitioning into spray particles
+    - Fixed bug that could cause whitewater particle objects not to be loaded in the viewport
+    - Fixed bug that could cause incorrect particle geometry when switching between built-in and custom particle objects
+    - Fixed bug that could leave behind stray objects in the scene when removing whitewater meshes
+    - Fixed bug that could cause errors when re-loading addon scripts
+    - Fixed bug where the 'More Bake Settings' subsection of the FLIP Fluid Simulation panel could not be set as default values
+    - Fixed bug where rendering could be disrupted if the 'Auto Load Baked Frames' feature is enabled
+    - Fixed bug that could cause grid debugging tools not to display
+    - Fixed stray debugging print outs during simulation in the Blender System Console
+    - Addon will now initialize the fluid_surface mesh object with smooth shading by default
+    - Addon will not automatically toggle Cycles visibility settings on inflow/outflow/fluid objects according to the objects hide render property
+    - Addon will now automatically lock the Blender interface (Blender > Render > Lock Interface) upon creation of the domain to prevent render crashes in Blender 2.8x
+    - Addon can now visualize the domain bounds independently of the domain grid in the FLIP Fluid Debug panel
+    - Removed smoothing operations from FLIP Fluid Surface panel. Amount of smoothing should be set in the fluid_surface object smooth modifier
+    - Whitewater particle object can now be set as a built-in 6 sided cube in addition to a 20 sided icosphere or a custom object in the FLIP Fluid Display Settings panel
+    - Whitewater display settings section in FLIP Fluid Display panel can now be collapsed in the UI
+    - Misc tooltip improvements
+    - Misc performance improvements
 - **version 1.0.6 (Oct 10 2019)**
     - Added support for Blender 2.81
     - Added reminder in the addon installation/preferences menu and Physics panel to complete installation by restarting Blender. [See Installation Instructions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-and-Uninstallation).
@@ -104,7 +133,7 @@ The next stable version 1.0.7 is in development. For access to the latest featur
 
 Experimental releases will give you access to the latest updates and features, but these builds may contain bugs and lack documentation. Please let us know what you think of the experimental builds or notice any problems, we love to hear your feedback! 
 
-_**Notice:** There are no current experimental releases. The most up-to-date release is stable version 1.0.6. The next experimental release will be labeled version 9.0.7.0 (Release date TBA)._
+_**Notice:** There are no current experimental releases. The most up-to-date release is stable version 1.0.7. The next experimental release will be labeled version 9.0.8.0 (Release date TBA)._
 
 - **version 9.0.6.1 (Sep 27 2019)**
     - Added support for Blender 2.81
