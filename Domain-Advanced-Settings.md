@@ -81,6 +81,16 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
+### Warnings and Errors:
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Disable Changing Topology Warning</sub></b></td>
+    <td align="left"  width="600px"><sub>If attemping to use an animated mesh that changes topology between frames, the addon will display a warning and stop the baking process. Enable this option to bypass the changing topology warning.<br>
+    <b>WARNING:</b> Mesh data velocity cannot and will not be computed for meshes that change topology between frames. This may result in innacurate fluid-solid interaction since these objects will not be able to effectively push around the fluid.</sub></td>
+  </tr>
+</table>
+
 ## What are substeps, and how do the min, max, and CFL parameters relate to each other?
 
 Substeps are the number of times that the fluid solver will perform calculations during a frame. Sometimes the fluid solver will only require one substep during a frame. Sometimes multiple substeps will be needed in order to keep the simulation accurate and stable.
