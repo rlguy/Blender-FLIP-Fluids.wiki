@@ -28,16 +28,20 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 <table>
   <tr>
-    <td align="right" width="200px"><b><sub>Foam<sup> (A)</sup></sub></b></td>
+    <td align="right" width="200px"><b><sub>Foam</sub></b></td>
     <td align="left"  width="600px"><sub>Enable solving for foam particles. Foam particles form a layer on the fluid surface and are advected with the fluid velocity. If disabled, any particles that enter the foam layer will be destroyed.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200px"><b><sub>Bubble<sup> (A)</sup></sub></b></td>
+    <td align="right" width="200px"><b><sub>Bubble</sub></b></td>
     <td align="left"  width="600px"><sub>Enable solving for bubble particles. Bubble particles below the foam layer are advected with the fluid velocity and float towards the foam layer against gravity. If disabled, any particles that move below the foam layer will be destroyed.<br> <i><b>TIP:</b> Bubble particles are a large contributor to the foam layer and disabling may severely limit the amount of generated foam</i></sub></td>
   </tr>
   <tr>
-    <td align="right" width="200px"><b><sub>Spray<sup> (A)</sup></sub></b></td>
+    <td align="right" width="200px"><b><sub>Spray</sub></b></td>
     <td align="left"  width="600px"><sub>Enable solving for spray particles. Spray particles above the foam layer are simulated ballistically with gravity. If disabled, any particles that move above the foam layer will be destroyed.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200px"><b><sub>Dust</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable solving for dust particles. Dust particles are generated near obstacle surfaces and are advected with the fluid velocity while sinking towards the ground. Unlike foam/bubble/spray particles that are part of a lifecycle, dust particles will remain dust particles for the entire simulation and do not transform into other particles.</sub></td>
   </tr>
 </table>
 
@@ -59,6 +63,10 @@ All parameters in this panel must be set **before** baking for changes in the si
   <tr>
     <td align="right" width="200"><b><sub>Turbulence Emission Rate</sub></b></td>
     <td align="left"  width="600px"><sub>Maximum number of whitewater particles that a turbulence emitter may generate per simulation second.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Dust Emission Rate</sub></b></td>
+    <td align="left"  width="600px"><sub>Maximum number of whitewater dust particles that a dust emitter may generate per simulation second.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Min Curvature<sup> (A)</sup></sub></b></td>
@@ -91,6 +99,10 @@ All parameters in this panel must be set **before** baking for changes in the si
   <tr>
     <td align="right" width="200"><b><sub>Enable Emission Near Domain Boundary<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>Enable whitewater emitters to generate particles at the edges of the domain bounding box.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable dust emission near domain floor</sub></b></td>
+    <td align="left"  width="600px"><sub>Allow whitewater emitters to generate dust near the domain floor.</sub></td>
   </tr>
 </table>
 
@@ -152,6 +164,20 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
+#### Dust
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Drag Coefficient</sub></b></td>
+    <td align="left"  width="600px"><sub>Controls how quickly dust particles are dragged along with the fluid velocity.
+ If set to 1.0, dust particles will be immediately dragged into the flow direction of the fluid.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Buoyancy Coefficient</sub></b></td>
+    <td align="left"  width="600px"><sub>Controls how quickly dust particles sink towards the ground along with gravity. Decreasing this value will cause dust particles to sink more quickly. If set to a positive value, dust will float towards the fluid surface against gravity.</sub></td>
+  </tr>
+</table>
+
 #### Particle Lifespan Settings
 
 <table>
@@ -178,6 +204,10 @@ All parameters in this panel must be set **before** baking for changes in the si
   <tr>
     <td align="right" width="200"><b><sub>Spray Lifespan Modifier</sub></b></td>
     <td align="left"  width="600px"><sub>Multiply the lifespan of spray particles by this value.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Dust Lifespan Modifier</sub></b></td>
+    <td align="left"  width="600px"><sub>Multiply the lifespan of dust particles by this value.</sub></td>
   </tr>
 </table>
 
@@ -230,4 +260,4 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 ### Obstacle Settings
 
-This UI section lists the [[FLIP Fluid Obstacle|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings]] objects present in the scene with their corresponding [[Whitewater Influence|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings#parameters]] parameters.
+This UI section lists the [[FLIP Fluid Obstacle|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings]] objects present in the scene with their corresponding [[Whitewater Influence and Dust Emission Strength|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings#parameters]] parameters.
