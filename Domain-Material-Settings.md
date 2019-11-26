@@ -22,7 +22,15 @@ Parameters
     <td align="right" width="200"><b><sub>Whitewater Spray</sub></b></td>
     <td align="left"  width="600px"><sub>Material to use for the whitewater spray particles.</sub></td>
   </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Whitewater Dust</sub></b></td>
+    <td align="left"  width="600px"><sub>Material to use for the whitewater dust particles.</sub></td>
+  </tr>
 </table>
+
+_**Tip:** Materials can also be set by applying a material directly to the fluid surface or whitewater objects._
+
+_**Tip:** A good material in general for whitewater particles is a white Diffuse shader. This shader is quick to compute in Cycles. Another good alternative to increase the brightness of whitewater particles is to use an emission shader._
 
 ### Material Library
 
