@@ -30,6 +30,10 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
+#### Is your simulation bake running slowly?
+
+See this documentation topic for tips on how to optimize your simulation setup: [[Simulation baking is taking too long to compute!|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]]
+
 #### Baking from the Command Line
 
 It is possible to bake a simulation from the command line. See the [[Baking from the Command Line|Baking-from-the-Command-Line]] documentation for details.
@@ -111,6 +115,10 @@ A **Savestate** is a set of files that stores the current state of a simulation 
   <tr>
     <td align="right" width="200"><b><sub>Preview Resolution</sub></b></td>
     <td align="left"  width="600px"><sub>The resolution to use for generating lower quality meshes for the preview fluid surface.<br><b><i>Notes:</i></b> If set too low, the preview mesh may not be detailed enough to capture any details of full resolution simulation and may not be a usable representation of the final mesh. In most cases, it is recommended to use a preview resolution that is half that of the full resolution. Increasing preview resolution will not take longer to simulate, but will increase cache size.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Use Recommended Preview Resolution</sub></b></td>
+    <td align="left"  width="600px"><sub>Automatically set preview resolution based on recommendations.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Lock Cell Size</sub></b></td>
