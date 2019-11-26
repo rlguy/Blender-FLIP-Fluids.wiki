@@ -22,7 +22,7 @@ Blender 2.80 is not fully supported due to severe bugs within Blender 2.80. Thes
 
 ### Getting Started
 
-Download the latest FLIP Fluids Demo installation file here: [flip_fluids_addon-0.0.6_demo_10-oct-2019.zip](https://github.com/rlguy/Blender-FLIP-Fluids/releases/download/v0.06/flip_fluids_addon-0.0.6_demo_10-oct-2019.zip)
+Download the latest FLIP Fluids Demo installation file here: [flip_fluids_addon-0.0.7_demo_27-nov-2019.zip](https://github.com/rlguy/Blender-FLIP-Fluids/releases/download/v0.0.7/flip_fluids_addon-0.0.7_demo_27_nov_2019.zip)
 
 After downloading the demo addon, follow our [[Installation Instructions|Addon-Installation-and-Uninstallation]]. The instructions are similar to installing any other Blender addon.
 
