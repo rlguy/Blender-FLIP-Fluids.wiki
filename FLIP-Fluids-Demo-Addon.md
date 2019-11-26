@@ -16,7 +16,7 @@ Want to try FLIP Fluids addon before buying the full [Blender Market Product](ht
 
 #### *Blender 2.80 is not fully supported
 
-Blender 2.80 is not fully supported due to severe bugs within Blender 2.80. These bugs can cause frequent crashes when using the FLIP Fluids addon. [Blender version 2.81](https://builder.blender.org/download/) or later is recommended.
+Blender 2.80 is not fully supported due to severe bugs within Blender 2.80. These bugs can cause frequent crashes when using the FLIP Fluids addon. [Blender version 2.81](https://www.blender.org/download/) or later is recommended.
 
 [[See this topic for the known issues in Blender 2.80|Blender-2.8-Support]]
 
