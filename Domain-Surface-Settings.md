@@ -86,18 +86,5 @@ See this image post for a comparison between meshing modes: [Twitter: FLIPFluids
 <table>
 
 ### Mesh Smoothing
-
-<table>
-<tr>
-    <td align="right" width="200"><b><sub>Smoothing Factor</sub></b></td>
-    <td align="left"  width="600px"><sub>The amount of mesh smoothing when generating the surface mesh.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Smoothing Repetitions</sub></b></td>
-    <td align="left"  width="600px"><sub>The number of smoothing repetitions.</sub></td>
-  </tr>
-</table>
-
-#### Mesh Smoothing Tips
-- To produce a smoother mesh surface, rather than increasing these settings, try adding a [Blender Smooth Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/smooth.html) to the fluid surface object. The benefit of using a smooth modifier is that you can increase/decrease the amount of smoothing after simulation.
+- To produce a smoother mesh surface, try adding a [Blender Smooth Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/smooth.html) to the fluid surface object.
 - When the meshing subdivision level is set higher than 0, you might start seeing bumps in the surface mesh. This is caused by individual fluid particles being defined due to higher mesh quality. To smooth out these bumps, increase the number of repetitions using a smooth modifier.
