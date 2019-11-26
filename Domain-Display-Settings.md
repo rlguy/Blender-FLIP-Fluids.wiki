@@ -61,8 +61,8 @@ Parameters
     <td align="left"  width="600px"><sub>How display settings will be applied to the whitewater particles.<br>
 <b>Whitewater</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Adjust display settings for all whitewater particles.<br>
-<b>Foam Bubble Spray</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Adjust display settings for foam, bubble, and spray particles separately.</sub></td>
+<b>Foam Bubble Spray Dust</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Adjust display settings for foam, bubble, spray, and dust particles separately.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Whitewater Display % (Final)</sub></b></td>
@@ -70,15 +70,19 @@ Parameters
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Foam Display % (Final)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of foam particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of foam particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Bubble Display % (Final)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of bubble particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of bubble particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Spray Display % (Final)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of spray particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of spray particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Dust Display % (Final)</sub></b></td>
+    <td align="left"  width="600px"><sub>The percentage of dust particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Whitewater Display % (Preview)</sub></b></td>
@@ -86,15 +90,19 @@ Parameters
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Foam Display % (Preview)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of foam particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of foam particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Bubble Display % (Preview)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of bubble particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is  set to <b>Foam Bubble Spray</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of bubble particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is  set to <b>Foam Bubble Spray Dust</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Spray Display % (Preview)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of spray particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of spray particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Dust Display % (Preview)</sub></b></td>
+    <td align="left"  width="600px"><sub>The percentage of dust particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
   </tr>
 </table>
 
@@ -107,7 +115,7 @@ Parameters
 <b>Whitewater</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Adjust particle object settings for all whitewater particles.<br>
 <b>Foam Bubble Spray</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Adjust particle object settings for foam, bubble, and spray particles separately.</sub></td>
+&nbsp;&nbsp;&nbsp;&nbsp;Adjust particle object settings for foam, bubble, spray, and dust particles separately.</sub></td>
   </tr>
 </table>
 
@@ -118,42 +126,46 @@ Parameters
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Particle Object</sub></b></td>
-    <td align="left"  width="600px"><sub>Show this object in place of whitewater particles.</sub></td>
+    <td align="left"  width="600px"><sub>Type of whitewater particle geometry to display during render.<br>
+<b>Icosphere</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 20-sided icosphere.<br>
+<b>Cube</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 6-sided cube.<br>
+<b>Custom</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a custom object.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Use Icosphere</sub></b></td>
-    <td align="left"  width="600px"><sub>Show a simple icosphere object in place of whitewater particles.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Scale</sub></b></td>
+    <td align="right" width="200"><b><sub>Particle Scale</sub></b></td>
     <td align="left"  width="600px"><sub>Scale the whitewater particle object by this value.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Render Only</sub></b></td>
-    <td align="left"  width="600px"><sub>If enabled, only show whitewater particle objects during render.</sub></td>
+    <td align="right" width="200"><b><sub>Hide particles in viewport</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, only display whitewater particle objects during render. Hiding particles in the viewport will improve viewport performance.</sub></td>
   </tr>
 </table>
 
 ##### Foam Object Settings
 
-<sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub>
+<sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub>
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Particle Object</sub></b></td>
-    <td align="left"  width="600px"><sub>Show this object in place of foam particles.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Use Icosphere</sub></b></td>
-    <td align="left"  width="600px"><sub>Show a simple icosphere object in place of foam particles.</sub></td>
+    <td align="right" width="200"><b><sub>Foam Particle Object</sub></b></td>
+    <td align="left"  width="600px"><sub>Type of whitewater particle geometry to display during render.<br>
+<b>Icosphere</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 20-sided icosphere.<br>
+<b>Cube</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 6-sided cube.<br>
+<b>Custom</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a custom object.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Scale</sub></b></td>
     <td align="left"  width="600px"><sub>Scale the foam particle object by this value.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Render Only</sub></b></td>
-    <td align="left"  width="600px"><sub>If enabled, only show foam particle objects during render.</sub></td>
+    <td align="right" width="200"><b><sub>Hide particles in viewport</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, only display whitewater particle objects during render. Hiding particles in the viewport will improve viewport performance.</sub></td>
   </tr>
 </table>
 
@@ -163,20 +175,22 @@ Parameters
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Particle Object</sub></b></td>
-    <td align="left"  width="600px"><sub>Show this object in place of bubble particles.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Use Icosphere</sub></b></td>
-    <td align="left"  width="600px"><sub>Show a simple icosphere object in place of bubble particles.</sub></td>
+    <td align="right" width="200"><b><sub>Bubble Particle Object</sub></b></td>
+    <td align="left"  width="600px"><sub>Type of whitewater particle geometry to display during render.<br>
+<b>Icosphere</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 20-sided icosphere.<br>
+<b>Cube</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 6-sided cube.<br>
+<b>Custom</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a custom object.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Scale</sub></b></td>
     <td align="left"  width="600px"><sub>Scale the bubble particle object by this value.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Render Only</sub></b></td>
-    <td align="left"  width="600px"><sub>If enabled, only show bubble particle objects during render.</sub></td>
+    <td align="right" width="200"><b><sub>Hide particles in viewport</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, only display whitewater particle objects during render. Hiding particles in the viewport will improve viewport performance.</sub></td>
   </tr>
 </table>
 
@@ -186,20 +200,47 @@ Parameters
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Particle Object</sub></b></td>
-    <td align="left"  width="600px"><sub>Show this object in place of spray particles.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Use Icosphere</sub></b></td>
-    <td align="left"  width="600px"><sub>Show a simple icosphere object in place of spray particles.</sub></td>
+    <td align="right" width="200"><b><sub>Spray Particle Object</sub></b></td>
+    <td align="left"  width="600px"><sub>Type of whitewater particle geometry to display during render.<br>
+<b>Icosphere</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 20-sided icosphere.<br>
+<b>Cube</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 6-sided cube.<br>
+<b>Custom</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a custom object.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Scale</sub></b></td>
     <td align="left"  width="600px"><sub>Scale the spray particle object by this value.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Render Only</sub></b></td>
-    <td align="left"  width="600px"><sub>If enabled, only show spray particle objects during render.</sub></td>
+    <td align="right" width="200"><b><sub>Hide particles in viewport</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, only display whitewater particle objects during render. Hiding particles in the viewport will improve viewport performance.</sub></td>
+  </tr>
+</table>
+
+##### Dust Object Settings
+
+<sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub>
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Dust Particle Object</sub></b></td>
+    <td align="left"  width="600px"><sub>Type of whitewater particle geometry to display during render.<br>
+<b>Icosphere</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 20-sided icosphere.<br>
+<b>Cube</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 6-sided cube.<br>
+<b>Custom</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a custom object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Scale</sub></b></td>
+    <td align="left"  width="600px"><sub>Scale the dust particle object by this value.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Hide particles in viewport</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, only display whitewater particle objects during render. Hiding particles in the viewport will improve viewport performance.</sub></td>
   </tr>
 </table>
 
