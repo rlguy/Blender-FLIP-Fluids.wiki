@@ -33,7 +33,11 @@ Parameters
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Whitewater Influence</sub></b></td>
-    <td align="left"  width="600px"><sub>Scale the amount of whitewater generated near this obstacle by this value. A value of 1.0 will generate the normal amount of whitewater, a value greater than 1.0 will generate more, a value less than 1.0 will generate less. This parameter is also displayed in the [[Whitewater Panel|Domain-Whitewater-Settings#obstacle-settings]].</sub></td>
+    <td align="left"  width="600px"><sub>Scale the amount of whitewater generated near this obstacle by this value. A value of 1.0 will generate the normal amount of whitewater, a value greater than 1.0 will generate more, a value less than 1.0 will generate less. Whitewater simulation must be enabled for this setting to take effect. This parameter is also displayed in the [[Whitewater Panel|Domain-Whitewater-Settings#obstacle-settings]].</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Dust Emission Strength</sub></b></td>
+    <td align="left"  width="600px"><sub>Scale the amount of dust particles generated near this object by this value. A value of 1.0 will generate the normal amount of dust, a value greather than 1.0 will generate more, a value less than 1.0 will generate less. Whitewater dust simulation must be enabled for this setting to take effect. This parameter is also displayed in the [[Whitewater Panel|Domain-Whitewater-Settings#obstacle-settings]].</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Sheeting Strength Multiplier</sub></b></td>
