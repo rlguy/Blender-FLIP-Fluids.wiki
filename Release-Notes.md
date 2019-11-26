@@ -5,7 +5,7 @@
 
 The next stable version 1.0.8 is in development. For access to the latest features and improvements, try out the [Experimental Releases](Release-Notes#experimental-releases)!
 
-- **version 1.0.7 (Coming soon!)**
+- **version 1.0.7a (Nov 27 2019)**
     - Version 1.0.7 is fully supported in Blender 2.79 and Blender 2.81. Blender 2.80 is not fully supported due to severe bugs that affect the FLIP Fluids addon (See [Blender 2.8 Support](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Blender-2.8-Support#blender-280-support)).
     - Updated addon to use new Blender 2.81 features that improve rendering and baking stability
     - Added a new Dust particle type to the whitewater simulator. Dust particles are generated near obstacles that are marked as dust emitters. Dust particles are advected with the fluid velocity similar to bubble particles and sink towards the ground.
