@@ -26,7 +26,7 @@ The next stable version 1.0.8 is in development. For access to the latest featur
     - Fixed bug that could cause grid debugging tools not to display
     - Fixed stray debugging print outs during simulation in the Blender System Console
     - Addon will now initialize the fluid_surface mesh object with smooth shading by default
-    - Addon will not automatically toggle Cycles visibility settings on inflow/outflow/fluid objects according to the objects hide render property
+    - Addon will now automatically toggle Cycles visibility settings on inflow/outflow/fluid objects according to the objects hide render property
     - Addon will now automatically lock the Blender interface (Blender > Render > Lock Interface) upon creation of the domain to prevent render crashes in Blender 2.8x
     - Addon can now visualize the domain bounds independently of the domain grid in the FLIP Fluid Debug panel
     - Removed smoothing operations from FLIP Fluid Surface panel. Amount of smoothing should be set in the fluid_surface object smooth modifier
