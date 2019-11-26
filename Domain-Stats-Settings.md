@@ -220,6 +220,10 @@ Info Types
     <td align="left"  width="600px"><sub>Whitewater spray particles.</sub></td>
   </tr>
   <tr>
+    <td align="right" width="200"><b><sub>Dust</sub></b></td>
+    <td align="left"  width="600px"><sub>Whitewater dust particles.</sub></td>
+  </tr>
+  <tr>
     <td align="right" width="200"><b><sub>Particles</sub></b></td>
     <td align="left"  width="600px"><sub>Fluid particles and fluid particle debug info.</sub></td>
   </tr>
