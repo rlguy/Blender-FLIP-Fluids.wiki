@@ -67,14 +67,10 @@ This error is caused by a conflict with the Blend4Web addon. You will need to di
 
 This error can be caused by placing the FLIP Fluids addon files in the incorrect location, such as directly in the ```scripts/addons``` directory instead of in the correct ```scripts/addons/flip_fluids_addon``` subfolder. To fix this error, delete the file ```scripts/addons/types.py``` which is causing a conflict with Blender's script files.
 
-#### Installation errors or simulation errors in Blender 2.80
-
-Update to a newer version of Blender 2.80.  Blender 2.80 is constantly changing and we try to keep up with these changes to continue supporting Blender 2.80. Sometimes a version of the FLIP Fluids addon is only compatible with newer versions of Blender 2.80.
-
-If you still receive the error, please contact us at flip.fluids@gmail.com or [file a bug report](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Guidelines-for-Reporting-Bugs-and-Issues) with the error message.
-
-Tip: you may retrieve the full error message by opening the Blender System Console. You can open this in Windows with Blender > Window > Toggle System Console or on Linux/MacOS by running Blender from the terminal.
-
 #### Uninstallation error: '_[WinError 5]_ Access is Denied'
 
 This error means that the fluid engine is in use and Blender is unable to remove it. Simply restart Blender and try again.
+
+#### Other Installation Errors
+
+Contact us on the Blender Market or at flip.fluids@gmail.com. Please include the full error message. Error popups may not show the full error details. You can retrieve the full error message by opening the Blender System Console. You can open this in Windows with Blender > Window > Toggle System Console or on Linux/MacOS by running Blender from the terminal.
