@@ -24,6 +24,7 @@ The **FLIP Fluids** simulator was created to improve on many aspects of Blender'
     * [Episode Four: Splash Along a Path](https://youtu.be/ED1JA6iNs_U)
     * [Episode Five: Fluids and Fracturing](https://youtu.be/oU8MFHH6FxE)
     * [Episode Six: Wetmaps in Blender 2.8](https://youtu.be/GYGNoTmZSN0)
+    * [Episode Seven: Buoyancy Tricks](https://youtu.be/JyfMQ6RX6nA)
 
 #### Settings Documentation
 
