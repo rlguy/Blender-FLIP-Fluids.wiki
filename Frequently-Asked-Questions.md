@@ -84,6 +84,8 @@ Source code files will state their license at the top of the file. Assets will i
 
 The fluid simulator is not able to affect the motion of rigid body objects. Obstacle objects can push around the fluid, but fluid is not able to push around obstacles. This is because there is not a way to communicate fluid forces with Blender's rigid body simulator.
 
+However, there are some convincing tricks that you can use to create the illusion of buoyancy where objects are floating around on your liquid surface. See this episode of our tutorial series for a detailed guide and example animations: [Episode Seven: Buoyancy Tricks](https://youtu.be/JyfMQ6RX6nA).
+
 ***
 
 ### Can the FLIP Fluids simulator be used to produce scientific/engineering simulations?
