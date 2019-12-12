@@ -142,9 +142,7 @@ To update the simulation settings, such as frame range, you will need to tell th
 
 ### Difficulty achieving small scale fluid effects with small _World Size_
 
-The FLIP simulation method excels at large scale fluid effects, ~but can lack in realism for small-scale fluid effects. This is due to the lack of surface tension forces in the simulation method, which play a larger role in small scale fluid effects.~ Note: a surface tension feature has now been added and is included in version 1.0.5 or later (and in experimental builds). [[See surface tension examples|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions#surface-tension-examples]].
-
-There can be issues with running a simulation with a small domain or small [[World Size|Domain-World-Settings#world-size]] setting (less than 1m). It is common in fluid simulation not to use real world scales for small scale effects. This is due to how math is processed in the computer. With computations, there is a limited amount of precision in the math and small scales can lead to very small numbers which require too much precision and cause problems in the fluid physics solver. In fluid simulation, you will often need to work around the limitations of the solver and use scales/values that do not make sense physically. For a small scale effect, it is recommended to use a large domain size and alter the timing or gravity value to achieve the animation speed and look that you want to achieve.
+See our tips on **[[simulating small scale fluid effect|Domain-World-Settings#tips-on-simulating-small-world-sizes]]**.
 
 ---
 
