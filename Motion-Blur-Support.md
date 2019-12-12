@@ -1,6 +1,15 @@
-_**Notice: As of version **1.0.5**, motion blur rendering is no longer supported due to limitations of the Blender software and large complications with using this feature in practice.**_
+This page documents the current status of motion blur support.
 
-This document will detail the current state of the FLIP Fluids motion blur feature.
+FLIP Fluids motion blur rendering is not currently supported due to limitations of the Blender software. Blender does not provide a method for a user or an addon/script to specify motion blur vectors on meshes that change topology between frames (such as fluids). We are actively looking for solutions and workarounds and hope to be able to support this as a feature in the future.
+
+## Potential Workarounds for the Future
+
+- **Export motion blur data into an Alembic cache**. Blender developers are working on adding support for rendering motion blur data attached to an Alembic (.abc) cache: [Cycles: add support for rendering deformation motion blur from Alembic caches.](https://developer.blender.org/D2388). As of October 2019, there has been some recent developer activity on this feature. A potential workaround would be for us to add a feature to export the FLIP Fluids cache as an Alembic cache that contains motion blur data. Note: this would require us to develop our own Alembic exporter external to Blender's exporter since the internal exporter would not support exporting motion blur data.
+- **Implement whitewater particles as a Blender particle system**. Particle systems can be rendered with motion blur. The Blender Python API is currently not flexible enough for us to directly control the motion of a custom particle system for the whitewater feature. For this reason, the whitewater particles are implemented as vertex meshes, but unfortunately these cannot be rendered with motion blur. A workaround could be to have the simulator store (or convert) the whitewater simulation directly as a Blender Particle System Cache. This may require some reverse-engineering in order to understand the format of the particle system cache files. A downside of this method is that there can be some severe performance penalties for particle caches with a large amount of whitewater particles. Particle system cache files are much larger than our own compact file format and can lead to slow frame loading. However, this route may still be very useful for smaller amounts of whitewater.
+
+## A Failed Workaround
+
+_**Notice: As of version **1.0.5**, motion blur rendering is no longer supported due to limitations of the Blender software and large complications with using this feature in practice.**_
 
 At this moment, the Blender Python API does not offer a simple method to send motion blur data to cycles for rendering. FLIP Fluids motion blur support was implemented using the following workaround:
 
