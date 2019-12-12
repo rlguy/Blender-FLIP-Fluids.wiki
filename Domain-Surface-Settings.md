@@ -85,6 +85,14 @@ See this image post for a comparison between meshing modes: [Twitter: FLIPFluids
   </tr>
 <table>
 
+#### Which offset mode to use?
+
+The choice meshing offset mode will affect how the fluid-solid interface appears when rendering your simulation. In general we recommend:
+
+- **Inside Surface** - Use when the obstacle is opaque and the fluid is transparent. This will result in a more clear and bright obstacle underneath the liquid. If _Outside Surface_ is chosen for this case, the obstacle can often look too dark.
+- **On Surface** - Use when both the obstacle and fluid are opaque or if the obstacle is not rendered. If this option is chosen when either the surface or obstacle is transparent, artifacts at the fluid-solid interface may appear due to z-fighting.
+- **Outside Surface** - Use when both the obstacle and fluid are transparent or if the obstacle is transparent and the fluid is opaque. If _Inside Surface_ is chosen for this case, the fluid penetration of the obstacle will be apparent.
+
 ### Mesh Smoothing
 - To produce a smoother mesh surface, try adding a [Blender Smooth Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/smooth.html) to the fluid surface object.
 - When the meshing subdivision level is set higher than 0, you might start seeing bumps in the surface mesh. This is caused by individual fluid particles being defined due to higher mesh quality. To smooth out these bumps, increase the number of repetitions using a smooth modifier.
