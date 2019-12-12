@@ -7,16 +7,26 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 ### World Size
 
+The simulation world size is an important factor for realistic and predictable results in simulation. The world size tells the simulator how large the domain space should be. Setting an appropriate scale will ensure that your fluid moves at realistic speeds and can make the difference between simulating a small mug of coffee and a large section of a beach.
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable World Scaling</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable the domain to be scaled to a real world size.</sub></td>
+    <td align="left"  width="600px"><sub>Enable the domain to be scaled to a real world size. If this option is disabled, the simulator will use the default scale of 1 Blender Unit = 1 Meter.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>World Size</sub></b></td>
     <td align="left"  width="600px"><sub>Scale the domain size to this value in meters. The longest side of the domain bounding box will be scaled to fit this value. This setting is only active if <b>Enable World Scaling</b> is enabled.</sub></td>
   </tr>
 </table>
+
+#### Tips on simulating small world sizes
+
+The FLIP simulation method excels at simulating large splashy bodies of water and the default settings are set up nicely for these types of large scale scenarios. For small world sizes that are roughly less than 0.5 meters, you may need to adjust some settings to achieve better results. Here are some tips on how to improve setups when using small world scales:
+- The FLIP simulation method is naturally chaotic and splashy, which may not be ideal for small fluids. Increasing the [[PIC/FLIP Ratio in the Advanced Settings Panel|Domain-Advanced-Settings#simulation-stability]] will help calm down your fluids to look more realistic at small scales.
+- Smaller world scales can often take longer to to compute. This is because computation time can be proportional to how quickly the fluid moves through the domain. Smaller scale fluids will move more quickly through the domain compared to large scale fluid. When fluid is moving quickly, the simulator will need to process extra substeps per frame in order to keep the simulation stable and accurate. See this documentation topic int he FLIP Fluid Advanced panel for a more in depth explanation on substeps: [[What are substeps, and how do the min, max, and CFL parameters relate to each other?|Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other]].
+- Small scale fluid effects are often animated in slow motion. At real-time speeds, small fluid effects will often move a large distance between frames which can result in a loss of visual detail for the viewer. Simulating in slow motion can help show the beautiful motion of your simulated fluid. Another benefit of slow motion fluid simulations is that they can be quicker to process due to less motion between frames resulting in a lower number of substeps (see above tip). The speed of the simulation can be adjusted using the [[Speed parameter in the FLIP Fluid Simulation panel|Domain-Simulation-Settings#time-settings]].
+- As simulation scales become smaller, simulating surface tension forces become more important for realism. [[See the surface tension documentation below|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#surface-tension]].
 
 ### Gravity
 
