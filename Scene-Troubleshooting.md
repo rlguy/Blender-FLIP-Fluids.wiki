@@ -33,6 +33,14 @@ High quality fluid simulations are known to take a long time to compute, but the
   - **Surface tension and sheeting solver** - These features are usually only applicable to small scale fluid effects. Enabling these features in large scale fluid effects will add a lot of simulation time and the effect on the simulation will often not be very noticeable.
 - Are you able to lower your domain resolution? Not all simulation effects need to be incredibly detailed. If you can get away with simulating at a lower resolution, this will help speed up baking.
 
+#### Exporting animated objects are taking a long time!
+
+When any FLIP Fluid objects have the _Export Animated Mesh_ option enabled, the addon will need to export this animation frame by frame. Here are some reasons why this process could be taking a long time:
+- Does your object need to be exported as an animated mesh? The _Export Animated Mesh_ option is only needed for objects that have animation more complex than than keyframed location/rotation/scale or f-curve animation, such as armatures or parented objects. The addon will be able export simple keyframed animation very quickly.
+- Do your animated objects contain a lot of geometry? Excessive geometry can take more time to export. If your exported mesh sizes are a few megabytes each frame, this can really add up and take a long time to export! **Tip:** you can view detailed info on the export size and progress by enabling the [[Display Console Output (Debug panel)|Domain-Debug-Settings#misc-debug-settings]] option and opening the Blender System Console. This window can be opened on Windows with **Blender > Window > Toggle System Console** or on MacOS/Linux by launching Blender from the command line.
+- Don't want to take the time to re-export when starting a new bake? If your animated object has already been exported and the motion hasn't changed, you can skip re-exporting this object by enabling the [[Skip animated mesh re-export|Domain-Simulation-Settings#settings-and-mesh-export]] option for the object.
+- Is playback slow in your scene? To export animated meshes, Blender needs to evaluate and playback each frame in order to fully evaluate the object meshes. If you have other baked data or objects in your scene that take a long time to evaluate, disabling these objects from loading (such as by disabling modifiers) will speed up playback, and thus will speed up animated mesh export.
+
 ---
 
 ### Thin obstacles, leaking fluid
