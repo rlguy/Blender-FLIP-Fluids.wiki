@@ -52,9 +52,10 @@ Fluid leaking through thin obstacles is a common issue with FLIP simulations. Th
 3. **Use a thick object for simulation and a thin object for rendering** - This will depend on what kind of animation you are trying to achieve.
 4. **Reduce the CFL Safety Factor number ([[Advanced Panel|Domain-Advanced-Settings]])** - This will limit how far fluid can move in a time step and may prevent fluid from passing through the obstacle.
 
-For the obstacle to work correctly within the simulator, the object geometry must be **[[Manifold|Manifold-Meshes]]**.
-
-See the first tip in our **[10 Tips to Improve Your FLIP Fluids Workflow in Blender](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow)** article/video for tips to debug issues with obstacle objects.
+Related Resources:
+- For the obstacle to work correctly within the simulator, the object geometry must be **[[Manifold|Manifold-Meshes]]**.
+- See the first tip in our **[10 Tips to Improve Your FLIP Fluids Workflow in Blender](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow)** article/video for tips to debug issues with obstacle objects.
+- Depending on our simulation scenario, you may be able to avoid all issues related to thin obstacle objects using the **[[Inverse Obstacle Workflow|Obstacle-Inverse-Workflow]]**.
 
 ---
 
