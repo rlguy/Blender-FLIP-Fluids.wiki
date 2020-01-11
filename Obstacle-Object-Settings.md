@@ -10,7 +10,7 @@ Parameters
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Inverse</sub></b></td>
-    <td align="left"  width="600px"><sub>Turn the object 'inside-out' within the simulation. The inside of the object will become hollow while the outside will become solid.</sub></td>
+    <td align="left"  width="600px"><sub>Turn the object 'inside-out' within the simulation. The inside of the object will become hollow while the outside will become solid. This option can be used to contain fluid inside of a shape. See the <b><a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Inverse-Workflow">Inverse Obstacle Workflow</a></b> documentation topic for how to use this option in your projects.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Export Animated Mesh</sub></b></td>
