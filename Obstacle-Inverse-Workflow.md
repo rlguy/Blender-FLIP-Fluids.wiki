@@ -16,7 +16,7 @@ So you want to simulate a fluid flow within a closed pipe or network of pipes. L
 
 ![alt text](http://rlguy.com/blender_flip_fluids/images/obstacle_inverse_workflow/pipe_hollow_model.jpg "Hollow Pipe Model")
 
-This method of simulating a pipe can work, but it is possible to into problems when you start simulating your liquid. You might find that the liquid is leaking through the thin obstacle walls!
+This method of simulating a pipe can work, but it is possible to run into problems when you start simulating your liquid. You might find that the liquid is leaking through the thin obstacle walls!
 
 ![alt text](http://rlguy.com/blender_flip_fluids/images/obstacle_inverse_workflow/pipe_thin_wall_leaking.jpg "Hollow Pipe Model Leaking")
 
