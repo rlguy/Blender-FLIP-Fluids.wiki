@@ -98,11 +98,11 @@ If you are unclear whether a setting must be set before baking, the top of the d
 
 ## How large should I make my domain object?
 
-Ideally, the domain should be as small as possible. The domain should fit tightly around the fluid effect that you are trying to achieve. A tight fitting domain maximizes performance.
+Ideally, the domain should fit as tightly as possible around the fluid effect that you are trying to achieve. A tight fitting domain maximizes performance.
 
-Why should I make my domain smaller? The simulator makes calculations over the entire domain/grid volume. If there is a lot of empty space in the domain, this can lead to more calculations and longer simulation times.
+Why should I make my domain fit more tightly around the effect? The simulator makes calculations over the entire domain/grid volume. If there is a lot of empty space in the domain, this can lead to more calculations and longer simulation times.
 
-A smaller domain will also concentrate the grid resolution. A smaller domain at the same resolution will have smaller grid cells. This can help obstacles show up better on the grid. This will also increase grid cell coverage for fluid generating objects, leading to larger amounts of fluid and more fluid can help produce high quality motion. See the first topic in our ['10 Tips' article/video](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow) to learn more about the simulation grid and how to visualize and debug the grid.
+A tighter fitting domain will also concentrate the grid resolution. A tighter fitting domain at the same resolution will have smaller grid cells. This can help obstacles show up better on the grid. This will also increase grid cell coverage for fluid generating objects, leading to larger amounts of fluid and more fluid can help produce high quality motion. See the first topic in our ['10 Tips' article/video](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow) to learn more about the simulation grid and how to visualize and debug the grid.
 
 ### Tips on reducing domain size
 - Is your fluid never going to reach the top of your domain? Reduce empty space by lowering the domain ceiling.
