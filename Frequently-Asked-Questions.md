@@ -38,7 +38,7 @@ If you have purchased the addon without an account, then you can use the Blender
 
 ### I have purchased the FLIP Fluids addon, but the product is not in my account orders.
 
-See this help topic for how to retrieve your product purchase: [Blender Market Support: How to retrieve your purchase](https://support.blendermarket.com/buying/how-to-retrieve-your-purchase).
+See this help topic for how to retrieve your product purchase: [Blender Market Support: How to retrieve your purchase](https://support.blendermarket.com/article/16-how-to-retrieve-your-purchase).
 
 If you are still experiencing issues related to purchase orders or product downloads, you will need to contact the Blender Market administrators to resolve the problem. You may contact the Blender Market administrators at https://support.blendermarket.com/ by clicking the orange chat icon at the bottom right of the screen.
 
