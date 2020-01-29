@@ -16,7 +16,7 @@ Don't know where to start in the wiki? Here is a collection of our most recommen
 
 | | |
 | --- | --- |
-| **[How large should I make my domain object?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Object-Settings#how-large-should-i-make-my-domain-object)** | A domain that fits as tight as possible around your fluid effect maximizes detail and performance |
+| **[How large should I make my domain object?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Object-Settings#how-large-should-i-make-my-domain-object)** | A domain that fits as tight as possible around your fluid effect maximizes detail and performance. |
 | **[Why is manifold geometry important?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Manifold-Meshes)** | For objects to work correctly within the simulator, their geometry must be manifold/closed/watertight. |
 | **[The Importance of Scale](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#world-size)** | Setting an appropriate scale will ensure that your fluid moves at realistic speeds and can make the difference between simulating a small mug of coffee and a large section of a beach. |
 | **[Containing Fluid Inside of an Object](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Inverse-Workflow)** | Easily contain fluid inside of an object using our _Obstacle Inverse Workflow_. |
