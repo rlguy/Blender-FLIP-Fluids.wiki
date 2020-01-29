@@ -2,7 +2,14 @@ It is possible to render a FLIP Fluids simulation from the command line without 
 
 Rendering from the command line has been found to be the most stable way to render large amounts of simulation data and can prevent crashes, issues involving missing transformations and incorrect display, and other odd rendering behaviour.
 
-## Rendering a Simulation
+## Automatically Starting a Command Line Render
+
+If you are using the Windows operating system, the FLIP Fluids addon contains an operator to automatically launch a command line window to start rendering the animation.
+1. Save your .blend file
+2. Open the FLIP Fluids toolshelf menu (Hotkey **n** in Blender 2.8, Hotkey **t** in Blender 2.79).
+3. Click the **Launch Render** operator.
+
+## Manually Starting a Command Line Render
 
 This method will render your .blend file exactly as if you had pressed the _Animation_ operator within the Blender render properties panel.
 
