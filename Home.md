@@ -10,6 +10,23 @@ The **FLIP Fluids** simulator was created to improve on many aspects of Blender'
 
 ## User Documentation
 
+#### The Most Important Documentation Topics
+
+Don't know where to start in the wiki? Here is a collection of our most recommended topics to help you learn how to use the FLIP Fluids simulator effectively.
+
+| | |
+| --- | --- |
+| **[How large should I make my domain object?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Object-Settings#how-large-should-i-make-my-domain-object)** | A domain that fits as tight as possible around your fluid effect maximizes detail and performance |
+| **[Why is manifold geometry important?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Manifold-Meshes)** | For objects to work correctly within the simulator, their geometry must be manifold/closed/watertight. |
+| **[The Importance of Scale](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#world-size)** | Setting an appropriate scale will ensure that your fluid moves at realistic speeds and can make the difference between simulating a small mug of coffee and a large section of a beach. |
+| **[Containing Fluid Inside of an Object](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Inverse-Workflow)** | Easily contain fluid inside of an object using our _Obstacle Inverse Workflow_. |
+| **[Simulation baking is taking too long to compute!](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute)** | Tips for optimizing your simulation set up to improve performance. |
+| **[How to debug problems with obstacles](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow)** | The first tip in this article/video will teach you how the FLIP Fluids debugging tools can be used to diagnose issues with your obstacle objects. |
+| **[What are substeps?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other)** | Fluid simulations are calculated by taking small steps through time. The smaller the timestep, the more accurate the simulation. Sometimes multiple substeps/timesteps during a frame are needed. |
+| **[What does the Inflow Constrain Fluid Velocity option do?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Inflow-Constrain-Fluid-Velocity-Additional-Notes)** | A powerful Inflow option that has applications in slowing down inflow emission, pushing around fluid when submerged, or filling up a tank when submerged. |
+| **[How to export to Alembic (.abc) for render farms](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Alembic-Export-Support)** | Not all render farms support the FLIP Fluids addon. Here is how to export the FLIP Fluids simulation to the Alembic format for use on render farms. |
+| **[Rendering from the Command Line](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Rendering-from-the-Command-Line)** | Are you rendering a huge simulation? Rendering from the command line is the quickest and most stable way to render massive animations in Blender, and it's easier than you may think! |
+
 #### Guides and Info
 
 * [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
