@@ -18,7 +18,7 @@ When this option is disabled, spawned fluid immediately begins dropping to the g
 
 ### Pushing Around Fluid When Submerged
 
-Inflow object only emit fluid where there is empty space. When this option is disabled, the inflow will do nothing when completely submerged. By enabling this option, you can use a submerged inflow to push around fluid, since this option forces fluid to match its emission velocity. 
+Inflow objects only emit fluid where there is empty space. When this option is disabled, the inflow will do nothing when completely submerged. By enabling this option, you can use a submerged inflow to push around fluid, since this option forces fluid to match its emission velocity. 
 
 [Here is a simple example animation](https://gfycat.com/EuphoricMedicalBarasinga) of how a submerged inflow can circulate fluid around a domain.
 
