@@ -42,3 +42,7 @@ You can also reset a simulation from the command line! You would run the same co
 import bpy
 bpy.ops.flip_fluid_operators.reset_bake()
 ```
+
+## Related Links
+- For instructions on how to render a simulation from the command line, see this document: **[[Rendering from the Command Line|Rendering-from-the-Command-Line]]**.
+- For more information on using Blender from the command line, see the [**Blender Command Line documentation**](https://docs.blender.org/manual/en/latest/advanced/command_line/render.html).
