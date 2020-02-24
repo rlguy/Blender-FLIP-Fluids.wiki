@@ -30,7 +30,7 @@ A solution is to create an actual pipe! In real life, a tank would be filled usi
 
 <p align="center"><img width="600px" src="http://rlguy.com/blender_flip_fluids/images/constrain_fluid_velocity_pipe_example.jpg"></p>
 
-_**Important Note:** That gap between the inflow and the back of the 'pipe' is necessary for fluid to flow. If there was no gap, the fluid simulation solver would treat the fluid is if it was stuck against a vacuum and the fluid would 'stick' to the back of the pipe._
+_**Important Note:** That gap between the inflow and the back of the 'pipe' is necessary for fluid to flow. If there was no gap, the fluid simulation solver would treat the fluid is if it was stuck against a vacuum and the fluid would 'stick' to the back of the pipe. It can be a good idea to additionally place an outflow at the back of the pipe to ensure that there is always an airgap and fluid does not fill the gap._
 
 Using this pipe setup, the inflow is now able to push out fluid and fill up the tank, even when submerged. The pipe object that surrounds the inflow prevents outside fluid from entering the inflow object and being recirculated.
 
