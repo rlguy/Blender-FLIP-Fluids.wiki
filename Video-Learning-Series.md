@@ -1,30 +1,41 @@
-### Episodes
+### FLIP Fluids addon: The Complete Guide
 
-In this video learning series, Dennis Fassbaender will teach you how to use the **FLIP Fluids** addon for Blender!
+As Blender 2.8 updated with a new GUI we will be updating our Creative Learning Series videos with a new series **FLIP Fluids addon: The Complete Guide** that focuses on settings, features, and how to use them! In addition to this new series, the Creative Learning Series will also continue using Blender 2.8.
+
+If you are new to FLIP Fluids or Blender 2.8, start with this series! Further videos about all functions in detail are already in production.
 
 <table>
 <tr>
-<td width="45%"><a href="https://youtu.be/Gg2-cDs6qYk"><b>Episode One: Get Started</b></a></td><td>Learn the basics! How to install the addon and use <b>FLIP Fluid</b> objects to create simple simulations.</td>
+<td width="45%"><a href="https://youtu.be/eaU9vb63lGw"><b>Episode 1: How to Get Started</b></a></td><td>Learn the basics! How to install the FLIP Fluids addon or [Free Trial](), as well as how to run and render a simulation.</td>
+</tr>
+</table>
+
+Please subscribe to our new [FLIP Fluids YouTube Channel](https://www.youtube.com/channel/UCmlO5parqQpt16odILsWx5w).
+
+### BlenderPhysics: Creative Learning Series
+
+In this video learning series, Dennis Fassbaender will teach you how to use the **FLIP Fluids** addon for Blender to help you create beautiful and creative simulations!
+
+<table>
+<tr>
+<td width="45%"><a href="https://youtu.be/Gg2-cDs6qYk"><b>Episode One: Get Started (Blender 2.79)</b></a></td><td>Learn the basics! How to install the addon and use <b>FLIP Fluid</b> objects to create simple simulations.</td>
 </tr>
 <tr>
-<td width="45%"><a href="https://youtu.be/RknFvqTlMJQ"><b>Episode Two: Create a Magic Scene</b></a></td><td>In this episode you will learn about using rigid body obstacles and how to make a very magical glowing whitewater effect!</td>
+<td width="45%"><a href="https://youtu.be/RknFvqTlMJQ"><b>Episode Two: Create a Magic Scene (Blender 2.79)</b></a></td><td>In this episode you will learn about using rigid body obstacles and how to make a very magical glowing whitewater effect!</td>
 </tr>
 <tr>
-<td width="45%"><a href="https://youtu.be/7_ufHGwhzDA"><b>Episode Three: SlowMotion Sphere</b></a></td><td>In this episode you will learn how to create a very cool slow motion fluid effect of a bullet passing through a sphere of water!</td>
+<td width="45%"><a href="https://youtu.be/7_ufHGwhzDA"><b>Episode Three: SlowMotion Sphere (Blender 2.79)</b></a></td><td>In this episode you will learn how to create a very cool slow motion fluid effect of a bullet passing through a sphere of water!</td>
 </tr>
 <tr>
-<td width="45%"><a href="https://youtu.be/ED1JA6iNs_U"><b>Episode Four: Splash Along a Path</b></a></td><td>In this episode, you will learn how to create a splashing, swirling, fluid effect around a soda can using an inflow following a curve!</td>
-</tr>
-<td width="45%"><a href="https://youtu.be/7_ufHGwhzDA"><b>Episode Three: SlowMotion Sphere</b></a></td><td>In this episode you will learn how to create a very cool slow motion fluid effect of a bullet passing through a sphere of water!</td>
+<td width="45%"><a href="https://youtu.be/ED1JA6iNs_U"><b>Episode Four: Splash Along a Path (Blender 2.79)</b></a></td><td>In this episode, you will learn how to create a splashing, swirling, fluid effect around a soda can using an inflow following a curve!</td>
+<tr>
+<td width="45%"><a href="https://youtu.be/oU8MFHH6FxE"><b>Episode Five: Fluids and Fracturing (Blender 2.79)</b></a></td><td>In this episode, you will learn how to combine a <a href="http://blenderphysics.com/fracturemodifier/">Fracture Modifier</a> simulation with a FLIP Fluids simulation!</td>
 </tr>
 <tr>
-<td width="45%"><a href="https://youtu.be/oU8MFHH6FxE"><b>Episode Five: Fluids and Fracturing</b></a></td><td>In this episode, you will learn how to combine a <a href="http://blenderphysics.com/fracturemodifier/">Fracture Modifier</a> simulation with a FLIP Fluids simulation!</td>
+<td width="45%"><a href="https://youtu.be/GYGNoTmZSN0"><b>Episode Six: Wetmaps (Blender 2.8)</b></a></td><td>Now you have your liquid flowing, but how do you make your surfaces look 'wet'? With wetmaps! In this episode, you will learn how to use Blender's dynamic paint features to realistically wet the surfaces that your fluid touches.</td>
 </tr>
 <tr>
-<td width="45%"><a href="https://youtu.be/GYGNoTmZSN0"><b>Episode Six: Wetmaps in Blender 2.8</b></a></td><td>Now you have your liquid flowing, but how do you make your surfaces look 'wet'? With wetmaps! In this episode, you will learn how to use Blender's dynamic paint features to realistically wet the surfaces that your fluid touches.</td>
-</tr>
-<tr>
-<td width="45%"><a href="https://youtu.be/GYGNoTmZSN0"><b>Episode Seven: Buoyancy Tricks</b></a></td><td>In this episode, we will present a workflow for how you can fake the illusion of floating objects using simple tricks!</td>
+<td width="45%"><a href="https://youtu.be/GYGNoTmZSN0"><b>Episode Seven: Buoyancy Tricks (Blender 2.8)</b></a></td><td>In this episode, we will present a workflow for how you can fake the illusion of floating objects using simple tricks!</td>
 </tr>
 </table>
 
