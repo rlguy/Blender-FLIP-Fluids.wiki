@@ -35,14 +35,7 @@ Don't know where to start in the wiki? Here is a collection of our most recommen
 * [[Frequently Asked Questions|Frequently-Asked-Questions]]
 * [[Scene Troubleshooting|Scene-Troubleshooting]]
 * [[Example Scene Descriptions|Example-Scene-Descriptions]]
-* [[Video Tutorial Series|Video-Learning-Series]]
-    * [Episode One: Get Started](https://youtu.be/Gg2-cDs6qYk)
-    * [Episode Two: Create a Magical Scene](https://youtu.be/RknFvqTlMJQ)
-    * [Episode Three: SlowMotion Sphere](https://youtu.be/7_ufHGwhzDA)
-    * [Episode Four: Splash Along a Path](https://youtu.be/ED1JA6iNs_U)
-    * [Episode Five: Fluids and Fracturing](https://youtu.be/oU8MFHH6FxE)
-    * [Episode Six: Wetmaps in Blender 2.8](https://youtu.be/GYGNoTmZSN0)
-    * [Episode Seven: Buoyancy Tricks](https://youtu.be/JyfMQ6RX6nA)
+* **[[Video Tutorial Series|Video-Learning-Series]]**
 
 #### Settings Documentation
 
