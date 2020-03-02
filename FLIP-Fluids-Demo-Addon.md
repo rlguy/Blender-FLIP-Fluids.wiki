@@ -9,16 +9,9 @@ Want to try FLIP Fluids addon before buying the full [Blender Market Product](ht
 
 ### System Requirements
 - Windows, MacOS, or Linux operating system
-- Blender 2.79, 2.80*, 2.81 (64-bit)
+- Blender 2.79, 2.8+ (64-bit)
 - CPU 64-bit Intel® or AMD® multi-core processor
 - 8 GB RAM minimum, 16 GB or more of RAM memory is highly recommended
-
-
-#### *Blender 2.80 is not fully supported
-
-Blender 2.80 is not fully supported due to severe bugs within Blender 2.80. These bugs can cause frequent crashes when using the FLIP Fluids addon. [Blender version 2.81](https://www.blender.org/download/) or later is recommended.
-
-[[See this topic for the known issues in Blender 2.80|Blender-2.8-Support]]
 
 ### Getting Started
 
