@@ -1,18 +1,12 @@
-<sub><b><i>Notice: As of August 7th, 2018 there will be a hold placed on proposing feature requests. This hold will be lifted once we finish working through some of the current popular feature requests. Feature requests at this time will not be accepted. Thank you for your patience.</i></b></sub>
+This document will detail guidelines on how to make a feature request for the **FLIP Fluids** addon. If you have an idea for a useful feature, or would like something changed within the addon, please let us know! 
 
-This document will detail guidelines on how to make a feature request for the **FLIP Fluids** addon. If you have an idea for a useful feature, or would like something changed within the addon, please let us know!
+To make a feature request, you may contact us through Blender Market messaging system, through email at flip.fluids[at]gmail.com, on our [Blender Artists thread](https://blenderartists.org/t/flip-fluids-addon-a-liquid-fluid-simulation-tool-for-blender/702503), or through our [Facebook](https://www.facebook.com/FLIPFluids) and [Twitter](https://twitter.com/FlipFluids).
 
-To make a feature request, you must contact us through the Blender Market messaging system.
+Feature requests will currently not be accepted on our [GitHub issue tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues). Please use the issue tracker only for bugs and issues.
 
 ## Guidelines
 
-The following guidelines will give you some tips for how to present a feature request to us. If your request does not adhere to the following guidelines, or you do not provide enough information, you may be asked to clarify some details or resubmit your request. If you have any questions on how to request a feature, please do not hesitate to ask us on the Blender Market or through email at _flip.fluids[at]gmail.com_!
-
-### Avoid Duplicates
-
-Before making a feature request, check the [FLIP Fluids Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues) on GitHub to make sure that your request does not already exist. Please check both open and closed feature requests. You may use [this filter](https://github.com/rlguy/Blender-FLIP-Fluids/issues?q=is%3Aissue+label%3Afeature+is%3Aopen) to view all feature requests that are open or closed.
-
-If you are interested in a feature request that is already listed on the issue tracker, feel free to comment or react with a 'thumbs up' emoji! This will let us know what features are in demand and what we should begin to add next. 
+The following guidelines will give you some tips for how to present a feature request to us. Clear and descriptive feature requests will help us understand the request and the requirements of the request.
 
 ### Be Descriptive
 
