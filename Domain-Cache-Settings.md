@@ -22,23 +22,19 @@ Parameters
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Move</sub></b></td>
-    <td align="left"  width="600px"><sub>Move the cache directory to the specified directory.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Rename</sub></b></td>
-    <td align="left"  width="600px"><sub>Rename the cache directory to the specified name.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Copy</sub></b></td>
-    <td align="left"  width="600px"><sub>Copy the contents of the cache directory to the specified directory.</sub></td>
-  </tr>
-  <tr>
     <td align="right" width="200"><b><sub>Free</sub></b></td>
-    <td align="left"  width="600px"><sub>Delete cache files excluding logfiles.</sub></td>
+    <td align="left"  width="600px"><sub>Delete cache files excluding logfiles and exported settings/meshes.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Clear Logfiles</sub></b></td>
+    <td align="right" width="200"><b><sub>Clear log files</sub></b></td>
     <td align="left"  width="600px"><sub>Enable this option to also delete logfiles when freeing the cache directory.</sub></td>
   </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Clear export files</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable this option to also delete exported simulation settings and exported meshes when freeing the cache directory.</sub></td>
+  </tr>
 </table>
+
+### Moving, renaming, and copying the cache
+
+Moving, renaming, or copying your cache directory is simple! Use your operating system's filebrowser for these operations. Just remember to update your **Cache Directory** to the updated name or location in the panel settings. The addon will automatically load the new cache data into your scene quickly.
