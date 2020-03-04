@@ -38,6 +38,53 @@ See this documentation topic for tips on how to optimize your simulation setup: 
 
 It is possible to bake a simulation from the command line. See the [[Baking from the Command Line|Baking-from-the-Command-Line]] documentation for details.
 
+### Domain Resolution Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Resolution</sub></b></td>
+    <td align="left"  width="600px"><sub>The domain grid resolution. This value specifies the number of grid cells on the longest side of the domain bounding box. See the [[Debug Panel for grid visualization tools|Domain-Debug-Settings#grid-display-settings]].<br><b><i>Related Topic:</i></b> [[How to size your domain to maximize grid detail and simulation performance|Domain-Object-Settings#how-large-should-i-make-my-domain-object]].</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Preview Resolution</sub></b></td>
+    <td align="left"  width="600px"><sub>The resolution to use for generating lower quality meshes for the preview fluid surface.<br><b><i>Notes:</i></b> If set too low, the preview mesh may not be detailed enough to capture any details of full resolution simulation and may not be a usable representation of the final mesh. In most cases, it is recommended to use a preview resolution that is half that of the full resolution. Increasing preview resolution will not take longer to simulate, but will increase cache size.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Use Recommended Preview Resolution</sub></b></td>
+    <td align="left"  width="600px"><sub>Automatically set preview resolution based on recommendations.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Lock Cell Size</sub></b></td>
+    <td align="left"  width="600px"><sub>Lock the current grid cell size. If the domain bounding box is scaled to a different size, the domain <b>Resolution</b> will be automatically updated to maintain the current grid cell size when this option is enabled.<br>
+<b><i>TIP:</i></b> enable this setting to maintain the same level of simulation detail when scaling the domain smaller/larger.</sub></td>
+  </tr>
+</table>
+
+### Time Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Frame Rate Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>The frame rate that will be used in the simulation.<br>
+<b>Scene</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use the frame rate defined in the Blender Render/Output properties.<br>
+<b>Custom</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use a custom defined frame rate.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Frame Rate</sub></b></td>
+    <td align="left"  width="600px"><sub>Frame rate value to use if <b>Frame Rate Mode</b> is set to <b>Custom</b>. The frame rate is in frames per second</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Speed</sub></b></td>
+    <td align="left"  width="600px"><sub>Scale the frame timestep by this value. If set to less than 1.0, the simulation will appear in slow motion. If set to greater than 1.0, the simulation will appear sped up.</sub></td>
+  </tr>
+</table>
+
+## More Bake Settings
+
+This section will descibe the settings under the expandable **More Bake Settings** section.
+
 ### Frame Range
 
 <table>
@@ -79,11 +126,12 @@ Before a simulation starts running, the addon exports all simulation settings an
 
 - It is not advised to change the domain resolution. This can lead to unpredictable results.
 - If you want to bake more frames after a simulation ends, you may extend the timeline range. When resuming the baking process, the simulator will finish processing the remaining frames.
-- If you are updating the frame range, make sure to also update the simulation **start** and **end** times so that the simulation continues baking at the correct speed. These times are automatically updated if the **Use Frame Rate** option is enabled.
 
 ### Savestates
 
 A **Savestate** is a set of files that stores the current state of a simulation at the end of a frame. Savestate files are used inside the addon to resume a simulation instead of starting from the beginning. The addon will always store the savestate for the last computed frame. This is how the addon is able resume a simulation where you last left off.
+
+The savestates feature can really help speed up your workflow when you want to see how the effects of changing settings will affect the result in the middle of the simulation. By using this workflow feature effectively and in appropriate situations, you can save a lot of time by avoid having to re-simulate from the beginning of the simulation. This feature is also helpful for correcting errors in the middle of a simulation, such as if you forgot to enable an object as an obstacle for example.
 
 <table>
   <tr>
@@ -105,49 +153,4 @@ A **Savestate** is a set of files that stores the current state of a simulation 
   </tr>
 </table>
 
-### Domain Resolution Settings
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Resolution</sub></b></td>
-    <td align="left"  width="600px"><sub>The domain grid resolution. This value specifies the number of grid cells on the longest side of the domain bounding box. See the [[Debug Panel for grid visualization tools|Domain-Debug-Settings#grid-display-settings]].<br><b><i>Related Topic:</i></b> [[How to size your domain to maximize grid detail and simulation performance|Domain-Object-Settings#how-large-should-i-make-my-domain-object]].</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Preview Resolution</sub></b></td>
-    <td align="left"  width="600px"><sub>The resolution to use for generating lower quality meshes for the preview fluid surface.<br><b><i>Notes:</i></b> If set too low, the preview mesh may not be detailed enough to capture any details of full resolution simulation and may not be a usable representation of the final mesh. In most cases, it is recommended to use a preview resolution that is half that of the full resolution. Increasing preview resolution will not take longer to simulate, but will increase cache size.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Use Recommended Preview Resolution</sub></b></td>
-    <td align="left"  width="600px"><sub>Automatically set preview resolution based on recommendations.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Lock Cell Size</sub></b></td>
-    <td align="left"  width="600px"><sub>Lock the current grid cell size. If the domain bounding box is scaled to a different size, the domain <b>Resolution</b> will be automatically updated to maintain the current grid cell size when this option is enabled.<br>
-<b><i>TIP:</i></b> enable this setting to maintain the same level of simulation detail when scaling the domain smaller/larger.</sub></td>
-  </tr>
-</table>
-
-### Time Settings
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Use Frame Rate</sub></b></td>
-    <td align="left"  width="600px"><sub>Calculate the frame timestep using the <b>Frame Rate</b> value. If this setting is disabled, the <b>Start</b> and <b>End</b> time values will be used to calculate the frame timestep.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Frame Rate</sub></b></td>
-    <td align="left"  width="600px"><sub>Frame rate in frames per second. This setting is only available if <b>Use Frame Rate</b> is enabled.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Start</sub></b></td>
-    <td align="left"  width="600px"><sub>The start time of the first simulation frame in seconds. This setting is only available if <b>Use Frame Rate</b> is disabled.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>End</sub></b></td>
-    <td align="left"  width="600px"><sub>The end time of the last simulation frame in seconds. This setting is only available if <b>Use Frame Rate</b> is disabled.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Speed</sub></b></td>
-    <td align="left"  width="600px"><sub>Scale the frame timestep by this value. If set to less than 1.0, the simulation will appear in slow motion. If set to greater than 1.0, the simulation will appear sped up.</sub></td>
-  </tr>
-</table>
+For an example of how you can use our savestates feature in your workflow, see this blog post: [Weekly Development Notes #8 – Using Savestates In Your Workflow](https://flipfluids.com/weekly-development-notes-8-using-savestates-in-your-workflow-and-blender-2-82-mantaflow-release/)
