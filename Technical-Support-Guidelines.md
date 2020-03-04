@@ -16,11 +16,9 @@ Before requesting help, please read the **[[Guidelines for Requesting Scene Trou
 
 ### Feature Requests
 
-<sub><b><i>Notice: As of August 7th, 2018 there will be a hold placed on proposing feature requests. This hold will be lifted once we finish working through some of the current popular feature requests. Feature requests at this time will not be accepted. Thank you for your patience.</i></b></sub>
+If you have an idea for a useful feature, or would like something changed within the addon, please let us know by making a feature request! To make a feature request, you may contact us through Blender Market messaging system, through email at flip.fluids[at]gmail.com, on our [Blender Artists thread](https://blenderartists.org/t/flip-fluids-addon-a-liquid-fluid-simulation-tool-for-blender/702503), or through our [Facebook](https://www.facebook.com/FLIPFluids) and [Twitter](https://twitter.com/FlipFluids).
 
-If you have an idea for a useful feature, or would like something changed within the addon, please let us know by making a feature request! Feature requests will only be accepted through the [Blender Market messaging system](https://blendermarket.com/products/flipfluids). 
-
-Before making a feature request, please read the **[[Guidelines for Feature Requests Document|Guidelines-for-Feature-Requests]]**.
+For more information on how to propose a feature request, please read the **[[Guidelines for Feature Requests Document|Guidelines-for-Feature-Requests]]**.
 
 ### Have any questions or comments?
 
