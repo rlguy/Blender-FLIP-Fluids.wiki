@@ -3,9 +3,45 @@
 
 ## Stable Releases
 
-The next stable version 1.0.8 is in development. For access to the latest features and improvements, try out the [Experimental Releases](Release-Notes#experimental-releases)!
+The next stable version 1.0.9 is in development and will include an exciting new force fields feature set. To follow our development progress, check out our [FLIP Fluids Weekly Development Blog](http://flipfluids.com/blog)!
 
-- **version 1.0.7a (Nov 27 2019)**
+- **version 1.0.8 (Mar 02 2020)**
+    - Version 1.0.8 is fully supported in Blender 2.79, 2.81, and 2.82. Blender 2.80 is not fully supported due to severe bugs that affect the FLIP Fluids addon (See [Blender 2.8 Support](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Blender-2.8-Support#blender-280-support))
+    - Updated world scaling system to include two scaling modes: Relative and Absolute ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#world-size))
+    - Options to set Start/End timing values in FLIP Fluid simulation panel have been removed (no longer useful)
+    - Added operators for copying command line baking/rendering commands to clipboard (Windows Only)
+    - Operator that automatically launches command line render no longer requires a FLIP Fluids Domain in the scene (Windows Only)
+    - Removed unsafe cache operators (move/copy/rename) from UI. Use your filebrowser for these operations, which is safer.
+    - Removed the Compute Chunks setting (automatic/manual) from the FLIP Fluids surface panel (no longer needed)
+    - Particle Scale will be displayed in red if the value is set to less than 1.0
+    - Gravity mode (Scene or Custom) in the FLIP Fluid World panel has been changed to a horizontal selector
+    - Removed optimization and performance settings from FLIP Fluid Advanced panel (no longer needed)
+    - Fixed: Issue where velocities could be ignored on deformable meshes ([Issue #485](https://github.com/rlguy/Blender-FLIP-Fluids/issues/485))
+    - Fixed: Issue where velocities of animated objects would be ignored if an inverse obstacle was present in the scene
+    - Fixed: Issue that would cause mesh geometry not to export correctly if the Hide from Viewports object option (monitor icon in outliner) is used
+    - Potential fix for 1st frame not rendering whitewater particles
+    - Fixed: Issue where edge split modifiers would not be ignored during mesh export
+    - Fixed: Incorrect default fluid_surface mesh type for OctaneRender
+    - Fixed: Issue where the fluid_surface object could become unrecoverable if deleted within the viewport ([Issue #483](https://github.com/rlguy/Blender-FLIP-Fluids/issues/483))
+    - Fixed: Issue where OpenGL point size for particle debugging could not be set in Blender 2.8 ([Issue #484](https://github.com/rlguy/Blender-FLIP-Fluids/issues/484))
+    - Fixed: Issue where special filesystem characters could not be used in object name ([Issue #462](https://github.com/rlguy/Blender-FLIP-Fluids/issues/462))
+    - Fixed: Potential errors if simulation contained over 120 million particles ([Issue #477](https://github.com/rlguy/Blender-FLIP-Fluids/issues/477))
+    - Fixed: Issue where simulation data could become corrupted when running out of storage space
+    - Fixed: Incorrect frame loading when playback offset set to -1 or 1 ([Issue #488](https://github.com/rlguy/Blender-FLIP-Fluids/issues/488))
+    - Fixed: Compositing uses the wrong cached frame during render ([Issue #489](https://github.com/rlguy/Blender-FLIP-Fluids/issues/489))
+    - Fixed: Potential crashes when rendering example scenes
+    - Fixed: Issue that could trigger an error during command line baking
+    - Fixed: Baking error message when switching a FLIP Fluids Domain to another simulation type
+    - Fixed: Issue that could cause a baking crash if an obstacle object was located entirely outside of the domain
+    - New Documentation: [The Most Important Documentation Topics](https://github.com/rlguy/Blender-FLIP-Fluids/wiki#the-most-important-documentation-topics)
+    - New Documentation: [Obstacle Inverse Workflow](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Inverse-Workflow)
+    - New Documentation: [The importance of scale](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#the-importance-of-scale)
+    - New Documentation: [How to use Relative and Absolute world scaling in your workflow](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#how-to-use-relative-and-absolute-world-scaling-in-your-workflow)
+    - New Documentation: [Which meshing offset mode to use](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Surface-Settings#which-offset-mode-to-use)
+    - New Documentation: [Why is exporting animated objects taking so long!](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Scene-Troubleshooting#exporting-animated-objects-are-taking-a-long-time)
+    - New Documentation: [Surface Tension: Estimated Substeps](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#surface-tension)
+    - New Documentation: [Update Documentation: Alembic Support](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Alembic-Export-Support)
+- **version 1.0.7 (Nov 27 2019)**
     - Version 1.0.7 is fully supported in Blender 2.79 and Blender 2.81. Blender 2.80 is not fully supported due to severe bugs that affect the FLIP Fluids addon (See [Blender 2.8 Support](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Blender-2.8-Support#blender-280-support)).
     - Updated addon to use new Blender 2.81 features that improve rendering and baking stability
     - Added a new Dust particle type to the whitewater simulator. Dust particles are generated near obstacles that are marked as dust emitters. Dust particles are advected with the fluid velocity similar to bubble particles and sink towards the ground.
