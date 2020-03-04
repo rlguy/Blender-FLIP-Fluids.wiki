@@ -9,24 +9,37 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Enable World Scaling</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable the domain to be scaled to a real world size. If this option is disabled, the simulator will use the default scale of 1 Blender Unit = 1 Meter.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>World Size</sub></b></td>
-    <td align="left"  width="600px"><sub>Scale the domain size to this value in meters. The longest side of the domain bounding box will be scaled to fit this value. This setting is only active if <b>Enable World Scaling</b> is enabled.</sub></td>
-  </tr>
+    <td align="right" width="200"><b><sub>World Scaling Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>Which mode to use when setting the physical size of the domain. You can switch seamlessly between modes. When you update the world scale in one mode, the other mode will be automatically updated to be equivalent.<br>
+<b>Relative</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Set the physical size of the domain relative to the size of a Blender Unit in meters. If set to 1.0, this will mean that 1 Blender unit will be equivalent to 1.0 meters in the simulation.<br>
+<b>Absolute</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Set the physical size of the domain by specifying the size of the longest side of the domain in meters. If set to 12.0, the longest side of the domain will be equivalent to 12.0 meters long in the simulation.</sub></td>
 </table>
 
 #### The importance of scale
 
-The simulation world size is an important factor for realistic and predictable results in simulation. The world size tells the simulator how large the domain space should be. Setting an appropriate scale will ensure that your fluid moves at realistic speeds and can make the difference between simulating a small mug of coffee and a large section of a beach.
+The simulation world size is an important factor for realistic and predictable results in simulation. The world size tells the simulator how large the physical domain space should be. Setting an appropriate scale will ensure that your fluid moves at realistic speeds and can make the difference between simulating a small mug of coffee and a large section of a beach.
 
 Another important factor is to ensure that animated objects that interact with the fluid are also moving at realistic speeds. Be aware that changing the world size will also affect the calculated speeds of your objects.
 
-#### When not to enable the world scaling option
+#### How to use Relative and Absolute world scaling in your workflow
 
-The world scale should not be altered if the fluid will react to other Blender simulation systems such as the rigid body simulator. In this case, the simulation should be modeled to scale where 1 Blender Unit = 1 Meter. This is so that the FLIP Fluids simulation will have the same simulation scale as the other Blender simulation systems. Keep in mind that the frame rate in all systems will need to be the same so that timing is also consistent.
+The world scaling UI has been designed so that you can switch seamlessly between Relative and Absolute mode. The UI will also display the exact X, Y, and Z dimensions of your domain in meters so that you can confirm the physical size of your domain.
+
+Use **Absolute mode** to first set a known physical size for your domain and then switch to **Relative mode** for the rest of your simulation setup. By switching to **Relative Mode**, the scale will be consistent whenever you change the size of your domain.
+
+Here is an example workflow. Let's say you have a boat model in your scene and that it is not modeled to the scale of 1 Blender Unit = 1 meter, but you know the boat should be 36 meters long in real life. Here's how you can use Absolute and Relative scaling in your workflow:
+
+1. Create a domain and size the length of your domain to match the length of the boat model
+2. Using **Absolute mode**, set the domain length to 36 meters
+3. Switch to **Relative mode** and expand the domain to the size of your liking
+
+Now that you have set the Absolute scale and switched to Relative scale, the domain will always have a consistent scale when resizing your domain where your boat is always simulated as 36.0 meters long. So easy!
+
+#### When not to alter the world scaling option
+
+The world scale should not be altered from the default if the fluid will react to other Blender simulation systems such as the rigid body simulator. In this case, the simulation should be modeled to scale where 1 Blender Unit = 1 Meter. This is so that the FLIP Fluids simulation will have the same simulation scale as the other Blender simulation systems. Keep in mind that the frame rate in all systems will need to be the same so that timing is also consistent.
 
 #### Tips on simulating small world sizes
 
