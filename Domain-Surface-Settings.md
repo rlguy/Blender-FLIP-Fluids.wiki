@@ -16,14 +16,6 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="right" width="200"><b><sub>Particle Scale</sub></b></td>
     <td align="left"  width="600px"><sub>The particle scaling factor to use for mesh generation. Values less than 1.0 are not recommended and could result in incomplete meshes or produce meshing artifacts.</sub></td>
   </tr>
-<tr>
-    <td align="right" width="200"><b><sub>Compute Chunk Mode</sub></b></td>
-    <td align="left"  width="600px"><sub>Specify how to choose the number of chunks to break up the surface generation computation into. Increasing this number may decrease mesh generation performance slightly, but will decrease the amount of RAM usage drastically for high resolution meshes.<br>
-<b>Auto</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Automatically determine the number of compute chunks based on mesh grid dimensions.<br>
-<b>Fixed</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Manually set the number of compute chunks.</sub></td>
-  </tr>
 <table>
 
 ### Meshing Volume
