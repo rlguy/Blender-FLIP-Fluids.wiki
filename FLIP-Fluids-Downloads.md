@@ -2,12 +2,12 @@ This document will detail the current FLIP Fluids product downloads available on
 
 ## Downloads
 
-- **flip_fluids_addon-1.0.7_stable_27-nov-2019.zip** - Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.79, 2.80, 2.81. Blender 2.81 is recommended due to severe bugs in Blender 2.80.
+- **flip_fluids_addon-1.0.8_stable_02-mar-2020.zip** - Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.79, 2.80, 2.81, 2.82. Blender 2.81 or higher is recommended due to severe bugs in Blender 2.80.
 - **older_flip_fluids_versions.zip** - Older releases of the FLIP Fluids addon including experimental versions (unzip this file).
 - **example_scenes-blender-2.79.zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.79.
 - **example_scenes-blender-2.8.zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.8x.
 
-_Last updated November 27th, 2019_
+_Last updated March 4th, 2020_
 
 ### Related Topics
 
