@@ -5,6 +5,9 @@
 
 The next stable version 1.0.9 is in development and will include an exciting new force fields feature set. To follow our development progress, check out our [FLIP Fluids Weekly Development Blog](http://flipfluids.com/blog)!
 
+- **version 1.0.8a (Mar 05 2020)**
+    - Hotfix to correct a major bug. Please download and update to this version if you had version 1.0.8 (Mar 02 2020) installed
+    - Fixed: Bug that could cause materials to be removed from whitewater objects after render completes
 - **version 1.0.8 (Mar 02 2020)**
     - For detailed release notes of FLIP Fluids v1.0.8, [see our development blog post](https://flipfluids.com/weekly-development-notes-10-flip-fluids-addon-v1-0-8-release/).
     - Version 1.0.8 is fully supported in Blender 2.79, 2.81, and 2.82. Blender 2.80 is not fully supported due to severe bugs that affect the FLIP Fluids addon (See [Blender 2.8 Support](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Blender-2.8-Support#blender-280-support))
