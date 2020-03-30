@@ -27,6 +27,7 @@ Don't know where to start in the wiki? Here is a collection of our most recommen
 | **[What does the Inflow Constrain Fluid Velocity option do?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Inflow-Constrain-Fluid-Velocity-Additional-Notes)** | A powerful Inflow option that has applications in slowing down inflow emission, pushing around fluid when submerged, or filling up a tank when submerged. |
 | **[How to export to Alembic (.abc) for render farms](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Alembic-Export-Support)** | Not all render farms support the FLIP Fluids addon. Here is how to export the FLIP Fluids simulation to the Alembic format for use on render farms. |
 | **[Rendering from the Command Line](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Rendering-from-the-Command-Line)** | Are you rendering a huge simulation? Rendering from the command line is the quickest and most stable way to render massive animations in Blender, and it's easier than you may think! |
+| **[Limitations of the FLIP Fluids addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Limitations-of-the-FLIP-Fluids-addon)** | There may be limitations in the FLIP Fluids development project, limitations in the FLIP simulation method, or limitations of Blender that may affect success in creating your desired fluid effect. This document will detail common limitations of the FLIP Fluids addon and Blender. |
 
 #### Guides and Info
 
