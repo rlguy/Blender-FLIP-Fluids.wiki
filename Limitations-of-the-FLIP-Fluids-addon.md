@@ -58,3 +58,6 @@ Interaction between FLIP Fluids simulator and Blender's rigid body simulator is 
 
 However, there are some convincing tricks that you can use to create the illusion of buoyancy where objects are floating around on your liquid surface. See this episode of our tutorial series for a detailed guide and example animations: [Episode Seven: Buoyancy Tricks](https://youtu.be/JyfMQ6RX6nA).
 
+## Distributed Computing
+
+Distributing computation over multiple systems and CPUs is not supported in the FLIP Fluids simulator. The simulator is multi-threaded, but the FLIP simulation is not highly parallelizable and is often not able to benefit from distributed computation. There are methods to allow for distributed computing using the FLIP method ([See SideFX Houdini distributed fluid simulations](https://www.sidefx.com/docs/houdini/dyno/distribute.html)), but have limited use and is outside of the scope of the FLIP Fluids project. Simulations large enough to benefit from distributed computing are likely too large to be displayed and rendered in Blender.
