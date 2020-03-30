@@ -42,7 +42,11 @@ Tips:
 
 ## Usage in Scientific or Engineering simulations
 
-In general, the FLIP Fluids simulator and Blender simulation systems should not be used for scientific/engineering purposes where accuracy and validation is important. The simulator and simulation method is designed for use in computer graphics applications where complete accuracy is not needed and the fluid just needs to look plausible. Many shortcuts are taken during simulation in order to reduce processing time which also reduces simulation accuracy. More information: [[Can the FLIP Fluids simulator be used to produce scientific/engineering simulations?|Frequently-Asked-Questions#can-the-flip-fluids-simulator-be-used-to-produce-scientificengineering-simulations]].
+In general, the FLIP Fluids simulator and Blender simulation systems should not be used for scientific/engineering purposes where accuracy and validation is important. The simulator and simulation method is designed for use in computer graphics applications where complete accuracy is not needed and the fluid just needs to look plausible. Many shortcuts are taken during simulation in order to reduce processing time which also reduces simulation accuracy. 
+
+Some of the features/parameters in the simulator are not physically based, do not correspond to real-world physical values, and are just graphics tricks to help produce visually pleasing results. The simulator will not contain many of the parameters that you would find in a simulator aimed towards producing scientific/engineering simulations.
+
+For simulation systems targeted for use in scientific and engineering, check out software packages such as [OpenFOAM](https://www.openfoam.com/), [SOLIDWORKS Flow Simulation](https://www.solidworks.com/product/solidworks-flow-simulation), [XFlow](https://www.3ds.com/products-services/simulia/products/xflow/).
 
 ## Motion Blur Support
 
