@@ -7,6 +7,7 @@ The purpose of this page is to provide responses to questions that we are freque
 - [How do I update the FLIP Fluids addon to a new version?](Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version)
 - [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
 - [How is the FLIP Fluids addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
+- [What are the limitations of the FLIP Fluids addon?](Frequently-Asked-Questions#what-are-the-limitations-of-the-flip-fluids-addon)
 - [Can the fluid simulation push around rigid body objects?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-push-around-rigid-body-objects)
 - [Can the FLIP Fluids simulator be used to produce scientific/engineering simulations?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-be-used-to-produce-scientificengineering-simulations)
 - [Does the FLIP Fluids simulator support Blender forces and force fields?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
@@ -80,37 +81,35 @@ Source code files will state their license at the top of the file. Assets will i
 
 ***
 
+### What are the limitations of the FLIP Fluids addon?
+
+Is the **FLIP Fluids addon** right for your project? The FLIP Fluids addon is a liquid simulation tool based on the popular FLIP simulation method which is short for **FL**uid **I**mplicit **P**article. You should always choose the right tool for the job, and like a hammer, this addon might not always be the right tool to use. 
+
+There may be limitations in the FLIP Fluids development project, limitations in the FLIP simulation method, or limitations of Blender that may affect success in creating your desired fluid effect. See this documentation topic that details common limitations of the FLIP Fluids addon and Blender: **[Limitations of the FLIP Fluids addon](Limitations-of-the-FLIP-Fluids-addon)**.
+
+***
+
 ### Can the FLIP Fluids simulator push around rigid body objects?
 
-The fluid simulator is not able to affect the motion of rigid body objects. Obstacle objects can push around the fluid, but fluid is not able to push around obstacles. This is because there is not a way to communicate fluid forces with Blender's rigid body simulator.
-
-However, there are some convincing tricks that you can use to create the illusion of buoyancy where objects are floating around on your liquid surface. See this episode of our tutorial series for a detailed guide and example animations: [Episode Seven: Buoyancy Tricks](https://youtu.be/JyfMQ6RX6nA).
+See [[Limitations of the FLIP Fluids addon: Fluid and Rigid Body Interaction|Limitations-of-the-FLIP-Fluids-addon#fluid-and-rigid-body-interaction]]
 
 ***
 
 ### Can the FLIP Fluids simulator be used to produce scientific/engineering simulations?
 
-In general, the simulator should not be used for scientific/engineering purposes where accuracy and validation is important. The simulator and simulation method is designed for use in computer graphics applications where complete accuracy is not needed and the fluid just needs to look 'good'. Many shortcuts are taken during simulation in order to reduce processing time which also reduces simulation accuracy.
-
-Some of the features/parameters in the simulator are not physically based, do not correspond to real-world physical values, and are just graphics tricks to help produce visually pleasing results. The simulator will not contain many of the parameters that you would find in a simulator aimed towards producing scientific/engineering simulations.
-
-For simulation systems targeted for use in scientific and engineering, check out software packages such as [OpenFOAM](https://www.openfoam.com/), [SOLIDWORKS Flow Simulation](https://www.solidworks.com/product/solidworks-flow-simulation), [XFlow](https://www.3ds.com/products-services/simulia/products/xflow/).
+See [[Limitations of the FLIP Fluids addon: Usage in Scientific or Engineering simulations|Limitations-of-the-FLIP-Fluids-addon#usage-in-scientific-or-engineering-simulations]]
 
 ***
 
 ### Does the FLIP Fluids simulator support Blender forces and force fields?
 
-At the moment, the simulator does not support Blender forces or force fields. However, this is a popular feature request and we do plan to add this in a future update! See the feature request here: [#269](https://github.com/rlguy/Blender-FLIP-Fluids/issues/269).
-
-_Update: as of June 4th 2019, this feature has become the focus of our development and is the next large feature that we will add to the addon._
+See [[Limitations of the FLIP Fluids addon: Force Field Support|Limitations-of-the-FLIP-Fluids-addon#force-field-support]]
 
 ***
 
 ### Does the FLIP Fluids simulator support mixing multiple fluids and materials?
 
-There is no support for multiple fluid and mixing fluids. This included simulating multiple fluids with different viscosities.
-
-We do plan to support multi fluids in the future as it is one of the most popular requests. Simulating multiple mixing fluids is a complex subject in fluid simulation, so it will take some time to research and develop. We plan to begin experimenting with this after implementing support for Blender force fields.
+See [[Limitations of the FLIP Fluids addon: Multiple Fluid Interaction and Mixing Fluid Materials|Limitations-of-the-FLIP-Fluids-addon#usage-in-scientific-or-engineering-simulations]]
 
 ***
 
