@@ -4,6 +4,18 @@ There may be limitations in the FLIP Fluids development project, limitations in 
 
 If you want to try out the addon to see if it's right for you, install our [[Free FLIP Fluids Demo|FLIP-Fluids-Demo-Addon]].
 
+# Limitations
+
+- [Scale and Time Limitations](Limitations-of-the-FLIP-Fluids-addon#scale-and-time-limitations)
+- [Volume and Mass Preservation](Limitations-of-the-FLIP-Fluids-addon#volume-and-mass-preservation)
+- [Usage in Scientific or Engineering simulations](Limitations-of-the-FLIP-Fluids-addon#usage-in-scientific-or-engineering-simulations)
+- [Motion Blur Support](Limitations-of-the-FLIP-Fluids-addon#motion-blur-support)
+- [Force Field Support](Limitations-of-the-FLIP-Fluids-addon#force-field-support)
+- [Multiple Fluid Interaction and Mixing Fluid Materials](Limitations-of-the-FLIP-Fluids-addon#multiple-fluid-interaction-and-mixing-fluid-materials)
+- [UV Mapping Support](Limitations-of-the-FLIP-Fluids-addon#uv-mapping-support)
+- [Fluid and Rigid Body Interaction](Limitations-of-the-FLIP-Fluids-addon#fluid-and-rigid-body-interaction)
+- [Distributed Computing](Limitations-of-the-FLIP-Fluids-addon#distributed-computing)
+
 ## Scale and Time Limitations
 
 **Physical scale:** The FLIP Fluids simulator is designed for small- to mid-scale fluid effects. It is designed for physical scales ranging from a glass of water to large sections of a beach. The simulator is not designed for micro-scale phenomena such as accurately simulating the interaction between individual droplets of liquid. It is also not designed for larger scale simulations such as river networks, or entire seas and oceans.
@@ -61,3 +73,7 @@ However, there are some convincing tricks that you can use to create the illusio
 ## Distributed Computing
 
 Distributing computation over multiple systems and CPUs is not supported in the FLIP Fluids simulator. The simulator is multi-threaded, but the FLIP simulation is not highly parallelizable and is often not able to benefit from distributed computation. There are methods to allow for distributed computing using the FLIP method ([See SideFX Houdini distributed fluid simulations](https://www.sidefx.com/docs/houdini/dyno/distribute.html)), but have limited use and is outside of the scope of the FLIP Fluids project. Simulations large enough to benefit from distributed computing are likely too large to be displayed and rendered in Blender.
+
+Relevant Documentation:
+- [[CPU Usage|Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]]
+- [[Simulation baking is taking too long to compute!|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]]
