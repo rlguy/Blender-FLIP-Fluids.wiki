@@ -2,7 +2,7 @@
 
 **Deadline:** June 30th, 2020
 
-Send us your **FLIP Fluids addon** animations to be featured in our 2020 Customer Reel. 
+Send us your **[FLIP Fluids addon](https://blendermarket.com/products/flipfluids)** animations to be featured in our 2020 Customer Reel. 
 
 Submit your animations to **support[at]flipfluids.com** by **30-JUNE-2020**.
 
@@ -75,3 +75,17 @@ No, you may also submit older animations that you have created.
 ### Will my submission be featured?
 
 We cannot guarantee that your submission will make it into the final customer reel. Due to limited length, we will only be able to choose the best and highest quality submissions.
+
+### Can I send a video file for my submission?
+
+No, for highest quality, we are requiring that the animation is submitted as a JPEG or PNG sequence packed into a ZIP archive.
+
+### Can I use a third-party renderer?
+
+Yes, you can render your animation using a third-party renderer or software outside of Blender. We only require that your simulation is created using the FLIP Fluids addon.
+
+### I have a question!
+
+Feel free to ask by sending a message to support[at]flipfluids.com 
+
+:)
