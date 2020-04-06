@@ -6,7 +6,7 @@ Send us your **[FLIP Fluids addon](https://blendermarket.com/products/flipfluids
 
 Submit your animations to **support[at]flipfluids.com** by **30-JUNE-2020**.
 
-_[Poster image placeholder]_
+![FLIP Fluids 2020 Customer Reel](https://i.imgur.com/m2dk9Gv.jpg)
 
 ## Be a part of the FLIP Fluids addon Customer Reel 2020
 
@@ -54,7 +54,7 @@ The [Polargrid](https://polargrid.space/) baking and render farm wants to suppor
 - 2 units GTX 1060 GB (OctaneBench 1080) for rendering
 - 1 unit baking server
 
-_[Request resources link placeholder]_
+[Request Polargrid resources here](https://forms.gle/M8roxvNpX4eqg39h8)
 
 Tutorial: [Baking and Rendering on Polargrid with the FLIP Fluids addon](https://youtu.be/I3gJdXlPSZ4)## 
 
