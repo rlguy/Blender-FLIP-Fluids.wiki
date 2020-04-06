@@ -56,7 +56,7 @@ The [Polargrid](https://polargrid.space/) baking and render farm wants to suppor
 
 [Request Polargrid resources here](https://forms.gle/M8roxvNpX4eqg39h8)
 
-Tutorial: [Baking and Rendering on Polargrid with the FLIP Fluids addon](https://youtu.be/I3gJdXlPSZ4)## 
+Tutorial: [Baking and Rendering on Polargrid with the FLIP Fluids addon](https://youtu.be/I3gJdXlPSZ4)
 
 ## FAQ
 
