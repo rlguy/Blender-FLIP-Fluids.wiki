@@ -76,6 +76,10 @@ No, you may also submit older animations that you have created.
 
 We cannot guarantee that your submission will make it into the final customer reel. Due to limited length, we will only be able to choose the best and highest quality submissions.
 
+### Do you have any examples of high quality artwork?
+
+See this collection of some of the artwork we have seen shared on Twitter: [FLIP Fluids Artwork on Twitter](https://twitter.com/i/events/1247220382312136707)
+
 ### Can I send a video file for my submission?
 
 No, for highest quality, we are requiring that the animation is submitted as a JPEG or PNG sequence packed into a ZIP archive.
