@@ -10,7 +10,7 @@ Submit your animations to **support[at]flipfluids.com** by **30-JUNE-2020**.
 
 ## Be a part of the FLIP Fluids addon Customer Reel 2020
 
-- The **Best Animations** will be selected to be features in our 2020 customer reel
+- The **Best Animations** will be selected to be featured in our 2020 customer reel
 - Our video editor will add sound effects to some videos, and cut them to the beet of the reel's soundtrack
 - While your animation is featured, an overlay will display your artist information as well as links of your choice so that other can find your artwork
 - The final 2020 customer reel will be uploaded and linked to all of our channels where your artwork will reach thousands of viewers
