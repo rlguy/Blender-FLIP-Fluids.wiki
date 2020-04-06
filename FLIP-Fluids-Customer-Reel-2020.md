@@ -22,7 +22,7 @@ Submit your animations to **support[at]flipfluids.com** by **30-JUNE-2020**.
 - **Video Frame Rate:** 30 FPS
 - **Video Length:** Max 10 seconds
 - **Output Format:** JPEG or PNG image sequence, packed into a ZIP archive
-- Upload your ZIP file to any online host and then send the link and your information to supports[at]flipfluids.com
+- Upload your ZIP file to any online host and then send the link and your information to support[at]flipfluids.com
 
 By participating, you consent to the full publication of your content as part of this project. Submission deadline ends on **June 30th, 2020**.
 
