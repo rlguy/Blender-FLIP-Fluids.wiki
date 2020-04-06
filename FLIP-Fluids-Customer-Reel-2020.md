@@ -90,6 +90,6 @@ Yes, you can render your animation using a third-party renderer or software outs
 
 ### I have a question!
 
-Feel free to ask by sending a message to support[at]flipfluids.com 
+If you have any questions, comments, or would like to discuss a qualifying submission, please send a message to support[at]flipfluids.com 
 
 :)
