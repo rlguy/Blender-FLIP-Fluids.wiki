@@ -11,6 +11,9 @@ If you are new to FLIP Fluids or Blender 2.8, start with this series! Further vi
 <tr>
 <td width="45%"><a href="https://youtu.be/qEZR5xNmRCo"><b>Episode 2a: Object Types</b></a></td><td>In the first part of this two part episode, learn about the Domain, Fluid, and Obstacle object types, as well as some handy workflow tips!</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/WOXoDjndOZc"><b>Episode 2b: Object Types</b></a></td><td>In the second part of this episode, learn all about Inflows and Outflow settings, and how to use them!</td>
+</tr>
 </table>
 
 Please subscribe to our new [FLIP Fluids YouTube Channel](https://www.youtube.com/c/flipfluids).
