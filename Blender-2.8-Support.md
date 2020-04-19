@@ -1,5 +1,5 @@
 _**Current Status:** (October 8th, 2019)_
-- _**Fully supported in Blender 2.81**_
+- _**Fully supported in Blender 2.81 and later**_
 - _Not fully supported in Blender 2.80_
 
 # Blender 2.81 support
