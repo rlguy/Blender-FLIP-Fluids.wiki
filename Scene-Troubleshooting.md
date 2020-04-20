@@ -98,7 +98,7 @@ Adjust the whitewater particle scale in the **[[Display Settings|Domain-Display-
 
 Whitewater particles are rendered using instanced particle geometry and are not loaded in the 3D viewport by default to keep the viewport responsive. 
 
-Uncheck the _Render Only_ setting in the **[[Display Settings|Domain-Display-Settings#whitewater-object-settings]]**. This will make the particles visible in the 3D viewport.
+Uncheck the _Hide particle in viewport_ setting in the **[[Display Settings|Domain-Display-Settings#whitewater-object-settings]]**. This will make the particles visible in the 3D viewport.
 
 ---
 
