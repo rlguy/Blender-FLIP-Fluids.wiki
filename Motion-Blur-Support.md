@@ -2,6 +2,10 @@ This page documents the current status of motion blur support.
 
 FLIP Fluids motion blur rendering is not currently supported due to limitations of the Blender software. Blender does not provide a method for a user or an addon/script to specify motion blur vectors on meshes that change topology between frames (such as fluids). We are actively looking for solutions and workarounds and hope to be able to support this as a feature in the future.
 
+Since motion blur rendering is not possible, a popular workaround is to add motion blur as a post-processing effect using software such as Adobe After Effects, DaVinci Resolve, and ReelSmart Motion Blur.
+
+Related topic: [[Limitations of the FLIP Fluids addon|limitations-of-the-FLIP-Fluids-addon]]
+
 ## Potential Workarounds for the Future
 
 - **Export motion blur data into an Alembic cache**. Blender developers are working on adding support for rendering motion blur data attached to an Alembic (.abc) cache: [Cycles: add support for rendering deformation motion blur from Alembic caches.](https://developer.blender.org/D2388). As of October 2019, there has been some recent developer activity on this feature. A potential workaround would be for us to add a feature to export the FLIP Fluids cache as an Alembic cache that contains motion blur data. Note: this would require us to develop our own Alembic exporter external to Blender's exporter since the internal exporter would not support exporting motion blur data.
