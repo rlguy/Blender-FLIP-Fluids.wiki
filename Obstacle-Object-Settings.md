@@ -50,6 +50,10 @@ Parameters
   </tr>
 </table>
 
+## Does my obstacle object need to be completely contained by the domain?
+
+No, it is okay for your object to be larger than the domain. However, we do not recommend the object to be very large compared to the domain size. Objects much larger than the domain will require more RAM and can slow down computation or you may even run out of memory. For very large objects, you may want to create smaller trimmed down proxy object for use in the simulator.
+
 ## Debugging problems with obstacles
 
 Is your obstacle not behaving as expected? See the first tip in our [10 Tips to Improve Your FLIP Fluids Workflow in Blender](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow) article/video.
