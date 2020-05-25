@@ -1,10 +1,10 @@
-A mesh is manifold if it has a clearly defined inside and outside. A manifold mesh is watertight and contains no holes or missing faces that would cause leaks into the interior of the shapes volume. For a mesh to be manifold, every edge must have exactly two adjacent faces.
+A mesh is manifold if it has a clearly defined inside and outside. A manifold mesh is watertight and contains no holes or missing faces that would cause leaks into the interior of the shape's volume. For a mesh to be manifold, every edge must have exactly two adjacent faces.
 
 A non-manifold mesh is a mesh that cannot exist in real life. All real life objects have a volume that can be considered the inside of that object.
 
 For the simulator to run correctly and predictably, it is important that the meshes for [[fluid|Fluid-Object-Settings]], [[obstacle|Obstacle-Object-Settings|]], [[inflow|Inflow-Object-Settings]], and [[outflow|Outflow-Object-Settings]] simulation objects must be manifold. For the simulator to make calculations correctly, it must be able to determine what parts of a mesh are 'inside' and what parts are 'outside'. This can only be done if the mesh is manifold.
 
-_**Tip**:_ Non-manifold parts of a mesh (vertices/edges) can be highlighted in Blender object edit mode with the hotkey **_ctrl+alt+shit+m_** (Blender 2.79) or with **Select > Select All by Trait > Non Manifold** (Blender 2.8+).
+_**Tip**:_ Non-manifold parts of a mesh (vertices/edges) can be highlighted in Blender object edit mode with the hotkey **_ctrl+alt+shift+m_** (Blender 2.79) or with **Select > Select All by Trait > Non Manifold** (Blender 2.8+).
 
 _**Warning**:_ The addon will export meshes with modifiers applied and some Blender modifiers can result in non-manifold geometry. An example is the [Edge Split](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/edge_split.html) modifier. The edge split modifier will split edges and faces into separate components, which will result in non-manifold geometry.
 
