@@ -52,7 +52,11 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 <td width="45%"><a href="https://youtu.be/TK94_SvbvnQ"><b>10 tips and tricks to improve your FLIP Fluids workflow in Blender</b></a></td><td>Our favourite tips and tricks! Also available as a <a href="https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow">written article</a>.</td>
 </tr>
 <tr>
-<td width="45%"><a href="https://youtu.be/jsbzb9RfwPE"><b>FLIP Fluids Development Progress 2018-2019</b></a></td><td>Take a look at our development video that covers some of the cool new things we have been able to add to the add-on during our first year on the Blender Market: 2x speed increase, Blender 2.80 support, surface tension, sheeting, and more!</td>
+<td width="45%"><a href="https://youtu.be/jsbzb9RfwPE"><b>FLIP Fluids Development Update 2018-2019</b></a></td><td>Take a look at our development video that covers some of the cool new things we have been able to add to the add-on during our first year on the Blender Market: 2x speed increase, Blender 2.80 support, surface tension, sheeting, and more!</td>
+</tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/0GzoMKN7_aE"><b>FLIP Fluids Development Update 2019-2020</b></a></td><td>Another wonderful year has just passed and in this development update we'll cover: our new homepage, upcoming force fields feature, 2020 customer reel, and more!<br><br>
+For weekly development updates, check out our <a href="http://flipfluids.com/blog">FLIP Fluids development blog</a></td>
 </tr>
 </table>
 
