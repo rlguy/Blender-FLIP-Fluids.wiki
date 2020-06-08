@@ -41,7 +41,7 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 <td width="45%"><a href="https://youtu.be/GYGNoTmZSN0"><b>Episode Six: Wetmaps (Blender 2.8)</b></a></td><td>Now you have your liquid flowing, but how do you make your surfaces look 'wet'? With wetmaps! In this episode, you will learn how to use Blender's dynamic paint features to realistically wet the surfaces that your fluid touches.</td>
 </tr>
 <tr>
-<td width="45%"><a href="https://youtu.be/GYGNoTmZSN0"><b>Episode Seven: Buoyancy Tricks (Blender 2.8)</b></a></td><td>In this episode, we will present a workflow for how you can fake the illusion of floating objects using simple tricks!</td>
+<td width="45%"><a href="https://youtu.be/JyfMQ6RX6nA"><b>Episode Seven: Buoyancy Tricks (Blender 2.8)</b></a></td><td>In this episode, we will present a workflow for how you can fake the illusion of floating objects using simple tricks!</td>
 </tr>
 </table>
 
