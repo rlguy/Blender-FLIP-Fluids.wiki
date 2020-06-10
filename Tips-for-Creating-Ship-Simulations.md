@@ -1,6 +1,6 @@
 The FLIP Fluids simulator can be used to create ship simulations and ship wake effects. These effects often involve combining a smaller fluid simulation with a larger ocean plain either through using procedural modifiers or compositing techniques. 
 
-These types of effects can be more on the advanced side of simulation and this documentation will provide a basic overview, tips, and resource for how to get started. This is not a step by step guide and an intermediate to advanced knowledge of Blender's procedural tools or compositing techniques may be required. _Warning: Blender's procedural tools for combining simulation meshes into a larger ocean can be more difficult to use for these types of effects compared to other software such as Houdini or Phoenix FD._
+These types of effects can be more on the advanced side of simulation and this documentation will provide a basic overview, tips, and resource for how to get started. This is not a step by step guide and an intermediate to advanced knowledge of Blender's procedural tools or compositing techniques may be required. _**Warning:** Blender's procedural tools for combining simulation meshes into a larger ocean can be more difficult to use for these types of effects compared to other software such as Houdini or Phoenix FD._
 
 See these animation examples created using Blender and the FLIP Fluids addon:
 * [**Liquid Methane Bunkering** by Timx AS](https://youtu.be/-BbkE9QESuc)
@@ -14,7 +14,7 @@ These types of effects often require simulating a high amount of physics detail,
 * Do not try to simulate a large ocean. To reduce the amount of liquid to simulate, the fluid bounds should be limited to the smallest area possible for your effect.
 * Size the domain to fit as tight as possible around the fluid. If the fluid won't splash very high, it will be good idea to lower the domain ceiling. The simulator must make calculations over the entire domain volume, and less empty space will reduce baking time. Documentation topic: **[[How large should I make my domain object?|Domain-Object-Settings#how-large-should-i-make-my-domain-object]]**
 * Does your ship model contain a large amount of geometry? You may want to model a simpler proxy object of just the ship's hull to use just for the simulation. Less geometry is quicker to compute.
-    * Make sure that your ship geometry is [[manifold/closed/watertight|Manifold-Meshes]], which is required for objects to be computed accurately within the simulator.
+    * Make sure that your ship geometry is **[[manifold/closed/watertight|Manifold-Meshes]]**, which is required for objects to be computed accurately within the simulator.
     * If your ship animation is more complex than keyframed location/rotation/scale or f-curves, you will need to enable _Export Animated Mesh_ in the **[[FLIP Fluid Obstacle settings|Obstacle-Object-Settings#parameters]]** for the animation to be exported correctly.
 * Using surface tension, sheeting effects, or viscosity is not recommended for these types of effects. These features are not very suitable for large scale simulations and will add a lot of extra simulation time if enabled.
 * More performance tips can be found here: **[[Scene Troubleshooting: Baking is taking too long to compute!|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]]**
