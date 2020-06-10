@@ -102,7 +102,7 @@ Ideally, the domain should fit as tightly as possible around the fluid effect th
 
 Why should I make my domain fit more tightly around the effect? The simulator makes calculations over the entire domain/grid volume. If there is a lot of empty space in the domain, this can lead to more calculations and longer simulation times.
 
-A tighter fitting domain will also concentrate the grid resolution. A tighter fitting domain at the same resolution will have smaller grid cells. This can help obstacles show up better on the grid. This will also increase grid cell coverage for fluid generating objects, leading to larger amounts of fluid and more fluid can help produce high quality motion. See the first topic in our ['10 Tips' article/video](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow) to learn more about the simulation grid and how to visualize and debug the grid.
+A tighter fitting domain will also concentrate the grid resolution. A tighter fitting domain at the same resolution will have smaller grid cells. This can help obstacles and other simulation objects show up better on the grid. This will also increase grid cell coverage for fluid generating objects, leading to larger amounts of fluid particles and more fluid particles can help produce high quality motion and detail. See the first topic in our ['10 Tips' article/video](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow) to learn more about the simulation grid and how to visualize and debug the grid.
 
 ### Tips on reducing domain size
 - Is your fluid never going to reach the top of your domain? Reduce empty space by lowering the domain ceiling.
