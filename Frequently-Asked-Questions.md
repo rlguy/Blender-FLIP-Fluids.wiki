@@ -13,6 +13,7 @@ The purpose of this page is to provide responses to questions that we are freque
 - [Can the FLIP Fluids simulator be used to produce scientific/engineering simulations?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-be-used-to-produce-scientificengineering-simulations)
 - [Does the FLIP Fluids simulator support Blender forces and force fields?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
 - [Does the FLIP Fluids simulator support mixing multiple fluids and materials?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-mixing-multiple-fluids-and-materials)
+- [Can the FLIP Fluids addon be used for ship wake simulations?](Frequently-Asked-Questions##can-the-flip-fluids-addon-be-used-for-ship-wake-simulations)
 - [My CPU is running under 100% usage while simulating. Is this normal?](Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal)
 - [Is the FLIP Fluids simulator GPU accelerated?](Frequently-Asked-Questions#is-the-flip-fluids-simulator-gpu-accelerated)
 
@@ -145,6 +146,12 @@ See [[Limitations of the FLIP Fluids addon: Force Field Support|Limitations-of-t
 ### Does the FLIP Fluids simulator support mixing multiple fluids and materials?
 
 See [[Limitations of the FLIP Fluids addon: Multiple Fluid Interaction and Mixing Fluid Materials|Limitations-of-the-FLIP-Fluids-addon#usage-in-scientific-or-engineering-simulations]]
+
+***
+
+### Can the FLIP Fluids addon be used for ship wake simulations?
+
+See [[Tips for Creating Ship Simulations|Tips-for-Creating-Ship-Simulations]]
 
 ***
 
