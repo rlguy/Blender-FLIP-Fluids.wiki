@@ -1,6 +1,5 @@
 The purpose of this page is to provide responses to questions that we are frequently asked.
 
-- [Do you plan to support Blender 2.8?](Frequently-Asked-Questions#do-you-plan-to-support-blender-28)
 - [How do I download the FLIP Fluids addon from the Blender Market?](Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market)
 - [I have purchase the FLIP Fluids addon but the product is not in my account orders.](Frequently-Asked-Questions#i-have-purchased-the-flip-fluids-addon-but-the-product-is-not-in-my-account-orders)
 - [Are future version updates free?](Frequently-Asked-Questions#are-future-version-updates-free)
@@ -13,17 +12,9 @@ The purpose of this page is to provide responses to questions that we are freque
 - [Can the FLIP Fluids simulator be used to produce scientific/engineering simulations?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-be-used-to-produce-scientificengineering-simulations)
 - [Does the FLIP Fluids simulator support Blender forces and force fields?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
 - [Does the FLIP Fluids simulator support mixing multiple fluids and materials?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-mixing-multiple-fluids-and-materials)
-- [Can the FLIP Fluids addon be used for ship wake simulations?](Frequently-Asked-Questions##can-the-flip-fluids-addon-be-used-for-ship-wake-simulations)
+- [Can the FLIP Fluids addon be used for ship wake simulations?](Frequently-Asked-Questions#can-the-flip-fluids-addon-be-used-for-ship-wake-simulations)
 - [My CPU is running under 100% usage while simulating. Is this normal?](Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal)
 - [Is the FLIP Fluids simulator GPU accelerated?](Frequently-Asked-Questions#is-the-flip-fluids-simulator-gpu-accelerated)
-
-***
-
-### Do you plan to support Blender 2.8?
-
-Yes, the latest version of the FLIP Fluids addon is fully supported in Blender version 2.81 or higher. Blender 2.80 was released with severe bugs that could cause frequent crashes. For this reason, we recommend using Blender 2.81 or higher.
-
-See this documentation for the known issues in Blender 2.80: [[Blender 2.8 Support|Blender-2.8-Support]].
 
 ***
 
