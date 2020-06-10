@@ -14,6 +14,7 @@ These types of effects often require simulating a high amount of physics detail,
 * Do not try to simulate a large ocean. To reduce the amount of liquid to simulate, the fluid bounds should be limited to the smallest area possible for your effect.
 * Size the domain to fit as tight as possible around the fluid. If the fluid won't splash very high, it will be good idea to lower the domain ceiling. The simulator must make calculations over the entire domain volume, and less empty space will reduce baking time. Documentation topic: **[[How large should I make my domain object?|Domain-Object-Settings#how-large-should-i-make-my-domain-object]]**
 * Does your ship model contain a large amount of geometry? You may want to model a simpler proxy object of just the ship's hull to use just for the simulation. Less geometry is quicker to compute.
+* Using surface tension, sheeting effects, or viscosity is not recommended for these types of effects. These features are not very suitable for large scale simulations and will add a lot of extra simulation time if enabled.
 * More performance tips can be found here: **[[Scene Troubleshooting: Baking is taking too long to compute!|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]]**
 
 ## More simulation tips
