@@ -88,7 +88,7 @@ The FLIP simulation method excels at simulating large splashy bodies of water an
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Surface Tension</sub></b></td>
-    <td align="left"  width="600px"><sub>Enabled the surface tension solver. Surface tensions forces help create realistic small-scale effects by simulating the natural cohesion of surface molecules that cause fluids to form into beads, drip, and add an elastic look to splashes.<br>
+    <td align="left"  width="600px"><sub>Enable the surface tension solver. Surface tensions forces help create realistic small-scale effects by simulating the natural cohesion of surface molecules that cause fluids to form into beads, drip, and add an elastic look to splashes.<br>
 <b><i>TIP:</i></b> Fluid sheeting in combination with surface tension can help create beautiful splashing effects! <a href="https://youtu.be/1IDQSGk7rcA">See comparison video</a><br>
 <b><i>NOTE:</i></b> The visual amount of tension on the fluid is dependant on the size of the simulation domain. For example, a surface tension value may appear large in a small domain size, but if the same value is used in a larger domain, the fluid may appear with a visually low amount of surface tension.<br>
 <b><i>NOTE:</i></b> The surface tension value does not correspond to any real-life physical quantity. It is just a number that specifies the amount of surface tension.</sub></td>
