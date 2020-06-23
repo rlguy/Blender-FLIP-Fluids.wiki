@@ -6,18 +6,6 @@ For the simulator to run correctly and predictably, it is important that the mes
 
 _**Warning**:_ The addon will export meshes with modifiers applied and some Blender modifiers can result in non-manifold geometry. An example is the [Edge Split](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/edge_split.html) modifier. The edge split modifier will split edges and faces into separate components, which will result in non-manifold geometry.
 
-
-
-## Detecting Non-manifold geometry
-
-Non-manifold parts of a mesh (vertices or edges) can be highlighted in Blender object edit mode with **Select > Select All by Trait > Non Manifold**.
-
-### Addon: 3D-Print Toolbox
-
-Blender's built-in **3D-Print Toolbox** addon can also be used to check for non-manifold geometry, and also checks for other mesh issues such as intersecting faces (of which can cause problems within the simulator). This addon also can be enabled in **Blender > Edit > Preferences > Addons** by searching for _3D-Print Toolbox_. The addon operators can be found in the toolshelf menu.
-
-The _3D-Print Toolbox_ can also automatically repair non-manifold geometry using the _Make Manifold_ operator. The _Make Manifold_ operator needs to make a guess on how to repair your geometry and may not produce desirable or correct results if the geometry of your mesh is complex.
-
 ## Examples of Manifold Meshes
 
 <table>
@@ -85,3 +73,17 @@ Blender's Monkey object might look like a regular manifold mesh, but if you look
 </td>
 </tr>
 </table>
+
+## Detecting Non-manifold geometry
+
+Non-manifold parts of a mesh (vertices or edges) can be highlighted in Blender object edit mode with **Select > Select All by Trait > Non Manifold**.
+
+### Addon: 3D-Print Toolbox
+
+Blender's built-in **3D-Print Toolbox** addon can also be used to check for non-manifold geometry, and also checks for other mesh issues such as intersecting faces (of which can cause problems within the simulator). This addon also can be enabled in **Blender > Edit > Preferences > Addons** by searching for _3D-Print Toolbox_. The addon operators can be found in the toolshelf menu.
+
+The _3D-Print Toolbox_ can also automatically repair non-manifold geometry using the _Make Manifold_ operator. The _Make Manifold_ operator needs to make a guess on how to repair your geometry and may not produce desirable or correct results if the geometry of your mesh is complex.
+
+## Debugging issues with obstacles
+
+The FLIP Fluids addon contains an obstacle debug visualizer (in FLIP Fluid Debug panel) to display how the simulator is converting your obstacle objects into solid volumes within the simulator. See the first tip in our [10 Tips to Improve Your FLIP Fluids Workflow in Blender article/video](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow) for a guide on how to debug issues with obstacle objects.
