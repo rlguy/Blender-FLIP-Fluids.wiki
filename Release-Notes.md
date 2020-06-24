@@ -173,7 +173,50 @@ The next stable version 1.0.9 is in development and will include an exciting new
 
 Experimental releases will give you access to the latest updates and features, but these builds may contain bugs and lack documentation. Please let us know what you think of the experimental builds or notice any problems, we love to hear your feedback! 
 
-_**Notice:** There are no current experimental releases. The most up-to-date release is stable version 1.0.7. The next experimental release will be labeled version 9.0.8.0 (Release date TBA)._
+### Experimental Versions 9.0.9.x
+
+Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
+
+- **version 9.0.9.00 (Coming Soon!)**
+    - Added force field mode: **Point Force**, a force that directs fluid towards a single point.
+    - Added force field mode: **Surface Force**, a force that directs fluid towards an object's surface. See development update [#13](https://flipfluids.com/weekly-development-notes-12-surface-force-fields/), [#18](https://flipfluids.com/weekly-development-notes-18-our-two-year-birthday/), [#19](https://flipfluids.com/weekly-development-notes-19-approximating-signed-distance-fields/), and [#20](https://flipfluids.com/weekly-development-notes-20-stabilizing-force-fields/) for detailed information.
+    - Added force field mode: **Volume Force**, a force that directs fluid towards an the interior of an object's volume. See development update [#21](https://flipfluids.com/weekly-development-notes-21-volume-force-fields/) and [#22](https://flipfluids.com/weekly-development-notes-22-debugging-optimizing-and-testing-volume-forces/) for detailed information.
+    - Added force field grid resolution to FLIP Fluid World panel. See development update [#22](https://flipfluids.com/weekly-development-notes-22-debugging-optimizing-and-testing-volume-forces/) for detailed information.
+    - Added 'Enable Adaptive Time Stepping for Force Field' option to FLIP Fluid Advanced panel (similar to it's Obstacle counterpart).
+    - Added force field debug visualizer to FLIP Fluid Debug panel. See development update [#13](https://flipfluids.com/weekly-development-notes-12-visualizing-force-fields/) for detailed information.
+    - Added [[new example scenes for force field features|Example-Scene-Descriptions#force-field-examples]].
+    - Added exponent precision editing for viscosity value.
+    - Added exponent precision editing for surface tension value.
+    - Added preferences option to rename the FLIP Fluids toolshelf panel name.
+    - Added preferences option to display links to relevant documentation in the UI.
+    - Added UI reminder to display if the preferences 'Beginner Friendly Mode' is activated.
+    - Subsections of the UI panel can now be collapsed (Whitewater/World/Debug panels).
+    - Duplicated whitewater particle size option from FLIP Fluid Display Settings panel to FLIP Fluid Whitewater panel.
+    - Updated for compatibility with latest version of OctaneRender.
+    - Updated whitewater tooltips.
+    - Removed Rigid/Deformable mesh option for Inflow object. The simulator will now automatically detect whether the object is rigid or deformable.
+    - Fixed issue where changing particle size in the FLIP Fluid Debug particle debugging tool would not affect the draw size.
+    - Fixed issue that was causing inflow object to require too much memory. [More info in development update #14](https://flipfluids.com/weekly-development-notes-14-limitations-of-the-flip-fluids-addon/).
+    - Fixed issue where [[Strawberry Splash example scene|Example-Scene-Descriptions#strawberry_splashblend]] was not compatible with newer versions of Blender.
+    - Fixed bug where a rare divide-by-zero error could cause the simulation to collapse in on itself.
+    - Fixed issue where a mesh containing a zero-area triangle could cause a crash.
+    - Fixed issue where an Attribute Error could be displayed when selecting the Domain object.
+    - Fixed possible FLIP Fluid Stats alignment issue when selecting a frame that was outside of the cache range.
+    - Fixed issue where FLIP Fluid Stats panel could display out-of-date info after a cache reset.
+    - Fixed issue where FLIP Fluid toolshelf menu was missing operator to select the whitewater dust object.
+    - Improved accuracy of surface tension calculations to improve stability (prevent blow-ups).
+    - Improved multithreaded performance of adding new fluid particles into simulation domain.
+    - Documentation: [Updated installation instructions using Blender 2.8x screenshots](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-and-Uninstallation).
+    - Documentation: [[Limitations of the FLIP Fluids addon|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Limitations-of-the-FLIP-Fluids-addon]].
+    - Documentation: [[Expanded CPU Usage Topic|Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]].
+    - Documentation: [[What is the difference between Blender's Mantaflow fluid simulator and the FLIP Fluids addon|Frequently-Asked-Questions#what-is-the-difference-between-blenders-mantaflow-fluid-simulator-and-the-flip-fluids-addon]].
+    - Documentation: [[Does my obstacle object need to be completely contained by the domain?|Obstacle-Object-Settings#does-my-obstacle-object-need-to-be-completely-contained-by-the-domain]]
+    - Documentation: [[Tips for Creating Ship Simulations|Tips-for-Creating-Ship-Simulations]].
+    - New Tutorial Series: [FLIP Fluids addon: The Complete Guide](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Video-Learning-Series#flip-fluids-addon-the-complete-guide).
+
+### Experimental Versions 9.0.6.x
+
+Release notes for experimental versions 9.0.6.x, which correspond to the stable FLIP Fluids 1.0.6
 
 - **version 9.0.6.1 (Sep 27 2019)**
     - Added support for Blender 2.81
