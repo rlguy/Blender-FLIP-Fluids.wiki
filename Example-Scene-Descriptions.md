@@ -263,6 +263,24 @@ Estimated cache size: 622 MB.<br>
 </sub></td>
 </table>
 
+## surface_force_curved_ocean.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+In this example scene, a surface force is used to align the direction of gravity to a curved triangle surface to create a warped section of an ocean.<br>
+
+Estimated bake time: 9h12m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 400.<br><br>
+Estimated cache size: 42.8 GB.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-curved_ocean.jpg">
+<p align="center"><a href="">Example Render [placeholder]</a></p>
+</sub></td>
+</table>
+
 ## volume_force_control_object.blend
 
 <table>
