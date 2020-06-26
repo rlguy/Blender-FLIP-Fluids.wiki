@@ -216,7 +216,7 @@ The following scenes showcase the upcoming FLIP Fluids force field feature set. 
 <tr>
 <td width="60%" valign="top">
 
-This example scene uses a repelling point force to agitate the shape of a dragon. A volume force is used to mold fluid into the shape of the dtagon.<br>
+In this example scene, a repelling point force is used to agitate the shape of a dragon. A volume force is used to mold fluid into the shape of the dragon.<br>
 
 Estimated bake time: 20m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 150.<br><br>
 Estimated cache size: 1.3 GB.<br>
