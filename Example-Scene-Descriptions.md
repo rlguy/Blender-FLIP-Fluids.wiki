@@ -90,7 +90,7 @@ A massive wave splashes against a lighthouse. This scene will stress test the si
 
 # Surface Tension Examples
 
-The following five scenes showcase the FLIP Fluids surface tension solver, first introduced in version 1.0.5 and in experimental builds.
+The following scenes showcase the FLIP Fluids surface tension solver, first introduced in version 1.0.5 and in experimental builds.
 
 ## daredevil_dripping_wax_effect.blend
 
@@ -208,7 +208,95 @@ Estimated bake time: 11h30m run on an Intel i7-7700 @ 3.60GHz CPU at a final res
 
 # Force Field Examples
 
-[Placeholder, coming soon!]
+The following scenes showcase the upcoming FLIP Fluids force field feature set. At the moment, these scenes are only compatible with Blender 2.8+ (and 2.90) using the [[FLIP Fluids experimental force field builds|Force-Field-Experimental-Builds]].
+
+## point_force_dragon.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+This example scene uses a repelling point force to agitate the shape of a dragon. A volume force is used to mold fluid into the shape of the dtagon.<br>
+
+Estimated bake time: 20m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 150.<br><br>
+Estimated cache size: 1.3 GB.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-point_dragon.jpg">
+<p align="center"><a href="https://gfycat.com/jointqueasyafricanwilddog">Example Render</a></p>
+</sub></td>
+</table>
+
+## surface_force_mobius_strip.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+In this example scene, a surface force is used to attract fluid to flow along the side of a Möbius Strip, a one sided object with non-manifold geometry.<br>
+
+Estimated bake time: 28m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 120.<br><br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-mobius_strip.jpg">
+<p align="center"><a href="https://gfycat.com/blueunevenlamprey">Example Render</a></p>
+</sub></td>
+</table>
+
+## surface_force_fluid_adhesion.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+Getting fluid to effectively stick to a moving object can be difficult in fluid simulation. In this example scene, an attractive surface force is used to aid in fluid adhesion against animated obstacle.<br>
+
+Estimated bake time: 23m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 140.<br><br>
+Estimated cache size: 622 MB.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-fluid_adhesion.jpg">
+<p align="center"><a href="https://gfycat.com/cloudythirdhoiho">Example Render</a></p>
+</sub></td>
+</table>
+
+## volume_force_control_object.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+[Fluid Control Objects](https://docs.blender.org/manual/en/2.79/physics/fluid/types/control.html) were a feature in the older Blender Elbeem simulator that could be used to create 3D fluid shapes. Since Blender 2.82+, this feature has been removed. Our FLIP Fluids volume force can be used to mimic and improve on the older control object feature. In this example scene, an animated volume force is used to mold the fluid into the shape of Blender's Suzanne Monkey model rising out of a pool of liquid.<br>
+
+Estimated bake time: 28m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 100.<br><br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-control_object.jpg">
+<p align="center"><a href="https://gfycat.com/readyhairydutchshepherddog">Example Render</a></p>
+</sub></td>
+</table>
+
+## volume_force_animated_character.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+In this example scene, an animated character is used as a volume force to create a powerful fluid monster. This scene uses EEVEE for a quick render.<br>
+
+Estimated bake time: 10h20m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 450.<br><br>
+Estimated cache size: 50.8 GB.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-animated_character.jpg">
+<p align="center"><a href="https://gfycat.com/adorableflusteredasianconstablebutterfly">Example Render</a></p>
+</sub></td>
+</table>
 
 # Miscellaneous Examples
 
