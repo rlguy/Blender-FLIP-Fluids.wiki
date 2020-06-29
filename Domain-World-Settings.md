@@ -103,11 +103,11 @@ For force field objects that are static (not moving), force field calculations w
 
 For force field objects that are dynamic (animated/keyframed), force field calculations will need to be re-computed on every frame. Depending on the force field mode, dynamic objects can add a significant amount of time to the simulation due to their need to be re-computed.
 
-**Simple Force Fields**
+##### Simple Force Fields
 
 Some force fields are less computationally intensive to compute than others. The following force field modes are considered to be simple and relatively quick to compute: **Point Forces**, **Vortex Forces**, **Turbulence Force**. If your simulation contains only dynamic objects that are simple force fields, choose **Ultra** for the highest level of detail and accuracy.
 
-**Complex Force Fields**
+##### Complex Force Fields
 
 Some force fields can be computationally intensive to compute and add a significant amount of time to the simulation. The following force field modes are considered to be complex and can take a long time to compute: **Surface Forces**, **Volume Forces**, **Curve Guided Forces**. If your simulation contains at least one of these types of force field using a dynamic object, you will need to choose the right resolution to balance simulation performance and level of detail. Here are some general guidelines and tips for how to choose a suitable resolution:
 
