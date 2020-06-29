@@ -23,4 +23,4 @@ Get started creating your first simulation with our [beginners guide](https://gi
 
 ### Have any questions?
 
-Feel free to send us a message on the [Blender Market](https://blendermarket.com/products/flipfluids), or send us an email at flip.fluids@gmail.com. We're always glad to help!
+Feel free to send us a message on the [Blender Market](https://blendermarket.com/products/flipfluids), or send us an email at support[at]flipfluids.com. We're always glad to help!
