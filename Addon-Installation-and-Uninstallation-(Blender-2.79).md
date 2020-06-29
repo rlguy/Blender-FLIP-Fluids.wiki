@@ -73,4 +73,4 @@ This error means that the fluid engine is in use and Blender is unable to remove
 
 #### Other Installation Errors
 
-Contact us on the Blender Market or at flip.fluids@gmail.com. Please include the full error message. Error popups may not show the full error details. You can retrieve the full error message by opening the Blender System Console. You can open this in Windows with Blender > Window > Toggle System Console or on Linux/MacOS by running Blender from the terminal.
+Contact us on the Blender Market or at support[at]flipfluids.com. Please include the full error message. Error popups may not show the full error details. You can retrieve the full error message by opening the Blender System Console. You can open this in Windows with Blender > Window > Toggle System Console or on Linux/MacOS by running Blender from the terminal.
