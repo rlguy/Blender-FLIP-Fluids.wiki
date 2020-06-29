@@ -16,12 +16,12 @@ Before requesting help, please read the **[[Guidelines for Requesting Scene Trou
 
 ### Feature Requests
 
-If you have an idea for a useful feature, or would like something changed within the addon, please let us know by making a feature request! To make a feature request, you may contact us through Blender Market messaging system, through email at flip.fluids[at]gmail.com, on our [Blender Artists thread](https://blenderartists.org/t/flip-fluids-addon-a-liquid-fluid-simulation-tool-for-blender/702503), or through our [Facebook](https://www.facebook.com/FLIPFluids) and [Twitter](https://twitter.com/FlipFluids).
+If you have an idea for a useful feature, or would like something changed within the addon, please let us know by making a feature request! To make a feature request, you may contact us through Blender Market messaging system, through email at _support[at]flipfluids.com_, on our [Blender Artists thread](https://blenderartists.org/t/flip-fluids-addon-a-liquid-fluid-simulation-tool-for-blender/702503), or through our [Facebook](https://www.facebook.com/FLIPFluids) and [Twitter](https://twitter.com/FlipFluids).
 
 For more information on how to propose a feature request, please read the **[[Guidelines for Feature Requests Document|Guidelines-for-Feature-Requests]]**.
 
 ### Have any questions or comments?
 
-Do you have any questions or comments about the **FLIP Fluids** addon? Do not hesitate to let us know! You may submit any questions or comments to us through the [Blender Market messaging system](https://blendermarket.com/products/flipfluids) or by email at **flip.fluids[at]gmail.com**. 
+Do you have any questions or comments about the **FLIP Fluids** addon? Do not hesitate to let us know! You may submit any questions or comments to us through the [Blender Market messaging system](https://blendermarket.com/products/flipfluids) or by email at **support[at]flipfluids.com**. 
 
 Before submitting a question, check out our **[[Frequently Asked Questions|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions]]** page - your question may already be answered.
