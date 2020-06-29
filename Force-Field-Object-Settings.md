@@ -89,6 +89,8 @@ Depending on the selected force field mode, the _Distance_ term in the above set
 - **Curve Guide Force:** The distance from the closest point on the object's curve.
 - **Vortex Force:** The distance from the closest point on the object's local Z-axis.
 
+**_Note:_** Distance values are measured in meters. By default, 1 Blender Unit is equal to 1 meter in the simulation. Distance measurements may differ if you have altered the _Relative_ or _Absolute_ world scaling settings in the [[FLIP Fluid World panel|Domain-World-Settings#world-size]].
+
 ---
 
 ## Point Force
