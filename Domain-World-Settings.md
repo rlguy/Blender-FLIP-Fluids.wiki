@@ -1,11 +1,11 @@
 This page documents the domain settings for the 'FLIP Fluid World' panel.
 
-Parameters
+# Parameters
 ---
 
 All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
 
-### World Size
+## World Size
 
 <table>
   <tr>
@@ -17,7 +17,7 @@ All parameters in this panel must be set **before** baking for changes in the si
 &nbsp;&nbsp;&nbsp;&nbsp;Set the physical size of the domain by specifying the size of the longest side of the domain in meters. If set to 12.0, the longest side of the domain will be equivalent to 12.0 meters long in the simulation.</sub></td>
 </table>
 
-#### The importance of scale
+### The importance of scale
 
 The simulation world size is an important factor for realistic and predictable results in simulation. The world size tells the simulator how large the physical domain space should be. Setting an appropriate scale will ensure that your fluid moves at realistic speeds and can make the difference between simulating a small mug of coffee and a large section of a beach.
 
@@ -49,7 +49,7 @@ The FLIP simulation method excels at simulating large splashy bodies of water an
 - Small scale fluid effects are often animated in slow motion. At real-time speeds, small fluid effects will often move a large distance between frames which can result in a loss of visual detail for the viewer. Simulating in slow motion can help show the beautiful motion of your simulated fluid. Another benefit of slow motion fluid simulations is that they can be quicker to process due to less motion between frames resulting in a lower number of substeps (see above tip). The speed of the simulation can be adjusted using the [[Speed parameter in the FLIP Fluid Simulation panel|Domain-Simulation-Settings#time-settings]].
 - As simulation scales become smaller, simulating surface tension forces become more important for realism. [[See the surface tension documentation below|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#surface-tension]].
 
-### Gravity
+## Gravity and Force Fields
 
 <table>
   <tr>
@@ -66,7 +66,58 @@ The FLIP simulation method excels at simulating large splashy bodies of water an
   </tr>
 </table>
 
-### Viscosity
+### Force Field Resolution
+
+_At the moment, force field features are experimental and are only available in our [[Force Field Experimental Builds|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Force-Field-Experimental-Builds]]._
+
+The _Force Field Resolution_ option is an optimization setting that can be used to speed up force field computation. Similar to many other simulation calculations, force fields calculations are stored on a 3D grid where the resolution value denotes how many voxels (grid cells) the longest side of the domain is divided into. However, unlike many other simulation caclulations, the force field resolution can be lower than the domain resolution. A lower force field resolution will be quicker to compute as there are less grid voxels to calculate. 
+
+_**Note:** The size of a voxel in a 3D simulation grid can be thought of as a single unit of detail, or the minimum amount of detail that the simulator will be able to resolve. Similar to how the size of a pixel in a 2D image defines the minimum amount of detail that can be seen in a picture._
+
+The _Force Field Resolution_ option provides four level of detail presets for the force field grid:
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Force Field Resolution</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of grid resolution to use for force field calculations. Higher resolution improves simulation accuracy at the cost of speed and RAM. Increase to resolve smaller/sharper details in your force field setup. Decrease to lower force field detail, speed up computations, and lower RAM usage.<br>
+<b>Low</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Low resolution force field grid. Domain resolution divided by 4.<br>
+<b>Medium</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Medium resolution force field grid. Domain resolution divided by 3.<br>
+<b>High</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;High resolution force field grid. Domain resolution divided by 2.<br>
+<b>Ultra</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Very high resolution force field grid. Matches domain resolution.</sub></td>
+  </tr>
+</table>
+
+### Which force field resolution should I choose?
+
+Choosing the right force field resolution will optimize your simulation to maximize performance while keeping a sufficient level of physics detail. This section will provide general guidelines for which resolution mode to choose.
+
+#### Static Force Field Objects
+
+For force field objects that are static (not moving), force field calculations will only need to be computed once, typically on the first frame of a simulation. A single force field computation over the entire animation will not have a significant impact on the total bake time of the simulation. For simulations where all force field objects are static, choose **Ultra** for the highest level of detail and accuracy.
+
+#### Dynamic Force Field Objects
+
+For force field objects that are dynamic (animated/keyframed), force field calculations will need to be re-computed on every frame. Depending on the force field mode, dynamic objects can add a significant amount of time to the simulation due to their need to be re-computed.
+
+**Simple Force Fields**
+
+Some force fields are less computationally intensive to compute than others. The following force field modes are considered to be simple and relatively quick to compute: **Point Forces**, **Vortex Forces**, **Turbulence Force**. If your simulation contains only dynamic objects that are simple force fields, choose **Ultra** for the highest level of detail and accuracy.
+
+**Complex Force Fields**
+
+Some force fields can be computationally intensive to compute and add a significant amount of time to the simulation. The following force field modes are considered to be complex and can take a long time to compute: **Surface Forces**, **Volume Forces**, **Curve Guided Forces**. If your simulation contains at least one of these types of force field using a dynamic object, you will need to choose the right resolution to balance simulation performance and level of detail. Here are some general guidelines and tips for how to choose a suitable resolution:
+
+- **Visualizing the force field grid:** Enable the _**Display Grid**_ option in the [[Debug panel grid visualizer|Domain-Debug-Settings#grid-display-settings]]. By setting the _**Grid Display Mode**_ to _**Force Field Grid**_, you will be able to view the grid and voxel size for the selected resolution mode. 
+
+    Your force field object will be converted into voxel data within the simulator with the voxel size shown in the visualizer. Choose a force field resolution that gives sufficient cell coverage over your object. Any object geometry details smaller than a single voxel will not be resolved in the simulator. For a reference on grid cell coverage, see this [blog post on force field resolution comparisons](https://flipfluids.com/weekly-development-notes-22-debugging-optimizing-and-testing-volume-forces/).
+- **Low Resolution Domains:** A low resolution domain, such as resolutions less than 150, contain a relatively low amount of voxels compared to higher resolution domains. A low amount of voxels can be quite quick to compute the force field calculations. If your domain is low resolution, setting the force field resolution to _**High**_ or _**Ultra**_ can often be a good choice.
+- **High Resolution Domains:** A high resolution domain, such as resolutions greater than 250, contain a much larger amount of voxels compared to lower resolutions. A high amount of voxels can take quite a long time to compute. If your domain is high resolution, setting the force field resolution to _**Low**_ or _**Medium**_ can often be a good choice.
+
+## Viscosity
 
 <table>
   <tr>
@@ -83,7 +134,7 @@ The FLIP simulation method excels at simulating large splashy bodies of water an
   </tr>
 </table>
 
-### Surface Tension
+## Surface Tension
 
 <table>
   <tr>
@@ -105,7 +156,7 @@ The FLIP simulation method excels at simulating large splashy bodies of water an
   </tr>
 </table>
 
-### Sheeting Effects
+## Sheeting Effects
 
 <table>
   <tr>
@@ -126,7 +177,7 @@ The FLIP simulation method excels at simulating large splashy bodies of water an
   </tr>
 </table>
 
-### Boundary Friction
+## Boundary Friction
 
 <table>
   <tr>
