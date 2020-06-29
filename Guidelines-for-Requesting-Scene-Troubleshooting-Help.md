@@ -4,7 +4,7 @@ To get support for scene troubleshooting issues, you must contact us through the
 
 ## Guidelines
 
-The following guidelines will give you some tips for how to request support effectively so that we can begin to help you quickly and efficiently. If your request does not adhere to the following guidelines, or you do not provide enough information, you may be asked to clarify some details or resubmit your request. If you have any questions on how to request scene troubleshooting support, please do not hesitate to ask us on the Blender Market or through email at _flip.fluids[at]gmail.com_!
+The following guidelines will give you some tips for how to request support effectively so that we can begin to help you quickly and efficiently. If your request does not adhere to the following guidelines, or you do not provide enough information, you may be asked to clarify some details or resubmit your request. If you have any questions on how to request scene troubleshooting support, please do not hesitate to ask us on the Blender Market or through email at _support[at]flipfluids.com_!
 
 ### Check the Documentation
 
