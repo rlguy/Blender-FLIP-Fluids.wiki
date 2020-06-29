@@ -271,13 +271,13 @@ Estimated cache size: 622 MB.<br>
 
 In this example scene, a surface force is used to align the direction of gravity to a curved triangle surface to create a warped section of an ocean.<br>
 
-Estimated bake time: 9h12m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 400.<br><br>
-Estimated cache size: 42.8 GB.<br>
+Estimated bake time: 4h02m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 400.<br><br>
+Estimated cache size: 28.3 GB.<br>
 
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-curved_ocean.jpg">
-<p align="center"><a href="">Example Render [placeholder]</a></p>
+<p align="center"><a href="https://gfycat.com/idioticposhfallowdeer">Example Render</a></p>
 </sub></td>
 </table>
 
