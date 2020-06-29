@@ -2,6 +2,20 @@
 
 At the moment, force field features are experimental and are only available in our [[Force Field Experimental Builds|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Force-Field-Experimental-Builds]].
 
+## Creating a Force Field
+
+Creating a force field object is similar to creating other object types in the simulator (Fluid/Inflow/Outflow/Obstacle): 
+1. Add a Blender object to your scene.
+2. Add this object is a _FLIP Fluid_ object by clicking the _FLIP Fluid_ operator in the physics panel.
+3. Set the _Type_ of this object to _Force Field_.
+4. Set the Force Field _Mode_ for this object.
+
+### Can the built-in Blender force fields be added as a FLIP Fluid Force Field?
+
+No, the built-in Blender force fields are not compatible with the FLIP Fluids addon. Our addon has limited access to Blender's force field system and due to this, we are not able to use these force fields within the simulator. Our force field system is a separate and custom built physics system that is implemented directly within our simulation engine.
+
+In addition to the limitations of Blender's force field system, many of the force field modes we have implemented are for creating popular effects that are not possible using Blender's internal force fields. Our force field modes differ from Blender's in that they are specifically designed towards use in liquid physics and creating popular liquid effects.
+
 # Parameters
 ---
 
