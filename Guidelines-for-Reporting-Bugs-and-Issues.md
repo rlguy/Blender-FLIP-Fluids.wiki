@@ -4,7 +4,7 @@ To get support for a bug or issue, a bug report must be filed to us either throu
 
 ## Guidelines
 
-The following guidelines will give you some tips for how to create a good bug report. A good bug report allows us to track down the issue quickly and effectively so that the issue can be understood and responded to in a timely manner. If your bug report does not adhere to the following guidelines, you may be asked to resubmit your bug report. If you have any questions on how to file your bug report, please do not hesitate to ask us on the Blender Market or through email at _flip.fluids[at]gmail.com_!
+The following guidelines will give you some tips for how to create a good bug report. A good bug report allows us to track down the issue quickly and effectively so that the issue can be understood and responded to in a timely manner. If your bug report does not adhere to the following guidelines, you may be asked to resubmit your bug report. If you have any questions on how to file your bug report, please do not hesitate to ask us on the Blender Market or through email at _support[at]flipfluids.com_!
 
 ### Make sure that it is really a bug
 
