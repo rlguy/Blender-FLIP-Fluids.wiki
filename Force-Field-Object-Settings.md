@@ -2,6 +2,8 @@
 
 At the moment, force field features are experimental and are only available in our [[Force Field Experimental Builds|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Force-Field-Experimental-Builds]].
 
+Related documentation topic: [[FLIP Fluids World: Force Field Resolution|Domain-World-Settings#force-field-resolution]]
+
 ## Creating a Force Field
 
 Creating a force field object is similar to creating other object types in the simulator (Fluid/Inflow/Outflow/Obstacle): 
