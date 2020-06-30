@@ -1,13 +1,29 @@
+_Last updated June 30th, 2020_
+
 This document will detail the current FLIP Fluids product downloads available on the [Blender Market](https://blendermarket.com/products/flipfluids).
 
 ## Downloads
 
-- **flip_fluids_addon-1.0.8a_stable_05-mar-2020.zip** - Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.79, 2.80, 2.81, 2.82. Blender 2.81 or higher is recommended due to severe bugs in Blender 2.80.
+- **flip_fluids_addon-1.0.8a_stable_05-mar-2020.zip** - Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.79, 2.8+, and 2.9+.
 - **older_flip_fluids_versions.zip** - Older releases of the FLIP Fluids addon including experimental versions (unzip this file).
 - **example_scenes-blender-2.79.zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.79.
 - **example_scenes-blender-2.8.zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.8x.
+- **Force Field Experimental Builds (unzip).zip** - Experimental builds and example scenes for the upcoming force field feature set. Unzip this file to access package contents. Please read before using: [[Force Field Experimental Builds|Force-Field-Experimental-Builds]].
 
-_Last updated March 6th, 2020_
+### Force Field Experimental Builds (package contents)
+
+This section will display the main package contents of the [[force field experimental builds|Force-Field-Experimental-Builds]] package. This package will be updated with new builds on a weekly basis.
+
+- force_field_experimental_builds
+    - force_field_example_scenes
+        - point_force_dragon.blend
+        - surface_force_curved_ocean.blend
+        - surface_force_fluid_adhesion.blend
+        - surface_force_mobius_strip.blend
+        - volume_force_animated_character.blend
+        - volume_force_control_object.blend
+    - installation_files
+        - flip_fluids_addon-9.0.9.00_experimental_30-jun-2020.zip
 
 ### Related Topics
 
