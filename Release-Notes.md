@@ -177,7 +177,7 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
-- **version 9.0.9.00 (Coming Soon!)**
+- **version 9.0.9.00 (Jun 30 2020)**
     - Added force field mode: **Point Force**, a force that directs fluid towards a single point.
     - Added force field mode: **Surface Force**, a force that directs fluid towards an object's surface. See development update [#13](https://flipfluids.com/weekly-development-notes-12-surface-force-fields/), [#18](https://flipfluids.com/weekly-development-notes-18-our-two-year-birthday/), [#19](https://flipfluids.com/weekly-development-notes-19-approximating-signed-distance-fields/), and [#20](https://flipfluids.com/weekly-development-notes-20-stabilizing-force-fields/) for detailed information.
     - Added force field mode: **Volume Force**, a force that directs fluid towards an the interior of an object's volume. See development update [#21](https://flipfluids.com/weekly-development-notes-21-volume-force-fields/) and [#22](https://flipfluids.com/weekly-development-notes-22-debugging-optimizing-and-testing-volume-forces/) for detailed information.
