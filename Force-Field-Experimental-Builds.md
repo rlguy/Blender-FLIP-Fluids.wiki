@@ -13,7 +13,7 @@ Before using the experimental builds, we recommend having:
 
 The experimental build package can be found in your Blender Market FLIP Fluids account downloads and will be labelled as **Force Field Experimental Builds (unzip).zip**. 
 
-You will need to unzip this file to access the package contents. Inside the package you will find installation files and force field example scenes to get you started.
+You will need to unzip this file to access the package contents. Inside the package you will find installation files and force field example scenes to get you started ([[click here for package contents|FLIP-Fluids-Downloads#force-field-experimental-builds-package-contents]]).
 - [[How do I download the FLIP Fluids addon from the Blender Market?|Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market)]]
 - [[Addon Installation and Uninstallation|Addon-Installation-and-Uninstallation]]
 - [[Force Field Example Scenes|Example-Scene-Descriptions#force-field-examples]]
