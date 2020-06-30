@@ -42,6 +42,10 @@ This section will highlight limitations, warnings, and guidelines when using the
     - We are usually quite lenient with our bug reporting guidelines, but in order speed up development, we may be more strict with our guidelines for experimental builds. Please read our [Bug Reporting Guidelines](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Guidelines-for-Reporting-Bugs-and-Issues) carefully.
 - **Not all features will be available** - Not all up-to-date features and changes will be released into the experimental builds. Some features will spend some time in internal development and testing before they will be considered ‘ready’ for experimental testing. Only the more stable features/changes will be included in order to avoid confusion and potential issues.
 
+## Release Notes
+
+[[Click here for experimental version release notes|Release-Notes#experimental-versions-909x]].
+
 ## When will the stable force fields version be released?
 
 Redirect to: [[When will the stable force fields version be released?|Limitations-of-the-FLIP-Fluids-addon#when-will-the-stable-force-fields-version-be-released]]
