@@ -36,7 +36,7 @@ This section will highlight limitations, warnings, and guidelines when using the
     - You will likely experience bugs and unexpected behavior.
     - Use at your own risk, these builds should only be used for fun and for testing.
 - **Reduced Support** - [Scene Troubleshooting Support](Guidelines-for-Requesting-Scene-Troubleshooting-Help) will not be offered for the experimental builds. We will need to limit our support time for the stable versions only in order to set aside adequate development time to complete the force fields feature set.
-- **Discussion** - Please supply feedback, requests, and questions should be focused in this [GitHub Discussion Thread](https://github.com/rlguy/Blender-FLIP-Fluids/issues/500) in order concentrate information to a single location. 
+- **Discussion** - Please supply feedback, requests, and questions to this this [GitHub Discussion Thread](https://github.com/rlguy/Blender-FLIP-Fluids/issues/500) in order concentrate information to a single location. 
     - We may not have time to answer all questions or respond to feedback in a timely manner, but we will be closely monitoring the thread.
 - **Bug Reports** - Please report any bugs to the [GitHub Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues). 
     - We are usually quite lenient with our bug reporting guidelines, but in order speed up development, we may be more strict with our guidelines for experimental builds. Please read our [Bug Reporting Guidelines](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Guidelines-for-Reporting-Bugs-and-Issues) carefully.
