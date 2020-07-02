@@ -16,7 +16,6 @@ This section will display the main package contents of the [[force field experim
 
 - force_field_experimental_builds
     - force_field_example_scenes
-        - point_force_dragon.blend
         - surface_force_curved_ocean.blend
         - surface_force_fluid_adhesion.blend
         - surface_force_mobius_strip.blend
