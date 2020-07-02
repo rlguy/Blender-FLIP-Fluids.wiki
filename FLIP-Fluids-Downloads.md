@@ -1,4 +1,4 @@
-_Last updated June 30th, 2020_
+_Last updated July 1st, 2020_
 
 This document will detail the current FLIP Fluids product downloads available on the [Blender Market](https://blendermarket.com/products/flipfluids).
 
