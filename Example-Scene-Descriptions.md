@@ -218,13 +218,13 @@ The following scenes showcase the upcoming FLIP Fluids force field feature set. 
 
 In this example scene, a repelling point force is used to agitate the shape of a rhino. A volume force is used to mold fluid into the shape of the rhino.<br>
 
-Estimated bake time: 20m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 150.<br><br>
-Estimated cache size: 1.3 GB.<br>
+Estimated bake time: 41m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 150.<br><br>
+Estimated cache size: 1.00 GB.<br>
 
 </sub></td>
 <td width="60%" valign="top">
-<img src="placeholder">
-<p align="center"><a href="https://gfycat.com/jointqueasyafricanwilddog">Placeholder</a></p>
+<img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-point_rhino.jpg">
+<p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/force_field_example-point_rhino.jpg">Placeholder, coming soon!</a></p>
 </sub></td>
 </table>
 
