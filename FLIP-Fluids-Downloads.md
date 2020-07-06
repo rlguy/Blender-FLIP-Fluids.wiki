@@ -1,4 +1,4 @@
-_Last updated July 1st, 2020_
+_Last updated July 6th, 2020_
 
 This document will detail the current FLIP Fluids product downloads available on the [Blender Market](https://blendermarket.com/products/flipfluids).
 
@@ -16,6 +16,7 @@ This section will display the main package contents of the [[force field experim
 
 - force_field_experimental_builds
     - force_field_example_scenes
+        - point_force_rhino.blend
         - surface_force_curved_ocean.blend
         - surface_force_fluid_adhesion.blend
         - surface_force_mobius_strip.blend
@@ -23,6 +24,7 @@ This section will display the main package contents of the [[force field experim
         - volume_force_control_object.blend
     - installation_files
         - flip_fluids_addon-9.0.9.00_experimental_30-jun-2020.zip
+        - flip_fluids_addon-9.0.9.01_experimental_06-jul-2020.zip
 
 ### Related Topics
 
