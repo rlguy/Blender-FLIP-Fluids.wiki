@@ -177,6 +177,15 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.01 (July 6 2020)**
+    - Latest development update covering this development week: [#26](https://flipfluids.com/weekly-development-notes-26-blender-market-donation-drive-and-vacation-notice/)
+        - Notice: Ryan will be on vacation starting July 6th. There will be reduced customer support during this time, but you should receive a response within a few days. Regular development and daily support will resume on July 27th. Thank you for your patience!
+    - Replaced model dragon model in point_force_dragon.blend example scene with a rhino statue. Unbeknownst to us, the dragon model is a cultural symbol and deforming it with fluid simulation can be seen as disrespectful. We apologise for this mistake and will be more careful int he future.
+    - Tuned internal settings for the Volume Force Object for improved UX
+    - Added missing  force field documentation links to UI (option to display documentation links in UI can be found in addon preferences menu)
+    - Fixed a bug that could cause a crash if a surface/volume force contained all vertices outside of the domain
+    - Fixed error where source code was not distributed with experimental build
+    - Edited force field documentation topics for changes to new build
 - **version 9.0.9.00 (Jun 30 2020)**
     - Added force field mode: **Point Force**, a force that directs fluid towards a single point.
     - Added force field mode: **Surface Force**, a force that directs fluid towards an object's surface. See development update [#13](https://flipfluids.com/weekly-development-notes-12-surface-force-fields/), [#18](https://flipfluids.com/weekly-development-notes-18-our-two-year-birthday/), [#19](https://flipfluids.com/weekly-development-notes-19-approximating-signed-distance-fields/), and [#20](https://flipfluids.com/weekly-development-notes-20-stabilizing-force-fields/) for detailed information.
