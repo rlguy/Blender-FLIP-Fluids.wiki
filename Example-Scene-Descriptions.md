@@ -224,7 +224,7 @@ Estimated cache size: 1.00 GB.<br>
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-point_rhino.jpg">
-<p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/force_field_example-point_rhino.jpg">Placeholder, coming soon!</a></p>
+<p align="center"><a href="https://gfycat.com/activegrippingafricanaugurbuzzard">Example Render</a></p>
 </sub></td>
 </table>
 
