@@ -210,6 +210,8 @@ Estimated bake time: 11h30m run on an Intel i7-7700 @ 3.60GHz CPU at a final res
 
 The following scenes showcase the upcoming FLIP Fluids force field feature set. At the moment, these scenes are only compatible with Blender 2.8+ (and 2.90) using the [[FLIP Fluids experimental force field builds|Force-Field-Experimental-Builds]].
 
+All force field example scenes contain detailed notes about the simulation setup and settings.
+
 ## point_force_rhino.blend
 
 <table>
