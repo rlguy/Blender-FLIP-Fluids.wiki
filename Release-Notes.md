@@ -180,7 +180,8 @@ Release notes for experimental version 9.0.9.x, which correspond to the upcoming
 - **version 9.0.9.01 (July 6 2020)**
     - Latest development update covering this development week: [#26](https://flipfluids.com/weekly-development-notes-26-blender-market-donation-drive-and-vacation-notice/)
         - Notice: Ryan will be on vacation starting July 6th. There will be reduced customer support during this time, but you should receive a response within a few days. Regular development and daily support will resume on July 27th. Thank you for your patience!
-    - Replaced model dragon model in point_force_dragon.blend example scene with a rhino statue. Unbeknownst to us, the dragon model is a cultural symbol and deforming it with fluid simulation can be seen as disrespectful. We apologise for this mistake and will be more careful int he future.
+    - Replaced model dragon model in point_force_dragon.blend example scene with a rhino statue. Unbeknownst to us, the dragon model is a cultural symbol and deforming it with fluid simulation can be seen as disrespectful. We apologize for this mistake and will be more careful int he future.
+    - Fixed incorrect setting in volume_force_animated_character.blend example scene where the fluid would drop down immediately instead of following the character (gravity was set to -9.81 instead of 0.0)
     - Tuned internal settings for the Volume Force Object for improved UX
     - Added missing  force field documentation links to UI (option to display documentation links in UI can be found in addon preferences menu)
     - Fixed a bug that could cause a crash if a surface/volume force contained all vertices outside of the domain
