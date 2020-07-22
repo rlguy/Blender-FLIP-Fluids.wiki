@@ -30,6 +30,7 @@ If your bug/issue is related to a scene, you **must** attach a .blend file. Desc
 - **Remove irrelevant data** - If textures and objects not related to the simulation are not needed to reproduce the bug, please remove them. This will keep the file size down and will make it easier for us to navigate your scene.
 - **Set a relative cache directory** - please set your cache directory to be relative to the .blend file (_ex:_ ```//flip_fluid_cache```).
 - **Provide a link to large scene files** - if your .blend file is too large to be attached to the bug report, please provide a link to the file using an alternative hosting service such as [Dropbox](www.dropbox.com).
+- **Scene content must be _Safe For Work_** - Please ensure that your scene does not contain content that would be considered inappropriate when viewed in a public office setting.
 
 ### Be Complete
 
