@@ -1,6 +1,6 @@
-### FLIP Fluids addon: The Complete Guide
+## FLIP Fluids addon: The Complete Guide
 
-As Blender 2.8 updated with a new GUI we will be updating our Creative Learning Series videos with a new series **FLIP Fluids addon: The Complete Guide** that focuses on settings, features, and how to use them! In addition to this new series, the Creative Learning Series will also continue using Blender 2.8.
+As Blender 2.8 updated with a new GUI we will be updating the info in our older videos with a new series **FLIP Fluids addon: The Complete Guide** that focuses on settings, features, and how to use them! In addition to this new series, the Creative Learning Series will also continue using Blender 2.8.
 
 If you are new to FLIP Fluids or Blender 2.8, start with this series! Further videos about all functions in detail are already in production.
 
@@ -14,11 +14,14 @@ If you are new to FLIP Fluids or Blender 2.8, start with this series! Further vi
 <tr>
 <td width="45%"><a href="https://youtu.be/WOXoDjndOZc"><b>Episode 2b: Object Types</b></a></td><td>In the second part of this episode, learn all about Inflows and Outflow settings, and how to use them!</td>
 </tr>
+<tr>
+<td width="45%"><b>Episode 3: Whitewater</b></td><td>All about foam, bubble, spray, and dust. <i><b>Coming Soon!</b></i></td>
+</tr>
 </table>
 
 Please subscribe to our new [FLIP Fluids YouTube Channel](https://www.youtube.com/c/flipfluids).
 
-### BlenderPhysics: Creative Learning Series
+## BlenderPhysics: Creative Learning Series
 
 In this video learning series, Dennis Fassbaender will teach you how to use the **FLIP Fluids** addon for Blender to help you create beautiful and creative simulations!
 
@@ -43,9 +46,14 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 <tr>
 <td width="45%"><a href="https://youtu.be/JyfMQ6RX6nA"><b>Episode Seven: Buoyancy Tricks (Blender 2.8)</b></a></td><td>In this episode, we will present a workflow for how you can fake the illusion of floating objects using simple tricks!</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/IjPBf0uIUr0"><b>Episode Eight: Layering Fluid to Make Delicious Sweets (Blender 2.8)</b></a></td><td>In this episode, we will present a workflow for layering multiple fluid simulations by using Blender's Alembic exporter!</td>
+</tr>
 </table>
 
-#### Misc. Videos
+Visit the <a href="https://www.youtube.com/channel/BlenderPhysicsVideos">Blender Physics YouTube Channel</a> for more creative **FLIP Fluids** videos!
+
+## Miscellaneous Videos
 
 <table>
 <tr>
@@ -60,11 +68,7 @@ For weekly development updates, check out our <a href="http://flipfluids.com/blo
 </tr>
 </table>
 
-#### Blender Physics
-
-Visit the <a href="http://blenderphysics.com/#filter=.FLIP-Fluids">Blender Physics Website</a> or the <a href="https://www.youtube.com/channel/UCJlVTm456gRwxt86vfGvyRg">Blender Physics YouTube Channel</a> for more **FLIP Fluids** videos!
-
-### Community Videos and Resources:
+## Community Videos and Resources:
 
 Check out these excellent videos and resources from the FLIP Fluids community!
 
