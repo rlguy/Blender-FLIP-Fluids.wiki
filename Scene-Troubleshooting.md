@@ -127,9 +127,15 @@ The mesh generator uses a grid to convert particles to a triangle mesh. When thi
 
 ### Fluid behaviour changes when increasing resolution
 
-The reason for this is due to how fluid calculations are made in a simulation. Calculations are run on a grid where the resolution defines how detailed the grid is. Higher resolutions lead to higher detailed grids. At a higher resolution, more detailed and accurate simulation calculations are made and this is why the simulation ends up being higher quality and more detailed. A higher resolution simulation is able to capture finer detailed splashes that may not appear in lower resolution simulation due to lack of accuracy. In a high resolution sim, these splashes not present in low res sims will affect the future course of the simulation and that is why you will see differences.
+Do your simulation results drastically change after increasing resolution? Unfortunately, this is caused by the nature of how fluid simulations (and many other types of simulations) are calculated. Increasing the accuracy of a simulation can affect the outcome, so this is something to keep in mind when working with simulations.
 
-A good simulation workflow can be to run a low, medium, and then finally a high resolution simulation and make adjustments as necessary along the way. If a final simulation is going to take a very long time to compute, it may be worth it to run a medium resolution simulation that takes a few hours before committing to the final simulation.
+Increasing resolution increases the level of physics detail and accuracy, and as accuracy is increased in the simulation, you may find that new splashes form, or that the improved physics detail alters the trajectory of a splash. How drastically a simulation changes can depend on what kind of effect your are simulating. In general, simulations with large thin splashes will change more drastically compared to simulations that involve the motion of large volumes of fluid.
+
+It is a good workflow to mix in a few medium resolution tests to make sure your simulation is behaving to your liking before simulating the final result. Keep in mind that just doubling the resolution of a simulation results in over 8x the amount of calculations, which increases simulation accuracy by quite a bit. Running a very low resolution simulation as a preview, then going straight to a final high resolution quality simulation can leave you wondering why the simulation has changed so much. 
+
+Increasing resolution isn't the only setting that affects simulation accuracy. You may also experience different results when increasing the number of substeps ([[What are substeps?|Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other]]) or when increasing framerate.
+
+Working with fluid simulations can require some iteration and testing. Check out these [[tips on how to optimize your simulation setup|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]] so you can iterate on your effects quickly.
 
 ---
 
