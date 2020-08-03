@@ -1,4 +1,4 @@
-On this page you will find details about the example scenes included with the **FLIP Fluids** addon. You may download the example scenes from the **FLIP Fluids** Blender Market page after purchasing the addon. Some scenes include full render setups including textures.
+On this page you will find details about the example scenes included with the **FLIP Fluids** addon. You may download the example scenes from the [[FLIP Fluids product downloads|FLIP-Fluids-Downloads]] after purchasing the addon. Some scenes include full render setups including textures.
 
 # Test Case Examples
 
