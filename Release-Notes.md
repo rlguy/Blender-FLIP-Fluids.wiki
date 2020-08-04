@@ -177,6 +177,15 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.02 (August 5 2020)**
+    - Latest development update covering this development week: [#27 (placeholder)]()
+        - Notice: Ryan is back from vacation! Daily support and experimental updates have resumed!
+    - Added Domain bake operators to the FLIP Fluid toolshelf menu.
+    - Fixed error where some fixes mentioned in previous experimental release notes were not actually distributed in the releases.
+    - Fixed bug that could cause a crash if viscosity feature was enabled while simulating small amounts of fluid.
+    - Removed _Preserve Foam_ options from FLIP Fluid Whitewater UI. These settings were not working as expected and are no longer needed.
+    - Updated Documentation: [[Scene Troubleshooting: Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]].
+    - New Tutorial: [Episode Eight: Layering Fluid to Make Delicious Sweets](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Video-Learning-Series#blenderphysics-creative-learning-series).
 - **version 9.0.9.01 (July 6 2020)**
     - Latest development update covering this development week: [#26](https://flipfluids.com/weekly-development-notes-26-blender-market-donation-drive-and-vacation-notice/)
         - Notice: Ryan will be on vacation starting July 6th. There will be reduced customer support during this time, but you should receive a response within a few days. Regular development and daily support will resume on July 27th. Thank you for your patience!
