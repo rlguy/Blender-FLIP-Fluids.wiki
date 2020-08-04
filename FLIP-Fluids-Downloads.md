@@ -1,4 +1,4 @@
-_Last updated July 6th, 2020_
+_Last updated August 5th, 2020_
 
 This document will detail the current FLIP Fluids product downloads available on the [Blender Market](https://blendermarket.com/products/flipfluids).
 
@@ -25,6 +25,7 @@ This section will display the main package contents of the [[force field experim
     - installation_files
         - flip_fluids_addon-9.0.9.00_experimental_30-jun-2020.zip
         - flip_fluids_addon-9.0.9.01_experimental_06-jul-2020.zip
+        - flip_fluids_addon-9.0.9.02_experimental_05-aug-2020.zip
 
 ### Related Topics
 
