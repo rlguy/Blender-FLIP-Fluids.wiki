@@ -178,7 +178,7 @@ Experimental releases will give you access to the latest updates and features, b
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
 - **version 9.0.9.02 (August 5 2020)**
-    - Latest development update covering this development week: [#27 (placeholder)]()
+    - Latest development update covering this development week: [#27](https://flipfluids.com/weekly-development-notes-27-blender-market-25-off-summer-sale/)
         - Notice: Ryan is back from vacation! Daily support and experimental updates have resumed!
     - Added Domain bake operators to the FLIP Fluid toolshelf menu.
     - Fixed error where some fixes mentioned in previous experimental release notes were not actually distributed in the releases.
