@@ -182,6 +182,7 @@ Release notes for experimental version 9.0.9.x, which correspond to the upcoming
         - Notice: Ryan is back from vacation! Daily support and experimental updates have resumed!
     - Added Domain bake operators to the FLIP Fluid toolshelf menu.
     - Fixed error where some fixes mentioned in previous experimental release notes were not actually distributed in the releases.
+    - Fixed compatibility issues on MacOS systems
     - Fixed bug that could cause a crash if viscosity feature was enabled while simulating small amounts of fluid.
     - Removed _Preserve Foam_ options from FLIP Fluid Whitewater UI. These settings were not working as expected and are no longer needed.
     - Updated Documentation: [[Scene Troubleshooting: Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]].
