@@ -18,8 +18,8 @@ A common problem with exporting FLIP Fluids whitewater meshes is that some third
 
 If you would like to test Alembic export using the FLIP Fluids addon in your workflow, [try our free demo](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Demo-Addon).
 
-## Rendering Alembic whitewater on a render farm
+## Rendering Alembic Whitewater
 
-For render farms that do not support the FLIP Fluids addon, exporting to the Alembic (.abc) cache is necessary in order for the render service to load and playback the simulation data. An important note for rendering the Alembic whitewater cache is that you will need to set up the particle instancing manually. The whitewater Alembic meshes are vertex-only meshes where each vertex represents the location of a particle. 
+When rendering a FLIP Fluids simulation, the addon will automatically set up whitewater rendering by instancing icosphere particles (or another object) over the mesh vertices. An important note for rendering the Alembic whitewater cache is that you will need to set up the particle instancing manually since the addon does not have control over these objects. The whitewater Alembic meshes are vertex-only meshes where each vertex represents the location of a particle. 
 
 Blender Documentation for how to instance particles over an object vertices can be found here: https://docs.blender.org/manual/en/latest/scene_layout/object/properties/instancing/verts.html
