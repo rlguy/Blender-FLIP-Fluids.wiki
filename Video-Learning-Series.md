@@ -15,7 +15,7 @@ If you are new to FLIP Fluids or Blender 2.8, start with this series! Further vi
 <td width="45%"><a href="https://youtu.be/WOXoDjndOZc"><b>Episode 2b: Object Types</b></a></td><td>In the second part of this episode, learn all about Inflows and Outflow settings, and how to use them!</td>
 </tr>
 <tr>
-<td width="45%"><b>Episode 3: Whitewater</b></td><td>All about foam, bubble, spray, and dust. <i><b>Coming Soon!</b></i></td>
+<td width="45%"><a href="https://youtu.be/RLPPS_w8Bjo"><b>Episode 3a: Mastering Foam</a></b></td><td>Learn the secrets of whitewater! In part 1 of a 2 part episode, we start with Foam! We'll help you understand all settings, and afterwards you'll be able to set your scene up for realistic renderings.</td>
 </tr>
 </table>
 
