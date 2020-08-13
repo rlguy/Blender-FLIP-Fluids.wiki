@@ -72,6 +72,7 @@ For weekly development updates, check out our <a href="http://flipfluids.com/blo
 
 Check out these excellent videos and resources from the FLIP Fluids community!
 
+- [Olav3D: FLIP Fluids Blender Simulation Addon, Overview](https://youtu.be/slj8iqdOcKw) - An overview of the FLIP Fluids addon demonstrating how to get started with installation, baking, and rendering using the [[Example Scenes|Example-Scene-Descriptions]].
 - [Creating Curling Waves in Blender](https://youtu.be/SWhPJmfLzNo) - A video overview by Grant Wilk of Remington Graphics
 - [The Future of Fluid Simulations](https://youtu.be/XENN7cE-77c) - Grant Wilk, host of CGC Weekly explains the FLIP simulation method
 - [FLIP Fluids Spring Sale 2018 Demo Reel](https://youtu.be/Jxeil4XOtGw) - Animations created by the the FLIP Fluids Beta Team and Developers
