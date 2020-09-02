@@ -1,4 +1,4 @@
-_Last updated August 5th, 2020_
+_Last updated September 2nd, 2020_
 
 This document will detail the current FLIP Fluids product downloads available on the [Blender Market](https://blendermarket.com/products/flipfluids).
 
@@ -12,7 +12,7 @@ This document will detail the current FLIP Fluids product downloads available on
 
 ### Force Field Experimental Builds (package contents)
 
-This section will display the main package contents of the [[force field experimental builds|Force-Field-Experimental-Builds]] package. This package will be updated with new builds on a weekly basis.
+This section will display the main package contents of the [[force field experimental builds|Force-Field-Experimental-Builds]] package. This package will be updated with new builds periodically when significant changes are merged into our force fields branch.
 
 - force_field_experimental_builds
     - force_field_example_scenes
@@ -26,6 +26,7 @@ This section will display the main package contents of the [[force field experim
         - flip_fluids_addon-9.0.9.00_experimental_30-jun-2020.zip
         - flip_fluids_addon-9.0.9.01_experimental_06-jul-2020.zip
         - flip_fluids_addon-9.0.9.02_experimental_05-aug-2020.zip
+        - flip_fluids_addon-9.0.9.03_experimental_02-sep-2020.zip
 
 ### Related Topics
 
