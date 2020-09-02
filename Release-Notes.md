@@ -177,6 +177,31 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.03 (September 2 2020)**
+    - Mesh data export system has been rewritten and exported scene mesh data types are now stored in an SQLite3 database rather than directly on the filesystem ([Detailed notes in Development Update #28](https://flipfluids.com/weekly-development-notes-28-were-messing-around-with-the-cache-again/))
+        - This will be a likely source of bugs as a major portion of code had been rewritten. The following is a list of some things to test:
+        - Are your mesh objects appearing in the correct place during simulation?
+            - For static objects (not moving)?
+            - For keyframed objects (animated with simple rotation/location/scale or f-curves)?
+                - For all of Blender's rotation modes (Euler, Axis Angle, Quaternion)?
+            - For animated objects (complex animation such as parenting, armatures, deformation)?
+        - Are you able to start your simulation without error messages?
+        - Are you able to stop and resume your simulation?
+            - Is the 'Update Settings on Resume' feature still functioning correctly?
+        - Are you able to reset or delete your cache without errors?
+        - Are Inflow/Fluid objects with target objects emitting in the correct direction?
+            - When the target is an Empty type object?
+            - When the target is a Mesh type object?
+        - Is the Skip Re-Export feature still functioning correctly?
+        - Is the FLIP Fluid Surface 'Meshing Volume' feature still functioning correctly?
+        - Is command line baking still functioning correctly?
+        - Are your older .blend files (v1.0.8a and higher) and caches still running and loading correctly?
+        - If you notice any undesireable changed behaviour or bugs between versions, please let us know!
+        - If you are interested in viewing/debugging the database contents, the SQLite3 database file can be found in ```cache_directory/export/export_data.sqlite3```. A graphical SQLite3 viewer such as [DB Browser for SQLite](https://sqlitebrowser.org/) can be used.
+    - Added functionality to Skip Re-Export of static and keyframed meshes in addition to skipping animated meshes.
+    - Added functionality for Inflow/Fluid objects to emit fluid in the direction of the object's local axis.
+    - Fixed issue where inline force field documentation links would not be consistently displayed when submenu was collapsed.
+    - [New Complete Guide Episode: Mastering FOAM (part 3a)](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Video-Learning-Series#flip-fluids-addon-the-complete-guide)
 - **version 9.0.9.02 (August 5 2020)**
     - Latest development update covering this development week: [#27](https://flipfluids.com/weekly-development-notes-27-blender-market-25-off-summer-sale/)
         - Notice: Ryan is back from vacation! Daily support and experimental updates have resumed!
