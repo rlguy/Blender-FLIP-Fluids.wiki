@@ -1,3 +1,9 @@
+**The FLIP Fluids Customer Reel 2020 project is now finished! Thank you to all the hard work of the participants, we had a wonderful time seeing what you have created, and with putting together the video.**
+
+View the 2020 Customer Reel here: **[FLIP Fluids Customer Reel 2020](https://www.youtube.com/watch?v=FARyt4s3T7E)**
+
+We're already looking forward to the 2021 reel! **[[View the Guidelines Here: FLIP Fluids Customer Reel 2021|FLIP-Fluids-Customer-Reel-2021]]**
+
 # Call for Content
 
 **Deadline:** June 30th, 2020
