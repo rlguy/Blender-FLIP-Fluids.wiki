@@ -17,6 +17,7 @@ View our 2020 Customer Reel here: [FLIP Fluids addon Customer Reel 2020](https:/
     - no variational framerate, must be a constant 30fps
 - **Video Length:** Max 10 seconds (300 frames)
 - **Output Format:** JPEG or PNG image sequence with consecutive numbering, packed into a ZIP archive
+    - Tip: you can test if your image sequence will be loaded correctly by importing into a video editing software. [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) is what we use for editing and they offer a free version for testing.
 - Upload your ZIP file to any online host and then send the link and your information to support[at]flipfluids.com
 - Animation content must be Safe For Work - no blood, gore, violence, or pornographic content
 
@@ -48,11 +49,11 @@ Artist Name: Ryan Guy
 
 ### Do I own the rights to my submitted animations?
 
-Yes, you will still own the rights of your submitted animations. We are not requesting exclusive rights to your submitted content. By submitting your content, you consent to the full publication of your content as part of the FLIP Fluids 2020 Customer Reel project and consent that your content may be used in paid advertising of the FLIP Fluids addon.
+Yes, you will still own the rights of your submitted animations. We are not requesting exclusive rights to your submitted content. By submitting your content, you consent to the full publication of your content as part of the FLIP Fluids 2021 Customer Reel project and consent that your content may be used in paid advertising of the FLIP Fluids addon.
 
 ### Can I make multiple submissions?
 
-Yes, you can!
+Yes, you can make up to three submissions.
 
 ### Does my submission need to be new content?
 
