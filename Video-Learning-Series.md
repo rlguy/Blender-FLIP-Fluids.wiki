@@ -66,6 +66,8 @@ Visit the <a href="https://www.youtube.com/channel/BlenderPhysicsVideos">Blender
 <td width="45%"><a href="https://youtu.be/0GzoMKN7_aE"><b>FLIP Fluids Development Update 2019-2020</b></a></td><td>Another wonderful year has just passed and in this development update we'll cover: our new homepage, upcoming force fields feature, 2020 customer reel, and more!<br><br>
 For weekly development updates, check out our <a href="http://flipfluids.com/blog">FLIP Fluids development blog</a></td>
 </tr>
+<td width="45%"><a href="https://youtu.be/FARyt4s3T7E"><b>FLIP Fluids Customer Reel 2020</b></a></td><td>We are proud to present the FLIP Fluids 2020 Customer Reel! We thank all participants that put in so much hard work, and countless hours of simulation baking and rendering to help us create this video. Visit the video description for full credits and links to help support and keep connected with the artists. <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Customer-Reel-2021">Click here for info on the 2021 Customer Reel!</a></td>
+</tr>
 </table>
 
 ## Community Videos and Resources:
