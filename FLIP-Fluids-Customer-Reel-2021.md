@@ -18,12 +18,20 @@ View our 2020 Customer Reel here: [FLIP Fluids addon Customer Reel 2020](https:/
 - **Video Length:** Max 10 seconds (300 frames)
 - **Output Format:** JPEG or PNG image sequence with consecutive numbering, packed into a ZIP archive
     - Tip: you can test if your image sequence will be loaded correctly by importing into a video editing software. [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) is what we use for editing and they offer a free version for testing.
-- Upload your ZIP file to any online host and then send the link and your information to support[at]flipfluids.com
 - Animation content must be Safe For Work - no blood, gore, violence, or pornographic content
+
+## How to Submit Your Animation
+
+Submissions can be sent to **support[at]flipfluids.com**.
+
+You will need to send three items in your email:
+1. Upload your **animation ZIP file** to any online host and include the link ([[see Animation Guidelines|FLIP-Fluids-Customer-Reel-2021#animation-guidelines]])
+2. Include your **artist information** so that you can be credited ([[see Your Artist Information|FLIP-Fluids-Customer-Reel-2021#your-artist-information]])
+3. Include your **answers to a questionnaire** about your submission ([[See Submission Questionnaire|FLIP-Fluids-Customer-Reel-2021#submission questionnaire]])
 
 By participating, you consent to the full publication of your content as part of this project and consent that your content may be used in paid advertising of the FLIP Fluids addon. Submission deadline ends around Spring 2021 (Date TBA).
 
-## Your Artist Information
+### Your Artist Information
 
 We want to display your artist information over your animation so that viewers will be able to find you and your artwork. Your information and links will also be available in the YouTube descriptions and on other social media where applicable. In your submission let us know what information and links you would like to display.
 
@@ -34,6 +42,8 @@ We want to display your artist information over your animation so that viewers w
 Example:
 
 ```
+Artist Information
+
 Artist Name: Ryan Guy
 
 1. Website: www.flipfluids.com
@@ -42,6 +52,36 @@ Artist Name: Ryan Guy
 4. Twitter: www.twitter.com/FlipFluids
 5. Instagram: www.instagram.com/flip.fluids
 6. YouTube: www.youtube.com/FLIPFluids
+
+```
+
+### Submission Questionnaire
+
+In your submission, also include the answers to the following short questions:
+
+1. **What Render Engine did you use?** (Eevee, Cycles, Octane, etc.)
+2. **Did you render your animation on a render farm or a private workstation?** (Render Farm or Private Workstation)
+3. **If you used a Render Farm, what service did you use?** (PolarGrid, RenderStreet, etc.)
+
+Example 1:
+
+```
+Submission Questionnaire
+
+1. Cycles
+2. Render Farm
+3. PolarGrid
+
+```
+
+Example 2:
+
+```
+Submission Questionnaire
+
+1. Octane
+2. Private Workstation
+3. 
 
 ```
 
