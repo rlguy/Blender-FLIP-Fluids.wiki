@@ -97,7 +97,7 @@ Yes, you can make up to three submissions.
 
 ### Does my submission need to be new content?
 
-No, you may also submit older animations that you have created.
+You may also submit older animations that you have created, but our preference would be for newer creations that have not been publicly posted years ago. For past participants of the Customer Reel 2020, we will not accept re-submitted content and would take preference for something unique or different from what has been submitted before.
 
 ### Will my submission be featured?
 
