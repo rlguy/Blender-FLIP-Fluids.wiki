@@ -196,11 +196,11 @@ See our [[Fluid Control Object Example Scene|Example-Scene-Descriptions#volume_f
 
 ## Curve Guide Force
 
-_This force field mode is currently unavailable or in-progress and will be added to the force field experimental builds at a later date._
-
 A **Curve Guide Force** directs fluid along a curve. Curve forces can require a significant amount of computation, but are less intensive compared to _Surface Forces_ and _Volume Forces_.
 
-A **Curve Guide Force** object must be created using a Blender Curve object. The curve object may be either open-ended or a closed-loop.
+- A **Curve Guide Force** object must be created using a Blender Curve object. 
+- The curve object may be either open-ended or a closed-loop.
+- The curve object should only consist of a single continous curve. If the object is made up of multiple separate curves, only the first curve will be used in the simulation. Multiple curves should be separated into multiple objects.
 
 <table>
   <tr>
@@ -216,6 +216,10 @@ A **Curve Guide Force** object must be created using a Blender Curve object. The
     <td align="left"  width="600px"><sub>The strength of of the force that propels fluid in a vortex around the curve. A positive strength spin direction uses the <i>Right Hand Rule</i>: take your right hand an point your thumb in the direction of the curve (fist vertex towards last vertex). Curling your right-hand fingers around the curve will be the direction of spin. A negative strength will reverse the spin direction.</sub></td>
   </tr>
   <tr>
+    <td align="right" width="200"><b><sub>Enable End Caps</sub></b></td>
+    <td align="left"  width="600px"><sub>Whether fluid will be attracted to the end points of the curve segment. Disable to allow fluid to flow past the end of the end points of the curve segment.</sub></td>
+  </tr>
+  <tr>
     <td align="right" width="200"><b><sub>Gravity Scale</sub></b></td>
     <td align="left"  width="600px"><sub>Scale the force of gravity near the curve by this value. A scale of <b>0.0</b> is zero-gravity while a value of <b>1.0</b> will be the full gravity strength.</sub></td>
   </tr>
@@ -224,6 +228,10 @@ A **Curve Guide Force** object must be created using a Blender Curve object. The
     <td align="left"  width="600px"><sub>The maximum distance from the closest point on the curve where gravity scaling will take effect. The gravity scale will transition linearly by distance. At a distance of 0.0, the gravity will be scaled by the <b>Gravity Scale</b> value, and up until a distance of <b>Width</b>, the gravity will be scaled linearly up to the full strength of 1.0.</sub></td>
   </tr>
 </table>
+
+### Notes on Flow and Spin Strength
+
+Due to the nature of how the physics of force fields work, fluid under the influence of a force will accelerate (speed up) over time, similar to how an object under the force of gravity will speed up the longer it falls. A _Flow Strength_ force will cause the fluid to accelerate in the dircetion of the curve. A _Spin Strength_ force will cause the fluid to accelerate around the curve and spin faster. If acceleration for Flow and Spin forces are not desired, you may want to use their strength for a short period of time, such as by keyframing the strength down to 0.0.
 
 ---
 
