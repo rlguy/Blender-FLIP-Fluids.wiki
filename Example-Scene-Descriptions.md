@@ -318,8 +318,6 @@ Estimated cache size: 50.8 GB.<br>
 </sub></td>
 </table>
 
-<!--
-
 ## curve_guide_force_field.blend
 
 <table>
@@ -333,12 +331,10 @@ Estimated cache size: 875 MB.<br>
 
 </sub></td>
 <td width="60%" valign="top">
-<img src="[placeholde]">
-<p align="center"><a href="placeholde">Example Render (placeholder)</a></p>
+<img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-curve_guide.jpg">
+<p align="center"><a href="https://gfycat.com/alertnewcoral">Example Render</a></p>
 </sub></td>
 </table>
-
--->
 
 # Miscellaneous Examples
 
