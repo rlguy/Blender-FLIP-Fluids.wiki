@@ -177,6 +177,14 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.04 (September 16 2020)**
+    - Added curve guided force field mode [See documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Force-Field-Object-Settings#curve-guide-force).
+    - Added options to Fluid/Inflow object to emit fluid from the object's negative local axis (in addition to the existing positive axis options).
+    - Fixed export error that could be triggered by exporting an Empty type object as a force field.
+    - Added UI warnings if the type of Blender object is not suitable for the selected force field mode (Ex: using an Empty type object as a Surface Force).
+    - Added note to Inflow _Enabled_ tooltip that this option can be disabled to stop fluid emission.
+    - Performance improvements in handling FLIP Fluid Obstacle objects.
+    - Performance improvements in grid initialization.
 - **version 9.0.9.03 (September 2 2020)**
     - Mesh data export system has been rewritten and exported scene mesh data types are now stored in an SQLite3 database rather than directly on the filesystem ([Detailed notes in Development Update #28](https://flipfluids.com/weekly-development-notes-28-were-messing-around-with-the-cache-again/))
         - This will be a likely source of bugs as a major portion of code had been rewritten. The following is a list of some things to test:
