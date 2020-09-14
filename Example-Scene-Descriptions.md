@@ -318,6 +318,28 @@ Estimated cache size: 50.8 GB.<br>
 </sub></td>
 </table>
 
+<!--
+
+## curve_guide_force_field.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+In this example scene, a curve guided force field is used to direct fluid to flow along and spin around a Bézier Curve object.<br>
+
+Estimated bake time: 17m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 250.<br><br>
+Estimated cache size: 875 MB.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="[placeholde]">
+<p align="center"><a href="placeholde">Example Render (placeholder)</a></p>
+</sub></td>
+</table>
+
+-->
+
 # Miscellaneous Examples
 
 ## my_first_simulation.blend
