@@ -177,6 +177,20 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.05 (September 30 2020)**
+    - Added optimizations that can speed up simulation baking for medium to large simulations by 10% - 15%
+    - Addon now includes two versions of the fluid simulation engine that can be switched in the addon preferences menu. Notes:
+        - Engine Debug Mode enabled: uses a debugging version of the simulation that can generate error messages after a simulation crash, but runs slightly slower
+            - This is the version of the simulation engine used in versions older than v9.0.9.05
+        - Engine Debug Mode disabled: includes performance optimizations, but is unable to generate error messages after a simulation crash
+            - If you are experiencing a persistent simulation crash, switch to the debugging engine and resume/re-run simulation to check for error messages
+        - Running the debug engine or normal engine will not affect the results of the simulation
+    - Addon can now be built/compiled using a Python script (build.py) rather than running CMake and GNU Make directly. The new Python script automates building both versions of the fluid simulation engine.
+    - Addon packaging and distribution for Windows/MacOS/Linux is now automated to reduce issues related to human-error
+    - Fixed potential crash that can be triggered when using Surface, Volume, or Curve Guided force fields
+    - Default value change: FLIP Fluid Simulation -> Update Settings on Resume is now enabled by default
+    - Default value change: FLIP Fluid Surface -> Subdivisions is now set to 1 by default
+        - Note: this produces a more desireable mesh with less artifacts and issues, but takes some extra time to compute. If you want to maximize baking speed during testing, set this value to 0
 - **version 9.0.9.04 (September 16 2020)**
     - Added curve guided force field mode [See documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Force-Field-Object-Settings#curve-guide-force).
     - Added options to Fluid/Inflow object to emit fluid from the object's negative local axis (in addition to the existing positive axis options).
