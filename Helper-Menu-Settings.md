@@ -1,0 +1,214 @@
+The FLIP Fluids Helper Menu contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the FLIP Fluids tab within Blender's toolshelf area.
+
+### How can I find the Blender Toolshelf?
+
+The Blender Toolshelf area is part of the 3D viewport.
+
+- **Blender 2.8+**: Expand the toolshelf area with the hotkey **N**. The toolshelf menus and tabs will be found on the right side of the viewport.
+- **Blender 2.79**: Expand the toolshelf area with the hotkey **T**. The toolshelf menus and tabs will be found on the left side of the viewport.
+
+## Helper Menu Operators and Settings
+
+This section will detail the operators and settings of the FLIP Fluids Helper Menu.
+
+### Bake Simulation
+
+The bake simulation operators (Start, resume, and reset simulation) are a copy of the bake operators found in the [[Domain Simulation panel|Domain-Simulation-Settings]]. This section of the Helper Menu is handy if you want to control your simulation baking without having the domain object selected!
+
+### Add/Remove Objects
+
+This set of operators will add all selected objects as a FLIP Fluid simulation type. If you have many objects that you want to set as a FLIP Fluid object type, use these operators so that you will not have to set each object one by one.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Obstacle</sub></b></td>
+    <td align="left"  width="600px"><sub>Add all selected objects as an Obstacle type object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Fluid</sub></b></td>
+    <td align="left"  width="600px"><sub>Add all selected objects as a Fluid type object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Inflow</sub></b></td>
+    <td align="left"  width="600px"><sub>Add all selected objects as an Inflow type object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Outflow</sub></b></td>
+    <td align="left"  width="600px"><sub>Add all selected objects as an Outflow type object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Remove</sub></b></td>
+    <td align="left"  width="600px"><sub>Remove all selected objects from the FLIP Fluids simulation.</sub></td>
+  </tr>
+ </table>
+
+### Object Display
+
+Use these operators to quickly toggle between _solid_ or _wireframe_ viewport display for an object.
+
+**Example usage:** FLIP Fluid Obstacle objects are displayed in solid mode by default, but if your object is set as an [Inverse Obstacle|Obstacle-Inverse-Workflow], you might want to see inside of this object. Simply click the _Wireframe_ operator to quickly toggle the object's viewport display to wireframe mode!
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Solid</sub></b></td>
+    <td align="left"  width="600px"><sub>Set the viewport display of all selected object to solid mode.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Fluid</sub></b></td>
+    <td align="left"  width="600px"><sub>Set the viewport display of all selected object to wireframe mode.</sub></td>
+  </tr>
+ </table>
+
+### Quick Select
+
+Use these operators to quickly select the FLIP Fluid Domain or simulation mesh objects. If you have a large simulation or a heavy scene, the viewport can become laggy and responsiveness of selecting objects in your scene can suffer. These operators will select these common objects faster than selecting by hand in the viewport. Being able to select the simulation meshes quickly will be helpful for setting materials, for example.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Domain</sub></b></td>
+    <td align="left"  width="600px"><sub>Select the simulation Domain object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Surface</sub></b></td>
+    <td align="left"  width="600px"><sub>Select the fluid surface mesh (fluid_surface).</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Foam</sub></b></td>
+    <td align="left"  width="600px"><sub>Select the simulation foam mesh (whitewater_foam).</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Bubble</sub></b></td>
+    <td align="left"  width="600px"><sub>Select the simulation bubble mesh (whitewater_bubble).</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Spray</sub></b></td>
+    <td align="left"  width="600px"><sub>Select the simulation spray mesh (whitewater_spray).</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Dust</sub></b></td>
+    <td align="left"  width="600px"><sub>Select the simulation dust mesh (whitewater_dust).</sub></td>
+  </tr>
+ </table>
+
+### Command Line Tools
+
+These are my favorite tools! The most stable way to bake and render a simulation or scene in Blender is through the command line. Baking and rendering from the command line bypasses the need for Blender to load and manage the viewport and graphical interface. This reduces RAM usage and improves stability since potential conflicts with the interface are eliminated. Baking and rendering from the command line can also be faster! 
+
+However, if you are not familiar with the command line, this can be intimidating or complicated. Our command line operators help automate the process of launching a simulation baking or rendering task as easy as possible. The command line rendering tool doesn't just apply for a FLIP Fluids simulation, you can use these operators in other scenes too!
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Lauch Bake (Windows OS only)</sub></b></td>
+    <td align="left"  width="600px"><sub>Automatically launch a new command line window and start baking the simulation. You will need to save your .blend file before running this operator. Any unsaved changes will not take effect in the command line bake. After launching the baking task, you may close Blender and the bake will keep running. If you want to view your simulation progress, you can open your scene and scrub through the timeline as you normally would.<br>
+<b><i>Notes:</i></b> Depending on system security settings, this automatic command line baking feature may be considered a security risk and may not start. If this is the case, see the documentation below on copying the baking command and starting the command line bake manually.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Copy Bake Command</sub></b></td>
+    <td align="left"  width="600px"><sub>Click to copy the command line baking command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the baking task. You will need to save your .blend file before running this command. This feature is supported on Windows/MacOS/Linux.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Lauch Render (Windows OS only)</sub></b></td>
+    <td align="left"  width="600px"><sub>Automatically launch a new command line window and start rendering the scene. You will need to save your .blend file before running this operator. Any unsaved changes will not take effect in the command line render. After launching the render, you may close Blender and the render will keep running.<br>
+<b><i>Notes:</i></b> Depending on system security settings, this automatic command line rendering feature may be considered a security risk and may not start. If this is the case, see the documentation below on copying the rendering command and starting the command line render manually.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Copy Render Command</sub></b></td>
+    <td align="left"  width="600px"><sub>Click to copy the command line rendering command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the rendering task. You will need to save your .blend file before running this command. This feature is supported on Windows/MacOS/Linux.</sub></td>
+  </tr>
+ </table>
+
+#### Related Documentation:
+- [[Baking from the command line|Baking-from-the-Command-Line]]
+- [[Rendering from the command line|Rendering-from-the-Command-Line]]
+
+### Render Tools
+
+This operator helps ensure stable rendering. In order to render a FLIP Fluids simulation with correct results and without crashes in Blender 2.8+, it is a requirement that the Blender interface must be locked during render. This is due to a design flaw in Blender that the [developers will fix during regular development](https://developer.blender.org/T60094#773490).
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Stable Rendering</sub></b></td>
+    <td align="left"  width="600px"><sub>Click to automatically lock the Blender interface during render <b><i>(Blender > Render > Lock Interface)</i></b>.<br>
+        <b><i>Notes:</i></b> The lock interface option will automatically be enabled upon the creation of a FLIP Fluids Domain object.</sub></td>
+  </tr>
+ </table>
+
+### Miscellaneous Tools
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Check for Updates</sub></b></td>
+    <td align="left"  width="600px"><sub>Click to check for newer versions of the FLIP Fluids addon. If there is a newer version of the addon, a popup will display the release notes for the msot recent versions. Related Documentation:<br><a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market">How do I download the FLIP Fluids addon from the Blender Market?</a><br><a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version">How do I update the FLIP Fluids addon to a new version?</a>
+        </sub></td>
+  </tr>
+</table>
+
+**Highly recommended for beginners:**
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Beginner Friendly Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>Beginner Friendly Mode will show only the most important settings used in basic simulations and hide the more advanced settings. Enabling this mode will simplify the UI which will help you focus on the settings that matter the most while you learn.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Display Documentation Links in UI</sub></b></td>
+    <td align="left"  width="600px"><sub>Display relevant documentation and troubleshooting links in the UI. Documentation links will open in your default web browser. Reading the documentation links will help you understand common fluid simulation concepts and help you master the addon!</sub></td>
+  </tr>
+</table>
+
+### Viewport Display Operators
+
+These operators help you control how the simulation results are displayed in viewport.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Display Final</sub></b></td>
+    <td align="left"  width="600px"><sub>Click to display final mesh quality results in the viewport.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Display Preview</sub></b></td>
+    <td align="left"  width="600px"><sub>Click to display preview mesh quality results in the viewport.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Display None</sub></b></td>
+    <td align="left"  width="600px"><sub>Click to disable simulation results from loading into the viewport.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Reload Frame</sub></b></td>
+    <td align="left"  width="600px"><sub>Reload the current frame in the timeline.<br>
+        <b><i>Notes:</i></b> If you have changed any display settings, you will need to click this operator (or set the timeline frame) to reload the frame and refresh the simulation results. Simulation results are not automatically refreshed as this can be an expensive operation to reload all of the simulation meshes.</sub></td>
+  </tr>
+</table>
+
+<table>
+<tr>
+    <td align="right" width="200"><b><sub>Load Last Frame</sub></b></td>
+    <td align="left"  width="600px"><sub>Load the most recently simulated frame into the viewport.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Auto-Load Baked Frames</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable this option to automatically load newly baked frames as they finish simulating. I like enabling this option to see how the simulation is running while I'm sitting on my couch away from the computer.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Playback Offset</sub></b></td>
+    <td align="left"  width="600px"><sub>Frame offset for simulation playback. For example, setting this value to -10 will shift the simulation playback backwards by 10 frames.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Hold Frame</sub></b></td>
+    <td align="left"  width="600px"><sub>Hole a single frame in place, regardless of timeline position.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Frame</sub></b></td>
+    <td align="left"  width="600px"><sub>The timeline frame to be held in place. This option is only available if <b><i>Hold Frame</i></b> is <i>Enabled</i>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Delete Other Cache Files</sub></b></td>
+    <td align="left"  width="600px"><sub>Delete all cache files except the held frame. This operator is only available if <b><i>Hold Frame</i></b> is <i>Enabled</i>.</sub></td>
+  </tr>
+</table>
