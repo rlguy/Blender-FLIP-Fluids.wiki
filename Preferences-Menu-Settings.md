@@ -1,0 +1,91 @@
+This documentation topic will detail the settings, info, and links in the FLIP Fluids Preferences Menu. This menu can be found in Blender's Add-on preferences menu.
+
+#### How do I find the FLIP Fluids Preferences Menu?
+
+Navigate to the Blender Add-ons preferences with **Blender > Edit > Preferences** and select the **Add-ons** tab. You will be able to find the FLIP Fluids addon preferences by entering **FLIP Fluids** in the search box.
+
+## Addon Info
+
+This section is common to all addons and displays information about the installed addon. If you are sending us a message and are not sure which version of the addon you have installed, send us a screenshot of this info section. Feel free to send us a message at support[at]flipfluids.com anytime!
+
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Description</sub></b></td>
+    <td align="left"  width="600px"><sub>This field will display a description label of our addon: <i>A FLIP Fluid Simulation Tool for Blender</i>. This label will be followed by the exact version number, release type (such as stable or experimental), and the release date.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Location</sub></b></td>
+    <td align="left"  width="600px"><sub>This field displays where you can find our addon within Blender. Most of the addon's operations can be accused using the FLIP Fluid operator found in the physics properties menu: <b><i>Properties > Physics > FLIP Fluid</i></b>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>File</sub></b></td>
+    <td align="left"  width="600px"><sub>This field displays the location of the addon files on your computer.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Author</sub></b></td>
+    <td align="left"  width="600px"><sub>This field displays the names and contact info of the authors of the FLIP Fluids addon!</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Version</sub></b></td>
+    <td align="left"  width="600px"><sub>This field displays the version number of the addon.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Internet</sub></b></td>
+    <td align="left"  width="600px"><sub>Links to our documentation/wiki, and a link to info on how to report a bug to us.</sub></td>
+  </tr>
+ </table>
+
+## Preferences Settings
+
+The FLIP Fluids addon contains a few preferences for configuration.
+
+### Highly Recommended for Beginners
+
+If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend enabling these settings:
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Beginner Friendly Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>Beginner Friendly Mode will show only the most important settings used in basic simulations and hide the more advanced settings. Enabling this mode will simplify the UI which will help you focus on the settings that matter the most while you learn.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Display Documentation Links in UI</sub></b></td>
+    <td align="left"  width="600px"><sub>Display relevant documentation and troubleshooting links in the UI. Documentation links will open in your default web browser. Reading the documentation links will help you understand common fluid simulation concepts and help you master the addon!</sub></td>
+  </tr>
+</table>
+
+These settings can also be activated through the [[FLIP Fluids Helper Menu|Helper-Menu-Settings]].
+
+### FLIP Fluids Helper Menu
+
+The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the FLIP Fluids tab within Blender's toolshelf area.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Helper Toolbox</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable the FLIP Fluids Helper Toolbox menu.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Panel Category</sub></b></td>
+    <td align="left"  width="600px"><sub>Set the name of the helper toolbox tab (FLIP Fluids by default).<br>
+        <b><i>Tips:</i></b> If you have many addons installed, the toolshelf menu can become cluttered with many tabs. If this is the case, you may want to shorten the name of our helper menu, to <i>FF</i> for example. You may also insert the helper menu into an existing tab by using the same name as that tab. For example, setting the name to <i>Tool</i> will place our helper menu within Blender's <i>Tool</i> tab.</sub></td>
+  </tr>
+</table>
+
+### Engine Mode (Experimental)
+
+This feature is currently only available in our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] in versions 9.0.9.05 and up. This feature will eventually be added to the next stable version 1.0.9.
+
+The FLIP Fluids addon contains two versions of the simulation engine:
+1. **The Debug Engine**: This engine is slightly slower, but is able to generate errors that may be helpful to us if you are experiencing a sudden crash during simulation.
+2. **The Release Engine (default)**: This engine is faster, about 10% - 15% faster than the debug engine for medium to large simulations. However, this version of the engine may be unable to generate any errors after a simulation crash. If you are experiencing a persistent simulation crash at the same point in a simulation, this is likely a bug and you may be able to generate an error message by switching to the debug engine. You may also send us a .blend file that reproduces the crash to support[at]flipfluids.com and we would be glad to check it out!
+
+Our FLIP Fluids simulation engine is incredibly stable and simulation crashes unrelated to hardware issues are quite rare. You will likely never need to switch to debug mode - this setting is mainly for the developers.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Engine Debug Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable to switch to using the debug version of the engine. When disabled, the faster release mode of the engine will be used. This value must be set before starting or resuming a bake.</sub></td>
+  </tr>
+</table>
