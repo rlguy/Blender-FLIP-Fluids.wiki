@@ -30,7 +30,7 @@
   * [[Outflow|Outflow Object Settings]]
   * [[Force Field (Experimental)|Force-Field-Object-Settings]]
 
-### Menu Documentation
+#### Menu Documentation
 
 * [[FLIP Fluids Helper Menu (Toolshelf)|Helper-Menu-Settings]]
 
