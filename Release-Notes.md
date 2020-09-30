@@ -190,7 +190,7 @@ Release notes for experimental version 9.0.9.x, which correspond to the upcoming
     - Fixed potential crash that can be triggered when using Surface, Volume, or Curve Guided force fields
     - Default value change: FLIP Fluid Simulation -> Update Settings on Resume is now enabled by default
     - Default value change: FLIP Fluid Surface -> Subdivisions is now set to 1 by default
-        - Note: this produces a more desireable mesh with less artifacts and issues, but takes some extra time to compute. If you want to maximize baking speed during testing, set this value to 0
+        - Note: this produces a more desireble mesh with less artifacts and issues, but takes some extra time to compute. If you want to maximize baking speed during testing, set this value to 0
     - New Documentation: [[FLIP Fluids Helper Menu|Helper-Menu-Settings]]
     - New Documentation: [[FLIP Fluids Preferences Menu|Preferences-Menu-Settings]]
     - New Documentation: [[Current Status of the Preset System|Domain-Preset-Settings]]
