@@ -191,6 +191,9 @@ Release notes for experimental version 9.0.9.x, which correspond to the upcoming
     - Default value change: FLIP Fluid Simulation -> Update Settings on Resume is now enabled by default
     - Default value change: FLIP Fluid Surface -> Subdivisions is now set to 1 by default
         - Note: this produces a more desireable mesh with less artifacts and issues, but takes some extra time to compute. If you want to maximize baking speed during testing, set this value to 0
+    - New Documentation: [[FLIP Fluids Helper Menu|Helper-Menu-Settings]]
+    - New Documentation: [[FLIP Fluids Preferences Menu|Preferences-Menu-Settings]]
+    - New Documentation: [[Current Status of the Preset System|Domain-Preset-Settings]]
 - **version 9.0.9.04 (September 16 2020)**
     - Added curve guided force field mode [See documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Force-Field-Object-Settings#curve-guide-force).
     - Added options to Fluid/Inflow object to emit fluid from the object's negative local axis (in addition to the existing positive axis options).
