@@ -30,6 +30,10 @@
   * [[Outflow|Outflow Object Settings]]
   * [[Force Field (Experimental)|Force-Field-Object-Settings]]
 
+### Menu Documentation
+
+* [[FLIP Fluids Helper Menu (Toolshelf)|Helper-Menu-Settings]]
+
 #### Technical Support
 * [[Technical Support Guidelines|Technical-Support-Guidelines]]
   * [[Reporting Bugs/Issues|Guidelines-for-Reporting-Bugs-and-Issues]]
