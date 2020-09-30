@@ -33,6 +33,7 @@
 #### Menu Documentation
 
 * [[FLIP Fluids Helper Menu (Toolshelf)|Helper-Menu-Settings]]
+* [[FLIP Fluids Preferences|Preferences-Menu-Settings]]
 
 #### Technical Support
 * [[Technical Support Guidelines|Technical-Support-Guidelines]]
