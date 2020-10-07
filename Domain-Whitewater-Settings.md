@@ -24,7 +24,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
-### Whitewater Particles
+## Whitewater Particles
 
 <table>
   <tr>
@@ -45,7 +45,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
-### Whitewater Emission Settings
+## Whitewater Emission Settings
 
 <table>
   <tr>
@@ -106,9 +106,9 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
-### Whitewater Particle Settings
+## Whitewater Particle Settings
 
-#### Foam
+### Foam
 
 <table>
   <tr>
@@ -141,7 +141,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
-#### Bubble
+### Bubble
 
 <table>
   <tr>
@@ -155,7 +155,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
-#### Spray
+### Spray
 
 <table>
   <tr>
@@ -164,7 +164,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
-#### Dust
+### Dust
 
 <table>
   <tr>
@@ -178,7 +178,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
-#### Particle Lifespan Settings
+### Particle Lifespan Settings
 
 <table>
   <tr>
@@ -211,7 +211,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
-#### Particle Behaviour at Domain Boundary
+### Particle Behaviour at Domain Boundary
 
 <table>
   <tr>
@@ -258,6 +258,19 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
-### Obstacle Settings
+## Obstacle Settings
 
 This UI section lists the [[FLIP Fluid Obstacle|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings]] objects present in the scene with their corresponding [[Whitewater Influence and Dust Emission Strength|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings#parameters]] parameters.
+
+## Whitewater Rendering Tips
+
+Whitewater in the FLIP Fluids addon, Blender's fluid simulators, and many other simulation systems are simulated and rendered using particles, and are also often rendered as spheres. In your render, you may be seeing the individual spheres of the whitewater particles that are being simulated. The trick to getting good looking whitewater renders are a combination of high resolution (high detail simulation), simulating a large number of whitewater particles, and rendering the particles as very small spheres. Here are some tips:
+
+- You will often want to simulate a large number of particles, generally in the range of 2 million to 6+ million particles. See this topic for how to generate more particles: [[Scene Troubleshooting: Simulation not generating enough whitewater|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/]]Scene-Troubleshooting#simulation-not-generating-enough-whitewater-foambubblespray]].
+    - We often suggest simulating a higher resolution simulation, which generates more whitewater and improves detail of whitewater motion. For example, beach simulations are often in the range of 300 - 400 resolution (or even higher!)
+    - We also suggest increasing the Wavecrest/Turbulence emission rates if your simulation is not generating enough whitewater. It is often good to set these both as the same value.
+    - Tip: you can see how many whitewater particles are contained in each frame by viewing the [[FLIP Fluid Stats > Frame Info panel|Domain-Stats-Settings#frame-info]].
+- For rendering, you will want to set the size of the particles so that they are quite small. Often small enough so that individual particle floating by themselves are barely visible in the render. This helps the particles blend into each other during rendering and helps hide the fact that they are just a large amount of separate spheres. This option can be found in the [[FLIP Fluid Display Settings > Particle Scale menu|Domain-Display-Settings#whitewater-object-settings]].
+- The camera angle and distance can also play a very large role in rendering your effect. Whitewater is often best rendered at a distance, which makes the individual spheres less noticeable. 
+- A very popular trick is to use post-processing software to quickly add motion blur to the rendered animation. Post-processed motion blur helps smooth the particle motion which has the effect of blending the particles into each other. Post-processed motion blur also helps with video compression as a bonus! Common software for post-processing motion blur are [Adobe After Effects](https://www.adobe.com/ca/products/aftereffects.html), [DaVinci Resolve](https://www.blackmagicdesign.com/ca/products/davinciresolve/), and [ReelSmart Motion Blur](https://revisionfx.com/products/rsmb/).
+    - Related topic: [[FLIP Fluids Motion Blur Support|Motion-Blur-Support]]
