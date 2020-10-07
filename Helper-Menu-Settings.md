@@ -17,9 +17,13 @@ The bake simulation operators (Start, resume, and reset simulation) are a copy o
 
 ### Add/Remove Objects
 
-This set of operators will add all selected objects as a FLIP Fluid simulation type. If you have many objects that you want to set as a FLIP Fluid object type, use these operators so that you will not have to set each object one by one.
+This set of operators will help you create a domain object or add all selected objects as a FLIP Fluid simulation type. If you have many objects that you want to set as a FLIP Fluid object type, use these operators so that you will not have to set each object one by one.
 
 <table>
+  <tr>
+    <td align="right" width="200"><b><sub>Create Domain</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate a domain object depending on the context of what objects are selected and what type of objects you have in your scene. See additional notes bellow for more information on how the domain will be created.</sub></td>
+  </tr>
   <tr>
     <td align="right" width="200"><b><sub>Obstacle</sub></b></td>
     <td align="left"  width="600px"><sub>Add all selected objects as an Obstacle type object.</sub></td>
@@ -42,6 +46,28 @@ This set of operators will add all selected objects as a FLIP Fluid simulation t
   </tr>
  </table>
 
+#### Create Domain Operator (Additional Notes)
+
+This operator is currently experimental and only available in the [[Force Field Experimental Builds Package|Force-Field-Experimental-Builds]].
+
+The '_smart_' **Create Domain** operator will generate a domain object depending on the context of what objects are selected and what type of objects are in your scene. Here are the specific details for how this operator will generate your domain:
+
+- **When no objects are selected:**
+    - If there are FLIP Fluid objects in your scene, a new domain object will be created to contain all of these objects
+    - If there are no FLIP Fluid objects in your scene, a new empty domain will be created
+- **When one object is selected:**
+    - If the object is already set as a FLIP Fluid object type, a new domain object will be created to contain this object
+    - If the selected object is not set as a FLIP Fluid object, and this object is a valid domain shape (Cube/Rectangle, aligned to X/Y/Z axis), this object will be converted into a domain object
+    - If the selected object is not a valid domain shape, this object will be converted into an [[Inverse Obstacle|Obstacle-Inverse-Workflow]] in wireframe mode and a new domain will be created to contain this object
+- **When multiple objects are selected**:
+    - A new domain will be created to contain all selected objects
+- **More Notes:**
+    - This operator will only be available if there is no domain object set in the .blend file
+    - When objects are selected, this operator will only consider objects that possible to use as a simulation object (Mesh, Empty, or Curve type objects). A camera or light source type object would not be considered a valid simulation type object and would be ignored, for example.
+    - Helpful feature: If there are FLIP Fluid objects present in your scene that are too small to show up on the simulation grid ([[See this topic|Scene-Troubleshooting#small-inflow-not-emitting-fluid-low-resolution-simulation]]), the domain resolution will be automatically increased so that the smallest object will have enough grid coverage.
+        - This is just a simple method that uses the object's bounding box and works best on basic geometry (ex: icospheres, cubes). This feature may not work as well for more complex geometry and is unable to detect thin-walled objects in many cases.
+
+
 ### Object Display
 
 Use these operators to quickly toggle between _solid_ or _wireframe_ viewport display for an object.
@@ -59,14 +85,61 @@ Use these operators to quickly toggle between _solid_ or _wireframe_ viewport di
   </tr>
  </table>
 
+### Organize Outliner
+
+These operators are currently experimental and only available in the [[Force Field Experimental Builds Package|Force-Field-Experimental-Builds]].
+
+Use these operators to quickly organize your FLIP Fluid objects and simulation meshes into separate collections (or unlink objects from these collections back into a flat list).
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>FLIP Objects to Collections</sub></b></td>
+    <td align="left"  width="600px"><sub>Organize all FLIP Fluid simulation objects into separate collections based on the object type.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Unlink FLIP Object Collections</sub></b></td>
+    <td align="left"  width="600px"><sub>Unlink all FLIP Fluid simulation objects from their organized collections and place into a flat list within the default FLIPFluid collection. This operator will not delete any objects.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>FLIP Meshes to Collections</sub></b></td>
+    <td align="left"  width="600px"><sub>Organize each generated fluid surface and whitewater meshes into separate collections. Useful for quickly creating separate view and render layers for the simulation results.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Unlink FLIP Mesh Collections</sub></b></td>
+    <td align="left"  width="600px"><sub>Unlink all fluid surface and whitewater meshes from their organized collections. This operator will not delete any objects.</sub></td>
+  </tr>
+ </table>
+
 ### Quick Select
 
-Use these operators to quickly select the FLIP Fluid Domain or simulation mesh objects. If you have a large simulation or a heavy scene, the viewport can become laggy and responsiveness of selecting objects in your scene can suffer. These operators will select these common objects faster than selecting by hand in the viewport. Being able to select the simulation meshes quickly will be helpful for setting materials, for example.
+Use these operators to quickly select FLIP Fluid simulation objects or simulation mesh objects. If you have a large simulation or a heavy scene, the viewport can become laggy and responsiveness of selecting objects in your scene can suffer. These operators will select these common objects faster than selecting by hand in the viewport. Being able to select the simulation meshes quickly will be helpful for setting materials, for example.
+
+The operators marked as _Experimental_ are currently only available in the [[Force Field Experimental Builds Package|Force-Field-Experimental-Builds]].
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Domain</sub></b></td>
     <td align="left"  width="600px"><sub>Select the simulation Domain object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Obstacle (Experimental)</sub></b></td>
+    <td align="left"  width="600px"><sub>Select all Obstacle type objects.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Fluid (Experimental)</sub></b></td>
+    <td align="left"  width="600px"><sub>Select all Fluid type objects.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Inflow (Experimental)</sub></b></td>
+    <td align="left"  width="600px"><sub>Select all Inflow type objects.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Outflow (Experimental)</sub></b></td>
+    <td align="left"  width="600px"><sub>Select all Outflow type objects.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Force (Experimental)</sub></b></td>
+    <td align="left"  width="600px"><sub>Select all Force Field type objects.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Surface</sub></b></td>
