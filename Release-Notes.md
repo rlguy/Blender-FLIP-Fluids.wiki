@@ -177,6 +177,17 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.06 (October 7 2020)**
+    - This version mainly consists of requested features to help with your simulation workflow
+    - Added functionality to link exported geometry data from another cache directory in FLIP Fluid Cache panel
+        - Use if you want to re-use exported geometry data that is located in another cache directory. 
+        - Useful if you have a lot of animated geometry data in your scene that you do not want to re-export. 
+        - Useful for if you have multiple caches from the same scene for testing different simulation settings.
+    - Added **Create Domain** operator to [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] to generate a domain depending on the context of what type of objects are selected and in your scene.
+    - Added operators to FLIP Fluids Helper Menu to help organize your simulation objects in the Blender Outliner
+        - Separate your FLIP Fluid objects into collections by type
+        - Separate the generated simulation methods into collections (useful for creating view layers)
+    - Added operators to FLIP Fluids Helper Menu to select all simulation objects of a certain type (Obstacle/Fluid/Inflow/Outflow/ForceField)
 - **version 9.0.9.05 (September 30 2020)**
     - Added optimizations that can speed up simulation baking for medium to large simulations by 10% - 15%
     - Addon now includes two versions of the fluid simulation engine that can be switched in the addon preferences menu. Notes:
