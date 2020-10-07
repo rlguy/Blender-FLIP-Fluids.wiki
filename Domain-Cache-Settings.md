@@ -3,6 +3,8 @@ This page documents the domain settings for the 'FLIP Fluid Cache' panel.
 Parameters
 ---
 
+## Current Cache Directory
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Cache Directory</sub></b></td>
@@ -18,7 +20,30 @@ Parameters
   </tr>
 </table>
 
-### Cache Operators
+## Link Existing Exported Geometry
+
+This feature is currently experimental and only available in the [[Force Field Experimental Builds Package|Force-Field-Experimental-Builds]].
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Linked Geometry Cache Directory</sub></b></td>
+    <td align="left"  width="600px"><sub>Select an existing cache directory. If a directory is set, the addon will link exported geometry data from another cache directory. Use if you want to re-use exported geometry data from another cache. Useful if you have a lot of animated geometry data in your scene that you do not want to re-export. Useful for if you have multiple caches from the same scene for testing different simulation settings.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Make Relative</sub></b></td>
+    <td align="left"  width="600px"><sub>Convert the linked cache directory path to a path relative to the .blend file. The .blend file must be saved before this operation can be performed.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Make Absolute</sub></b></td>
+    <td align="left"  width="600px"><sub>Convert the linked cache directory path to an absolute path.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Clear</sub></b></td>
+    <td align="left"  width="600px"><sub>Clear the linked geometry cache directory field. This operator will not delete any files.</sub></td>
+  </tr>
+</table>
+
+## Cache Operators
 
 <table>
   <tr>
