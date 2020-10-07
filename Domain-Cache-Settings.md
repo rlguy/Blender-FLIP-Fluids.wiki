@@ -43,6 +43,14 @@ This feature is currently experimental and only available in the [[Force Field E
   </tr>
 </table>
 
+**TIP:** Use this feature in combination with our **[[Skip Re-Export|Obstacle-Object-Settings#parameters]]** option for FLIP Fluid objects to avoid re-exporting data.
+
+> **Skip Re-Export**
+>
+> If enabled, the addon will skip re-exporting this mesh when starting or resuming a bake. If this mesh has not been exported or is missing files, the addon will automatically export the required files.
+>
+> **Notes:** Animated mesh export can slow down the export stage if the mesh is complex and contains a lot of geometry. Skipping mesh export for animated meshes will speed up export and help your simulation start quicker. If your animated mesh geometry or motion has changed, you will need to disable this option so that the addon will re-export the mesh geometry.
+
 ## Cache Operators
 
 <table>
