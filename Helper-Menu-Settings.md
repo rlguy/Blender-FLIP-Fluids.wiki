@@ -264,24 +264,60 @@ These operators help you control how the simulation results are displayed in vie
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Playback Offset</sub></b></td>
-    <td align="left"  width="600px"><sub>Frame offset for simulation playback. For example, setting this value to -10 will shift the simulation playback backwards by 10 frames.</sub></td>
-  </tr>
-</table>
+### Simulation Playback
+
+Controls how the simulation animation is played back int he viewport or render.
+
+This menu currently experimental and only available in the [[Force Field Experimental Builds Package|Force-Field-Experimental-Builds]].
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Hold Frame</sub></b></td>
-    <td align="left"  width="600px"><sub>Hole a single frame in place, regardless of timeline position.</sub></td>
+    <td align="right" width="200"><b><sub>Playback Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>How to playback the simulation animation.<br>
+<b>Timeline</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use the current timeline frame for the simulation playback.<br>
+<b>Override Frame</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use a custom frame for simulation playback instead of the current timeline frame. <b><i>TIP:</i></b> The overridden frame value can be keyframed for complex control over animation playback.<br>
+<b>Hold Frame</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Hold a single frame in place, regardless of timeline position.<br></sub></td>
+  </tr>
+</table>
+
+#### Override Frame Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Override Frame Number</sub></b></td>
+    <td align="left"  width="600px"><sub>The custom frame number to override. If this value is not a whole number, the frame to be loaded will be rounded down. This option is only available if <b><i>Override Frame</i></b> is selected. <b><i>TIP:</i></b> The overridden frame value can be keyframed for complex control over animation playback.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Frame</sub></b></td>
-    <td align="left"  width="600px"><sub>The timeline frame to be held in place. This option is only available if <b><i>Hold Frame</i></b> is <i>Enabled</i>.</sub></td>
+    <td align="right" width="200"><b><sub>Make Keyframes Linear (operator)</sub></b></td>
+    <td align="left"  width="600px"><sub>Automatically set the <i>Override Frame</i> interpolation mode to <i>Linear</i>. This operator is only applicable if the <i>Override Frame</i> value is keyframe animated. This option is only available if <b><i>Override Frame</i></b> is selected. <b><i>TIP:</i></b> The interpolation mode can also be adjusted in the Blender Graph Editor when selecting the domain object.</sub></td>
+  </tr>
+</table>
+
+#### Hold Frame Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Hold Frame Number</sub></b></td>
+    <td align="left"  width="600px"><sub>The timeline frame to be held in place. This option is only available if <b><i>Hold Frame</i></b> is selected.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Delete Other Cache Files</sub></b></td>
-    <td align="left"  width="600px"><sub>Delete all cache files except the held frame. This operator is only available if <b><i>Hold Frame</i></b> is <i>Enabled</i>.</sub></td>
+    <td align="right" width="200"><b><sub>Delete Other Cache Files (operator)</sub></b></td>
+    <td align="left"  width="600px"><sub>Delete all cache files except the held frame. This option is only available if <b><i>Hold Frame</i></b> is selected.</sub></td>
+  </tr>
+</table>
+
+#### Playback Offset Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Frame Offset</sub></b></td>
+    <td align="left"  width="600px"><sub>Frame offset for simulation playback. For example, setting this value to -10 will shift the simulation playback backwards by 10 frames.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Current Simulation Frame (info)</sub></b></td>
+    <td align="left"  width="600px"><sub>Displays the current simulation frame with the _Playback Mode_ and _Frame Offset_ applied.</sub></td>
   </tr>
 </table>
