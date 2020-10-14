@@ -177,8 +177,16 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.07 (October 14 2020)**
+    - A minor update that mainly consists of an _Override Frame_ feature similar to Blender's Alembic Mesh Cache setting and some bug fixes.
+    - Added _Override Frame_ settings to [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] that works similar to the setting of the same name in [Blender's Alembic Cache modifier](https://docs.blender.org/manual/en/latest/animation/constraints/transform/transform_cache.html#options).
+        - **_TIP:_** Keyframing the override frame number can allow for complex control over simulation playback (ex: start/stop freeze frames, reverse animation)
+        - The addition of this feature caused some settings to be re-arranged in the Helper Menu and some settings have moved into a separate _Simulation Playback_ submenu ([[Documentation|Helper-Menu-Settings#simulation-playback]]).
+    - The _FLIP Meshes to Collections_ operator in the Helper Menu now groups all of the whitewater meshes into a single _WHITEWATER_ collection instead of separating them each into separate collections.
+    - Bug Fix: Fixed error that could be triggered when using the _FLIP Objects to Collections_ operator in the Helper Menu.
+    - Bug Fix: Fixed potential crash issues that could be triggered when using Blender's Undo (Ctrl+Z) after using the _Create Domain_ operator in the Helper Menu.
 - **version 9.0.9.06 (October 7 2020)**
-    - This version mainly consists of requested features to help with your simulation workflow
+    - This version mainly consists of requested features to help with your simulation workflow.
     - Added functionality to link exported geometry data from another cache directory in FLIP Fluid Cache panel ([[Documentation|Domain-Cache-Settings#link-existing-exported-geometry]]).
         - Use if you want to re-use exported geometry data that is located in another cache directory. 
         - Useful if you have a lot of animated geometry data in your scene that you do not want to re-export. 
