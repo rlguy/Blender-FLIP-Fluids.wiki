@@ -1,14 +1,15 @@
-_Last updated October 14th, 2020_
+_Last updated October 19th, 2020_
 
 This document will detail the current FLIP Fluids product downloads available on the [Blender Market](https://blendermarket.com/products/flipfluids).
 
 ## Downloads
 
-- **flip_fluids_addon-1.0.8a_stable_05-mar-2020.zip** - Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.79, 2.8+, and 2.9+.
-- **older_flip_fluids_versions.zip** - Older releases of the FLIP Fluids addon including experimental versions (unzip this file).
-- **example_scenes-blender-2.79.zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.79.
-- **example_scenes-blender-2.8.zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.8x.
-- **Force Field Experimental Builds (unzip).zip** - Experimental builds and example scenes for the upcoming force field feature set. Unzip this file to access package contents. Please read before using: [[Force Field Experimental Builds|Force-Field-Experimental-Builds]].
+- **FLIP Fluids addon 1.0.8a stable (05-mar-2020).zip** - Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.79, 2.8+, and 2.9+.
+- **Example Scenes Blender 2.8x (19-may-2020).zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.8x.
+- **Example Scenes Blender 2.79 (02-mar-2020).zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.79.
+- **Force Field Experimental Builds (unzip) (19-oct-2020).zip** - Experimental builds and example scenes for the upcoming force field feature set. Unzip this file to access package contents. Please read before using: [[Force Field Experimental Builds|Force-Field-Experimental-Builds]].
+- **Older FLIP Fluids Versions (unzip) (19-oct-2020).zip** - Older releases of the FLIP Fluids addon including experimental versions (unzip this file).
+- **readme.html** - Contains info and links about the FLIP Fluids addon.
 
 ### Force Field Experimental Builds (package contents)
 
@@ -24,14 +25,14 @@ This section will display the main package contents of the [[force field experim
         - volume_force_control_object.blend
         - curve_guide_force_field.blend
     - installation_files
-        - flip_fluids_addon-9.0.9.00_experimental_30-jun-2020.zip
-        - flip_fluids_addon-9.0.9.01_experimental_06-jul-2020.zip
-        - flip_fluids_addon-9.0.9.02_experimental_05-aug-2020.zip
-        - flip_fluids_addon-9.0.9.03_experimental_02-sep-2020.zip
-        - flip_fluids_addon-9.0.9.04_experimental_16-sep-2020.zip
-        - flip_fluids_addon-9.0.9.05_experimental_30-sep-2020.zip
-        - flip_fluids_addon-9.0.9.06_experimental_07-oct-2020.zip
-        - flip_fluids_addon-9.0.9.07_experimental_14-oct-2020.zip
+        - FLIP Fluids addon 9.0.9.00 experimental (30-jun-2020).zip
+        - FLIP Fluids addon 9.0.9.01 experimental (06-jul-2020).zip
+        - FLIP Fluids addon 9.0.9.02 experimental (05-aug-2020).zip
+        - FLIP Fluids addon 9.0.9.03 experimental (02-sep-2020).zip
+        - FLIP Fluids addon 9.0.9.04 experimental (16-sep-2020).zip
+        - FLIP Fluids addon 9.0.9.05 experimental (30-sep-2020).zip
+        - FLIP Fluids addon 9.0.9.06 experimental (07-oct-2020).zip
+        - FLIP Fluids addon 9.0.9.07 experimental (14-oct-2020).zip
 
 ### Related Topics
 
