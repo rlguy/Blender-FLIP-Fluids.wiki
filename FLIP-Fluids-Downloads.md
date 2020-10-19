@@ -15,7 +15,7 @@ This document will detail the current FLIP Fluids product downloads available on
 
 This section will display the main package contents of the [[force field experimental builds|Force-Field-Experimental-Builds]] package. This package will be updated with new builds periodically when significant changes are merged into our force fields branch.
 
-- force_field_experimental_builds
+- Force_Field_Experimental_Builds_(unzip)_(19_oct_2020)
     - force_field_example_scenes
         - point_force_rhino.blend
         - surface_force_curved_ocean.blend
