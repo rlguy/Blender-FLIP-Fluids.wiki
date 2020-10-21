@@ -2,7 +2,7 @@ This page lists the different types of FLIP Fluid objects that you will use to s
 
 Set a Blender object in your scene as a FLIP Fluid object by clicking the **FLIP Fluid** operator in the _Blender Properties_ editor under the _Physics_ tab. 
 
-Need help getting started? Check out the **[[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]** page!
+Need help getting started? Check out the **[[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]** guide!
 
 Object Types
 ---
