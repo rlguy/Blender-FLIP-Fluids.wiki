@@ -177,6 +177,38 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.08 (October 22 2020)**
+    - Update mainly consists of changes to the UI including bug fixes, organization, and small workflow features.
+    - Blender Market product downloads have been renamed to use more consistent naming format that includes the date that the file was last updated (See [[FLIP Fluids Downloads|FLIP-Fluids-Downloads]]).
+    - Added a _README.html_ file to the Blender Market product downloads that contains info and links for how to get started with the addon.
+    - Added _Force Re-Export On Next Bake_ feature for FLIP Fluid/Obstacle/Inflow/Outflow/ForceField objects. Notes:
+        - When enabled, this option will force the addon to re-export the object's mesh data the next time that the user bakes or resumes the simulation. 
+        - This option overrides the _Skip Re-Export_ option. 
+        - After the object has been re-exported, the force export option will be automatically disabled. 
+        - This option is only applicable if the _Skip Re-Export option is enabled.
+        - Useful for if you have a complex animation or object with a lot of geometry with the _Skip Re-Export_ option enabled to save time during export. Use this option if you make an update to your mesh and want to easily mark the object to update the next time you bake/resume the simulation.
+    - [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] organization and cleanup - many changes based on user feedback, thanks!
+        - Submenus can now be collapsed/expanded.
+        - Renamed submenus and rearranged operators within submenus.
+        - _Check For Updates_ operator has been removed from the Helper Menu and is now only available in the [[FLIP Fluids Preferences Menu|Preferences-Menu-Settings]].
+        - _Bake Simulation_ submenu now includes the current cache directory.
+        - Added prompt/warning to _Bake Simulation_ submenu to warn that the .blend file has not been saved. Includes operator to open the save file menu.
+            - Note: it is not required to save the .blend file in order to run a simulation, but some addon features were designed to work better if the file is saved.
+    - [[FLIP Fluid Simulation > Settings and Mesh Export|Domain-Simulation-Settings#settings-and-mesh-export]] submenu organization and cleanup.
+        - Submenu can now be expanded/collapsed.
+        - Object list can now be filtered to display objects by motion type: Static, Keyframed, Animated, or all objects.
+        - Added the new _Force Re-Export On Next Bake_ option to be displayed in the list.
+        - Added operators to Enabled or Disable _Skip Re-Export_ or Force Re-Export On Next Bake_ options for all objects in list.
+    - The _Enable Stable Rendering_ operator now toggles to _Disable Stable Rendering_ if enabled, as a quick way to undo the operator (Blender 2.8+ only).
+    - Obstacle Friction list in FLIP Fluid World panel can now be expanded/collapsed.
+    - Default name of the domain object has been renamed to _FLIP Domain_ when using the _Create Domain_ operator.
+    - Whitewater _Wavecrest/Turbulence/Dust Emission Rate_ settings have been renamed to _Max Wavecrest/Turbulence/Dust Emission Rate_ as better descriptions for the settings.
+    - Bug Fix: Fixed error that could be triggered if the _Organize Outliner_ operators were used without a Domain object in the the scene.
+    - Bug Fix: Fixed bug where stray FLIP Fluid objects could remain behind after using the _FLIP Objects to Collections_ operator.
+    - Bug Fix: Fixed bug where toggling render visibility for a FLIP Force Field object would not also toggle Cycles ray visibility.
+    - Bug Fix: Fixed bug in Blender versions 2.9+ where toggling a FLIP object's render visibility would not update the object visibility in the viewport rendered mode.
+    - Bug Fix: Fixed bug where command line tools would not be displayed for MacOS/Linix operating systems.
+    - Bug Fix: Fixed bug in versions of Blender 2.9+ where newly created Domain objects would not be highlighted after using the _Create Domain_ operator.
 - **version 9.0.9.07 (October 14 2020)**
     - A minor update that mainly consists of an _Override Frame_ feature similar to Blender's Alembic Mesh Cache setting and some bug fixes.
     - Added _Override Frame_ settings to [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] that works similar to the setting of the same name in [Blender's Alembic Cache modifier](https://docs.blender.org/manual/en/latest/animation/constraints/transform/transform_cache.html#options).
