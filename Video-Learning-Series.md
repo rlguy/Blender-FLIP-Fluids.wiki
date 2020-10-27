@@ -17,9 +17,12 @@ If you are new to FLIP Fluids or Blender 2.8, start with this series! Further vi
 <tr>
 <td width="45%"><a href="https://youtu.be/RLPPS_w8Bjo"><b>Episode 3a: Mastering Foam</a></b></td><td>Learn the secrets of whitewater! In part 1 of a 2 part episode, we start with Foam! We'll help you understand all settings, and afterwards you'll be able to set your scene up for realistic renderings.</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/ni5vUSQXmHI"><b>Episode 3b: Mastering Bubbles, Spray, and Dust</a></b></td><td>In part 2 of this 2 part episode, we will help you understand how to set up the simulator for bubbles, spray, and dust particles. We will also explain how the difference whitewater settings can affect particle generation.</td>
+</tr>
 </table>
 
-Please subscribe to our new [FLIP Fluids YouTube Channel](https://www.youtube.com/c/flipfluids).
+Please subscribe to our new [FLIP Fluids YouTube Channel](https://www.youtube.com/c/flipfluids)!
 
 ## BlenderPhysics: Creative Learning Series
 
