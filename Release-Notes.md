@@ -187,7 +187,7 @@ Release notes for experimental version 9.0.9.x, which correspond to the upcoming
     - Bug Fix: Fixed issue where the simulation mesh could be loaded into the viewport during animated object export, causing a very slow export process.
     - Bug Fix: Fixed issue where Empty type objects could be exported to incorrect locations within the simulator.
     - Bug Fix: Fixed issue where implementation and functionality of the [[Disable Changing Topology Warning|Domain-Advanced-Settings#warnings-and-errors]] was missing.
-    - Bug Fix: Fixed issue where rectangle artifacts could appear in the fluid surface preview mesh.
+    - Bug Fix: Fixed issue where rectangle artifacts could appear in the fluid surface preview mesh ([issue #491](https://github.com/rlguy/Blender-FLIP-Fluids/issues/491)).
 - **version 9.0.9.08 (October 22 2020)**
     - Update mainly consists of changes to the UI including bug fixes, organization, and small workflow features.
     - Blender Market product downloads have been renamed to use more consistent naming format that includes the date that the file was last updated (See [[FLIP Fluids Downloads|FLIP-Fluids-Downloads]]).
