@@ -177,6 +177,17 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.09 (November 04 2020)**
+    - Update mainly consists of bug fixes and a feature to upscale simulation resolution on resume.
+    - Added functionality to upscale a simulation to an increased resolution on resuming the bake. Notes:
+        - If resuming a bake at a higher resolution, the simulator will automatically upscale the simulation data to the new resolution.
+        - Useful if you have a simulation that takes some time to generate motion before you want to render the animation. For example, the initial motion and fill of a river could be simulated at a low resolution quickly, and then upscaled and continued at a higher final resolution.
+        - Functionality to downscale a simulation to a lower resolution will be added at a later date.
+    - Material UI dropdown lists have been copied from the FLIP Fluid Material panel into the FLIP Fluid Display Settings panel.
+    - Bug Fix: Fixed issue where the simulation mesh could be loaded into the viewport during animated object export, causing a very slow export process.
+    - Bug Fix: Fixed issue where Empty type objects could be exported to incorrect locations within the simulator.
+    - Bug Fix: Fixed issue where implementation and functionality of the [[Disable Changing Topology Warning|Domain-Advanced-Settings#warnings-and-errors]] was missing.
+    - Bug Fix: Fixed issue where rectangle artifacts could appear in the fluid surface preview mesh.
 - **version 9.0.9.08 (October 22 2020)**
     - Update mainly consists of changes to the UI including bug fixes, organization, and small workflow features.
     - Blender Market product downloads have been renamed to use more consistent naming format that includes the date that the file was last updated (See [[FLIP Fluids Downloads|FLIP-Fluids-Downloads]]).
