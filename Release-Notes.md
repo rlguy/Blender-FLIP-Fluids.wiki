@@ -177,6 +177,31 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.10 (November 23 2020)**
+    - Update mainly involves testing and polishing. All features in this experimental version will be moved in the next stable 1.0.9 version release (November 26th 2020). 
+        - New experimental features will continue in the next experimental version 9.0.9.11.
+        - More force field features will be added to the stable versions (ex: 1.0.9a or 1.1.0) as they are tested and are considered stable.
+    - Added missing _Add Force_ object in the FLIP Fluids Helper Menu.
+    - When the addon creates a new domain object using the _Create Domain_ operator, the origin will now be set at the object's center.
+    - Added a UI notification to the FLIP Fluid Simulation panel to notify user in the case that the simulation will be upscaled (increasing resolution on resume).
+    - Rearranged settings in the FLIP Fluid Simulation panel to group settings related to setting the simulation grid in one place
+        - Added a _Grid Info_ section to display info about the simulation grid including tooltips to help explain the simulation grid.
+            - 3D voxel dimensions
+            - 3D physical dimensions
+            - Voxel size
+            - Voxel count
+        - Copied option to display grid visualization in the _Grid Info_ section.
+        - Copied option to set _World Scale_ in the FLIP Fluid Simulation panel.
+    - _Force Field Resolution_ option is now set to _Ultra_ by default. This is the recommended value for force fields that are static.
+    - The FLIP Fluid Preset panel and features are now hidden by default as this feature has been deprecated for more than a year. These features can still be enabled in the FLIP Fluid Preferences menu. [[Read More Here|Domain-Preset-Settings]].
+    - FLIP Fluid Preferences options are now greyed out instead of hidden in the case that the user has just installed the addon but has not restarted Blender. This is to show that there are preferences that exist in this menu.
+    - Viewport/Render display options (final/preview/none) in the FLIP Fluid Display Settings panel are now displayed in a full list rather than a drop down menu.
+    - FLIP Fluid Helper Menu now contains an option to set the viewport display (final/preview/none) for both the fluid surface and whitewater meshes separately.
+    - Bug Fix: Fixed major crash issue on MacOS that could be triggered by updating simulation settings on resuming a bake.
+    - Bug Fix: Fixed potential _Index out of range_ crash when using a point force field in combination with a small world scale.
+    - Bug Fix: Fixed bug where FLIP Fluid Simulation panel would not be drawn in the case that the user has run out of drive space during the previous simulation.
+    - Bug Fix: Fixed issue where using the _Organize Outliner_ operator could leave FLIP Fluid objects in the incorrect collection if the object had changed the simulation type.
+    - New Documentation: notes on potential feature of [[Motion Blur Support on Alembic Exports|Motion-Blur-Support#attaching-motion-blur-to-an-alembic-mesh]].
 - **version 9.0.9.09 (November 04 2020)**
     - Update mainly consists of bug fixes and a feature to upscale simulation resolution on resume.
     - Added functionality to upscale a simulation to an increased resolution on resuming the bake. Notes:
