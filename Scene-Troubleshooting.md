@@ -15,6 +15,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Fast moving fluid disappears from simulation|Scene-Troubleshooting#fast-moving-fluid-disappears-from-simulation]]
 * [[Simulator does not continue baking after increasing frame range|Scene-Troubleshooting#simulator-does-not-continue-baking-after-increasing-frame-range]]
 * [[Difficulty achieving small scale fluid effects with small World Size|Scene-Troubleshooting#difficulty-achieving-small-scale-fluid-effects-with-small-world-size]]
+* [[Simulation meshes are not appearing in the viewport and/or render|Scene-Troubleshooting#simulation-meshes-are-not-appearing-in-the-viewport-andor-render]]
 * [[Blender often crashes suddenly or does not apply transforms while rendering|Scene-Troubleshooting#blender-often-crashes-suddenly-or-does-not-apply-transforms-while-rendering]]
 * [[Export to Alembic cache is not exporting animated meshes|Scene-Troubleshooting#export-to-alembic-cache-is-not-exporting-animated-meshes]]
 
@@ -158,6 +159,30 @@ To update the simulation settings, such as frame range, you will need to tell th
 ### Difficulty achieving small scale fluid effects with small _World Size_
 
 See our tips on **[[simulating small scale fluid effect|Domain-World-Settings#tips-on-simulating-small-world-sizes]]**.
+
+---
+
+### Simulation meshes are not appearing in the viewport and/or render
+
+See these steps for troubleshooting this issue:
+
+**1. Check that the viewport/render display modes are set correctly in the [[FLIP Fluid Display Settings panel|Domain-Display-Settings]]:**
+
+![display_settings_modes](http://rlguy.com/blender_flip_fluids/images/wiki_general/display_settings_modes.jpg)
+
+**2. Check that FLIP Fluid Domain is enabled for the viewport/render:**
+
+![domain_display_enabled](http://rlguy.com/blender_flip_fluids/images/wiki_general/domain_display_enabled.jpg)
+
+**3. Check that FLIP Fluid Meshes are enabled in the outliner for viewport/render:**
+
+![outliner_display_settings](http://rlguy.com/blender_flip_fluids/images/wiki_general/outliner_display_settings.jpg)
+
+**4. Verify that simulation geometry has been generated in the current frame by checking if there is mesh data in the [[FLIP Fluid Stats panel|Domain-Stats-Settings]:**
+
+![stats_panel_geometry](http://rlguy.com/blender_flip_fluids/images/wiki_general/stats_panel_geometry.jpg)
+
+If there is no geometry generated when there should be, there may be issues unrelated to rendering. If you are still experiencing issues, feel free to contact us a support@flipfluids.com for [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]].
 
 ---
 
