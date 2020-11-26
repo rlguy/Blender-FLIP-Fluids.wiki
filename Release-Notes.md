@@ -27,24 +27,24 @@
     - Added feature to upscale a simulation to an increased resolution on resuming the bake ([[Documentation|Domain-Simulation-Settings#upscaling-a-simulation-to-a-higher-resolution]]).
     - Added functionality for Inflow/Fluid objects to emit fluid in the direction of the object's local axis.
     - Added functionality to Skip Re-Export of static and keyframed meshes in addition to skipping animated meshes.
-    - Added _[[Force Re-Export On Next Bake|Domain-Simulation-Settings#skip-mesh-re-export]]_ feature for FLIP Fluid simulation objects.
-    - Added expanded functionality for skipping/forcing mesh data to be exported in [[Settings and Mesh Export|Domain-Simulation-Settings#settings-and-mesh-export]].
+    - Added a _[[Force Re-Export On Next Bake|Domain-Simulation-Settings#skip-mesh-re-export]]_ feature for FLIP Fluid simulation objects.
+    - Added expanded functionality for skipping/forcing mesh data to be exported in [[Settings and Mesh Export|Domain-Simulation-Settings#settings-and-mesh-export]] submenu in FLIP Fluid Simulation panel.
     - Added functionality to link exported geometry data from another cache directory in FLIP Fluid Cache panel ([[Documentation|Domain-Cache-Settings#link-existing-exported-geometry]]).
-    - Added exponent precision editing for viscosit and surface tension values.
-    - Added preferences option to rename the FLIP Fluids toolshelf panel name.
+    - Added exponent precision editing for viscosity and surface tension values.
+    - Added preferences option to rename the FLIP Fluids Helper menu panel name.
     - Added preferences option to display links to relevant documentation in the UI.
-    - Added UI reminder to display if the preferences _Beginner Friendly Mode_ is activated.
+    - Added UI reminder that displays in the physics panel if the preferences _Beginner Friendly Mode_ is activated.
     - Added functionality for _Enable Stable Rendering_ operator to also undo this operation (Blender 2.8+ only).
     - Added prompt/warning to Domain UI to warn that the .blend file has not been saved. Includes operator to open the save file menu.
-    - Added feature and organized [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] panels.
+    - Added features to and organized the [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] panels.
         - Added domain bake and cache operators to the FLIP Fluids Helper menu.
         - Added _Create Domain_ operator to FLIP Fluids Helper Menu to generate a domain depending on the context of what type of objects are selected and in your scene.
         - Added operators to FLIP Fluids Helper Menu to select all simulation objects of a certain type (Obstacle/Fluid/Inflow/Outflow/ForceField).
         - Added operators to FLIP Fluids Helper Menu to help organize your simulation objects in the Blender Outliner.
         - Added _Override Frame_ settings to FLIP Fluids Helper Menu that works similar to the setting of the same name in [Blender's Alembic Cache modifier](https://docs.blender.org/manual/en/latest/animation/constraints/transform/transform_cache.html#options).
     - Updated for compatibility with latest version of OctaneRender.
-    - Updated addon packaging, distribution, and testing process to be automated to reduce issues related to human-error.
-    - Updated Blender Market product downloads naming conventions to use more consistent naming format that includes the date that the file was last updated (See [[FLIP Fluids Downloads|FLIP-Fluids-Downloads]]).
+    - Updated addon packaging, distribution, and testing processes to be automated to reduce issues related to human-error.
+    - Updated Blender Market product downloads naming conventions to use a more consistent naming format that includes the date that the file was last updated (See [[FLIP Fluids Downloads|FLIP-Fluids-Downloads]]).
     - Removed Rigid/Deformable mesh option for Inflow object. The simulator will now automatically detect whether the object is rigid or deformable.
     - Removed _Preserve Foam_ options from FLIP Fluid Whitewater UI. These settings were not working as expected and are no longer needed.
     - Fixed: potential compatibility issues on MacOS systems.
