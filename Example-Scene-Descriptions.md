@@ -2,7 +2,7 @@ On this page you will find details about the example scenes included with the **
 
 # Test Case Examples
 
-The following four example scenes were used during the beta to test performance and features on users' systems. These scenes were created during early development of the simulator and some became popular posts on the Reddit [/r/Simulated](https://reddit.com/r/Simulated/) subreddit.
+The following four example scenes were used during the beta to test performance and features on users' systems. These scenes were created during early development of the simulator and some became popular posts on the Reddit [/r/Simulated](https://reddit.com/r/Simulated/) subreddit. These scenes are compatible with both Blender 2.79 and Blender 2.8+ (and 2.90).
 
 ## cascading_water_feature.blend
 
@@ -90,7 +90,7 @@ A massive wave splashes against a lighthouse. This scene will stress test the si
 
 # Surface Tension Examples
 
-The following scenes showcase the FLIP Fluids surface tension solver, first introduced in version 1.0.5 and in experimental builds.
+The following scenes showcase the FLIP Fluids surface tension solver, first introduced in version 1.0.5. These scenes are compatible with both Blender 2.79 and Blender 2.8+ (and 2.90).
 
 ## daredevil_dripping_wax_effect.blend
 
@@ -208,7 +208,7 @@ Estimated bake time: 11h30m run on an Intel i7-7700 @ 3.60GHz CPU at a final res
 
 # Force Field Examples
 
-The following scenes showcase the upcoming FLIP Fluids force field feature set. At the moment, these scenes are only compatible with Blender 2.8+ (and 2.90) using the [[FLIP Fluids experimental force field builds|Force-Field-Experimental-Builds]].
+The following scenes showcase the FLIP Fluids force field feature set first introduced in version 1.0.9. These scenes are only compatible with Blender 2.82+ (and 2.90).
 
 All force field example scenes contain detailed notes about the simulation setup and settings.
 
