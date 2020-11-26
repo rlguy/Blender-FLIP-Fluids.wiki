@@ -64,11 +64,13 @@ The FLIP simulation method excels at simulating large splashy bodies of water an
     <td align="right" width="200"><b><sub>Gravity</sub></b></td>
     <td align="left"  width="600px"><sub>Gravity vector value to use if <b>Gravity Mode</b> is set to <b>Custom</b>.</sub></td>
   </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Set to Zero Gravity</sub></b></td>
+    <td align="left"  width="600px"><sub>Operator automatically sets the <b>Gravity Mode</b> to <b>Custom</b> and <b>Gravity</b> to 0.0.</sub></td>
+  </tr>
 </table>
 
 ### Force Field Resolution
-
-_At the moment, force field features are experimental and are only available in our [[Force Field Experimental Builds|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Force-Field-Experimental-Builds]]._
 
 The _Force Field Resolution_ option is an optimization setting that can be used to speed up force field computation. Similar to many other simulation calculations, force fields calculations are stored on a 3D grid where the resolution value denotes how many voxels (grid cells) the longest side of the domain is divided into. However, unlike many other simulation caclulations, the force field resolution can be lower than the domain resolution. A lower force field resolution will be quicker to compute as there are less grid voxels to calculate. 
 
@@ -109,7 +111,7 @@ Some force fields are less computationally intensive to compute than others. The
 
 ##### Complex Force Fields
 
-Some force fields can be computationally intensive to compute and add a significant amount of time to the simulation. The following force field modes are considered to be complex and can take a long time to compute: **Surface Forces**, **Volume Forces**, **Curve Guided Forces**. If your simulation contains at least one of these types of force field using a dynamic object, you will need to choose the right resolution to balance simulation performance and level of detail. Here are some general guidelines and tips for how to choose a suitable resolution:
+Some force fields can be computationally intensive to compute and add a significant amount of time to the simulation. The following force field modes are considered to be complex and can take a long time to compute: **Surface Forces**, **Volume Forces**, and less as much **Curve Guided Forces**. If your simulation contains at least one of these types of force field using a dynamic object, you will need to choose the right resolution to balance simulation performance and level of detail. Here are some general guidelines and tips for how to choose a suitable resolution:
 
 - **Visualizing the force field grid:** Enable the _**Display Grid**_ option in the [[Debug panel grid visualizer|Domain-Debug-Settings#grid-display-settings]]. By setting the _**Grid Display Mode**_ to _**Force Field Grid**_, you will be able to view the grid and voxel size for the selected resolution mode. 
 
