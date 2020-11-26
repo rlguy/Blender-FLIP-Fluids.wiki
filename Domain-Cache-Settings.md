@@ -22,8 +22,6 @@ Parameters
 
 ## Link Existing Exported Geometry
 
-This feature is currently experimental and only available in the [[Force Field Experimental Builds Package|Force-Field-Experimental-Builds]].
-
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Linked Geometry Cache Directory</sub></b></td>
