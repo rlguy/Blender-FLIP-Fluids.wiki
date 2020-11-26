@@ -1,11 +1,10 @@
-Want to try FLIP Fluids addon before buying the full [Blender Market Product](https://blendermarket.com/products/flipfluids)? Try out the **FLIP Fluids Demo** addon! The FLIP Fluids Demo will let you create, run, and render your own fluid simulations with a few small limitations.
+Want to try the FLIP Fluids addon before buying the full [Blender Market Product](https://blendermarket.com/products/flipfluids)? Try out the **FLIP Fluids Demo** addon! The FLIP Fluids demo can do everything that the full version can and will let you create, run, and render your own fluid simulations with a few small limitations.
 
 ### Limitations
 
-- Limited to simulating 250 frames of animation
+- _**New:**_ Unlimited simulation frames (previous limit of 250) 
+- _**New:**_ Unlimited number of simulation objects (previous limit of 1 per object type) 
 - Simulation meshes are watermarked with _FLIP Fluids Demo_ text
-- Limited to one of each type of simulation object: Fluid, Inflow, Outflow, Obstacle
-- Material library and preset library features are not included
 
 ### System Requirements
 - Windows, MacOS, or Linux operating system
@@ -15,7 +14,7 @@ Want to try FLIP Fluids addon before buying the full [Blender Market Product](ht
 
 ### Getting Started
 
-Download the latest FLIP Fluids Demo installation file here: [flip_fluids_addon-0.0.8a_demo_05-mar-2020.zip](https://github.com/rlguy/Blender-FLIP-Fluids/releases/download/v0.0.8a/flip_fluids_addon-0.0.8a_demo_05_mar_2020.zip)
+Download the latest FLIP Fluids Demo installation file here: [FLIP_Fluids_addon_0.0.9_demo_26_nov_2020.zip](https://github.com/rlguy/Blender-FLIP-Fluids/releases/download/v0.0.9/FLIP_Fluids_addon_0.0.9_demo_26_nov_2020.zip)
 
 After downloading the demo addon, follow our [[Installation Instructions|Addon-Installation-and-Uninstallation]]. The instructions are similar to installing any other Blender addon.
 
