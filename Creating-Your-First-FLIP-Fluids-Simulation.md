@@ -4,7 +4,10 @@ In this guide, you will learn how to create a basic fluid simulation scene using
 
 <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/simple_scene.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/simple_scene.jpg" width="500px"></a></p>
 
-The Blend file (```my_first_simulation.blend```) for this scene can be downloaded [here](https://www.dropbox.com/s/n07hqq7ge21ewoh/my_first_simulation.blend?dl=1).
+The Blend file (```my_first_simulation.blend```) for this scene can be downloaded here:
+- **Blender 2.8+, 2.9+**: [```my_first_simulation-2.8.blend```](https://www.dropbox.com/s/xi3we225o6edno9/my_first_simulation-2.8.blend?dl=1)
+- **Blender 2.79**: [```my_first_simulation-2.79.blend```](https://www.dropbox.com/s/q8zj9svf414fxu9/my_first_simulation-2.79.blend?dl=1)
+
 
 ### Prerequisites
 
