@@ -60,6 +60,9 @@ Visit the <a href="https://www.youtube.com/channel/BlenderPhysicsVideos">Blender
 
 <table>
 <tr>
+<td width="45%"><a href="https://youtu.be/Jxeil4XOtGw"><b>FLIP Fluids Spring Sale 2018 Demo Reel</b></a></td><td>Animations created by the FLIP Fluids Beta Team and Developers</a>.</td>
+</tr>
+<tr>
 <td width="45%"><a href="https://youtu.be/TK94_SvbvnQ"><b>10 tips and tricks to improve your FLIP Fluids workflow in Blender</b></a></td><td>Our favourite tips and tricks! Also available as a <a href="https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow">written article</a>.</td>
 </tr>
 <tr>
@@ -80,7 +83,6 @@ Check out these excellent videos and resources from the FLIP Fluids community!
 - [Olav3D: FLIP Fluids Blender Simulation Addon, Overview](https://youtu.be/slj8iqdOcKw) - An overview of the FLIP Fluids addon demonstrating how to get started with installation, baking, and rendering using the [[Example Scenes|Example-Scene-Descriptions]].
 - [Creating Curling Waves in Blender](https://youtu.be/SWhPJmfLzNo) - A video overview by Grant Wilk of Remington Graphics
 - [The Future of Fluid Simulations](https://youtu.be/XENN7cE-77c) - Grant Wilk, host of CGC Weekly explains the FLIP simulation method
-- [FLIP Fluids Spring Sale 2018 Demo Reel](https://youtu.be/Jxeil4XOtGw) - Animations created by the the FLIP Fluids Beta Team and Developers
 - [Creating Wave Simulations with FLIP Fluids](https://80.lv/articles/creating-wave-simulations-with-blenders-flip-fluids/) - an interview with Lucas Veber
 - Rigid Body Dynamics + FLIP Fluids workflow ([Part 1](https://youtu.be/3EfgsciQ5rM) | [Part 2](https://youtu.be/xLe3KosGGvU)) - Tutorial by Lawrence Jaeger
 - [Combining FLIP Fluids with an endless ocean workflow](https://youtu.be/8_aPHD9qe74) - An in-depth tutorial series by Tom Allen
