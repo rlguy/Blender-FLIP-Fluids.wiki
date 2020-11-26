@@ -3,9 +3,11 @@ This page documents the domain settings for the 'FLIP Fluid Display Settings' pa
 Parameters
 ---
 
-The **Enable Fluid Particle Debugging** and **Enable Obstacle Debugging** parameters in this panel must be set **before** baking for changes in the simulation to take effect.
+The **Enable Fluid Particle Debugging**, **Enable Force Field Debugging**, and **Enable Obstacle Debugging** parameters in this panel must be set **before** baking for changes in the simulation to take effect.
 
 ### Grid Display Settings
+
+Visualize the domain grids using this helpful tool.
 
 <table>
   <tr>
@@ -50,6 +52,8 @@ The **Enable Fluid Particle Debugging** and **Enable Obstacle Debugging** parame
 
 ### Fluid Particle Display Settings
 
+This tool helps visualize the underlying fluid particles of the simulation.
+
 **_TIP:_** If enabling fluid particle debugging, the fluid surface will block your view of the fluid particles. Hide the fluid surface object, or set the object draw type to _wireframe_ to get a better view of the particles.
 
 <table>
@@ -93,6 +97,54 @@ The **Enable Fluid Particle Debugging** and **Enable Obstacle Debugging** parame
   <tr>
     <td align="right" width="200"><b><sub>Draw Bounds</sub></b></td>
     <td align="left"  width="600px"><sub>If an object is set for this parameter, only draw fluid particles that are inside of the object's axis-aligned bounding box.</sub></td>
+  </tr>
+</table>
+
+### Force Field Display Settings
+
+This tool helps visualize the the vector field of [[Force Field Objects|Force-Field-Object-Settings]].
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Force Field Debugging</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable simulator to export vector field data and to visualize and debug problems with force fields. This setting must be enabled before baking a fluid simulation.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Low Color Force</sub></b></td>
+    <td align="left"  width="600px"><sub>The low force strength value used for visualizing vector field forces. Force strength units are in <i>m/s^2</i> (a value of 9.8 m/s^2 is roughly equivilant to the strength of gravity).</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>High Color Force</sub></b></td>
+    <td align="left"  width="600px"><sub>The high force strength value used for visualizing vector field forces. Force strength units are in <i>m/s^2</i> (a value of 9.8 m/s^2 is roughly equivilant to the strength of gravity).</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Low Force Color</sub></b></td>
+    <td align="left"  width="600px"><sub>The colour to be used for visualizing low force strength vector field forces.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>High Force Color</sub></b></td>
+    <td align="left"  width="600px"><sub>The colour to be used for visualizing high force strength vector field forces.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Gradient Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>The type of gradient to use for visualizing vector field forces.<br>
+<b>No Gradient</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Do not interpolate between force strengths. Forces with strength less than the<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;<b>High Color Force</b> value will be drawn with the <b>Low Force Color</b>. Forces<br>
+&nbsp;&nbsp;&nbsp;&nbsp;with strength greater than or equal to the <b>Low Color Force</b> value will be drawn<br>
+&nbsp;&nbsp;&nbsp;&nbsp;with the <b>High Force Color</b>.<br>
+<b>RGB Gradient</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Interpolate between colours in the RGB colourspace.<br>
+<b>HSV Gradient</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Interpolate between colours in the HSV colourspace.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Display Amount</sub></b></td>
+    <td align="left"  width="600px"><sub>The percentage of vector field data to display in the viewport.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Line Size</sub></b></td>
+    <td align="left"  width="600px"><sub>Line thickness for vector field visualization.</sub></td>
   </tr>
 </table>
 
