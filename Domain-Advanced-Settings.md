@@ -1,4 +1,4 @@
-This page documents the domain settings for the 'FLIP Fluid Advanced' panel.
+This page documents the domain settings for the 'FLIP Fluid Advanced' panel. Although it may be intimidating the adjust settings labelled as _Advanced_, we do recommend learning about some of these settings and understanding how they can affect the simulation. We recommend paying attention to the _Min/Max Substeps_, _Safety Factor (CFL Number)_, and _PIC/FLIP Ratio_ parameters especially.
 
 Parameters
 ---
@@ -10,15 +10,20 @@ All parameters in this panel must be set **before** baking for changes in the si
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Min Substeps</sub></b></td>
-    <td align="left"  width="600px"><sub>Minimum number of substeps per frame calculatation.</sub></td>
+    <td align="left"  width="600px"><sub>Minimum number of substeps per frame calculatation. See the <i>What are substeps?</i> topic below for a detailed explainanation.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Max Substeps</sub></b></td>
-    <td align="left"  width="600px"><sub>Maximum number of substeps per frame calculatation.</sub></td>
+    <td align="left"  width="600px"><sub>Maximum number of substeps per frame calculatation. See the <i>What are substeps?</i> topic below for a detailed explainanation.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Enable Adaptive Time Stepping for Obstacles</sub></b></td>
     <td align="left"  width="600px"><sub>Take into account obstacle velocities when calculating the number of frame substeps. Enabling may improve the accuracy of fluid-solid interactions for fast moving obstacles.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Adaptive Time Stepping for Force Fields</sub></b></td>
+    <td align="left"  width="600px"><sub>Take into account force field velocities when calculating the number of frame substeps. Enabling may improve the accuracy of fluid-forcefield interactions for fast moving animated forces objects, or animated force field parameters.<br><br>
+<b><i>Note:</i></b> This option is rarely needed and can add a lot of extra time to the simulation. The force field physics are often quite forgiving for fast moving force fields, unlike fast moving obstacles.</sub></td>
   </tr>
 </table>
 
@@ -43,7 +48,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   <tr>
     <td align="right" width="200"><b><sub>CFL Condition Number (Safety Factor)</sub></b></td>
     <td align="left"  width="600px"><sub>The maximum number of grid cells that a particle may travel in a single time step.
- A larger number may speed up simulation computation time by reducing the number of required substeps at the cost of accuracy. A smaller number may slow down simulation computation time by increasing the number of required substeps, but may produce a more accurate simulation.</sub></td>
+ A larger number may speed up simulation computation time by reducing the number of required substeps at the cost of accuracy. A smaller number may slow down simulation computation time by increasing the number of required substeps, but may produce a more accurate simulation. See the <i>What are substeps?</i> topic below for a detailed explainanation</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Remove Particles With Extreme Velocities</sub></b></td>
@@ -84,3 +89,4 @@ In general, more substeps during a frame increases simulation accuracy. The **Mi
 - The **Min Substeps** parameter is like a minimum threshold of accuracy that will force the simulator to take at least this many substeps during a frame.
 - The **Max Substeps** parameter sets the limit for how many substeps the simulator is allowed to take during a frame. If some fluid particles are moving fast enough so that the required number of substeps exceeds this parameter, the simulator will remove these particles from the simulation. The reason for having this parameter is to prevent simulation 'blow ups' in extreme cases. There is a chance that a particle may become unstable and take on an extremely high velocity. This could cause the simulator to require a very large number of substeps during a frame, blowing up the baking time. There is also a chance this particle could affect the data of other particles leading to a chain reaction. Having a limit for the number of substeps will eliminate this unstable particle before it can cause any trouble.
 - The **CFL Number** (which is short for Courant–Friedrichs–Lewy condition number and is a common parameter in simulation) is a constraint on how the simulator figures out how many substeps to take during a frame. This number is the maximum number of grid cells a particle can travel in a single substep. So if the CFL is set to two, the simulator will perform enough substeps so that the fastest moving particle travels no more than two grid cells during a single substep. 
+    - **Tip**: for large scale simulations, such as oceans, beaches, or other slow moving bodies of water, you can often get away with a higher CFL number such as 10 or 15 without affecting results. This can greatly improve simulation baking time, and even double or triple the speed in high resolution simulations. However, if you have thin obstacles or very quick moving obstacles, this may affect accuracy or [[result in leakage|Scene-Troubleshooting#thin-obstacles-leaking-fluid]]. A thick obstacle, such as a ship's hull moving through the water is a good situation for increasing the CFL number.
