@@ -102,7 +102,12 @@ Ideally, the domain should fit as tightly as possible around the fluid effect th
 
 Why should I make my domain fit more tightly around the effect? The simulator makes calculations over the entire domain/grid volume. If there is a lot of empty space in the domain, this can lead to more calculations and longer simulation times.
 
-A tighter fitting domain will also concentrate the grid resolution. A tighter fitting domain at the same resolution will have smaller grid cells. This can help obstacles and other simulation objects show up better on the grid. This will also increase grid cell coverage for fluid generating objects, leading to larger amounts of fluid particles and more fluid particles can help produce high quality motion and detail. See the first topic in our ['10 Tips' article/video](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow) to learn more about the simulation grid and how to visualize and debug the grid.
+A tighter fitting domain will also concentrate the grid resolution. A tighter fitting domain at the same resolution will have smaller grid cells. This can help obstacles and other simulation objects show up better on the grid. This will also increase grid cell coverage for fluid generating objects, leading to larger amounts of fluid particles and more fluid particles can help produce high quality motion and detail. 
+
+**Related Topics:**
+- See the **[[Simulation: Grid Info|Domain-Simulation-Settings#grid-info]]** topic which explains the simulation grid in detail.
+- See the first topic in our **['10 Tips' article/video](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow)** to learn more about the simulation grid and how to visualize and debug the grid.
+- For more tips on improving simulation performance, see this topic: **[[Scene Troubleshooting: Simulation baking is taking too long to compute!|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]]**
 
 ### Tips on reducing domain size
 - Is your fluid never going to reach the top of your domain? Reduce empty space by lowering the domain ceiling.
@@ -110,5 +115,3 @@ A tighter fitting domain will also concentrate the grid resolution. A tighter fi
 - Are you beginning your simulation by dropping fluid from a large height? If the motion of the fall is predictable, consider animating the fall instead and beginning the simulation right before the fluid hits the ground. You may be able to lower the ceiling if you take this route, and you will avoid having to calculate the simulation frames during the fall. Make sure to emit the fluid at a speed downwards as if it were falling.
 - Are you simulating a deep ocean or pool of liquid? Think about whether you can get away with simulating a more shallow body of water. Will there be motion deep under the water that will affect the surface? Will you be able to see the bottom of the liquid in the render? If not, consider raising the domain floor and simulating a thinner layer of water. This will also reduce the amount of fluid that needs to be simulated which will speed up baking times.
 - Do you need to resize your domain, but don't want to change the grid cell size so that the simulation maintains a constant level of detail? Enable the [[Lock Cell Size|Domain-Simulation-Settings#domain-resolution-settings]] before resizing your domain. When enabled, this option will automatically update the simulation resolution setting so that the grid cell size is the same before and after resizing.
-
-For more tips on improving simulation performance, see this topic: **[[Scene Troubleshooting: Simulation baking is taking too long to compute!|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]]**
