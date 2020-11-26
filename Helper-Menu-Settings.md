@@ -13,7 +13,7 @@ This section will detail the operators and settings of the FLIP Fluids Helper Me
 
 ### Bake Simulation
 
-The bake simulation operators (Start, resume, and reset simulation) are a copy of the bake operators found in the [[Domain Simulation panel|Domain-Simulation-Settings]]. This section of the Helper Menu is handy if you want to control your simulation baking without having the domain object selected!
+The bake simulation operators (Start, resume, and reset simulation) are a copy of the bake operators found in the [[Domain Simulation panel|Domain-Simulation-Settings]] and cache directory operators found in the [[Domain Cache panel|Domain-Cache-Settings#current-cache-directory]]. This section of the Helper Menu is handy if you want to control your simulation baking without having the domain object selected!
 
 ### Add/Remove Objects
 
@@ -22,7 +22,7 @@ This set of operators will help you create a domain object or add all selected o
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Create Domain</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate a domain object depending on the context of what objects are selected and what type of objects you have in your scene. See additional notes bellow for more information on how the domain will be created.</sub></td>
+    <td align="left"  width="600px"><sub>Generate a domain object depending on the context of what objects are selected and what type of objects you have in your scene. See additional notes below for more information on how the domain will be created.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Obstacle</sub></b></td>
@@ -30,15 +30,19 @@ This set of operators will help you create a domain object or add all selected o
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Fluid</sub></b></td>
-    <td align="left"  width="600px"><sub>Add all selected objects as a Fluid type object.</sub></td>
+    <td align="left"  width="600px"><sub>Add all selected objects as Fluid type objects.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Inflow</sub></b></td>
-    <td align="left"  width="600px"><sub>Add all selected objects as an Inflow type object.</sub></td>
+    <td align="left"  width="600px"><sub>Add all selected objects as Inflow type objects.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Outflow</sub></b></td>
-    <td align="left"  width="600px"><sub>Add all selected objects as an Outflow type object.</sub></td>
+    <td align="left"  width="600px"><sub>Add all selected objects as Outflow type objects.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Force</sub></b></td>
+    <td align="left"  width="600px"><sub>Add all selected objects as Force type objects.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Remove</sub></b></td>
@@ -47,8 +51,6 @@ This set of operators will help you create a domain object or add all selected o
  </table>
 
 #### Create Domain Operator (Additional Notes)
-
-This operator is currently experimental and only available in the [[Force Field Experimental Builds Package|Force-Field-Experimental-Builds]].
 
 The '_smart_' **Create Domain** operator will generate a domain object depending on the context of what objects are selected and what type of objects are in your scene. Here are the specific details for how this operator will generate your domain:
 
@@ -68,7 +70,7 @@ The '_smart_' **Create Domain** operator will generate a domain object depending
         - This is just a simple method that uses the object's bounding box and works best on basic geometry (ex: icospheres, cubes). This feature may not work as well for more complex geometry and is unable to detect thin-walled objects in many cases.
 
 
-### Object Display
+#### Object Display
 
 Use these operators to quickly toggle between _solid_ or _wireframe_ viewport display for an object.
 
@@ -85,36 +87,9 @@ Use these operators to quickly toggle between _solid_ or _wireframe_ viewport di
   </tr>
  </table>
 
-### Organize Outliner
-
-These operators are currently experimental and only available in the [[Force Field Experimental Builds Package|Force-Field-Experimental-Builds]].
-
-Use these operators to quickly organize your FLIP Fluid objects and simulation meshes into separate collections (or unlink objects from these collections back into a flat list).
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>FLIP Objects to Collections</sub></b></td>
-    <td align="left"  width="600px"><sub>Organize all FLIP Fluid simulation objects into separate collections based on the object type.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Unlink FLIP Object Collections</sub></b></td>
-    <td align="left"  width="600px"><sub>Unlink all FLIP Fluid simulation objects from their organized collections and place into a flat list within the default FLIPFluid collection. This operator will not delete any objects.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>FLIP Meshes to Collections</sub></b></td>
-    <td align="left"  width="600px"><sub>Organize each generated fluid surface and whitewater meshes into separate collections. Useful for quickly creating separate view and render layers for the simulation results.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Unlink FLIP Mesh Collections</sub></b></td>
-    <td align="left"  width="600px"><sub>Unlink all fluid surface and whitewater meshes from their organized collections. This operator will not delete any objects.</sub></td>
-  </tr>
- </table>
-
-### Quick Select
+### Select Objects
 
 Use these operators to quickly select FLIP Fluid simulation objects or simulation mesh objects. If you have a large simulation or a heavy scene, the viewport can become laggy and responsiveness of selecting objects in your scene can suffer. These operators will select these common objects faster than selecting by hand in the viewport. Being able to select the simulation meshes quickly will be helpful for setting materials, for example.
-
-The operators marked as _Experimental_ are currently only available in the [[Force Field Experimental Builds Package|Force-Field-Experimental-Builds]].
 
 <table>
   <tr>
@@ -122,23 +97,23 @@ The operators marked as _Experimental_ are currently only available in the [[For
     <td align="left"  width="600px"><sub>Select the simulation Domain object.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Obstacle (Experimental)</sub></b></td>
+    <td align="right" width="200"><b><sub>Obstacle</sub></b></td>
     <td align="left"  width="600px"><sub>Select all Obstacle type objects.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Fluid (Experimental)</sub></b></td>
+    <td align="right" width="200"><b><sub>Fluid</sub></b></td>
     <td align="left"  width="600px"><sub>Select all Fluid type objects.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Inflow (Experimental)</sub></b></td>
+    <td align="right" width="200"><b><sub>Inflow</sub></b></td>
     <td align="left"  width="600px"><sub>Select all Inflow type objects.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Outflow (Experimental)</sub></b></td>
+    <td align="right" width="200"><b><sub>Outflow</sub></b></td>
     <td align="left"  width="600px"><sub>Select all Outflow type objects.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Force (Experimental)</sub></b></td>
+    <td align="right" width="200"><b><sub>Force</sub></b></td>
     <td align="left"  width="600px"><sub>Select all Force Field type objects.</sub></td>
   </tr>
   <tr>
@@ -160,6 +135,29 @@ The operators marked as _Experimental_ are currently only available in the [[For
   <tr>
     <td align="right" width="200"><b><sub>Dust</sub></b></td>
     <td align="left"  width="600px"><sub>Select the simulation dust mesh (whitewater_dust).</sub></td>
+  </tr>
+ </table>
+
+### Organize Outliner
+
+Use these operators to quickly organize your FLIP Fluid objects and simulation meshes into separate collections (or unlink objects from these collections back into a flat list).
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>FLIP Objects to Collections</sub></b></td>
+    <td align="left"  width="600px"><sub>Organize all FLIP Fluid simulation objects into separate collections based on the object type.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Unlink FLIP Object Collections</sub></b></td>
+    <td align="left"  width="600px"><sub>Unlink all FLIP Fluid simulation objects from their organized collections and place into a flat list within the default FLIPFluid collection. This operator will not delete any objects.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>FLIP Meshes to Collections</sub></b></td>
+    <td align="left"  width="600px"><sub>Organize each generated fluid surface and whitewater meshes into separate collections. Useful for quickly creating separate view and render layers for the simulation results.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Unlink FLIP Mesh Collections</sub></b></td>
+    <td align="left"  width="600px"><sub>Unlink all fluid surface and whitewater meshes from their organized collections. This operator will not delete any objects.</sub></td>
   </tr>
  </table>
 
@@ -194,67 +192,24 @@ However, if you are not familiar with the command line, this can be intimidating
 - [[Baking from the command line|Baking-from-the-Command-Line]]
 - [[Rendering from the command line|Rendering-from-the-Command-Line]]
 
-### Render Tools
+### Beginner Tools and Tips:
 
-This operator helps ensure stable rendering. In order to render a FLIP Fluids simulation with correct results and without crashes in Blender 2.8+, it is a requirement that the Blender interface must be locked during render. This is due to a design flaw in Blender that the [developers will fix during regular development](https://developer.blender.org/T60094#773490).
+This section contains options links that are helpful to beginners (and experienced users too!). Refer to the [[Preferences: Recommended for Beginners|Preferences-Menu-Settings#highly-recommended-for-beginners]] topic for documentation on these options.
 
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Enable Stable Rendering</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to automatically lock the Blender interface during render <b><i>(Blender > Render > Lock Interface)</i></b>.<br>
-        <b><i>Notes:</i></b> The lock interface option will automatically be enabled upon the creation of a FLIP Fluids Domain object.</sub></td>
-  </tr>
- </table>
-
-### Miscellaneous Tools
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Check for Updates</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to check for newer versions of the FLIP Fluids addon. If there is a newer version of the addon, a popup will display the release notes for the msot recent versions. Related Documentation:<br><a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market">How do I download the FLIP Fluids addon from the Blender Market?</a><br><a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version">How do I update the FLIP Fluids addon to a new version?</a>
-        </sub></td>
-  </tr>
-</table>
-
-**Highly recommended for beginners:**
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Beginner Friendly Mode</sub></b></td>
-    <td align="left"  width="600px"><sub>Beginner Friendly Mode will show only the most important settings used in basic simulations and hide the more advanced settings. Enabling this mode will simplify the UI which will help you focus on the settings that matter the most while you learn.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Display Documentation Links in UI</sub></b></td>
-    <td align="left"  width="600px"><sub>Display relevant documentation and troubleshooting links in the UI. Documentation links will open in your default web browser. Reading the documentation links will help you understand common fluid simulation concepts and help you master the addon!</sub></td>
-  </tr>
-</table>
 
 ### Viewport Display Operators
 
-These operators help you control how the simulation results are displayed in viewport.
+These operators help you quickly control how the simulation results are displayed in viewport. 
+
+For the surface/whitewater display settings, refer to the FLIP Fluid Display panel [[Surface Viewport Display Mode|Domain-Display-Settings#surface-display-settings]] and [[Whitewater Viewport Display Mode|Domain-Display-Settings#whitewater-display-settings]]
 
 <table>
-  <tr>
-    <td align="right" width="200"><b><sub>Display Final</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to display final mesh quality results in the viewport.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Display Preview</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to display preview mesh quality results in the viewport.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Display None</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to disable simulation results from loading into the viewport.</sub></td>
-  </tr>
   <tr>
     <td align="right" width="200"><b><sub>Reload Frame</sub></b></td>
     <td align="left"  width="600px"><sub>Reload the current frame in the timeline.<br>
         <b><i>Notes:</i></b> If you have changed any display settings, you will need to click this operator (or set the timeline frame) to reload the frame and refresh the simulation results. Simulation results are not automatically refreshed as this can be an expensive operation to reload all of the simulation meshes.</sub></td>
   </tr>
-</table>
-
-<table>
-<tr>
+  <tr>
     <td align="right" width="200"><b><sub>Load Last Frame</sub></b></td>
     <td align="left"  width="600px"><sub>Load the most recently simulated frame into the viewport.</sub></td>
   </tr>
@@ -266,9 +221,7 @@ These operators help you control how the simulation results are displayed in vie
 
 ### Simulation Playback
 
-Controls how the simulation animation is played back int he viewport or render.
-
-This menu currently experimental and only available in the [[Force Field Experimental Builds Package|Force-Field-Experimental-Builds]].
+Controls how the simulation animation is played back in the viewport or render.
 
 <table>
   <tr>
