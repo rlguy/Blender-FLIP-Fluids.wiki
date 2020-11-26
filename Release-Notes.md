@@ -3,8 +3,6 @@
 
 ## Stable Releases
 
-The next stable version 1.0.9 is in development and will include an exciting new force fields feature set. To follow our development progress, check out our [FLIP Fluids Weekly Development Blog](http://flipfluids.com/blog)!
-
 - **version 1.0.9 (Nov 26 2020)**
     - Placeholder for release notes. Will be updated later today!
 - **version 1.0.8a (Mar 05 2020)**
@@ -177,7 +175,7 @@ Experimental releases will give you access to the latest updates and features, b
 
 ### Experimental Versions 9.0.9.x
 
-Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9. These versions mainly contain a work-in-progress force fields feature set as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
+Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions mainly contain additional work in progress force fields features as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
 - **version 9.0.9.10 (November 23 2020)**
     - Update mainly involves testing and polishing. All features in this experimental version will be moved in the next stable 1.0.9 version release (November 26th 2020). 
