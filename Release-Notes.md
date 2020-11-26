@@ -4,7 +4,92 @@
 ## Stable Releases
 
 - **version 1.0.9 (Nov 26 2020)**
-    - Placeholder for release notes. Will be updated later today!
+    - FLIP Fluids version 1.0.9 is our biggest update yet! This version includes a large new force field feature set as well as many other features, tweaks, and workflow improvements. Thank you to all of the testers who helped us develop this new version!
+    - Compatibility notes older .blend files:
+        - FLIP Fluids 1.0.9 is fully compatible with .blend files and caches created in 1.0.8, however some settings have been replaced and updated. If opening an older .blend file, you may want to check the following settings and adjust if necessary:
+            - Check that the [[Surface/Whitewater display modes|Domain-Display-Settings#surface-display-settings]] in the FLIP Fluid Display Settings panel are correct.
+            - If using a Fluid/Inflow object with velocity set to a target object, check that the [[Velocity Mode|Inflow-Object-Settings#inflow-velocity]] is correct.
+    - Changes to default behavior:
+        - Default value change: [[Update Settings on Resume|Domain-Simulation-Settings#settings-and-mesh-export]] in FLIP Fluid Simulation panel is now enabled by default.
+        - Default value change: [[Surface Subdivision|Domain-Surface-Settings#mesh-generation-quality]] in FLIP Fluid Surface panel is now set to 1 by default. Tip: set to 0 (low quality) for quicker iteration when prototying a simulation.
+    - Added 4 new force field modes ([[Documentation|Force-Field-Object-Settings]]):
+        - **Point Force** - A force field that attracts fluid towards a single point.
+        - **Surface Force** - A force field that attracts fluid towards the surface of a mesh.
+        - **Volume Force** - A force field that attracts fluid into the volume of a mesh.
+            - Can be used similarly to Blender's older [Fluid Control](https://docs.blender.org/manual/en/2.79/physics/fluid/types/control.html) feature that was removed since Blender 2.82.
+        - **Curve Guide Force** - A force field that attracts towards or along a curve, or to spin around a curve.
+        - More force field modes are in development! [[Try our experimental versions here|Force-Field-Experimental-Builds]].
+    - Added 7 new [[example scenes|Example-Scene-Descriptions#force-field-examples]] to showcase the FLIP Fluids force field feature set, including detailed notes about the simulation setup and settings (Blender 2.82+, 2.9+ only).
+    - Added force field debug visualizer to FLIP Fluid Debug panel. See development update [#13](https://flipfluids.com/weekly-development-notes-12-visualizing-force-fields/) for detailed information.
+    - Added [[Force Field Resolution|Domain-World-Settings#force-field-resolution]] option to FLIP Fluid World panel.
+    - Added a _README.html_ file to the Blender Market product downloads that contains info and links for how to get started with the addon.
+    - Added a _[[Grid Info|Domain-Simulation-Settings#grid-info]]_ section to the FLIP Fluids Simulation panel to display info about the simulation grid including tooltips to help explain the simulation grid.
+    - Added feature to upscale a simulation to an increased resolution on resuming the bake ([[Documentation|Domain-Simulation-Settings#upscaling-a-simulation-to-a-higher-resolution]]).
+    - Added functionality for Inflow/Fluid objects to emit fluid in the direction of the object's local axis.
+    - Added functionality to Skip Re-Export of static and keyframed meshes in addition to skipping animated meshes.
+    - Added _[[Force Re-Export On Next Bake|Domain-Simulation-Settings#skip-mesh-re-export]]_ feature for FLIP Fluid simulation objects.
+    - Added expanded functionality for skipping/forcing mesh data to be exported in [[Settings and Mesh Export|Domain-Simulation-Settings#settings-and-mesh-export]].
+    - Added functionality to link exported geometry data from another cache directory in FLIP Fluid Cache panel ([[Documentation|Domain-Cache-Settings#link-existing-exported-geometry]]).
+    - Added exponent precision editing for viscosit and surface tension values.
+    - Added preferences option to rename the FLIP Fluids toolshelf panel name.
+    - Added preferences option to display links to relevant documentation in the UI.
+    - Added UI reminder to display if the preferences _Beginner Friendly Mode_ is activated.
+    - Added functionality for _Enable Stable Rendering_ operator to also undo this operation (Blender 2.8+ only).
+    - Added prompt/warning to Domain UI to warn that the .blend file has not been saved. Includes operator to open the save file menu.
+    - Added feature and organized [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] panels.
+        - Added domain bake and cache operators to the FLIP Fluids Helper menu.
+        - Added _Create Domain_ operator to FLIP Fluids Helper Menu to generate a domain depending on the context of what type of objects are selected and in your scene.
+        - Added operators to FLIP Fluids Helper Menu to select all simulation objects of a certain type (Obstacle/Fluid/Inflow/Outflow/ForceField).
+        - Added operators to FLIP Fluids Helper Menu to help organize your simulation objects in the Blender Outliner.
+        - Added _Override Frame_ settings to FLIP Fluids Helper Menu that works similar to the setting of the same name in [Blender's Alembic Cache modifier](https://docs.blender.org/manual/en/latest/animation/constraints/transform/transform_cache.html#options).
+    - Updated for compatibility with latest version of OctaneRender.
+    - Updated addon packaging, distribution, and testing process to be automated to reduce issues related to human-error.
+    - Updated Blender Market product downloads naming conventions to use more consistent naming format that includes the date that the file was last updated (See [[FLIP Fluids Downloads|FLIP-Fluids-Downloads]]).
+    - Removed Rigid/Deformable mesh option for Inflow object. The simulator will now automatically detect whether the object is rigid or deformable.
+    - Removed _Preserve Foam_ options from FLIP Fluid Whitewater UI. These settings were not working as expected and are no longer needed.
+    - Fixed: potential compatibility issues on MacOS systems.
+    - Fixed: bug where command line tools would not be displayed for MacOS/Linux operating systems.
+    - Fixed: issue where rectangle artifacts could appear in the fluid surface preview mesh ([issue #491](https://github.com/rlguy/Blender-FLIP-Fluids/issues/491)).
+    - Fixed: bug in Blender versions 2.9+ where toggling a FLIP object's render visibility would not update the object visibility in the viewport rendered display.
+    - Fixed: error during export that could be triggered by exporting an Empty type object as a fluid/inflow target.
+    - Fixed: issue where Empty type objects could be exported to incorrect locations within the simulator.
+    - Fixed: issue where the simulation mesh could be loaded into the viewport during animated object export, causing a very slow export process.
+    - Fixed: bug that could cause a crash if viscosity feature was enabled while simulating small amounts of fluid.
+    - Fixed: bug that could cause a crash if a object contained all vertices outside of the domain.
+    - Fixed: issue where changing particle size in the FLIP Fluid Debug particle debugging tool would not affect the draw size.
+    - Fixed: issue that was causing inflow object to require too much memory. [More info in development update #14](https://flipfluids.com/weekly-development-notes-14-limitations-of-the-flip-fluids-addon/).
+    - Fixed: issue where [[Strawberry Splash example scene|Example-Scene-Descriptions#strawberry_splashblend]] was not compatible with newer versions of Blender.
+    - Fixed: bug where a rare divide-by-zero error could cause the simulation to collapse in on itself.
+    - Fixed: issue where a mesh containing a zero-area triangle could cause a crash.
+    - Fixed: issue where an Attribute Error could be displayed when selecting the Domain object.
+    - Fixed: possible FLIP Fluid Stats alignment issue when selecting a frame that was outside of the cache range.
+    - Fixed: issue where FLIP Fluid Stats panel could display out-of-date info after a cache reset.
+    - Fixed: issue where FLIP Fluid toolshelf menu was missing operator to select the whitewater dust object.
+    - Fixed: Fixed potential crash issues that could be triggered when using Blender's Undo (Ctrl+Z) after creating a domain.
+    - Fixed: bug where FLIP Fluid Simulation panel would not be drawn in the case that the user has run out of drive space during the previous simulation.
+    - General performance improvement of 10% - 15% for medium to large simulations ([Detailed notes in Development Update #33](https://flipfluids.com/weekly-development-notes-33-simple-performance-optimizations/)).
+    - Improved speed and flexibility of geometry export system ([Detailed notes in Development Update #28](https://flipfluids.com/weekly-development-notes-28-were-messing-around-with-the-cache-again/)).
+    - Improved accuracy of surface tension calculations to improve stability (prevent blow-ups).
+    - Improved multithreaded performance of adding new fluid particles into simulation domain.
+    - Improved performance in grid initialization.
+    - Improved performance in handling FLIP Fluid Obstacle objects.
+    - Miscellaneous UI tweaks, usability, stability, reliability improvements.
+    - New Documentation: [[What is the domain simulation grid?|Domain-Simulation-Settings#what-is-the-domain-simulation-grid]].
+    - New Documentation: [[FLIP Fluids Helper Menu|Helper-Menu-Settings]].
+    - New Documentation: [[FLIP Fluids Preferences Menu|Preferences-Menu-Settings]].
+    - New Documentation: [[Current Status of the Preset System|Domain-Preset-Settings]].
+    - New Documentation: [Updated installation instructions using Blender 2.8x screenshots](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-and-Uninstallation).
+    - New Documentation: [[Limitations of the FLIP Fluids addon|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Limitations-of-the-FLIP-Fluids-addon]].
+    - New Documentation: [[Expanded CPU Usage Topic|Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]].
+    - New Documentation: [[What is the difference between Blender's Mantaflow fluid simulator and the FLIP Fluids addon|Frequently-Asked-Questions#what-is-the-difference-between-blenders-mantaflow-fluid-simulator-and-the-flip-fluids-addon]].
+    - New Documentation: [[Does my obstacle object need to be completely contained by the domain?|Obstacle-Object-Settings#does-my-obstacle-object-need-to-be-completely-contained-by-the-domain]].
+    - New Documentation: [[Tips for Creating Ship Simulations|Tips-for-Creating-Ship-Simulations]].
+    - New Documentation: [[Scene Troubleshooting: Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]].
+    - New Documentation: [[Whitewater Rendering Tips|Domain-Whitewater-Settings#whitewater-rendering-tips]].
+    - New Documentation: notes on potential feature of [[Motion Blur Support on Alembic Exports|Motion-Blur-Support#attaching-motion-blur-to-an-alembic-mesh]].
+    - New Tutorial: [Episode Eight: Layering Fluid to Make Delicious Sweets](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Video-Learning-Series#blenderphysics-creative-learning-series).
+    - New Tutorial: [Complete Guide Episode: Mastering Foam (part 3a)](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Video-Learning-Series#flip-fluids-addon-the-complete-guide).
+    - New Tutorial: [Complete Guide Episode: Mastering Bubbles, Spray, and Dust (part 3b)](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Video-Learning-Series#flip-fluids-addon-the-complete-guide).
 - **version 1.0.8a (Mar 05 2020)**
     - Hotfix to correct a major bug. Please download and update to this version if you had version 1.0.8 (Mar 02 2020) installed
     - Fixed: Bug that could cause materials to be removed from whitewater objects after render completes
@@ -37,6 +122,7 @@
     - Fixed: Issue that could trigger an error during command line baking
     - Fixed: Baking error message when switching a FLIP Fluids Domain to another simulation type
     - Fixed: Issue that could cause a baking crash if an obstacle object was located entirely outside of the domain
+    - Fixed: issue where inline force field documentation links would not be consistently displayed when submenu was collapsed.
     - New Documentation: [The Most Important Documentation Topics](https://github.com/rlguy/Blender-FLIP-Fluids/wiki#the-most-important-documentation-topics)
     - New Documentation: [Obstacle Inverse Workflow](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Inverse-Workflow)
     - New Documentation: [The importance of scale](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#the-importance-of-scale)
