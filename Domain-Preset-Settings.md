@@ -1,6 +1,6 @@
 ## Current Status of the FLIP Fluids Preset System
 
-At this point in time, the FLIP Fluids Preset System is considered a deprecated feature and will eventually be removed from addon. 
+At this point in time, the FLIP Fluids Preset System is considered a deprecated feature and will eventually be removed from addon. As of FLIP Fluids version 1.0.9, the preset panel has been hidden from the UI. The preset features can still be enabled in the [[Preferences Menu|Preferences-Menu-Settings#deprecated-features]]
 
 The preset system was an ambitious feature that we had created in very early development of the addon, but after release, through user feedback, we found this feature had large problems with being used in practice. In addition to having usability issues, Blender's development of Blender 2.8+ introduced large changes to the Blender Python API that addons use, and these changes have introduced some difficult bugs into this feature. Blender's development of 2.8+ has been quite fast-paced and we have not been able to keep up with developing this feature to fix these bugs. For these reasons, we have decided to stop sinking time into trying to salvage the preset system and focus on other areas of the addon.
 
