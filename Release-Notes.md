@@ -5,6 +5,8 @@
 
 The next stable version 1.0.9 is in development and will include an exciting new force fields feature set. To follow our development progress, check out our [FLIP Fluids Weekly Development Blog](http://flipfluids.com/blog)!
 
+- **version 1.0.9 (Nov 26 2020)**
+    - Placeholder for release notes. Will be updated later today!
 - **version 1.0.8a (Mar 05 2020)**
     - Hotfix to correct a major bug. Please download and update to this version if you had version 1.0.8 (Mar 02 2020) installed
     - Fixed: Bug that could cause materials to be removed from whitewater objects after render completes
