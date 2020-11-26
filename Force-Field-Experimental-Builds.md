@@ -1,5 +1,7 @@
 This documentation page will provide up-to-date and important information about using our weekly force field experimental builds. We recommend reading this page before installing the experimental versions.
 
+As of November 26, 2020, all experimental features up to experimental version 9.0.9.10 (November 23, 2020) have been moved into the stable FLIP Fluids version 1.0.9. The experimental builds will continue next with version 9.0.9.11.
+
 ## Requirements
 
 Before using the experimental builds, we recommend having:
@@ -11,7 +13,7 @@ Before using the experimental builds, we recommend having:
 
 ## Accessing the experimental builds
 
-The experimental build package can be found in your Blender Market FLIP Fluids account downloads and will be labelled as **Force Field Experimental Builds (unzip).zip**. 
+The experimental build package can be found in your Blender Market FLIP Fluids account downloads and will be labelled as **Force_Field_Experimental_Builds_(unzip)_(date_updated).zip**. 
 
 You will need to unzip this file to access the package contents. Inside the package you will find installation files and force field example scenes to get you started ([[click here for package contents|FLIP-Fluids-Downloads#force-field-experimental-builds-package-contents]]).
 - [[How do I download the FLIP Fluids addon from the Blender Market?|Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market)]]
@@ -46,10 +48,6 @@ This section will highlight limitations, warnings, and guidelines when using the
 
 [[Click here for experimental version release notes|Release-Notes#experimental-versions-909x]].
 
-## When will the stable force fields version be released?
+## Development Updates
 
-Redirect to: [[When will the stable force fields version be released?|Limitations-of-the-FLIP-Fluids-addon#when-will-the-stable-force-fields-version-be-released]]
-
-### Development Updates
-
-To follow our development progress, and to get an indepth look for what is coming up next, check out our [Weekly FLIP Fluids Development Updates](http://flipfluids.com/blog/).
+To follow our development progress, and to get an in depth look for what is coming up next, check out our [Weekly FLIP Fluids Development Updates](http://flipfluids.com/blog/).
