@@ -60,21 +60,19 @@ Since motion blur rendering is not possible, a popular workaround is to add moti
 
 ## Force Field Support
 
-At the moment, the FLIP Fluids simulator does not support interaction with Blender forces or force fields. Force field support is currently the most popular feature request. This is a large feature set that is being actively developed. Follow our weekly development notes for progress on development: http://flipfluids.com/blog/
+As of FLIP Fluids version 1.0.9, a new force field feature set was introduced into the addon. See the [[Force Field Object Settings|Force-Field-Object-Settings]] documentation for more info on our force field features.
 
-#### Experimental force field builds
+However, there are some limitations to be aware about:
 
-Information on accessing and using experimental force field features can be found here: [[Force Field Experimental Builds|Force-Field-Experimental-Builds]].
+### Can the built-in Blender force fields be added as a FLIP Fluid Force Field?
 
-#### When will the stable force fields version be released?
+No, the built-in Blender force fields are not compatible with the FLIP Fluids addon. Our addon has limited access to Blender's force field system and due to this, we are not able to use these force fields within the simulator. Our force field system is a separate and custom built physics system that is implemented directly within our simulation engine.
 
-This force fields feature set has been the largest and most ambitious feature we have developed for the FLIP Fluids addon, has taken quite some time- with many delays of which some have been outside of our control. We are not using Blender's force field system due to limitations and we have been writing our own system from scratch. Many of the force field features have been popular requests, are specifically tailored to liquid physics, and are not possible using Blender’s built-in force field system.
+In addition to the limitations of Blender's force field system, many of the force field modes we have implemented are for creating popular effects that are not possible using Blender's internal force fields. Our force field modes differ from Blender's in that they are specifically designed towards use in liquid physics and creating popular liquid effects.
 
-We do not have a solid release date. We have a high standard for stability and usability which will not be compromised and the next version will be '_ready when it is ready_'. We're at a '_Coming Soon_' stage of development right now, but we do not want to set an exact date and end up missing it due to unexpected delays. When we do announce a date, the stable release will follow very shortly after, within two weeks.
+### Experimental force field builds
 
-Until a stable release is available, we will be releasing experimental builds roughly every week.
-
-Thank you for your patience!
+We are still in the process of developing additional force field modes to be released at a later date. Information on accessing and using experimental force field features can be found here: [[Force Field Experimental Builds|Force-Field-Experimental-Builds]].
 
 ## Multiple Fluid Interaction and Mixing Fluid Materials
 
