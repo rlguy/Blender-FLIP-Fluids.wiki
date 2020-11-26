@@ -130,7 +130,7 @@ See [[Limitations of the FLIP Fluids addon: Usage in Scientific or Engineering s
 
 ### Does the FLIP Fluids simulator support Blender forces and force fields?
 
-See [[Limitations of the FLIP Fluids addon: Force Field Support|Limitations-of-the-FLIP-Fluids-addon#force-field-support]]
+As of FLIP Fluids version 1.0.9, force fields are supported using our own force field physics system. However, there are some limitations to be aware about: [[Limitations of the FLIP Fluids addon: Force Field Support|Limitations-of-the-FLIP-Fluids-addon#force-field-support]]
 
 ***
 
