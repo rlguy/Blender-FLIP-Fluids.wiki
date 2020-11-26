@@ -12,7 +12,7 @@ This section is common to all addons and displays information about the installe
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Description</sub></b></td>
-    <td align="left"  width="600px"><sub>This field will display a description label of our addon: <i>A FLIP Fluid Simulation Tool for Blender</i>. This label will be followed by the exact version number, release type (such as stable or experimental), and the release date.</sub></td>
+    <td align="left"  width="600px"><sub>This field will display a description label of our addon: <i>A FLIP Fluid Simulation Tool for Blender</i>. This label will be followed by the exact version number, release type (such as stable, demo, or experimental), and the release date.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Location</sub></b></td>
@@ -42,7 +42,7 @@ The FLIP Fluids addon contains a few preferences for configuration.
 
 ### Highly Recommended for Beginners
 
-If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend enabling these settings:
+If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend trying out these settings:
 
 <table>
   <tr>
@@ -73,9 +73,7 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
   </tr>
 </table>
 
-### Engine Mode (Experimental)
-
-This feature is currently only available in our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] in versions 9.0.9.05 and up. This feature will eventually be added to the next stable version 1.0.9.
+### Engine Mode
 
 The FLIP Fluids addon contains two versions of the simulation engine:
 1. **The Debug Engine**: This engine is slightly slower, but is able to generate errors that may be helpful to us if you are experiencing a sudden crash during simulation.
@@ -89,3 +87,9 @@ Our FLIP Fluids simulation engine is incredibly stable and simulation crashes un
     <td align="left"  width="600px"><sub>Enable to switch to using the debug version of the engine. When disabled, the faster release mode of the engine will be used. This value must be set before starting or resuming a bake.</sub></td>
   </tr>
 </table>
+
+### Deprecated Features
+
+The section will contain features that have been deprecated and hidden from the UI. These are features that are considered to be at an _end-of-life_ stage of development and will eventually be removed.
+
+Currently the only deprecated feature in this section is the older [[FLIP Fluids Preset panel (See topic for details)|Domain-Preset-Settings]].
