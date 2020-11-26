@@ -80,6 +80,8 @@ The world scale settings define the physical size of the domain grid, which is a
 
 ### Grid Info
 
+#### What is the domain simulation grid?
+
 This section displays information about your simulation grid and contains tooltips to help explain the important aspects of the grid.
 
 <table>
