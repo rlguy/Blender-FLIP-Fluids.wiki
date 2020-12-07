@@ -1,13 +1,10 @@
-_**Current Status:** (June 4th, 2020)_
-- _**Fully supported in Blender 2.81 and later, including 2.82, 2.83, 2.9x**_
-- _**Also fully supported in Blender 2.79**_
+_**Current Status:** (December 7th, 2020)_
+- _**Windows:**_ Fully supported in Blender 2.81 and later, including 2.9+
+- _**Linux:**_ Fully supported in Blender 2.81 and later, including 2.9+
+- _**MacOS:**_ Fully supported in Blender 2.83 and later, including 2.9+
+    - Due to a [Blender bug](https://developer.blender.org/T68243) in versions 2.80, 2.81, and 2.82, these versions cannot be supported on MacOS
+- _**Also fully supported in Blender 2.79 for Windows/Linux/MacOS**_
 - _Not fully supported in Blender 2.80_
-
-# Blender 2.81+ support
-
-The FLIP Fluids addon is fully supported in Blender versions 2.81 and later. This includes Blender 2.82, 2.83, and 2.9x.
-
-**Important note:** A requirement to prevent render crashes in Blender 2.81+ is to lock the interface during render (**Blender > Render > Lock Interface**). This can also be done automatically by [[activating the Enable Stable Rendering operator in the FLIP Fluid Display panel|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Display-Settings#render-tools]].
 
 # Blender 2.80 support
 
@@ -31,16 +28,16 @@ A bug in Blender 2.80 will cause Cycles/EEVEE crashes for most users. This bug h
 
 Here is a timeline of the progress of this bug:
 
-- **January 3rd** - I reported this bug on the Blender issue tracker [here](https://developer.blender.org/T60094).
-- **January 25th** - The bug was confirmed and set to a _**medium priority**_. [Source](https://developer.blender.org/T60094#606702).
-- **March 18th** - The bug was raised to _**high priority**_ after multiple reports in commonly used addons (FLIP Fluids and Animation Nodes). [Source](https://developer.blender.org/T60094#642672).
-- **April 15th** - According to the [Blender Developer Meeting notes](https://devtalk.blender.org/t/15-april-2019/6481), Blender 2.80 will see a release in July and fixing all bugs listed as high priority is a requirement for release.
-- **July 30th** - Blender 2.80 has been released and this bug has not yet been fixed.
-- **August 1st** - A Blender developer has responded that this issue can and will be fixed. [Source](https://developer.blender.org/T60094#741710).
-- **September 11th** - This issue has been marked as [fixed on the Blender issue tracker](https://developer.blender.org/T60094#773491)! We will focus our time testing and confirming the fix. We will need to make some changes to the addon. [Detailed progress on this task will be posted in this thread](https://github.com/rlguy/Blender-FLIP-Fluids/issues/403#issuecomment-532015575).
-- **September 26th** - Full support for Blender 2.81 including crash fixes has been added in experimental FLIP Fluids v9.0.6.1. These fixes will shortly be added to a stable FLIP Fluids release after public testing.
-- **October 7th** - After extensive testing, we can confirm the fixes and will include the fixes in the next stable FLIP Fluids release (v1.0.6 available October 10th).
-- **October 8th** - FLIP Fluids version 1.0.6 is now available on the Blender Market.
+- **January 3rd 2019** - I reported this bug on the Blender issue tracker [here](https://developer.blender.org/T60094).
+- **January 25th 2019** - The bug was confirmed and set to a _**medium priority**_. [Source](https://developer.blender.org/T60094#606702).
+- **March 18th 2019** - The bug was raised to _**high priority**_ after multiple reports in commonly used addons (FLIP Fluids and Animation Nodes). [Source](https://developer.blender.org/T60094#642672).
+- **April 15th 2019** - According to the [Blender Developer Meeting notes](https://devtalk.blender.org/t/15-april-2019/6481), Blender 2.80 will see a release in July and fixing all bugs listed as high priority is a requirement for release.
+- **July 30th 2019** - Blender 2.80 has been released and this bug has not yet been fixed.
+- **August 1st 2019** - A Blender developer has responded that this issue can and will be fixed. [Source](https://developer.blender.org/T60094#741710).
+- **September 11th 2019** - This issue has been marked as [fixed on the Blender issue tracker](https://developer.blender.org/T60094#773491)! We will focus our time testing and confirming the fix. We will need to make some changes to the addon. [Detailed progress on this task will be posted in this thread](https://github.com/rlguy/Blender-FLIP-Fluids/issues/403#issuecomment-532015575).
+- **September 26th 2019** - Full support for Blender 2.81 including crash fixes has been added in experimental FLIP Fluids v9.0.6.1. These fixes will shortly be added to a stable FLIP Fluids release after public testing.
+- **October 7th 2019** - After extensive testing, we can confirm the fixes and will include the fixes in the next stable FLIP Fluids release (v1.0.6 available October 10th).
+- **October 8th 2019** - FLIP Fluids version 1.0.6 is now available on the Blender Market.
 
 ### Bug: Incorrect Alembic export and crashes
 
