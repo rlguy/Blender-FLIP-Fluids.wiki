@@ -263,6 +263,24 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions mainly contain additional work in progress force fields features as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.11 (December 16 2020)**
+    - This is the first experimental version since the stable version release of FLIP Fluids 1.0.9. Update mainly involves adding minor bug fixes reported after the stable release.
+    - Notice: Development of the FLIP Fluids addon will be on winter break during December 17th, 2020 - January 3rd, 2021. Have a happy holidays and a wonderful new year!
+    - Compatibility notes:
+        - Due to a [bug in Blender versions 2.80, 2.81, and 2.82](https://developer.blender.org/T68243), it will no longer be possible for us to support MacOS in these three versions. The FLIP Fluids addon on MacOS will still be supported in Blender 2.79, 2.83+, and 2.9+.
+        - Blender 2.92 is not yet supported. This version of Blender is still in early development and we will need to wait until this becomes more stable in order to add support ([track issue here](https://github.com/rlguy/Blender-FLIP-Fluids/issues/507)).
+    - Added a filesystem protection layer to enforce that all file removal operations are functioning correctly.
+        - All file removal operations must pass through this layer which detects bugs related to human/development error.
+        - Enforces that files can only be deleted within the current cache directory or the FLIP Fluids addon scripts directory.
+        - Enforces that directories cannot be deleted recursively (ex: files within subdirectories of a subdirectory cannot be deleted).
+        - Enforces that files can only be deleted if they contain an extension contained in a whitelist of extensions used by the FLIP Fluids addon.
+            - Extension whitelist: .backup, .bbox, .bobj, .data, .ffd, .fpd, .info, .md, .png, .preset, .sim, .sqlite3, .state, .txt, .wwp
+    - Bug Fix: Addon will no longer allow the FLIP Fluid current cache directory to be set as blank and will be set as a reasonable default value.
+    - Bug Fix: FLIP Fluids Helper menu [[command line tool operators|Helper-Menu-Settings#command-line-tools]] displayed incorrectly on MacOS and Linux ([issue #505](https://github.com/rlguy/Blender-FLIP-Fluids/issues/505)).
+    - Bug Fix: FLIP Fluids Helper menu command line tool _Copy to Clipboard_ operators were not functioning on MacOS and Linux ([issue #505](https://github.com/rlguy/Blender-FLIP-Fluids/issues/505)).
+    - Bug Fix: Fixed potential _Out of Memory_ error that could be triggered if a force field object is located outside of the domain.
+    - Bug Fix: Fixed potential issue where the FLIP Fluid surface or whitewater object could lose it's material after reseting a bake.
+    - Bug Fix: Fixed issue where inflow particles could be seeded in an unnatural pattern ([issue #509](https://github.com/rlguy/Blender-FLIP-Fluids/issues/509)).
 - **version 9.0.9.10 (November 23 2020)**
     - Update mainly involves testing and polishing. All features in this experimental version will be moved in the next stable 1.0.9 version release (November 26th 2020). 
         - New experimental features will continue in the next experimental version 9.0.9.11.
@@ -270,7 +288,7 @@ Release notes for experimental version 9.0.9.x, which correspond to the upcoming
     - Added missing _Add Force_ object in the FLIP Fluids Helper Menu.
     - When the addon creates a new domain object using the _Create Domain_ operator, the origin will now be set at the object's center.
     - Added a UI notification to the FLIP Fluid Simulation panel to notify user in the case that the simulation will be upscaled (increasing resolution on resume).
-    - Rearranged settings in the FLIP Fluid Simulation panel to group settings related to setting the simulation grid in one place
+    - Rearranged settings in the FLIP Fluid Simulation panel to group settings related to setting the simulation grid in one place.
         - Added a _Grid Info_ section to display info about the simulation grid including tooltips to help explain the simulation grid.
             - 3D voxel dimensions
             - 3D physical dimensions
