@@ -1,4 +1,4 @@
-_Last updated November 26th, 2020_
+_Last updated December 16th, 2020_
 
 This document will detail the current FLIP Fluids product downloads available on the [Blender Market](https://blendermarket.com/products/flipfluids).
 
@@ -7,7 +7,7 @@ This document will detail the current FLIP Fluids product downloads available on
 - **FLIP_Fluids_addon_1.0.9_stable_(26_nov_2020).zip** - Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.79, 2.8+, and 2.9+.
 - **Example_Scenes_Blender_2.8x_(26_nov_2020).zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.8x.
 - **Example_Scenes_Blender_2.79_(26_nov_2020).zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.79.
-- **Force_Field_Experimental_Builds_(unzip)_(26_nov_2020).zip** - Experimental builds and example scenes to add additional force field features, and other changes. Unzip this file to access package contents. Please read before using: [[Force Field Experimental Builds|Force-Field-Experimental-Builds]].
+- **Force_Field_Experimental_Builds_(unzip)_(16_dec_2020).zip** - Experimental builds and example scenes to add additional force field features, and other changes. Unzip this file to access package contents. Please read before using: [[Force Field Experimental Builds|Force-Field-Experimental-Builds]].
 - **Older_Versions_(unzip)_(26_nov_2020).zip** - Older releases of the FLIP Fluids addon including experimental versions (unzip this file).
 - **README.html** - Contains info and links about the FLIP Fluids addon.
 
@@ -28,6 +28,7 @@ This section will display the main package contents of the [[force field experim
         - FLIP_Fluids_addon_9.0.9.08_experimental_(22_oct_2020).zip
         - FLIP_Fluids_addon_9.0.9.09_experimental_(04_nov_2020).zip
         - FLIP_Fluids_addon_9.0.9.10_experimental_(23_nov_2020).zip
+        - FLIP_Fluids_addon_9.0.9.11_experimental_(16_dec_2020).zip
 
 ### Related Topics
 
