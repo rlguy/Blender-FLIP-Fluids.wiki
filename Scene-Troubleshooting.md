@@ -178,7 +178,7 @@ See these steps for troubleshooting this issue:
 
 ![outliner_display_settings](http://rlguy.com/blender_flip_fluids/images/wiki_general/outliner_display_settings.jpg)
 
-**4. Verify that simulation geometry has been generated in the current frame by checking if there is mesh data in the [[FLIP Fluid Stats panel|Domain-Stats-Settings]:**
+**4. Verify that simulation geometry has been generated in the current frame by checking if there is mesh data in the [[FLIP Fluid Stats panel|Domain-Stats-Settings]]:**
 
 ![stats_panel_geometry](http://rlguy.com/blender_flip_fluids/images/wiki_general/stats_panel_geometry.jpg)
 
