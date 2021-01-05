@@ -51,6 +51,8 @@ Before updating to a new version, you must first uninstall the previous version.
 
 ## Troubleshooting
 
+See our [[Addon Installation Troubleshooting|Addon-Installation-Troubleshooting]] documentation for how to verify your FLIP Fluids installation file, verify your FLIP Fluids installation, and for how to manually install the FLIP Fluids addon.
+
 #### Installation error: 'RNA_Types' object has no attribute 'PHYSICS_PT_add'
 
 This error is caused by a conflict with the Blend4Web addon. You will need to disable the Blend4Web addon to use the FLIP Fluids addon. This error has been reported to the Blend4Web developers [here](https://github.com/TriumphLLC/Blend4Web/issues/21).
