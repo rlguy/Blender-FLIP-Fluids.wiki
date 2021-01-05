@@ -57,6 +57,7 @@ Related Resources:
 - For the obstacle to work correctly within the simulator, the object geometry must be **[[Manifold|Manifold-Meshes]]**.
 - See the first tip in our **[10 Tips to Improve Your FLIP Fluids Workflow in Blender](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow)** article/video for tips to debug issues with obstacle objects.
 - Depending on our simulation scenario, you may be able to avoid all issues related to thin obstacle objects using the **[[Inverse Obstacle Workflow|Obstacle-Inverse-Workflow]]**.
+- [[What is the domain simulation grid?|Domain-Simulation-Settings#what-is-the-domain-simulation-grid]]
 
 ---
 
