@@ -6,6 +6,8 @@ For the simulator to run correctly and predictably, it is important that the mes
 
 _**Warning**:_ The addon will export meshes with modifiers applied and some Blender modifiers can result in non-manifold geometry. An example is the [Edge Split](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/edge_split.html) modifier. The edge split modifier will split edges and faces into separate components, which will result in non-manifold geometry.
 
+_**Note**:_ In addition to manifold geometry, all parts of an object should also have [[sufficient thickness in order to be resolved on the simulation grid|Scene-Troubleshooting#thin-obstacles-leaking-fluid]].
+
 ## Examples of Manifold Meshes
 
 <table>
