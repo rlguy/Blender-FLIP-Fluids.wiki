@@ -336,6 +336,74 @@ Estimated cache size: 875 MB.<br>
 </sub></td>
 </table>
 
+## stairstep_ocean.blend.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+Added by popular request!<br>
+
+In this example scene, a pool of splashy fluid grows into the shape of a cornered stairstep before fluid balls drop in the direction of the step shaped normals. The fluid then shrinks back down into the original pool shape where a vortex is then created to remove the fluid.<br>
+
+As a whole, this simulation setup is more complex than our other example scenes, containing many keyframes, moving parts, and multiple force fields, but when broken down into parts it is actually not all the complicated and just use the fundamentals displayed in our other force field scenes.<br>
+
+Estimated bake time: 10h10m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 418.<br><br>
+Estimated cache size: 96.20 GB.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-stairstep_ocean.jpg">
+<p align="center"><a href="https://gfycat.com/warlikesecondaryfieldmouse">Example Render</a></p>
+</sub></td>
+</table>
+
+## boat_race.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+Added by popular request!<br>
+
+In this example scene, a surface force is used to attract fluid and align to the curved race track geometry while two boats race around the track. The track model and racing animation are based on <a href="https://youtu.be/zUYjVAsIpwM">Derek Elliott's "Racing Cars in Blender 2.8!" tutorial</a>.<br>
+
+Due to the high final resolution of 800, 32 GB of RAM is recommended to run this simulation.<br>
+
+Estimated bake time: 11h21m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 800.<br><br>
+Estimated cache size: 28.70 GB.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-boat_race.jpg">
+<p align="center"><a href="https://gfycat.com/thirstyhalfduck">Example Render</a></p>
+</sub></td>
+</table>
+
+# Camera Tracked Footage Examples
+
+The following scenes supply camera tracked footage and scale models so that you can experiment with compositing!
+
+## stairstep_tracked_footage.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+Added by popular request!<br>
+
+In this example scene, a staircase is modeled to scale to match camera tracked footage of a real life staircase. A fluid simulation is then run and composited over the camera tracked footage. In the animation, fluid spreads along the surface of the stairwell and up walls before a strange force pulls and pushes around the fluid.<br>
+
+Estimated bake time: 10h45m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 420.<br><br>
+Estimated cache size: 17.70 GB.<br>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-camera_tracked_steps.jpg">
+<p align="center"><a href="https://gfycat.com/happyimmediatehind">Example Render</a></p>
+</sub></td>
+</table>
+
 # Miscellaneous Examples
 
 ## my_first_simulation.blend
