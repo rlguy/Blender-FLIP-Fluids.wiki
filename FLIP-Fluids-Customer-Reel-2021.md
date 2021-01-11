@@ -1,4 +1,5 @@
-_**Submissions for the 2021 Customer Reel are scheduled to begin on January 2021 and close around Summer 2021. More info TBA. These are preliminary guidelines that may be subject to change.**_
+- **Submissions Open:** March 20th, 2021
+- **Submissions Deadline:** June 21st, 2021
 
 View our 2020 Customer Reel here: [FLIP Fluids addon Customer Reel 2020](https://www.youtube.com/watch?v=FARyt4s3T7E)
 
