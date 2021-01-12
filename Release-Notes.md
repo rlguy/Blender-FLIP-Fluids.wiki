@@ -263,6 +263,23 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions mainly contain additional work in progress force fields features as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.12 (January 13 2020)**
+    - This is the first experimental version since development has resumed after our winter holiday break! This update mainly involves adding minor bug fixes.
+    - Blender 2.92 Alpha support: as of January 5th, 2021, the [daily Blender builds](https://builder.blender.org/download/) now support the FLIP Fluids addon. In earlier 2.92 builds, a Python feature that the addon uses was missing.
+        - The stable FLIP Fluids 1.0.9 is also now supported in Blender 2.92 Alpha.
+        - Support may break as Blender 2.92 develops and issues can be tracked here: [Issue #507](https://github.com/rlguy/Blender-FLIP-Fluids/issues/507).
+    - Fixed bug where an incorrect frame was used in the simulation for the inflow/fluid object speed value if this value was keyframe animated.
+    - Integrated a workaround into the addon for a long-standing Blender bug [T71908](https://developer.blender.org/T71908) which causes keyframed render settings on the fluid meshes not to be evaluated during render.
+        - This workaround fixes issues where keyframed settings in the FLIP Fluid Display Settings panel would not take effect during render.
+        - This workaround also fixes issues where an Ocean Modifier attached to the fluid meshes would not be animated during render.
+    - Added three new example scenes by popular request ([Animation previews](https://gfycat.com/highlevelthunderoushadrosaurus), [Example Scene Descriptions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions)).
+        - These scenes are also supported in the stable FLIP Fluids vrsion 1.0.9.
+    - New Documentation: [Addon Installation Troubleshooting](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-Troubleshooting).
+        - How to verify your FLIP Fluids installation file.
+        - How to locate your Blender addons directory.
+        - How to verify your FLIP Fluids Blender installation.
+        - How to clean up your Blender addons directory in the case of an incorrect installation.
+        - How to manually install the FLIP Fluids addon.
 - **version 9.0.9.11 (December 16 2020)**
     - This is the first experimental version since the stable version release of FLIP Fluids 1.0.9. Update mainly involves adding minor bug fixes reported after the stable release.
     - Notice: Development of the FLIP Fluids addon will be on winter break during December 17th, 2020 - January 3rd, 2021. Have a happy holidays and a wonderful new year!
