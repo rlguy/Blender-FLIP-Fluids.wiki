@@ -269,11 +269,12 @@ Release notes for experimental version 9.0.9.x, which correspond to the upcoming
         - The stable FLIP Fluids 1.0.9 is also now supported in Blender 2.92 Alpha.
         - Support may break as Blender 2.92 develops and issues can be tracked here: [Issue #507](https://github.com/rlguy/Blender-FLIP-Fluids/issues/507).
     - Fixed bug where an incorrect frame was used in the simulation for the inflow/fluid object speed value if this value was keyframe animated.
-    - Integrated a workaround into the addon for a long-standing Blender bug [T71908](https://developer.blender.org/T71908) which causes keyframed render settings on the fluid meshes not to be evaluated during render.
-        - This workaround fixes issues where keyframed settings in the FLIP Fluid Display Settings panel would not take effect during render.
-        - This workaround also fixes issues where an Ocean Modifier attached to the fluid meshes would not be animated during render.
+    - Integrated a workaround into the addon for a long-standing Blender bug [T71908](https://developer.blender.org/T71908) which causes keyframed render settings on the fluid meshes not to be evaluated during render. This workaround fixes:
+        - Issues where keyframed settings in the FLIP Fluid Display Settings panel would not take effect during render.
+        - Issues where the [FLIP Fluids Helper > Override Frame Playback](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#simulation-playback) feature would not function during render.
+        - Issues where an Ocean Modifier attached to the fluid meshes would not be animated during render.
     - Added three new example scenes by popular request ([Animation previews](https://gfycat.com/highlevelthunderoushadrosaurus), [Example Scene Descriptions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions)).
-        - These scenes are also supported in the stable FLIP Fluids vrsion 1.0.9.
+        - These scenes are also supported in the stable FLIP Fluids version 1.0.9.
     - New Documentation: [Addon Installation Troubleshooting](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-Troubleshooting).
         - How to verify your FLIP Fluids installation file.
         - How to locate your Blender addons directory.
