@@ -5,7 +5,7 @@ This document will detail the current FLIP Fluids product downloads available on
 ## Downloads
 
 - **FLIP_Fluids_addon_1.0.9_stable_(26_nov_2020).zip** - Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.79, 2.8+, and 2.9+.
-- **Example_Scenes_Blender_2.8x_(13_jan_2021).zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.8x.
+- **Example_Scenes_Blender_2.8x_(07_jan_2021).zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.8x.
 - **Example_Scenes_Blender_2.79_(26_nov_2020).zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.79.
 - **Force_Field_Experimental_Builds_(unzip)_(13_jan_2021).zip** - Experimental builds and example scenes to add additional force field features, and other changes. Unzip this file to access package contents. Please read before using: [[Force Field Experimental Builds|Force-Field-Experimental-Builds]].
 - **Older_Versions_(unzip)_(26_nov_2020).zip** - Older releases of the FLIP Fluids addon including experimental versions (unzip this file).
