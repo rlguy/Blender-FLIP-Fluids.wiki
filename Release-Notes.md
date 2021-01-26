@@ -263,6 +263,14 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions mainly contain additional work in progress force fields features as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.13 (January 27 2020)**
+    - This is a minor update that only includes small and stable changes. Assuming no large problems are found, this version will become a maintenance patch, FLIP Fluids 1.0.9a, that will contain most changes since the release of 1.0.9. Expected release of February 3, 2021.
+    - Bug Fix: Potential crash if a curve guided force field had endcaps disabled while enabling a minimum distance for the force field.
+    - Bug Fix: Issue where exporting an animated curve guided force field could trigger a 'Changing Topology Warning'. Note: it is okay for all current force fields to change topology.
+    - Bug Fix: Issue where _Remove Particles With Extreme Velocities_ could generate false-positives for a viscous fluid falling under regular gravity.
+    - Bug Fix: Issue where keyframed quaternion or axis-angle rotation was not supported ([issue #515](https://github.com/rlguy/Blender-FLIP-Fluids/issues/515)).
+    - Bug Fix: Issue where the baked debug tools (particle/obstacle/forcefield) would not be updated correctly if the simulation _Time Scale_ value was set to 0.0.
+    - Bug Fix: Potential error messages caused by the addon detecting Blender 2.9x versions incorrectly.
 - **version 9.0.9.12 (January 13 2020)**
     - This is the first experimental version since development has resumed after our winter holiday break! This update mainly involves adding minor bug fixes.
     - Blender 2.92 Alpha support: as of January 5th, 2021, the [daily Blender builds](https://builder.blender.org/download/) now support the FLIP Fluids addon. In earlier 2.92 builds, a Python feature that the addon uses was missing.
