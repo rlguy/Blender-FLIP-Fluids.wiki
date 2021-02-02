@@ -3,9 +3,44 @@
 
 ## Stable Releases
 
+- **version 1.0.9a (Feb 03 2021)**
+    - FLIP Fluids version 1.0.9a is a maintenance update to add small improvements and bug fixes reported since the last stable release.
+    - MacOS Compatibility notes:
+        - Due to a [bug in Blender versions 2.80, 2.81, and 2.82](https://developer.blender.org/T68243), it will no longer be possible for us to support MacOS in these three versions. The FLIP Fluids addon on MacOS will still be supported in Blender 2.79, 2.83+, and 2.9+.
+    - Blender 2.92 Alpha support: as of January 5th 2021, the [daily Blender builds](https://builder.blender.org/download/) now support the FLIP Fluids addon. In earlier 2.92 builds, a Python feature that the addon uses was missing.
+        - Support may break as Blender 2.92 develops and issues can be tracked here: [Issue #507](https://github.com/rlguy/Blender-FLIP-Fluids/issues/507).
+    - Added three new example scenes by popular request ([Animation previews](https://gfycat.com/highlevelthunderoushadrosaurus), [Example Scene Descriptions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions)).
+    - Added a filesystem protection layer to enforce that all file removal operations are functioning correctly, reducing bugs related to human/development error ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Cache-Settings#file-and-data-protection-features)).
+    - Added a workaround into the addon for a long-standing Blender bug ([T71908](https://developer.blender.org/T71908)) which causes keyframed render settings on the fluid meshes not to be evaluated during render. This workaround fixes:
+        - Issues where keyframed settings in the FLIP Fluid Display Settings panel would not take effect during render.
+        - Issues where the [FLIP Fluids Helper > Override Frame Playback](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#simulation-playback) feature would not function during render.
+        - Issues where an Ocean Modifier attached to the fluid meshes would not be animated during render.
+    - Bug Fix: Addon will no longer allow the FLIP Fluid current cache directory to be set as blank and will be set as a reasonable default value.
+    - Bug Fix: FLIP Fluids Helper menu [[command line tool operators|Helper-Menu-Settings#command-line-tools]] displayed incorrectly on MacOS and Linux ([issue #505](https://github.com/rlguy/Blender-FLIP-Fluids/issues/505)).
+    - Bug Fix: FLIP Fluids Helper menu command line tool _Copy to Clipboard_ operators were not functioning on MacOS and Linux ([issue #505](https://github.com/rlguy/Blender-FLIP-Fluids/issues/505)).
+    - Bug Fix: Fixed potential _Out of Memory_ error that could be triggered if a force field object is located outside of the domain.
+    - Bug Fix: Fixed potential issue where the FLIP Fluid surface or whitewater object could lose it's material after reseting a bake.
+    - Bug Fix: Fixed issue where inflow particles could be seeded in an unnatural pattern ([issue #509](https://github.com/rlguy/Blender-FLIP-Fluids/issues/509)).
+    - Bug Fix: Incorrect frame used in the simulation for the inflow/fluid object speed value if this value was keyframe animated.
+    - Bug Fix: Potential crash if a curve guided force field had endcaps disabled while enabling a minimum distance for the force field.
+    - Bug Fix: Issue where exporting an animated curve guided force field could trigger a 'Changing Topology Warning'. Note: it is okay for all current force fields to change topology.
+    - Bug Fix: Issue where _Remove Particles With Extreme Velocities_ could generate false-positives for a viscous fluid falling under regular gravity.
+    - Bug Fix: Issue where keyframed quaternion or axis-angle rotation was not supported ([issue #515](https://github.com/rlguy/Blender-FLIP-Fluids/issues/515)).
+    - Bug Fix: Issue where the baked debug tools (particle/obstacle/forcefield) would not be updated correctly if the simulation _Time Scale_ value was set to 0.0.
+    - Bug Fix: Potential error messages caused by the addon detecting Blender 2.9x versions incorrectly.
+    - Bug Fix: Issue where a combination of high resolution and small world scaling could result in the surface preview mesh not generating.
+        - Note: A side effect of this fix may break the fix for [Issue #491: Rectangle artifacts in surface preview mesh](https://github.com/rlguy/Blender-FLIP-Fluids/issues/491). If you notice rectangle artifacts in your preview mesh, please contact us or comment on the issue thread.
+    - New Documentation: [Crash Protection Features](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Cache-Settings#crash-protection-features).
+    - New Documentation: [Closing Blender while a simulation is running](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Cache-Settings#closing-blender-while-a-simulation-is-running).
+    - New Documentation: [Addon Installation Troubleshooting](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-Troubleshooting).
+        - How to verify your FLIP Fluids installation file.
+        - How to locate your Blender addons directory.
+        - How to verify your FLIP Fluids Blender installation.
+        - How to clean up your Blender addons directory in the case of an incorrect installation.
+        - How to manually install the FLIP Fluids addon.
 - **version 1.0.9 (Nov 26 2020)**
     - FLIP Fluids version 1.0.9 is our biggest update yet! This version includes a large new force field feature set as well as many other features, tweaks, and workflow improvements. Thank you to all of the testers who helped us develop this new version!
-    - Compatibility notes older .blend files:
+    - Compatibility notes on older .blend files:
         - FLIP Fluids 1.0.9 is fully compatible with .blend files and caches created in 1.0.8, however some settings have been replaced and updated. If opening an older .blend file, you may want to check the following settings and adjust if necessary:
             - Check that the [[Surface/Whitewater display modes|Domain-Display-Settings#surface-display-settings]] in the FLIP Fluid Display Settings panel are correct.
             - If using a Fluid/Inflow object with velocity set to a target object, check that the [[Velocity Mode|Inflow-Object-Settings#inflow-velocity]] is correct.
