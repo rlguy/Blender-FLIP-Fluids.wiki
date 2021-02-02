@@ -69,3 +69,35 @@ Parameters
 ### Moving, renaming, and copying the cache
 
 Moving, renaming, or copying your cache directory is simple! Use your operating system's filebrowser for these operations. Just remember to update your **Cache Directory** to the updated name or location in the panel settings. The addon will automatically load the new cache data into your scene quickly.
+
+---
+
+## Crash Protection Features
+
+The FLIP Fluids addon will try to ensure that your simulation cache remains intact after a Blender crash, power outage, an unintended closing of Blender, or if you run out of disk space.
+
+It is not required to save your .blend file to save your caching progress. Our simulation caching system runs independently of your .blend file and the progress is not tied to the data saved in your .blend file. The cache will be freshly loaded every time you open your .blend file. With this cache system design, your simulation progress will have a very low chance of being erased after a crash or other events that halt simulation progress.
+
+There is still a very chance that your simulation cache can become corrupted during a crash, however, but these cases are rare. If Blender crashes while the addon is in the progress of saving important files to your cache directory, these files can become corrupted and unrecoverable. The addon will try it's best to create backups of the uncorrupted files. 
+
+In the case of a crash where your cache stops functioning correctly, check the ```cache_directory/savestates``` directory for files/folders with a ```.backup``` extension. Removing these extensions will restore the cache to an earlier uncorrupted state. However, in rare cases it may not be possible to fully restore a corrupted simulation cache.
+
+### Closing Blender while a simulation is running
+
+In most cases it will be okay if you close Blender without stopping the simulation, but to be certain that your cache does not become corrupted we recommend taking these steps to be completely safe:
+- Press the _Stop / Pause_ operator to signal the simulator to stop running. Depending on the size of the simulation, fully stopping the simulation may take some time, but it is not required to wait for the operator to completely finish.
+- Once the simulator is signaled to stop running, the operator will display a message when it is safe to close Blender. You may close Blender if you see this message without worrying that your cache will become corrupted.
+- If the operator displays a message that it is NOT safe to close Blender, please wait briefly for this message to go away. While this message is displayed, the addon will be in the process of saving important files to your system.
+
+## File and Data Protection Features
+
+Since the start of the FLIP Fluids addon project, we have taken data protection and file integrity very seriously in our development. Blender addons have almost limitless access to the files on your system and as addon developers, we need to be very careful in how our FLIP Fluids addon interacts with your filesystem. Our addon requires managing files located in your cache directory as well as your Blender addons directory. This includes creating, renaming, moving, and deleting files, and we would never want you to lose your data due to an error or bug in our software.
+
+As of FLIP Fluids version 1.0.9a, we have added an automatic filesystem protection feature into the addon to help detect bugs related to human and development error when accessing your filesystem, and to help prevent data loss. This filesystem protection layer acts as a _double check_ in our file operations to enforce that we are only interacting with your files according to a set of rules:
+- All file removal operations must pass through this layer which detects bugs related to human/development error.
+- Enforces that files can only be deleted within the current cache directory or the FLIP Fluids addon scripts directory.
+- Enforces that directories cannot be deleted recursively (ex: files within subdirectories of a directory cannot be deleted). This helps prevents data loss in the case that you accidentally set the cache directory to an already existing location (such as the root of your filesystem).
+- Enforces that files can only be deleted if they contain an extension contained in a whitelist of extensions used by the FLIP Fluids addon.
+    - Extension whitelist: .backup, .bbox, .bobj, .data, .ffd, .fpd, .info, .md, .png, .preset, .sim, .sqlite3, .state, .txt, .wwp
+
+With programming, we can never be 100% certain that our software is bug-free, but with this filesystem protection feature, we can be very certain that your filesystem and data will be safe when using our FLIP Fluids addon.
