@@ -17,9 +17,9 @@ This section will display the main package contents of the [[force field experim
 
 - Force_Field_Experimental_Builds_(unzip)_(03_feb_2021).zip
     - force_field_example_scenes
-        - Example scenes have moved and can be found in the _**Example_Scenes_Blender_2.8x_(07_jan_2021).zip**_ file
+        - Example scenes have moved and can be found in the **Example_Scenes_Blender_2.8x_(07_jan_2021).zip** file
     - installation_files
-        - Older experimental versions can be found in the _**Older_Versions_(unzip)_(03_feb_2021).zip**_ file
+        - Older experimental versions can be found in the **Older_Versions_(unzip)_(03_feb_2021).zip** file
         - FLIP_Fluids_addon_9.0.9.11_experimental_(16_dec_2020).zip
         - FLIP_Fluids_addon_9.0.9.12_experimental_(13_jan_2021).zip
         - FLIP_Fluids_addon_9.0.9.13_experimental_(27_jan_2021).zip
