@@ -336,7 +336,7 @@ Estimated cache size: 875 MB.<br>
 </sub></td>
 </table>
 
-## stairstep_ocean.blend.blend
+## stairstep_ocean.blend
 
 <table>
 <tr>
