@@ -53,6 +53,12 @@ Before updating to a new version, you must first uninstall the previous version.
 
 See our [[Addon Installation Troubleshooting|Addon-Installation-Troubleshooting]] documentation for how to verify your FLIP Fluids installation file, verify your FLIP Fluids installation, and for how to manually install the FLIP Fluids addon.
 
+#### Baking Error: 'The fluid engine version <0.0.9> is not compatible with the addon version <1.0.9>'
+
+If you are receiving this error message (or a similar error) when trying to use the _Bake_ operator, this may indicate that multiple versions of the FLIP Fluids addon are installed on your version of Blender and that a new installation was not able to overwrite an older file due to the previous version being in use.
+
+The first thing to try is to restart Blender and test if the error still persists. If you are still getting an error message, uninstall and reinstall the addon. Make sure to follow the installation guide of restarting Blender before and after installation (See [[Updating the Addon|Addon-Installation-and-Uninstallation#updating-the-addon]]).
+
 #### Installation error: 'RNA_Types' object has no attribute 'PHYSICS_PT_add'
 
 This error is caused by a conflict with the Blend4Web addon. You will need to disable the Blend4Web addon to use the FLIP Fluids addon. This error has been reported to the Blend4Web developers [here](https://github.com/TriumphLLC/Blend4Web/issues/21).
