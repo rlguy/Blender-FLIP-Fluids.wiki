@@ -298,6 +298,16 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions mainly contain additional work in progress force fields features as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.14 (February 18 2021)**
+    - This is the first experimental version since release of FLIP Fluids Stable 1.0.9a (03-FEB-2021).
+    - New system for storing and managing particles in the simulation engine ([More info in development notes #47](https://flipfluids.com/weekly-development-notes-47-reworking-our-fluid-particle-system/)). This is a large structural change for how the simulator functions and may be a potential source of bugs. Please let us know if you are experiencing any of the following issues:
+        - Crashes or error messages during baking.
+        - _Out of Memory_ errors or simulations using an unusually large amount of memory.
+        - Inability to pause, resume, or upscale a simulation.
+    - Bug Fix: Issue where keyframing a min/max property could overwrite other min/max properties ([issue #516](https://github.com/rlguy/Blender-FLIP-Fluids/issues/516)).
+    - Bug Fix: Updated addon code to be compatible with Python 3.9. Some Linux distributions package Blender with Python 3.9 rather than the officially supported Python 3.7.
+    - Bug Fix: Removed extraneous debugging code that would cause (harmless) error messages in Blender 2.79.
+    - Bug Fix: Issue where the bake operator status could hang on _Calculating time remaining..._.
 - **version 9.0.9.13 (January 27 2021)**
     - This is a minor update that only includes small and stable changes. Assuming no large problems are found, this version will become a maintenance patch, FLIP Fluids 1.0.9a, that will contain most changes since the release of 1.0.9. Expected release of February 3, 2021.
     - Bug Fix: Potential crash if a curve guided force field had endcaps disabled while enabling a minimum distance for the force field.
