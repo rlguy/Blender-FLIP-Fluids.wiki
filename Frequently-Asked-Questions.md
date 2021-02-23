@@ -6,7 +6,7 @@ The purpose of this page is to provide responses to questions that we are freque
 - [How do I update the FLIP Fluids addon to a new version?](Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version)
 - [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
 - [How is the FLIP Fluids addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
-- [What is the difference between Blender's Mantaflow fluid simulator and the FLIP Fluids addon](Frequently-Asked-Questions#what-is-the-difference-between-blenders-mantaflow-fluid-simulator-and-the-flip-fluids-addon)
+- [What is the difference between Blender's Mantaflow fluid simulator and the FLIP Fluids addon?](Frequently-Asked-Questions#what-is-the-difference-between-blenders-mantaflow-fluid-simulator-and-the-flip-fluids-addon)
 - [What are the limitations of the FLIP Fluids addon?](Frequently-Asked-Questions#what-are-the-limitations-of-the-flip-fluids-addon)
 - [Can the fluid simulation push around rigid body objects?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-push-around-rigid-body-objects)
 - [Can the FLIP Fluids simulator be used to produce scientific/engineering simulations?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-be-used-to-produce-scientificengineering-simulations)
@@ -74,15 +74,23 @@ Source code files will state their license at the top of the file. Assets will i
 
 ***
 
-### What is the difference between Blender's Mantaflow fluid simulator and the FLIP Fluids addon
+### What is the difference between Blender's Mantaflow fluid simulator and the FLIP Fluids addon?
 
 The FLIP Fluids addon and Mantaflow are both FLIP-based simulators. Mantaflow is the new fluid simulation system that was introduced into Blender 2.82. 'FLIP' is the name of a simulation technique that is popular for simulating fluids and is also found in other professional software such as Houdini, Phoenix FD, Bifrost.
 
 Although Mantaflow and the FLIP Fluids addon both use the FLIP simulation technique, they are very different in what features are available, how features were implemented, and how the projects are developed. Mantaflow is a simulation tool for creating both liquid and gaseous/smoke simulation effects. Our FLIP Fluids project focuses strictly on liquid fluid simulation and we put a large development effort into reliability, stability, learning resources, and workflow features to help you create beautiful liquid simulation effects as quickly and as painlessly as possible.
 
+#### Is the FLIP Fluids addon still relevant now that Mantaflow has been integrated into Blender?
+
+The short answer is Yes! At the time of this writing, it has now been one year since Mantaflow has been added as the default fluid simulation system in Blender 2.82 (February 2020). Since then, our FLIP Fluids addon has continued to be a popular alternative to the Mantaflow simulator and has only grown in popularity.
+
+Over the past year since it's official release, Blender Mantaflow has come a long way in improvements, adding bug fixes and impressive new features. Our FLIP Fluids addon has also continued to improve and stay as a competitive alternative - and thanks to the amazing support from the Blender Community and funding via sales, we're still able to keep up development on a daily basis.
+
+Many of the aspects described in the topic below are still relevant reasons why our FLIP Fluids addon remains one of the [Blender Market's best selling products](https://blendermarket.com/products?sort_sales=desc) and a popular choice as a liquid simulation tool for Blender.
+
 #### What are the benefits to your FLIP Fluids addon, compared to Blender's new built in Mantaflow solver?
 
-Paraphrased from this [Twitter thread](https://twitter.com/MasonBlender/status/1228761234855485440).
+Paraphrased from this [Twitter thread](https://twitter.com/MasonBlender/status/1228761234855485440) (February 15, 2020).
 
 > Most commonly mentioned by our users is that we are further developed for stability and usability compared to Mantaflow. It's been over 2 years since we began the FLIP Fluids beta. I think a large contributor to our success was that we released a very polished product that was stable and just seemed to 'work'.
 >
@@ -100,7 +108,7 @@ Paraphrased from this [Twitter thread](https://twitter.com/MasonBlender/status/1
 >
 > Mantaflow has only recently been officially released in Blender. There is room for improvement in usability and stability at the moment, but it's great to know that the Blender Foundation is funding further development of the integration to improve and expand on the simulator.
 
-#### What are the differences in how the FLIP Fluids addon and Mantaflow projects are developed
+#### What are the differences in how the FLIP Fluids addon and Mantaflow projects are developed?
 
 Mantaflow is funded and developed by the Blender Foundation. The FLIP Fluids addon is developed by a small team  independent of Blender and funded by sales through the [Blender Market](https://blendermarket.com/). Thanks to the generous amount of support from the Blender community, we have been able to continue development and improve our product on a full-time basis for over two years!
 
