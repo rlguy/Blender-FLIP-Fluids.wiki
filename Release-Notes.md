@@ -298,6 +298,27 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions mainly contain additional work in progress force fields features as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.15 (March 03 2021)**
+    - Similar to the last experimental release, this version contains large structural changes in how the simulator functions which may be a potential source of bugs. Please let us know if you are experiencing any of the following issues:
+        - Crashes or error messages during baking.
+        - _Out of Memory_ errors or simulations using an unusually large amount of memory.
+        - Inability to pause, resume, or upscale a simulation.
+        - Error messages when using a cache created by an older addon version.
+    - _Safety Factor (CFL Number)_ setting in the FLIP Fluid Advanced panel has moved from the Simulation Stability section to the Frame Substeps section. The [Safety Factor](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other) option is more closely related to how the simulator calculates adaptive substeps. 
+    - Added an operator to the FLIP Fluid Helper sidebar menu to generate a Windows batch file (.bat) to command line render each frame of an animation one by one.
+        - Operator will detect already rendered frames in the output directory and disregard these from the batch file.
+        - Upon a render crash, the batch file will start up Blender again and begin rendering the next frame. In this way, you can minimize unrendered frames if your system is prone to render crashes.
+        - Can be used outside of the FLIP Fluids addon to render a sequence of frames individually. There are some bugs in Blender which can cause an animation to be rendered incorrectly and a workaround to these issues is to render each frame one by one.
+    - Viscosity Solver Improvements
+        - Large structural changes to the viscosity solver code and memory layout. Please let us know about any baking crashes, error messages, or incorrect behaviour.
+        - Bug Fix: Fixed issue where low viscosity streams would have a velocity bias in the positive X/Y/Z direction ([issue #455](https://github.com/rlguy/Blender-FLIP-Fluids/issues/455)).
+        - Improved accuracy of viscosity solver setup.
+        - Added an _Accuracy_ option to the viscosity solver to control the solver error tolerance.
+            - Decrease to speed up baking at the cost of accuracy. Increase to improve accuracy at the cost of baking speed. High viscosity thick or stiff fluids benefit the most from increasing accuracy. Low viscosity thin fluids often work well at the lowest accuracy. Setting above a value of 4 may have greatly diminishing returns on improvement.
+            - The default value of 4 is the same amount of error tolerance used internally in previous versions.
+    - Bug Fix: Fixed issue where disabling the whitewater feature and resuming a simulation would result in invalid whitewater cache files being generated in the cache directory.
+    - Bug Fix: Fixed typo in code that would cause an error that would prevent a helpful error message from being displayed ([Pull Request Here](https://github.com/rlguy/Blender-FLIP-Fluids/pull/520)).
+    - Bug Fix: Fixed UI issue where the _Resume From Frame X_ label could be displayed in red text instead of the default white.
 - **version 9.0.9.14 (February 18 2021)**
     - This is the first experimental version since release of FLIP Fluids Stable 1.0.9a (03-FEB-2021).
     - New system for storing and managing particles in the simulation engine ([More info in development notes #47](https://flipfluids.com/weekly-development-notes-47-reworking-our-fluid-particle-system/)). This is a large structural change for how the simulator functions and may be a potential source of bugs. Please let us know if you are experiencing any of the following issues:
