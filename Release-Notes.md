@@ -298,6 +298,16 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions mainly contain additional work in progress force fields features as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.16 (March 10 2021)**
+    - This version adds a few bug fixes and improvements.
+    - Bug Fix: Fixed an issue where many particles could become stuck to sharp obstacle edges which could lead to an unstable simulation ([issue #508](https://github.com/rlguy/Blender-FLIP-Fluids/issues/508)).
+    - Bug Fix: Potential fix for render crashes when the _Fluid Particle Debugging_ or _Force Field Debugging_ tools are enabled ([issue #521](https://github.com/rlguy/Blender-FLIP-Fluids/issues/521)). 
+    - Bug Fix: Fixed error messages in Blender 2.79 due to difference in icon names in Blender 2.8+.
+    - Bug Fix: Fixed issue in Blender 2.91+ where rendering fluid meshes with motion blur enabled could result in longer Cycles render times.
+        - Note: Motion Blur Rendering of fluid surfaces or whitewater particles is not currently supported ([See: Motion Blur Support](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Motion-Blur-Support)).
+        - This fix will only apply to newly created scenes. To workaround this issue in an existing scene, select a fluid/whitewater object and disable the _Object Properties > Motion Blur_ option (only applies if Cycles is the selected renderer).
+    - Added a UI warning and tooltip if the Estimated Surface Tension Substeps info value exceeds the allowed Max Frame Substeps Value ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#surface-tension)).
+    - Added viewport visibility toggles to the fluid particle, force field, and obstacle debug tools.
 - **version 9.0.9.15 (March 03 2021)**
     - Similar to the last experimental release, this version contains large structural changes in how the simulator functions which may be a potential source of bugs. Please let us know if you are experiencing any of the following issues:
         - Crashes or error messages during baking.
