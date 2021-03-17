@@ -298,6 +298,16 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions mainly contain additional work in progress force fields features as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.17 (March 17 2021)**
+    - This version is a minor release containing only stable bug fixes and improvements as we get ready for the next stable release, version 1.0.9b, set during the week of April 5th. Thanks for all of your testing and reports!
+    - Blender 2.93 Alpha support: As of the March 11th daily build, there are no know compatibility issues between the FLIP Fluids addon and Blender 2.93. Issues related to Blender 2.93 compatibility can be reported and tracked in [issue #519](https://github.com/rlguy/Blender-FLIP-Fluids/issues/519).
+    - Fixed: Error message when using command line batch baking operator if render output directory does not exist ont he filesystem.
+    - Fixed: UI issue where domain FLIP operator displayed the hide/show viewport/render icons in reverse order compared to regular Blender convention.
+    - Fixed: Bug where using the inflow [Constrain Inflow Velocity](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Inflow-Constrain-Fluid-Velocity-Additional-Notes) option could cause a bulge to form in the lower x/y/z corner of the domain.
+    - Fixed: ValueError that could be triggered upon creating a domain if the .blend file was located on a different drive than the Blender installation.
+    - Fixed: Potential issue where instanced particle objects could have Motion Blur enabled, causing longer render times in Blender 2.91+ (related to similar fix in v9.0.9.16).
+    - Fixed: Bug where using the [FLIP Fluids Helper](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings) > Solid/Wireframe operator would deselect Fluid/Inflow/Outflow objects after execution.
+    - Changed: The FLIP Fluids Helper > Solid/Wireframe operators no longer change the render visibility of the objects. This functionality has been split into a separate row of Show/Hide Render operators that sets the render visibility of all selected objects.
 - **version 9.0.9.16 (March 10 2021)**
     - This version adds a few bug fixes and improvements.
     - Bug Fix: Fixed an issue where many particles could become stuck to sharp obstacle edges which could lead to an unstable simulation ([issue #508](https://github.com/rlguy/Blender-FLIP-Fluids/issues/508)).
