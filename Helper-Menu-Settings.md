@@ -82,7 +82,7 @@ Use these operators to quickly toggle between _solid_ or _wireframe_ viewport di
     <td align="left"  width="600px"><sub>Set the viewport display of all selected object to solid mode.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Fluid</sub></b></td>
+    <td align="right" width="200"><b><sub>Wireframe</sub></b></td>
     <td align="left"  width="600px"><sub>Set the viewport display of all selected object to wireframe mode.</sub></td>
   </tr>
  </table>
