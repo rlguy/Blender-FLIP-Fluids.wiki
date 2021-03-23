@@ -1,4 +1,4 @@
-- **Submissions Open:** March 20th, 2021
+- **Submissions Open:** April 7th, 2021
 - **Submissions Deadline:** June 21st, 2021
 
 View our 2020 Customer Reel here: [FLIP Fluids addon Customer Reel 2020](https://www.youtube.com/watch?v=FARyt4s3T7E)
@@ -6,7 +6,7 @@ View our 2020 Customer Reel here: [FLIP Fluids addon Customer Reel 2020](https:/
 ## Be a part of the FLIP Fluids addon Customer Reel 2021
 
 - The **Best Animations** will be selected to be featured in our 2021 customer reel
-- Our video editor will add sound effects to some videos, and cut them to the beat of the reel's soundtrack
+- Our video editor will add sound effects to some videos, and cut them to the beat of the reel's soundtrack. 
 - While your animation is featured, an overlay will display your artist information as well as links of your choice so that other can find your artwork
 - The final 2021 customer reel will be uploaded and linked to all of our channels where your artwork will reach thousands of viewers
 
