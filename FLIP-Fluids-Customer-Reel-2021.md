@@ -29,8 +29,8 @@ You will need to send four items in your email:
 1. Upload your **animation ZIP file** to any online host and include the link ([[see Animation Guidelines|FLIP-Fluids-Customer-Reel-2021#animation-guidelines]])
 2. Include your **artist information** so that you can be credited ([[see Your Artist Information|FLIP-Fluids-Customer-Reel-2021#your-artist-information]])
 3. Include your **answers to a questionnaire** about your submission ([[See Submission Questionnaire|FLIP-Fluids-Customer-Reel-2021#submission questionnaire]])
-4. Copy the following line to your email:
-    - I consent that any of my animation submissions may be used in advertising material for the FLIP Fluids addon.
+4. Copy and include the following line to your email ([[See FAQ|FLIP-Fluids-Customer-Reel-2021#do-i-own-the-rights-to-my-submitted-animations]]):
+    - **_I consent to the full publication of my animation content as part of the FLIP Fluids 2021 Customer Reel project and consent that my animation content may be used in paid advertising of the FLIP Fluids addon._**
 
 By participating, you consent to the full publication of your content as part of this project and consent that your content may be used in paid advertising of the FLIP Fluids addon. Submission deadline ends around Spring 2021 (Date TBA).
 
