@@ -25,5 +25,9 @@ Object Types
     <td align="right" width="200"><b><sub><a href="Outflow-Object-Settings">Outflow Object</a></sub></b></td>
     <td align="left"  width="600px"><sub>This object's mesh will act as a drain that removes fluid from the simulation domain.</sub></td>
   </tr>
+  <tr>
+    <td align="right" width="200"><b><sub><a href="Force-Field-Object-Settings">Force Field Object</a></sub></b></td>
+    <td align="left"  width="600px"><sub>This object's mesh will apply a force field to the fluid.</sub></td>
+  </tr>
 </table>
 
