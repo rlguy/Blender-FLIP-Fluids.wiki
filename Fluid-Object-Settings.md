@@ -22,8 +22,8 @@ Parameters
   <tr>
     <td align="right" width="200"><b><sub>Fluid Velocity Mode</sub></b></td>
     <td align="left"  width="600px"><sub>The method in which the initial fluid velocity will be set.<br>
-<b>Manual</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Set the initial fluid velocity vector manually.<br>
+<b>Axis</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Set the initial fluid velocity in the direction of the object's local X, Y, or Z axis.<br>
 <b>Target</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Set the initial fluid velocity vector towards a target object.</sub></td>
   </tr>
@@ -33,7 +33,7 @@ Parameters
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Fluid Speed</sub></b></td>
-    <td align="left"  width="600px"><sub>The initial fluid speed towards the target object (in m/s). This setting is only available if the <b>Fluid Velocity Mode</b> is set to <b>Target</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The initial fluid speed towards the target object (in m/s). This setting is only available if the <b>Fluid Velocity Mode</b> is set to <b>Axis</b> or <b>Target</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Target Object</sub></b></td>
