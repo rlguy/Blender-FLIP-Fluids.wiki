@@ -72,7 +72,7 @@ In addition to the limitations of Blender's force field system, many of the forc
 
 ### Experimental force field builds
 
-We are still in the process of developing additional force field modes to be released at a later date. Information on accessing and using experimental force field features can be found here: [[Force Field Experimental Builds|Force-Field-Experimental-Builds]].
+We are still in the process of developing additional force field modes to be released at a later date. Information on accessing and using experimental force field features can be found here: [[Experimental Builds|Experimental-Builds]].
 
 ## Multiple Fluid Interaction and Mixing Fluid Materials
 
