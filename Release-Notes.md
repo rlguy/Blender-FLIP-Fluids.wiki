@@ -3,6 +3,8 @@
 
 ## Stable Releases
 
+- **version 1.0.9b (Apr 06 2021)**
+    - Release Notes TBA
 - **version 1.0.9a (Feb 03 2021)**
     - FLIP Fluids version 1.0.9a is a maintenance update to add small improvements and bug fixes reported since the last stable release.
     - MacOS Compatibility notes:
@@ -296,8 +298,15 @@ Experimental releases will give you access to the latest updates and features, b
 
 ### Experimental Versions 9.0.9.x
 
-Release notes for experimental version 9.0.9.x, which correspond to the upcoming stable FLIP Fluids 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions mainly contain additional work in progress force fields features as well as usability and stability improvements, and other minor features. Please read our [[Force Field Experimental Builds|Force-Field-Experimental-Builds]] documentation before testing these versions.
+Release notes for experimental version 9.0.9.x, which correspond to the stable FLIP Fluids Version 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.18 (March 31 2021)**
+    - This version is a minor release containing only stable bug fixes and contains almost every change that will be included in the next stable release, FLIP Fluids 1.0.9b (April 6 2021).
+    - Bug Fix: 'TypeError' that could be triggered in Blender 2.93 by pressing the F3 operator search key.
+    - Bug Fix: Removed deprecated cache operators (Copy/Move/Rename) from being searchable and executable in the F3 operator search menu.
+    - Bug Fix: Fixed UI issue where bake information would not be updated when using the Reset operator if the current cache directory did not exist.
+    - Bug Fix: Fixed missing icon errors in Blender 2.79 due to icon renaming in Blender 2.8+.
+    - Example Scene Fix: Fixed [volume_force_animated_character.blend](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions#volume_force_animated_characterblend) example scene issue where the fluid objects would be emitted in the wrong direction. Corrected in the example scenes file as of March 25, 2021.
 - **version 9.0.9.17 (March 17 2021)**
     - This version is a minor release containing only stable bug fixes and improvements as we get ready for the next stable release, version 1.0.9b, set during the week of April 5th. Thanks for all of your testing and reports!
     - Blender 2.93 Alpha support: As of the March 11th daily build, there are no know compatibility issues between the FLIP Fluids addon and Blender 2.93. Issues related to Blender 2.93 compatibility can be reported and tracked in [issue #519](https://github.com/rlguy/Blender-FLIP-Fluids/issues/519).
