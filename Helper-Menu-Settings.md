@@ -1,11 +1,11 @@
-The FLIP Fluids Helper Menu contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the FLIP Fluids tab within Blender's toolshelf area.
+The FLIP Fluids Helper Menu contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the FLIP Fluids tab within Blender's sidebar area.
 
-### How can I find the Blender Toolshelf?
+### How can I find the Blender Sidebar?
 
-The Blender Toolshelf area is part of the 3D viewport.
+The Blender Sidebar area is part of the 3D viewport.
 
-- **Blender 2.8+**: Expand the toolshelf area with the hotkey **N**. The toolshelf menus and tabs will be found on the right side of the viewport.
-- **Blender 2.79**: Expand the toolshelf area with the hotkey **T**. The toolshelf menus and tabs will be found on the left side of the viewport.
+- **Blender 2.8+**: Expand the sidebar area with the hotkey **N**. The sidebar menus and tabs will be found on the right side of the viewport.
+- **Blender 2.79**: Expand the sidebar area with the hotkey **T**. The sidebar menus and tabs will be found on the left side of the viewport.
 
 ## Helper Menu Operators and Settings
 
@@ -79,11 +79,22 @@ Use these operators to quickly toggle between _solid_ or _wireframe_ viewport di
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Solid</sub></b></td>
-    <td align="left"  width="600px"><sub>Set the viewport display of all selected object to solid mode.</sub></td>
+    <td align="left"  width="600px"><sub>Set the viewport display of all selected objects to solid mode.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Wireframe</sub></b></td>
-    <td align="left"  width="600px"><sub>Set the viewport display of all selected object to wireframe mode.</sub></td>
+    <td align="left"  width="600px"><sub>Set the viewport display of all selected objects to wireframe mode.</sub></td>
+  </tr>
+ </table>
+
+ <table>
+  <tr>
+    <td align="right" width="200"><b><sub>Show Render</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable the render visibility display of all selected objects.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Hide Render</sub></b></td>
+    <td align="left"  width="600px"><sub>Disable the render visibility display of all selected objects.</sub></td>
   </tr>
  </table>
 
@@ -169,7 +180,7 @@ However, if you are not familiar with the command line, this can be intimidating
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Lauch Bake (Windows OS only)</sub></b></td>
+    <td align="right" width="200"><b><sub>Launch Bake (Windows OS only)</sub></b></td>
     <td align="left"  width="600px"><sub>Automatically launch a new command line window and start baking the simulation. You will need to save your .blend file before running this operator. Any unsaved changes will not take effect in the command line bake. After launching the baking task, you may close Blender and the bake will keep running. If you want to view your simulation progress, you can open your scene and scrub through the timeline as you normally would.<br>
 <b><i>Notes:</i></b> Depending on system security settings, this automatic command line baking feature may be considered a security risk and may not start. If this is the case, see the documentation below on copying the baking command and starting the command line bake manually.</sub></td>
   </tr>
@@ -185,6 +196,21 @@ However, if you are not familiar with the command line, this can be intimidating
   <tr>
     <td align="right" width="200"><b><sub>Copy Render Command</sub></b></td>
     <td align="left"  width="600px"><sub>Click to copy the command line rendering command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the rendering task. You will need to save your .blend file before running this command. This feature is supported on Windows/MacOS/Linux.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate Batch File (Windows OS only)</sub></b></td>
+    <td align="left"  width="600px"><sub>Click to generate a Windows batch (.bat) file set up to render each frame one by one. The .bat file will be saved in the same directory as your .blend file and will be labeled in the form: <i>RENDER_[blend_filename].bat</i>.<br>
+<b><i>Notes:</i></b> This operator will detect already rendered frames in the output directory and disregard these from the batch file. To re-render all frames, make sure to delete the rendered frames in the output directory.<br> 
+<b><i>Notes:</i></b> Upon a render crash, the batch file will start up Blender again and begin rendering the next frame. In this way, you can minimize unrendered frames if your system is prone to render crashes.<br>
+<b><i>Notes:</i></b> This operator can also be used outside of the FLIP Fluids addon to render a sequence of frames individually. There are some bugs in Blender which can cause an animation to be rendered incorrectly and a workaround to these issues is to render each frame one by one.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Launch Batch File Render (Windows OS only)</sub></b></td>
+    <td align="left"  width="600px"><sub>(Play icon) Automatically launch the generated batch file. If no file has been generated yet, the <i>Generate Batch File</i> operator will be run before launching.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Open Output Folder (Windows OS only)</sub></b></td>
+    <td align="left"  width="600px"><sub>(Folder icon) Open the render output folder in your Windows filebrowser.</sub></td>
   </tr>
  </table>
 
