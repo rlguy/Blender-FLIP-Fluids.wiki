@@ -242,7 +242,7 @@ Due to the nature of how the physics of force fields work, fluid under the influ
 
 ## Experimental Force Field Modes
 
-This section lists force field modes that are not yet available in a stable versions of the FLIP Fluids addon, but may be available in our [[Force Field Experimental Builds|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Force-Field-Experimental-Builds]] package. The experimental builds may also add force field features that modify the existing stable force field modes.
+This section lists force field modes that are not yet available in a stable versions of the FLIP Fluids addon, but may be available in our [[Experimental Builds|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Experimental-Builds]] package. The experimental builds may also add force field features that modify the existing stable force field modes.
 
 ---
 
