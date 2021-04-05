@@ -42,7 +42,7 @@ It is possible to bake a simulation from the command line. See the [[Baking from
 
 ## Domain Simulation Grid
 
-The FLIP Fluids simulator is a grid based simulator where physics calculations are run and stored on a 3D grid of voxels. This group of settings defines the resolution and physical size of the simulation grid, and may be some of the most important settings in your simulation. See the [[Grid Info|Domain-Simulation-Settings#grid-info]] topic below for a more detailed explaination of the grid.
+The FLIP Fluids simulator is a grid based simulator where physics calculations are run and stored on a 3D grid of voxels. This group of settings defines the resolution and physical size of the simulation grid, and may be some of the most important settings in your simulation. See the [[Grid Info|Domain-Simulation-Settings#grid-info]] topic below for a more detailed explanation of the grid.
 
 ### Resolution
 
@@ -73,6 +73,15 @@ The resolution settings define how the domain grid is divided into voxels. These
 When resuming a bake from a paused state, the simulation can be upscaled to a higher resolution. Simply stop/pause your simulation, increase resolution, and then resume baking. The simulator will automatically upscale the simulation data to the new resolution.
 
 This is a helpful workflow feature to save time for certain simulation effects. Useful for if you have a simulation that takes some time to generate motion before you want to render the animation. For example, the initial motion and fill of a river could be simulated at a low resolution quickly, and then upscaled and continued at a higher final resolution ([See animation example](https://gfycat.com/affectionatespectacularindigobunting)).
+
+### Simulation Method
+
+Select which simulation method to use, FLIP or APIC.
+
+- Choose FLIP for high energy, noisy, and chaotic simulations. Generally better for large scale simulations where noisy splashes are desirable.
+- Choose APIC for high vorticity, swirly, and stable simulations. Generally better for small scale simulations where reduced surface noise is desirable or for viscous simulations.
+
+Refer to the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] documentation for examples and comparisons.
 
 ### World Scale
 
@@ -134,7 +143,7 @@ Setting a correct frame rate ensures that your rendered simulation will run at t
 
 ## More Bake Settings
 
-This section will descibe the settings under the expandable **More Bake Settings** section.
+This section will describe the settings under the expandable **More Bake Settings** section.
 
 ### Frame Range
 
