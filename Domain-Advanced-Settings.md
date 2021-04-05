@@ -7,14 +7,21 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 ### Frame Substeps
 
+See the [[What are substeps?|Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other]] topic for a more detailed explanation on these settings.
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Min Substeps</sub></b></td>
-    <td align="left"  width="600px"><sub>Minimum number of substeps per frame calculatation. See the <i>What are substeps?</i> topic below for a detailed explainanation.</sub></td>
+    <td align="left"  width="600px"><sub>Minimum number of substeps per frame calculatation.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Max Substeps</sub></b></td>
-    <td align="left"  width="600px"><sub>Maximum number of substeps per frame calculatation. See the <i>What are substeps?</i> topic below for a detailed explainanation.</sub></td>
+    <td align="left"  width="600px"><sub>Maximum number of substeps per frame calculatation.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>CFL Condition Number (Safety Factor)</sub></b></td>
+    <td align="left"  width="600px"><sub>The maximum number of grid cells that a particle may travel in a single time step.
+ A larger number may speed up simulation computation time by reducing the number of required substeps at the cost of accuracy. A smaller number may slow down simulation computation time by increasing the number of required substeps, but may produce a more accurate simulation.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Enable Adaptive Time Stepping for Obstacles</sub></b></td>
@@ -27,6 +34,27 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
+### Simulation Method
+
+See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more detailed explanation on the differences between the FLIP and APIC method.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Simulation Method</sub></b></td>
+    <td align="left"  width="600px"><sub>Which simulation method to use.<br>
+<b>FLIP</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use the FLIP (<b>FL</b>uid <b>I</b>mplicit <b>P</b>article) simulation method. Choose FLIP for high energy, noisy, and chaotic simulations. Generally better for large scale simulations where noisy splashes are desirable.<br>
+<b>APIC</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use the APIC (<b>A</b>ffine <b>P</b>article-<b>I</b>n-<b>C</b>ell) simulation method. Choose APIC for high vorticity, swirly, and stable simulations. Generally better for small scale simulations where reduced surface noise is desirable or for viscous simulations.</sub></td>
+  </tr>
+      <td align="right" width="200"><b><sub>PIC/FLIP Ratio</sub></b></td>
+      <td align="left"  width="600px"><sub>The ratio of PIC velocity to FLIP velocity to use when updating particle velocities.
+   The PIC method is not very accurate, but stable. The FLIP velocity method is very accurate, but less stable. Using a value of 0.0 results in a completely FLIP simulation, while using a value of 1.0 results in a completely PIC simulation. This setting is only available if the <b>Simulation Method</b> is set to <i><b>FLIP</b></i>.<br><br>
+  <b><i>TIP:</i></b> If you are simulating a very low viscosity fluid, try increasing this value instead of using the [[viscosity solver in the World Panel|Domain-World-Settings#viscosity]]. For very low viscosity or thin fluids, enabling the viscosity solver can be overkill. A trick to bypass the solver for very low viscosity fluids is to instead increase the PIC/FLIP Ratio. This will lower the accuracy of the simulation which naturally results in a more viscous looking fluid. Try comparing the default value of 0.05 with a value of 1.0 to get an idea for how this changes the behavior of the fluid.<br><br>
+  <b><i>TIP:</i></b> If your simulation is too splashy, try increasing this value. A higher PIC/FLIP Ratio will damp/dissipate the motion of the fluid which will help the fluid settle more quickly. The default value of 0.05 is good for a large splashy ocean, but you may want to increase this value to 0.5 or higher for simulating a small scale glass of water.<br></sub></td>
+    </tr>
+</table>
+
 ### Simulation Stability
 
 <table>
@@ -36,19 +64,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 <tr>
     <td align="right" width="200"><b><sub>Jitter Surface Particles</sub></b></td>
-    <td align="left"  width="600px"><sub>If disabled, only fluid that is within the interior of the fluid or inflow object will be jittered. Enabling this object will jitter both surface and interior particles and may cause bumpy mesh artifacts.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>PIC/FLIP Ratio</sub></b></td>
-    <td align="left"  width="600px"><sub>The ratio of PIC velocity to FLIP velocity to use when updating particle velocities.
- The PIC method is not very accurate, but stable. The FLIP velocity method is very accurate, but less stable. Using a value of 0.0 results in a completely FLIP simulation, while using a value of 1.0 results in a completely PIC simulation.<br><br>
-<b><i>TIP:</i></b> If you are simulating a very low viscosity fluid, try increasing this value instead of using the [[viscosity solver in the World Panel|Domain-World-Settings#viscosity]]. For very low viscosity or thin fluids, enabling the viscosity solver can be overkill. A trick to bypass the solver for very low viscosity fluids is to instead increase the PIC/FLIP Ratio. This will lower the accuracy of the simulation which naturally results in a more viscous looking fluid. Try comparing the default value of 0.05 with a value of 1.0 to get an idea for how this changes the behaviour of the fluid.<br><br>
-<b><i>TIP:</i></b> If your simulation is too splashy, try increasing this value. A higher PIC/FLIP Ratio will damp/dissipate the motion of the fluid which will help the fluid settle more quickly. The default value of 0.05 is good for a large splashy ocean, but you may want to increase this value to 0.5 or higher for simulating a small scale glass of water.<br></sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>CFL Condition Number (Safety Factor)</sub></b></td>
-    <td align="left"  width="600px"><sub>The maximum number of grid cells that a particle may travel in a single time step.
- A larger number may speed up simulation computation time by reducing the number of required substeps at the cost of accuracy. A smaller number may slow down simulation computation time by increasing the number of required substeps, but may produce a more accurate simulation. See the <i>What are substeps?</i> topic below for a detailed explainanation</sub></td>
+    <td align="left"  width="600px"><sub>If disabled, only fluid that is within the interior of the fluid or inflow object will be jittered. Enabling this object will jitter both surface and interior particles, but may cause bumpy mesh artifacts on the initial fluid shape.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Remove Particles With Extreme Velocities</sub></b></td>
@@ -69,13 +85,17 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
+Related topics: 
+- [[My CPU is running under 100% usage while simulating. Is this normal?|Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]]
+- [[What CPU works best with the FLIP Fluids simulator?|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#what-cpu-works-best-with-the-flip-fluids-simulator]]
+
 ### Warnings and Errors:
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Disable Changing Topology Warning</sub></b></td>
-    <td align="left"  width="600px"><sub>If attemping to use an animated mesh that changes topology between frames, the addon will display a warning and stop the baking process. Enable this option to bypass the changing topology warning.<br>
-    <b>WARNING:</b> Mesh data velocity cannot and will not be computed for meshes that change topology between frames. This may result in innacurate fluid-solid interaction since these objects will not be able to effectively push around the fluid.</sub></td>
+    <td align="left"  width="600px"><sub>If attempting to use an animated mesh that changes topology between frames, the addon will display a warning and stop the baking process. Enable this option to bypass the changing topology warning.<br>
+    <b>WARNING:</b> Mesh data velocity cannot and will not be computed for meshes that change topology between frames. This may result in inaccurate fluid-solid interaction since these objects will not be able to effectively push around the fluid.</sub></td>
   </tr>
 </table>
 
@@ -83,10 +103,77 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 Substeps are the number of times that the fluid solver will perform calculations during a frame. Sometimes the fluid solver will only require one substep during a frame. Sometimes multiple substeps will be needed in order to keep the simulation accurate and stable.
 
-The simulator automatically figures out how many substeps to calculate during a frame. The number of substeps required is based on the velocity of the fluid and the density of the simulation grid. The faster the fluid particles, the more substeps the simulator will take. The simulator calculates the fluid physics equations on a grid and if fluid particles are moving fast, they will be travelling over multiple grid cells during a frame. The grid cells that the particles travel over are 'skipped' in calculations and this is what leads to decreased accuracy. The skipped grid cells could have important data that would  have altered the trajectory of the particle, such as velocity data telling the particle to move away from an obstacle instead of passing through it. Taking more substeps leads to particles skipping less grid cells and also leads to more consistent physics.
+The simulator automatically figures out how many substeps to calculate during a frame. The number of substeps required is based on the velocity of the fluid and the density of the simulation grid. The faster the fluid particles, the more substeps the simulator will take. The simulator calculates the fluid physics equations on a grid and if fluid particles are moving fast, they will be traveling over multiple grid cells during a frame. The grid cells that the particles travel over are 'skipped' in calculations and this is what leads to decreased accuracy. The skipped grid cells could have important data that would  have altered the trajectory of the particle, such as velocity data telling the particle to move away from an obstacle instead of passing through it. Taking more substeps leads to particles skipping less grid cells and also leads to more consistent physics.
 
 In general, more substeps during a frame increases simulation accuracy. The **Min Substeps** and **Max Substeps** parameters are guidelines for the simulator on the range of substeps it should take during a frame. 
 - The **Min Substeps** parameter is like a minimum threshold of accuracy that will force the simulator to take at least this many substeps during a frame.
 - The **Max Substeps** parameter sets the limit for how many substeps the simulator is allowed to take during a frame. If some fluid particles are moving fast enough so that the required number of substeps exceeds this parameter, the simulator will remove these particles from the simulation. The reason for having this parameter is to prevent simulation 'blow ups' in extreme cases. There is a chance that a particle may become unstable and take on an extremely high velocity. This could cause the simulator to require a very large number of substeps during a frame, blowing up the baking time. There is also a chance this particle could affect the data of other particles leading to a chain reaction. Having a limit for the number of substeps will eliminate this unstable particle before it can cause any trouble.
 - The **CFL Number** (which is short for Courant–Friedrichs–Lewy condition number and is a common parameter in simulation) is a constraint on how the simulator figures out how many substeps to take during a frame. This number is the maximum number of grid cells a particle can travel in a single substep. So if the CFL is set to two, the simulator will perform enough substeps so that the fastest moving particle travels no more than two grid cells during a single substep. 
     - **Tip**: for large scale simulations, such as oceans, beaches, or other slow moving bodies of water, you can often get away with a higher CFL number such as 10 or 15 without affecting results. This can greatly improve simulation baking time, and even double or triple the speed in high resolution simulations. However, if you have thin obstacles or very quick moving obstacles, this may affect accuracy or [[result in leakage|Scene-Troubleshooting#thin-obstacles-leaking-fluid]]. A thick obstacle, such as a ship's hull moving through the water is a good situation for increasing the CFL number.
+
+## FLIP vs APIC
+
+In these examples, we will compare some of the differences between the PIC, FLIP, and APIC simulation methods:
+
+- **PIC (Particle-In-Cell)** - The PIC simulation method is stable, but not very accurate. Energy in PIC simulations quickly dissipate over time and can end up looking viscous. In this section, when we refer to PIC, this will mean that the simulation method is set to _FLIP_ and the _PIC/FLIP Ratio_ is set to 1.0.
+- **FLIP (FLuid Implicit Particle)** - The FLIP simulation method is unstable, but has an improved accuracy compared to PIC. FLIP simulations are energetic and do not quickly dissipate, unlike PIC. FLIP simulations are good for high energy, noisy, and chaotic simulations. Generally better for large scale simulations where noisy splashes are desirable. Due to being unstable, we mix in a small amount of PIC simulation to tame the chaos. In this section, when we refer to FLIP, this will mean that the _Simulation Method_ is set to FLIP and the _PIC/FLIP Ratio_ is set to 0.05.
+- **APIC (Affine Particle-In-Cell)** - The APIC simulation method is both stable and has an improved accuracy compared to PIC. APIC simulations are energetic, do not dissipate energy as much as PIC, and are also able to better preserve vorticity (rotational energy) compared to FLIP. APIC simulations are good for high vorticity, swirly, and stable simulations. Generally better for small scale simulations where reduced surface noise is desirable or for viscous simulations. In this section, when we refer to APIC, this will mean that the _Simulation Method_ is set to APIC.
+
+For a more technical overview of PIC vs FLIP vs APIC simulation, see this video created by the researchers of the APIC method: [The Affine Particle-In-Cell Method](https://youtu.be/jPG5H5ZoL5Y).
+
+### Fountain Comparison
+
+This comparison shows how APIC can generate smoother sheets of fluid compared to FLIP.
+
+[Animation (gfycat)](https://gfycat.com/illiteratesoupyjapanesebeetle)
+
+- **FLIP (left)**: FLIP is naturally chaotic and part of this causes fluid motion to ripple back and forth, resulting in dimples on the surface. This is what is preventing the smooth curved flow compared to APIC. These noisy sheets can make FLIP a good choice for large scale fountains where noisy behavior is more expected.
+- **APIC (right)**: APIC improves on motion stability, leading to smoother thin sheets, even at low resolutions (res = 150). These smooth sheets make APIC a good choice for a small scale fountain.
+
+### Vortex Ring Comparison
+
+This comparison is a cross section visualization the underwater movement of a vortex ring.
+
+[Animation (gfycat)](https://gfycat.com/grippingtightearthworm)
+
+- **FLIP (top)**: Due to the noise of FLIP and the dissipation of PIC that is mixed in, the vortex ring become disorganized in its rolling motion and rotational energy dissipates over time.
+- **APIC (right)**: APIC is better at conserving the rotation in both direction and energy. Is able to maintain rolling vortex ring within the fluid for a longer amount of time compared to FLIP.
+
+### Stream Comparison
+
+This comparison shows how the underwater motion of PIC, FLIP, and APIC affects motion of whitewater bubbles. 
+
+[Animation (gfycat)](https://gfycat.com/shylittlecommabutterfly)
+
+- **PIC (Left)**: Rotational energy dissipates quite quickly, leading to low amounts of swirling motion. Dissipation results in the fluid looking a bit viscous.
+- **FLIP (middle)**: FLIP is more energetic and able to capture more rotational detail compared to PIC. But due to FLIP being mixed with PIC, some energy ends up dissipating over time.
+- **APIC (right)**: Very good at preserving rotational energy compared to PIC and FLIP. Able to capture smaller motion details and complex motion that expand into a larger area of the fluid. Due to the increased turbulence, this results in whitewater particles being generating in more areas of the fluid.
+
+Note: APIC can be good for effects where underwater bubbles are the focus, but in our tests, we found that APIC is not as good as FLIP for generating foam particles on the fluid surface. The high amount of rotation of APIC tends to concentrate foam into thinner lines on the fluid surface. The more chaotic motion of FLIP seems to be better for breaking up foam.
+
+### Dam Break Comparison
+
+This comparison displays the differences between PIC, FLIP, and APIC for a classic _Dam Break_ setup (A block of fluid dropping on one side of the domain). This shows how APIC can be energetic like FLIP, while also taking less time to compute. FLIP and APIC require very similar amounts of computation, but due to the increased stability and reduced noise in the velocities of APIC, this can result in quicker baking times due to requiring fewer substeps.
+
+[Animation (gfycat)](https://gfycat.com/homelysmarthawaiianmonkseal)
+
+- **PIC (Left)**:
+    - Energy of PIC dissipates quickly and doesn't result in large splashes like FLIP and APIC.
+    - Due to the dampened motion, whitewater particles are more clumped together and do not get spread out through the fluid as much as the others.
+    - Due to the generally slower and stable velocities of PIC, this is the quickest to compute and required 1118 total timesteps to compute.
+- **FLIP (middle)**:
+    - FLIP is very energetic and creates large splashes. The slow motion section shows how FLIP creates more chaotic and noisy splashes compared to APIC.
+    - Due to FLIP being naturally chaotic and less stable than PIC, this results in larger velocities and was the slowest to compute. Required 1427 total timesteps to compute.
+- **APIC (right)**:
+    - APIC preserves a similar energy as FLIP and also creates large splashes. The slow motion section shows how APIC creates more stable, but still energetic splashes compared to FLIP.
+    - More turbulent detail of APIC results in more whitewater particles.
+    - APIC motion creates more stable velocities and results in a quicker baking time. Required 1221 total timesteps to compute.
+
+### High Impact Comparison
+
+This comparison shows how a high impact splash can differ between FLIP and APIC.
+
+[Animation (gfycat)](https://gfycat.com/sparseinferiorhoneyeater)
+
+- **FLIP (left)**: The chaotic and noisy nature of FLIP causes impacted fluid to spread out into a large number of droplets in a large area.
+- **APIC (right)**: The more stable nature of APIC causes impacted fluid to spread out into more uniform and cohesive splashes compared to FLIP.
