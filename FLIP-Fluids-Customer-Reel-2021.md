@@ -1,3 +1,5 @@
+[Customer Reel 2021 information on flipfluids.com](https://flipfluids.com/customer-reel-guidelines)
+
 - **Submissions Open:** April 7th, 2021
 - **Submissions Deadline:** 
 
