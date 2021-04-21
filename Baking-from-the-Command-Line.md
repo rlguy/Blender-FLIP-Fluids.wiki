@@ -1,5 +1,7 @@
 It is possible to run a FLIP Fluids simulation from the command line without opening the Blender interface. This document will detail how to bake your .blend file simulation from the command line. You will need to have basic knowledge of how to use your OS command line utility to follow this document.
 
+The [[FLIP Fluids Helper > Command Line Tools|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools]] menu can help you automatically set up command line baking or rendering.
+
 ## Baking a Simulation
 
 This method will bake your simulation exactly as if you had pressed the _Bake_ operator within the the Blender interface. That means that if you have a paused simulation, this method will resume the simulation from the last computed frame!
