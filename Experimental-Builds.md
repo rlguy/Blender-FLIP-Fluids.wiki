@@ -1,6 +1,6 @@
 This documentation page will provide up-to-date and important information about using our experimental builds which contain the latest features, fixes, and improvements. We recommend reading this page before installing the experimental versions.
 
-As of February 3 2021 all experimental features up to experimental version 9.0.9.13 (January 27 2021) have been moved into the stable FLIP Fluids version 1.0.9a (February 3 2021). The experimental builds will continue next with version 9.0.9.14 (February 17 2021).
+As of April 6th 2021 all experimental features up to experimental version 9.0.9.18 (March 31 2021) have been moved into the stable FLIP Fluids version 1.0.9b (April 6 2021). The experimental builds will continue next with version 9.0.9.19 (April 21 2021).
 
 ## Requirements
 
