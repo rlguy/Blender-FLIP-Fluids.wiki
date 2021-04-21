@@ -342,6 +342,16 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the stable FLIP Fluids Version 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.19 (April 21 2021)**
+    - This version is the first experimental build since the release of FLIP Fluids 1.0.9b (06-APR-2021).
+    - Added geometry attribute features for the liquid surface mesh that can be enabled in the FLIP Fluid Surface panel.
+        - Added a velocity attribute. After baking, the velocity vectors (in m/s) can be accessed in a Cycles Attribute Node with the name 'flip_velocity' from the Vector output. If the velocity direction is not needed, use Generate Speed Attributes instead.
+        - Added a speed attribute. After baking, the speed (in m/s) can be accessed in a Cycles Attribute Node with the name 'flip_speed' from the Fac output.
+        - Added an age attribute. After baking, the age (in seconds) can be accessed in a Cycles Attribute Node with the name 'flip_age' from the Fac output.
+        - Only supported in Blender 2.93.
+        - Only supported using the Cycles renderer. According to the Blender developers, EEVEE support will come at a later date.
+        - Due to a bug in Blender, these new attribute features will cause render crashes or incorrect renders. Until this is fixed, [rendering from the command line](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Rendering-from-the-Command-Line) will be required to prevent render crashes when using these attribute features.
+        - Compatibility with older .blend files: If you had tested our prototype build for velocity-based shading, you may need to fix your .blend file when using this version. To fix your file, delete all shape keys attached to the fluid_surface object.
 - **version 9.0.9.18 (March 31 2021)**
     - This version is a minor release containing only stable bug fixes and contains almost every change that will be included in the next stable release, FLIP Fluids 1.0.9b (April 6 2021).
     - Bug Fix: 'TypeError' that could be triggered in Blender 2.93 by pressing the F3 operator search key.
