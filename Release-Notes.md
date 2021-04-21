@@ -344,7 +344,7 @@ Release notes for experimental version 9.0.9.x, which correspond to the stable F
 
 - **version 9.0.9.19 (April 21 2021)**
     - This version is the first experimental build since the release of FLIP Fluids 1.0.9b (06-APR-2021).
-    - Added geometry attribute features for the liquid surface mesh that can be enabled in the FLIP Fluid Surface panel.
+    - Added geometry attribute features for the liquid surface mesh that can be enabled in the FLIP Fluid Surface panel. [See Development Notes #55 on these features](https://flipfluids.com/weekly-development-notes-55-new-geometry-attribute-features/).
         - Added a velocity attribute. After baking, the velocity vectors (in m/s) can be accessed in a Cycles Attribute Node with the name 'flip_velocity' from the Vector output. If the velocity direction is not needed, use Generate Speed Attributes instead.
         - Added a speed attribute. After baking, the speed (in m/s) can be accessed in a Cycles Attribute Node with the name 'flip_speed' from the Fac output.
         - Added an age attribute. After baking, the age (in seconds) can be accessed in a Cycles Attribute Node with the name 'flip_age' from the Fac output.
