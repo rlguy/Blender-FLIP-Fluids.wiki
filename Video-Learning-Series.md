@@ -20,6 +20,9 @@ If you are new to FLIP Fluids or Blender 2.8, start with this series! Further vi
 <tr>
 <td width="45%"><a href="https://youtu.be/ni5vUSQXmHI"><b>Episode 3b: Mastering Bubbles, Spray, and Dust</a></b></td><td>In part 2 of this 2 part episode, we will help you understand how to set up the simulator for bubbles, spray, and dust particles. We will also explain how the difference whitewater settings can affect particle generation.</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/NjV9C2NZy6c"><b>Solving 5 Common Issues</b></a></td><td>We've gathered five of the most common issues that are faced when using our FLIP Fluids addon and show you how to solve them: volume loss, mesh flickering, finding the helper menu, small inflows not generating liquid, how to turn an inflow on/off, and more tips and tricks!</a></td>
+</tr>
 </table>
 
 Please subscribe to our new [FLIP Fluids YouTube Channel](https://www.youtube.com/c/flipfluids)!
@@ -72,6 +75,7 @@ Visit the <a href="https://www.youtube.com/channel/BlenderPhysicsVideos">Blender
 <td width="45%"><a href="https://youtu.be/0GzoMKN7_aE"><b>FLIP Fluids Development Update 2019-2020</b></a></td><td>Another wonderful year has just passed and in this development update we'll cover: our new homepage, upcoming force fields feature, 2020 customer reel, and more!<br><br>
 For weekly development updates, check out our <a href="http://flipfluids.com/blog">FLIP Fluids development blog</a></td>
 </tr>
+<tr>
 <td width="45%"><a href="https://youtu.be/FARyt4s3T7E"><b>FLIP Fluids Customer Reel 2020</b></a></td><td>We are proud to present the FLIP Fluids 2020 Customer Reel! We thank all participants that put in so much hard work, and countless hours of simulation baking and rendering to help us create this video. Visit the video description for full credits and links to help support and keep connected with the artists. <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Customer-Reel-2021">Click here for info on the 2021 Customer Reel!</a></td>
 </tr>
 </table>
