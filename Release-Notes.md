@@ -342,6 +342,24 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the stable FLIP Fluids Version 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.20 (May 05 2021)**
+    - This version mostly adds fixes for reported issues.
+    - Blender 3.0 Compatibility: Blender 3.0 is in early development and is set to release on August 25, 2021. At the moment, there are no known issues when using Blender 3.0 with the FLIP Fluids addon version 1.0.9b or the latest experimental version. The [Blender 3.0 Cycles-X branch](https://builder.blender.org/download/branches/) also seems to work after some brief testing.
+        - Issues related to Blender 3.0 compatibility can be reported and tracked in this thread: [issue #535](https://github.com/rlguy/Blender-FLIP-Fluids/issues/535)
+    - Added 'Remove Mesh Near Domain' feature support for the preview mesh.
+    - Added an option to the FLIP Fluids Preferences menu to hide the experimental build warning displayed in the physics panel.
+    - Bug Fix: Simulation will no longer stop if a frame statistics temporary file is found to be in use and unable to be deleted ([issue #529](https://github.com/rlguy/Blender-FLIP-Fluids/issues/529)).
+    - Bug Fix: Issue where surface and whitewater materials would be removed when changing between scenes.
+        - This involved many changes for how the addon sets up the viewport and render. Please let us know about any odd behavior in how the simulation is displayed.
+    - Bug Fix: Issue where command line operators may not work if spaces are contained in the Blender executable path, specifically when located in C:/Program Files/.
+    - Bug Fix: Fixed inconsistent UI issues ([issue #533](https://github.com/rlguy/Blender-FLIP-Fluids/issues/533)).
+    - Bug Fix: Issue where non-mesh type objects could be selected as a custom whitewater particle object, leading to an error.
+    - Bug Fix: Re-fixed preview rectangle artifacts issue that was introduced as a side effect by another bug fix ([issue #491](https://github.com/rlguy/Blender-FLIP-Fluids/issues/491)).
+    - Bug Fix: Issue where the whitewater display percentage setting loaded an incorrect amount of whitewater after resuming a simulation. Notes:
+        - This was caused by the addon saving incorrect information to the savestates cache.
+        - Simulations will need to be re-baked for this fix to take effect.
+    - Bug Fix: Issues where (harmless) error messages could be displayed when using Blender 3.0.
+    - Known Issue: The _Age_ and _Source ID_ attributes are not yet supported when using the particle sheeting feature. A fix is in progress!
 - **version 9.0.9.19 (April 21 2021)**
     - This version is the first experimental build since the release of FLIP Fluids 1.0.9b (06-APR-2021).
     - Added geometry attribute features for the liquid surface mesh that can be enabled in the FLIP Fluid Surface panel. [See Development Notes #55 on these features](https://flipfluids.com/weekly-development-notes-55-new-geometry-attribute-features/).
@@ -362,7 +380,7 @@ Release notes for experimental version 9.0.9.x, which correspond to the stable F
 - **version 9.0.9.17 (March 17 2021)**
     - This version is a minor release containing only stable bug fixes and improvements as we get ready for the next stable release, version 1.0.9b, set during the week of April 5th. Thanks for all of your testing and reports!
     - Blender 2.93 Alpha support: As of the March 11th daily build, there are no know compatibility issues between the FLIP Fluids addon and Blender 2.93. Issues related to Blender 2.93 compatibility can be reported and tracked in [issue #519](https://github.com/rlguy/Blender-FLIP-Fluids/issues/519).
-    - Bug Fix: Error message when using command line batch baking operator if render output directory does not exist ont he filesystem.
+    - Bug Fix: Error message when using command line batch baking operator if render output directory does not exist on the filesystem.
     - Bug Fix: UI issue where domain FLIP operator displayed the hide/show viewport/render icons in reverse order compared to regular Blender convention.
     - Bug Fix: Bug where using the inflow [Constrain Inflow Velocity](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Inflow-Constrain-Fluid-Velocity-Additional-Notes) option could cause a bulge to form in the lower x/y/z corner of the domain.
     - Bug Fix: ValueError that could be triggered upon creating a domain if the .blend file was located on a different drive than the Blender installation.
