@@ -342,6 +342,17 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the stable FLIP Fluids Version 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.21 (May 13 2021)**
+    - This version adds preliminary support for the **Blender 2.93.0 Beta MacOS Arm 64 bit** version of Blender!
+        - The MacOS ARM build of Blender is for native support on the Apple Silicon M1 processor.
+        - This version of Blender can be downloaded here: https://builder.blender.org/download/
+        - The way that we build and package the MacOS side of the addon has changed and we are looking for feedback:
+            - Please let us know if you encounter any error messages.
+            - If you have access to a MacOS M1 system, feedback on whether you can run a simulation using this addon version and Blender version would be greatly appreciated.
+            - If you do not have access to an M1 system, we would also appreciate feedback on whether the simulator still runs on your MacOS Intel system.
+            - A '_Yes, it runs_' answer is just as valuable to us as a '_No, it does not run_' answer.
+            - Feel free to let us know on the Blender Market, on our [GitHub thread](https://github.com/rlguy/Blender-FLIP-Fluids/issues/537), social media pages, or through support at flipfluids.com.
+    - Bug Fix: Fixed a FileNotFoundError when using the _FLIP Fluids Helper > Generate Batch File_ if the render output location was set to a relative path.
 - **version 9.0.9.20 (May 05 2021)**
     - This version mostly adds fixes for reported issues.
     - Blender 3.0 Compatibility: Blender 3.0 is in early development and is set to release on August 25, 2021. At the moment, there are no known issues when using Blender 3.0 with the FLIP Fluids addon version 1.0.9b or the latest experimental version. The [Blender 3.0 Cycles-X branch](https://builder.blender.org/download/branches/) also seems to work after some brief testing.
