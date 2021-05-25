@@ -342,6 +342,15 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the stable FLIP Fluids Version 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.22 (May 25 2021)**
+    - This version adds bug fixes and small feature.
+    - Reverted a bug fix in 9.0.9.20 (_Issue where surface and whitewater materials would be removed when changing between scenes_) that ended up causing large problems in material set up for the simulation mesh objects. A better fix without side-effects will need to be implemented.
+    - Added operator to FLIP Fluid Cache panel to set the cache location to a directory based on the name of the .blend file.
+    - Added +/- operators to the FLIP Fluid Cache panel to increment/decrement a number at the end of a cache directory, similar to the icons when saving a .blend file.
+    - Added support for all render output image file types when using the [Helper > Generate Batch File](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools) operator.
+    - Bug Fix: fixed issue where _Helper > Generate Batch File_ operator did not support image file prefixes in the render output location.
+    - Bug Fix: The cache directory can no longer be set to a location directly relative to the .blend file (ex: '//').
+    - Bug Fix: Fixed issue where liquid could be spawned with triangle line artifacts for cuboid shaped Fluid objects in high resolution simulations.
 - **version 9.0.9.21 (May 13 2021)**
     - This version adds preliminary support for the **Blender 2.93.0 Beta MacOS Arm 64 bit** version of Blender!
         - The MacOS ARM build of Blender is for native support on the Apple Silicon M1 processor.
