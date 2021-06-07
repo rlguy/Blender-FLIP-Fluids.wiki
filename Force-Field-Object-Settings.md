@@ -33,13 +33,7 @@ In addition to the limitations of Blender's force field system, many of the forc
 &nbsp;&nbsp;&nbsp;&nbsp;Force field directed to fill an object's volume.<br>
 <b>Curve Guide Force</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Force field directed along a curve object.<br>
-<b>Vortex Force</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Force field directed to spiral around the object's local Z-axis <b>(Currently unavailable, in progress)</b>. Tip: a current workaround to create a vortex force field is to use a Curve Guide Force with a straight line curve object.<br>
-<b>Turbulence Force</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Force field directed by random and chaotic 3D noise <b>(Currently unavailable, in progress)</b>.<br>
-<b>Programmable Force</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Force field directed by a programmable vector field via Python scripting <b>(Currently unavailable, in progress)</b>.</sub></td>
-  </tr>
+</tr>
 </table>
 
 ## Common Force Field Settings
@@ -106,7 +100,6 @@ Depending on the selected force field mode, the _Distance_ term in the above set
 - **Point Force:** The distance from the center of the object.
 - **Surface and Volume Force:** The distance from the closest point on the object's surface.
 - **Curve Guide Force:** The distance from the closest point on the object's curve.
-- **Vortex Force:** The distance from the closest point on the object's local Z-axis.
 
 **_Note:_** Distance values are measured in meters. By default, 1 Blender Unit is equal to 1 meter in the simulation. Distance measurements may differ if you have altered the _Relative_ or _Absolute_ world scaling settings in the [[FLIP Fluid World panel|Domain-World-Settings#world-size]].
 
@@ -239,25 +232,6 @@ A **Curve Guide Force** directs fluid along a curve. Curve forces can require a 
 
 Due to the nature of how the physics of force fields work, fluid under the influence of a force will accelerate (speed up) over time, similar to how an object under the force of gravity will speed up the longer it falls. A _Flow Strength_ force will cause the fluid to accelerate in the dircetion of the curve. A _Spin Strength_ force will cause the fluid to accelerate around the curve and spin faster. If acceleration for Flow and Spin forces are not desired, you may want to use their strength for a short period of time, such as by keyframing the strength down to 0.0.
 
+### Creating a Vortex Using a Curve Guide Force Field
 
-## Experimental Force Field Modes
-
-This section lists force field modes that are not yet available in a stable versions of the FLIP Fluids addon, but may be available in our [[Experimental Builds|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Experimental-Builds]] package. The experimental builds may also add force field features that modify the existing stable force field modes.
-
----
-
-## Vortex Force
-
-_This force field mode is currently unavailable or in-progress and will be added to the force field experimental builds at a later date._
-
----
-
-## Turbulence Force
-
-_This force field mode is currently unavailable or in-progress and will be added to the force field experimental builds at a later date._
-
----
-
-## Programmable Force
-
-_This force field mode is currently unavailable or in-progress and will be added to the force field experimental builds at a later date._
+The curve guide force can also be used to create a vortex-like force field. This can be done by using a curve that is a straight line while using a spin strength to have the fluid flow in a vortex pattern. Our [[Stairstep Ocean example scene file|Example-Scene-Descriptions#stairstep_oceanblend]] contains a portion showing how this works in the scene notes and setup.
