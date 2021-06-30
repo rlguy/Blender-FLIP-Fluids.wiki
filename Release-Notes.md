@@ -342,8 +342,18 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the stable FLIP Fluids Version 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.23 (Jun 30 2021)**
+    - This version mainly adds bug fixes and small improvements.
+    - Vacation notice: Development of the FLIP Fluids addon as well as our untitled development project will be on hold during vacation until July 23rd. Until this time, fulfillment of support requests may be delayed. Thank you for your patience!
+    - Blender Bug: Added a workaround for issue [T87629](https://developer.blender.org/T87629) to return a 'fake' preferences with default values if the actual preferences cannot be accessed. This workaround is to support activating the FLIP Fluids addon through the command line.
+    - Blender Bug: Reported an issue that causes render crashes when rendering vertex attributes ([T88811](https://developer.blender.org/T88811)).
+    - Bug Fix: Crash that could be caused by using undo after activating the Create Domain operator on a selected object.
+    - Bug Fix: Fixed incorrect render issue when 'Render > Persistent Data' option is enabled. Note: with this option enabled, rendering can be less stable. It is recommended to render through the command line if enabling this option.
+    - Bug Fix: Fixed issue where a curve or empty type object could not be added as a force field object through the helper menu.
+    - Bug Fix: Added missing Cache 'Match Filename' operator to helper menu.
+    - Unfinished features: Color attribute features (and Source ID attributes) are not completely finished, but basic functionality can be accessed by enabling the 'Developer Tools' option in the FLIP Fluids Preferences menu.
 - **version 9.0.9.22 (May 25 2021)**
-    - This version adds bug fixes and small feature.
+    - This version adds bug fixes and small features.
     - Reverted a bug fix in 9.0.9.20 (_Issue where surface and whitewater materials would be removed when changing between scenes_) that ended up causing large problems in material set up for the simulation mesh objects. A better fix without side-effects will need to be implemented.
     - Added operator to FLIP Fluid Cache panel to set the cache location to a directory based on the name of the .blend file.
     - Added +/- operators to the FLIP Fluid Cache panel to increment/decrement a number at the end of a cache directory, similar to the icons when saving a .blend file.
