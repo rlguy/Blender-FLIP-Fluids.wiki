@@ -25,7 +25,7 @@ This section will display the main package contents of the [[Experimental Builds
         - FLIP_Fluids_addon_9.0.9.20_experimental_(05_may_2021).zip
         - FLIP_Fluids_addon_9.0.9.21_experimental_(13_may_2021).zip
         - FLIP_Fluids_addon_9.0.9.22_experimental_(25_may_2021).zip
-        - FLIP_Fluids_addon_9.0.9.23_experimental_(30_may_2021).zip
+        - FLIP_Fluids_addon_9.0.9.23_experimental_(30_jun_2021).zip
 
 ### Related Topics
 
