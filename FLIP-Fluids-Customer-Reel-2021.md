@@ -1,7 +1,7 @@
 [Customer Reel 2021 information on flipfluids.com](https://flipfluids.com/customer-reel-guidelines)
 
 - **Submissions Open:** April 7th, 2021
-- **Submissions Deadline: June 21st, 2021** 
+- **Submissions Deadline: September 21st, 2021** 
 
 View our 2020 Customer Reel here: [FLIP Fluids addon Customer Reel 2020](https://www.youtube.com/watch?v=FARyt4s3T7E)
 
@@ -34,7 +34,7 @@ You will need to send four items in your email:
 4. Copy and include the following line to your email ([[See FAQ|FLIP-Fluids-Customer-Reel-2021#do-i-own-the-rights-to-my-submitted-animations]]):
     - **_I consent to the full publication of my animation content as part of the FLIP Fluids 2021 Customer Reel project and consent that my animation content may be used in paid advertising of the FLIP Fluids addon._**
 
-By participating, you consent to the full publication of your animation content as part of this project and consent that your animation content may be used in paid advertising of the FLIP Fluids addon. Submission deadline ends June 21st, 2021.
+By participating, you consent to the full publication of your animation content as part of this project and consent that your animation content may be used in paid advertising of the FLIP Fluids addon. Submission deadline ends September 21st, 2021.
 
 ### Your Artist Information
 
