@@ -25,7 +25,8 @@ See the [[What are substeps?|Domain-Advanced-Settings#what-are-substeps-and-how-
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Enable Adaptive Time Stepping for Obstacles</sub></b></td>
-    <td align="left"  width="600px"><sub>Take into account obstacle velocities when calculating the number of frame substeps. Enabling may improve the accuracy of fluid-solid interactions for fast moving obstacles.</sub></td>
+    <td align="left"  width="600px"><sub>Take into account obstacle velocities when calculating the number of frame substeps. Enabling may improve the accuracy of fluid-solid interactions for fast moving obstacles.<br><br>
+<b><i>Note:</i></b> You may not want to enable this option if the obstacle is a fracture simulation. Fracture simulations can often have pieces with unnaturally high velocities which can greatly slow down the liquid simulation. Instead, you may want to manually tune the frame substep values.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Enable Adaptive Time Stepping for Force Fields</sub></b></td>
