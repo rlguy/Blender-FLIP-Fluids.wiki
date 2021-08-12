@@ -342,6 +342,21 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.0.9.x, which correspond to the stable FLIP Fluids Version 1.0.9 and subsequent (1.0.9a,b,c if needed). These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.0.9.24 (Aug 12 2021)**
+    - This version mainly adds bug fixes and small improvements. This will be the last experimental version release before the release of the next stable version (v1.1.0) next week.
+    - Blender 3.0 Alpha Compatibility:
+        - This version adds necessary changes to the FLIP Fluids addon to be compatible with recent developments in Blender 3.0 Alpha. Compatibility with  Blender 3.0 may break as development continues.
+        - Issues related to Blender 3.0 compatibility can be reported and tracked in this thread: [issue #535](https://github.com/rlguy/Blender-FLIP-Fluids/issues/535)
+        - Added functionality to the [Automatic Command Line Bake operator](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools) (Windows Only):
+            - If a simulation error occurs that stops the simulation, the operator will now attempt to automatically re-launch and resume the simulation. Certain errors such as 'Out of Memory' errors can be solved by re-launching a simulation.
+            - If Blender crashes, the command line bake will try to detect the crash and attempt to re-launch Blender and the baking process.
+            - The max number of re-launch attempts can be set in the FLIP Fluid Preferences menu (default = 5).
+        - Improved support for fracture simulations set as a FLIP Fluid Obstacle where the fracture simulation contains non-manifold geometry.
+            - Instead of ignoring the entire mesh when [non-manifold geometry](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Manifold-Meshes) is detected, the simulator will only ignore fractured pieces of the mesh that contain non-manifold geometry.
+        - Bug Fix: When baking from the command line and an error is encountered within the simulation, an error message will now be output correctly to the command line window.
+        - Bug Fix: (Blender 3.0) TypeError which prevents fluid surface object from being generated upon creation of a domain.
+        - Bug Fix: (Blender 3.0) KeyError generated upon starting a simulation.
+        - Bug Fix: (Blender 3.0) Immediate crash upon starting a render of a FLIP Fluids addon cache generated in Blender 2.93 or lower.
 - **version 9.0.9.23 (Jun 30 2021)**
     - This version mainly adds bug fixes and small improvements.
     - Vacation notice: Development of the FLIP Fluids addon as well as our untitled development project will be on hold during vacation until July 23rd. Until this time, fulfillment of support requests may be delayed. Thank you for your patience!
