@@ -123,22 +123,6 @@ All parameters in this panel must be set **before** baking for changes in the si
     <td align="right" width="200"><b><sub>Offset<sup> (A)</sup></sub></b></td>
     <td align="left"  width="600px"><sub>The height offset of the foam layer in relation to the fluid surface. If set to a value of 1.0, the foam layer will rest entirely above the fluid surface. If set to a value of -1.0, the foam layer will rest entirely below the fluid surface.</sub></td>
   </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Preseve Foam</sub></b></td>
-    <td align="left"  width="600px"><sub>Increase the lifespan of foam based on the local density of foam particles, which can help create clumps and streaks of foam on the fluid surface over time.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Preservation Rate<sup> (A)</sup></sub></b></td>
-    <td align="left"  width="600px"><sub>Rate to add to the lifetime of preserved foam. This value is the number of seconds to add per second, so if greater than one can effectively preserve high density foam clumps from ever being killed.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Min Foam Density<sup> (A)</sup></sub></b></td>
-    <td align="left"  width="600px"><sub>When the local foam density around a foam particle is less than this value, the lifespan of this particle will not increase. Foam density units are in number of foam particles per domain grid cell.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Max Foam Density<sup> (A)</sup></sub></b></td>
-    <td align="left"  width="600px"><sub>When the local density around a foam particle lies in the range of <b>Min Foam Density</b> up to this value, proportionally increase the lifespan of the particle up to the <b>Preservation Rate</b>. Foam density units are in number of foam particles per domain grid cell.</sub></td>
-  </tr>
 </table>
 
 ### Bubble
