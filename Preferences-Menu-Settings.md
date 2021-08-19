@@ -40,7 +40,7 @@ This section is common to all addons and displays information about the installe
 
 The FLIP Fluids addon contains a few preferences for configuration.
 
-### Highly Recommended for Beginners
+### UI Options
 
 If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend trying out these settings:
 
@@ -57,7 +57,7 @@ If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend 
 
 These settings can also be activated through the [[FLIP Fluids Helper Menu|Helper-Menu-Settings]].
 
-### FLIP Fluids Helper Menu
+#### FLIP Fluids Helper Menu
 
 The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the FLIP Fluids tab within Blender's toolshelf area.
 
@@ -73,7 +73,25 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
   </tr>
 </table>
 
-### Engine Mode
+### Command Line Tools
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Re-launch Bake After Crash</sub></b></td>
+    <td align="left"  width="600px"><sub>When using the command line bake operator, if a bake fails due to a crash or an error, attempt to automatically re-launch and resume the baking process. This value is the maximum number of attempts that the addon will try to resume the baking process. Set to a value greater than 0 to activate.</sub></td>
+  </tr>
+</table>
+
+### Experimental and Debug Tools
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Developer Tools</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable to unlock features that may be experimental, not yet completed, or considered unstable. Not recommended for production use. Currently these experimental features include geometry shading attributes, such as <a href="https://flipfluids.com/weekly-development-notes-55-new-geometry-attribute-features/">shading based on liquid velocity for example</a>.</sub></td>
+  </tr>
+</table>
+
+#### Engine Mode
 
 The FLIP Fluids addon contains two versions of the simulation engine:
 1. **The Debug Engine**: This engine is slightly slower, but is able to generate errors that may be helpful to us if you are experiencing a sudden crash during simulation.
