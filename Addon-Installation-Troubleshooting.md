@@ -53,13 +53,13 @@ Replace ```username``` with your username and replace ```2.90``` with the Blende
 1. If you navigate to your Blender addons directory, there must be a directory named ```flip_fluids_addon```. The naming of this directory is a strict requirement for the FLIP Fluids addon to function correctly. You may see other directorys/files, and these will correspond to your other installed addons.
 
 <p align="center">
-  <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/addons_directory1.jpg" width="800px">
+  <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/addons_folder1.jpg" width="800px">
 </p>
 
 2. If you open the ```flip_fluids_addon``` directory, you should see multiple files and directorys within. These files may differ between FLIP Fluids addon versions, but the most important file that this directory must contain is the ```__init__.py``` file. This file is what contains the important addon info that Blender needs and is the file necessary to show up in Blender's addon list.
 
 <p align="center">
-  <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/addons_directory2.jpg" width="800px">
+  <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/addons_folder2.jpg" width="800px">
 </p>
 
 3. After verifying that your FLIP Fluids installation is correct, restart Blender and you will be able to find and enable the addon in the Blender addons menu by searching for _FLIP Fluids_:
