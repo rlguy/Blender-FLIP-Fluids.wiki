@@ -1,7 +1,7 @@
 [Customer Reel 2021 information on flipfluids.com](https://flipfluids.com/customer-reel-guidelines)
 
 - **Submissions Open:** April 7th, 2021
-- **Submissions Deadline: September 21st, 2021** 
+- **Submissions Deadline: November 30th, 2021** 
 
 View our 2020 Customer Reel here: [FLIP Fluids addon Customer Reel 2020](https://www.youtube.com/watch?v=FARyt4s3T7E)
 
