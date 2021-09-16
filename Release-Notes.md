@@ -380,18 +380,18 @@ Release notes for experimental version 9.1.x, which correspond to the stable FLI
 
 - **version 9.1.1 (Sep 17 2021)**
     - This is the first experimental version since the latest stable version 1.1.0 which adds minor fixes.
-        - Blender 3.0 Compatibility: Fixed issues related to recent changes in the Blender 3.0 API. 
-            - Missing _Documentation_ link in the preferences menu is now visible.
-            - Fixed issue where automatic toggling of Cycles visibility options upon FLIP Fluid object creation was not functioning correctly.
-            - Issues related to Blender 3.0 compatibility can be reported and tracked in this thread: [issue #535](https://github.com/rlguy/Blender-FLIP-Fluids/issues/535).
-        - MacOS Compatibility: Added potential fixes to a rare issue where the FLIP Fluids Engine was not supported on older MacOS versions. If you are experiencing any compatibility issues on any MacOS version 2014 or later, please let us know.
-        - Bug Fix: Issue where attribute error would be generated on addon initialization if Cycles addon was not enabled ([issue #552](https://github.com/rlguy/Blender-FLIP-Fluids/issues/552)).
-        - Bug Fix: Issue where IndexError would be generated if surface attributes were enabled, but not yet baked.
-        - Bug Fix: Issue where unsupported object types could be set as a FLIP Fluid object ([issue #556](https://github.com/rlguy/Blender-FLIP-Fluids/issues/556)).
-        - Bug Fix: Added workaround to issue where adding a Graph Editor Modifier to FLIP Fluids settings could bypass the property min/max values, generating an error during bake.
-            - This manual fix has only been added to certain settings where a user is more likely to add a graph modifier. Settings in the FLIP Fluid World panel, and settings in the Obstacle properties.
-            - A workaround for other settings can be to make sure the graph curve stays in the min/max range values.
-            - If there is a setting where you would like this fixed, please let us know.
+    - Blender 3.0 Compatibility: Fixed issues related to recent changes in the Blender 3.0 API. 
+        - Missing _Documentation_ link in the preferences menu is now visible.
+        - Fixed issue where automatic toggling of Cycles visibility options upon FLIP Fluid object creation was not functioning correctly.
+        - Issues related to Blender 3.0 compatibility can be reported and tracked in this thread: [issue #535](https://github.com/rlguy/Blender-FLIP-Fluids/issues/535).
+    - MacOS Compatibility: Added potential fixes to a rare issue where the FLIP Fluids Engine was not supported on older MacOS versions. If you are experiencing any compatibility issues on any MacOS version 2014 or later, please let us know.
+    - Bug Fix: Issue where attribute error would be generated on addon initialization if Cycles addon was not enabled ([issue #552](https://github.com/rlguy/Blender-FLIP-Fluids/issues/552)).
+    - Bug Fix: Issue where IndexError would be generated if surface attributes were enabled, but not yet baked.
+    - Bug Fix: Issue where unsupported object types could be set as a FLIP Fluid object ([issue #556](https://github.com/rlguy/Blender-FLIP-Fluids/issues/556)).
+    - Bug Fix: Added workaround to issue where adding a Graph Editor Modifier to FLIP Fluids settings could bypass the property min/max values, generating an error during bake.
+        - This manual fix has only been added to certain settings where a user is more likely to add a graph modifier. Settings in the FLIP Fluid World panel, and settings in the Obstacle properties.
+        - A workaround for other settings can be to make sure the graph curve stays in the min/max range values.
+        - If there is a setting where you would like this fixed, please let us know.
 
 ### Experimental Versions 9.0.9.x
 
