@@ -1,7 +1,5 @@
 This documentation page will provide up-to-date and important information about using our experimental builds which contain the latest features, fixes, and improvements. We recommend reading this page before installing the experimental versions.
 
-As of April 6th 2021 all experimental features up to experimental version 9.0.9.18 (March 31 2021) have been moved into the stable FLIP Fluids version 1.0.9b (April 6 2021). The experimental builds will continue next with version 9.0.9.19 (April 21 2021).
-
 ## Requirements
 
 Before using the experimental builds, we recommend having:
@@ -33,11 +31,8 @@ This section will highlight limitations, warnings, and guidelines when using the
 - **Bug Reports** - Please report any bugs to the [GitHub Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues) or submit a report to support[at]flipfluids.com. 
     - We are usually quite lenient with our bug reporting guidelines, but in order speed up development, we may be more strict with our guidelines for experimental builds. Please read our [Bug Reporting Guidelines](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Guidelines-for-Reporting-Bugs-and-Issues) carefully.
 - **Not all features will be available** - Not all up-to-date features and changes will be released into the experimental builds. Some features will spend some time in internal development and testing before they will be considered 'ready' for experimental testing. Only the more stable features/changes will be included in order to avoid confusion and potential issues.
+- **Enable Developer Tools** - Depending on your previous FLIP Fluids addon installation preferences, you may need to enable the _Developer Tools_ option in the [[FLIP Fluids Preferences Menu|Preferences-Menu-Settings]] to activate certain features.
 
 ## Release Notes
 
-[[Click here for experimental version release notes|Release-Notes#experimental-versions-909x]].
-
-## Development Updates
-
-To follow our development progress, and to get an in depth look for what is coming up next, check out our [Weekly FLIP Fluids Development Updates](http://flipfluids.com/blog/).
+[[Click here for experimental version release notes|Release-Notes#experimental-releases]].
