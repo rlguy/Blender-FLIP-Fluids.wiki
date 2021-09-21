@@ -55,6 +55,9 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 <tr>
 <td width="45%"><a href="https://youtu.be/IjPBf0uIUr0"><b>Episode Eight: Layering Fluid to Make Delicious Sweets (Blender 2.8)</b></a></td><td>In this episode, we will present a workflow for layering multiple fluid simulations by using Blender's Alembic exporter!</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/010Ahs9lTEA"><b>Episode Nine: Freeze with the FLIP Fluids Addon! (Blender 2.9)</b></a></td><td>In this episode, we will show you techniques for creating liquid freeze effects, layering frozen simulations, and breaking ice using the Fracture Modifier!</td>
+</tr>
 </table>
 
 Visit the <a href="https://www.youtube.com/channel/BlenderPhysicsVideos">Blender Physics YouTube Channel</a> for more creative **FLIP Fluids** videos!
