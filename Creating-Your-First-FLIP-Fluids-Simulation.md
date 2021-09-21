@@ -25,9 +25,9 @@ Lets get started! In this guide, we will mainly be focusing on interacting with 
 
 ***
 
-### Step 1. Start a new scene
+### Step 1. Start a new Blend file
 
-First, we will start off with opening a new Blender scene. We will save this scene as _**my_first_simulation.blend**_. Saving the Blend file is not necessary, but will ensure we don't lose any simulation progress if we accidentally close the .blend file.
+First, we will start off with opening a new Blend file. We will save this file as _**my_first_simulation.blend**_. Saving the Blend file is not necessary, but will ensure we don't lose any simulation progress if we accidentally close the .blend file.
 
 ***
 
