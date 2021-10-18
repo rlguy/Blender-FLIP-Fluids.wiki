@@ -378,6 +378,19 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.1.x, which correspond to the stable FLIP Fluids Version 1.1.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.1.2 (Oct 18 2021)**
+    - This is a minor update that mainly updates compatibility for Blender 3.0 Alpha.
+    - Blender 3.0 Compatibility Update:
+        - Reminder that Blender 3.0 is still in early development and is set to release on December 3rd 2021. Please do not expect experimental versions of the FLIP Fluids addon with Blender 3.0 to be production-ready.
+        - Recent changes in Blender 3.0 development caused compatibility to break with the FLIP Fluids addon, and in severe cases damaged .blend files. For this reason, we strongly recommend frequent backups of your .blend files.
+        - It is strongly recommended to use this version of the FLIP Fluids addon with Blender 3.0 builds dated October 18 2021 or later.
+        - At the moment there are no known issues with this version of the FLIP Fluids addon and Blender 3.0 Alpha, but compatibility may break as Blender develops.
+        - Issues related to Blender 3.0 compatibility can be reported and tracked in this thread: [issue #535](https://github.com/rlguy/Blender-FLIP-Fluids/issues/535).
+    - Added: An example .blend file to the experimental builds package to demonstrate how to use a new Blender 3.0 feature to render true motion blur on the liquid surface (motion_blur_rendering_example.blend).
+    - Bug Fix: Issue where objects could be incorrectly simplified into a cuboid ([issue #557](https://github.com/rlguy/Blender-FLIP-Fluids/issues/557)).
+    - Bug Fix: Issue where temporary stat cache files would not be processed and updated upon loading a .blend file ([issue #558](https://github.com/rlguy/Blender-FLIP-Fluids/issues/558)).
+    - Bug Fix: Error message generated if cache directory location was invalid on .blend file load.
+    - Removed: Deprecated _Check For Updates_ operator.
 - **version 9.1.1 (Sep 17 2021)**
     - This is the first experimental version since the latest stable version 1.1.0 which adds minor fixes.
     - Blender 3.0 Compatibility: Fixed issues related to recent changes in the Blender 3.0 API. 
