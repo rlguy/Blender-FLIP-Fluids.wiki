@@ -76,7 +76,7 @@ Source code files will state their license at the top of the file. Assets will i
 
 ### What is the difference between Blender's Mantaflow fluid simulator and the FLIP Fluids addon?
 
-The FLIP Fluids addon and Mantaflow are both FLIP-based simulators. Mantaflow is the new fluid simulation system that was introduced into Blender 2.82. 'FLIP' is the name of a simulation technique that is popular for simulating fluids and is also found in other professional software such as Houdini, Phoenix FD, Bifrost.
+The FLIP Fluids addon and Mantaflow are both FLIP-based simulators. Mantaflow is the new fluid simulation system that was introduced into Blender 2.82. 'FLIP' is the name of a simulation technique that is popular for simulating fluids and is also found in many other professional liquid simulation tools.
 
 Although Mantaflow and the FLIP Fluids addon both use the FLIP simulation technique, they are very different in what features are available, how features were implemented, and how the projects are developed. Mantaflow is a simulation tool for creating both liquid and gaseous/smoke simulation effects. Our FLIP Fluids project focuses strictly on liquid fluid simulation and we put a large development effort into reliability, stability, learning resources, and workflow features to help you create beautiful liquid simulation effects as quickly and as painlessly as possible.
 
