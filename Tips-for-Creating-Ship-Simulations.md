@@ -1,6 +1,6 @@
 The FLIP Fluids simulator can be used to create ship simulations and ship wake effects. These effects often involve combining a smaller fluid simulation with a larger ocean plain either through using procedural modifiers or compositing techniques. 
 
-These types of effects can be more on the advanced side of simulation and this documentation will provide a basic overview, tips, and resource for how to get started. This is not a step by step guide and an intermediate to advanced knowledge of Blender's procedural tools or compositing techniques may be required. _**Warning:** Blender's procedural tools for combining simulation meshes into a larger ocean can be more difficult to use for these types of effects compared to other software such as Houdini or Phoenix FD._
+These types of effects can be more on the advanced side of simulation and this documentation will provide a basic overview, tips, and resource for how to get started. This is not a step by step guide and an intermediate to advanced knowledge of Blender's procedural tools or compositing techniques may be required. _**Warning:** Blender's procedural tools for combining simulation meshes into a larger ocean can be more difficult to use for these types of effects compared to other professional liquid simulation software._
 
 See these animation examples created using Blender and the FLIP Fluids addon:
 * [**Liquid Methane Bunkering** by Timx AS](https://youtu.be/-BbkE9QESuc)
