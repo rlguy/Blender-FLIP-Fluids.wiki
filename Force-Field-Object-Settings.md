@@ -142,7 +142,7 @@ A **Point Force** object can be created from a Blender Empty object or a Blender
 
 A **Surface Force** directs fluid towards or away from the surface of an object in the direction perpendicular to the surface. Surface forces are one of the most expensive types of force fields to compute.
 
-A **Surface Force** object must be created Blender Mesh object. The surface force mesh object may contain [[non-manifold geometry|Manifold-Meshes]], such as a planar mesh. The surface force mesh is allowed to contain changing topology between frames.
+A **Surface Force** object must be created from a Blender Mesh object. The surface force mesh object may contain [[non-manifold geometry|Manifold-Meshes]], such as a planar mesh. The surface force mesh is allowed to contain changing topology between frames.
 
 <table>
   <tr>
@@ -167,7 +167,7 @@ See our [[Fluid Adhesion Example Scene|Example-Scene-Descriptions#surface_force_
 
 A **Volume Force** directs fluid towards the interior of the object's volume in the direction perpendicular to the object's surface. Volume forces are one of the most expensive types of force fields to compute.
 
-A **Volume Force** object must be created Blender Mesh object. The volume force mesh object must have [[manifold geometry|Manifold-Meshes]], in order to be computed accurately within the simulator. The volume force mesh is allowed to contain changing topology between frames.
+A **Volume Force** object must be created from a Blender Mesh object. The volume force mesh object must have [[manifold geometry|Manifold-Meshes]], in order to be computed accurately within the simulator. The volume force mesh is allowed to contain changing topology between frames.
 
 <table>
   <tr>
