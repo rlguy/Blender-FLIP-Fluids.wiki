@@ -199,7 +199,7 @@ A **Curve Guide Force** directs fluid along a curve. Curve forces can require a 
 
 - A **Curve Guide Force** object must be created using a Blender Curve object. 
 - The curve object may be either open-ended or a closed-loop.
-- The curve object should only consist of a single continous curve. If the object is made up of multiple separate curves, only the first curve will be used in the simulation. Multiple curves should be separated into multiple objects.
+- The curve object should only consist of a single continuous curve. If the object is made up of multiple separate curves, only the first curve will be used in the simulation. Multiple curves should be separated into multiple objects.
 
 <table>
   <tr>
