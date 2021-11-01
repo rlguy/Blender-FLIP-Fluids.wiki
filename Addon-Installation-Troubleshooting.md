@@ -27,7 +27,7 @@ It is not necessary for the FLIP Fluids addon to have this exact naming format, 
   <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/unpack_installation_file1.jpg" width="800px">
 </p>
 
-2. If you open the ```flip_fluids_addon``` directory, you should see multiple files and directorys within. These files may differ between FLIP Fluids addon versions, but the most important file that this directory must contain is the ```__init__.py``` file. This file is what contains the important addon info that Blender needs and is the file necessary to show up in Blender's addon list.
+2. If you open the ```flip_fluids_addon``` directory, you should see multiple files and directories within. These files may differ between FLIP Fluids addon versions, but the most important file that this directory must contain is the ```__init__.py``` file. This file is what contains the important addon info that Blender needs and is the file necessary to show up in Blender's addon list.
 
 <p align="center">
   <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/unpack_installation_file2.jpg" width="800px">
@@ -50,13 +50,13 @@ Replace ```username``` with your username and replace ```2.90``` with the Blende
 
 ### Now, let's verify that the structure of the addon installation is correct:
 
-1. If you navigate to your Blender addons directory, there must be a directory named ```flip_fluids_addon```. The naming of this directory is a strict requirement for the FLIP Fluids addon to function correctly. You may see other directorys/files, and these will correspond to your other installed addons.
+1. If you navigate to your Blender addons directory, there must be a directory named ```flip_fluids_addon```. The naming of this directory is a strict requirement for the FLIP Fluids addon to function correctly. You may see other directories/files, and these will correspond to your other installed addons.
 
 <p align="center">
   <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/addons_folder1.jpg" width="800px">
 </p>
 
-2. If you open the ```flip_fluids_addon``` directory, you should see multiple files and directorys within. These files may differ between FLIP Fluids addon versions, but the most important file that this directory must contain is the ```__init__.py``` file. This file is what contains the important addon info that Blender needs and is the file necessary to show up in Blender's addon list.
+2. If you open the ```flip_fluids_addon``` directory, you should see multiple files and directories within. These files may differ between FLIP Fluids addon versions, but the most important file that this directory must contain is the ```__init__.py``` file. This file is what contains the important addon info that Blender needs and is the file necessary to show up in Blender's addon list.
 
 <p align="center">
   <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/addons_folder2.jpg" width="800px">
@@ -82,7 +82,7 @@ First, [[locate your Blender addons directory|Addon-Installation-Troubleshooting
 
 ### Cleaning up common addon installation mistakes
 
-These are the most common installation errors or mistakes that we see. To clean up these errors, simply delete the following directorys (or similarly named) if they appear in your addons directory:
+These are the most common installation errors or mistakes that we see. To clean up these errors, simply delete the following directories (or similarly named) if they appear in your addons directory:
 
 <p align="center">
   <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/installation_cleanup1.jpg" width="800px">
@@ -92,7 +92,7 @@ For a complete removal of the FLIP Fluids addon, also delete ```flip_fluids_addo
 
 ### Cleaning up the worst case scenario
 
-The worst case cleanup scenario will occur if all of the ```flip_fluids_addon``` directory contents were installed into your Blender addons directory. This will cause problems with your Blender installation, and some issues in Blender may not become apparent immediately. It will be important to remove the following files and directorys if they exist:
+The worst case cleanup scenario will occur if all of the ```flip_fluids_addon``` directory contents were installed into your Blender addons directory. This will cause problems with your Blender installation, and some issues in Blender may not become apparent immediately. It will be important to remove the following files and directories if they exist:
 
 <p align="center">
   <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/installation_cleanup2.jpg" width="800px">
