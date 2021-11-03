@@ -56,4 +56,4 @@ example:
 - **GFX:** GTX 1080, 8GB
 - **RAM:** 32GB
 
-**_Note:_** the Blender version hash (5d8ac9) can be found in the upper-right corner of the splash screen when you start up Blender. The addon version can be found in the Blender addon preferences menu.
+**_Note:_** The Blender version hash (ex: 5d8ac9) can be found by clicking the top left Blender logo icon and selecting _About Blender_. In older versions of Blender, the version hash can be found in the upper-right corner of the splash screen when you start up Blender. The addon version can be found in the Blender addon preferences menu.
