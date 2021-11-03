@@ -1,4 +1,4 @@
-These instructions will detail how to install or uninstall the [Blender Market](https://www.blendermarket.com/products/flipfluids) version of the FLIP Fluids addon for **Blender 2.8+**. Instructions for Blender 2.79 can be found on this page: [[Addon Installation and Uninstallation (Blender 2.79)|Addon-Installation-and-Uninstallation-(Blender-2.79)]].
+These instructions will detail how to install or uninstall the [Blender Market](https://www.blendermarket.com/products/flipfluids) version of the FLIP Fluids addon for **Blender 2.8+** or later. Instructions for Blender 2.79 can be found on this page: [[Addon Installation and Uninstallation (Blender 2.79)|Addon-Installation-and-Uninstallation-(Blender-2.79)]].
 
 - [Video Tutorial: Installing the FLIP Fluids addon in Blender 2.8](https://youtu.be/eaU9vb63lGw?t=95)
 - [[How do I download the FLIP Fluids addon from the Blender Market?|Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market]]
