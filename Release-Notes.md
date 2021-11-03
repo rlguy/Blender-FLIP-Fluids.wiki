@@ -387,6 +387,7 @@ Release notes for experimental version 9.1.x, which correspond to the stable FLI
     - Bug Fix: Issues related to automatically setting Cycles ray visibility for FLIP Fluid/Inflow/Outflow/Force/Domain objects in recent builds of Blender 3.0.
     - Bug Fix: Baking crash (Index Out Of Range or EXCEPTION_ACCESS_VIOLATION error) that could be possible when the _Remove Mesh Near Domain_ option is enabled.
     - UI: The _Beginner Friendly Reminder_ and tooltip displayed in the Physics panel now adds a note that when this preference is enabled, some settings will be hidden.
+    - Added: updated example _motion_blur_rendering_example.blend_ file in the experimental builds package. This example file now uses the updated geometry nodes 'fields' workflow and removes legacy nodes.
 - **version 9.1.2 (Oct 18 2021)**
     - This is a minor update that mainly updates compatibility for Blender 3.0 Alpha.
     - Blender 3.0 Compatibility Update:
