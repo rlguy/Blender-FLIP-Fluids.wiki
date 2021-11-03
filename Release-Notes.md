@@ -378,6 +378,15 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.1.x, which correspond to the stable FLIP Fluids Version 1.1.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.1.3 (Nov 03 2021)**
+    - This is a minor update that mainly updates compatibility for Blender 3.0 Beta.
+    - Blender 3.0 Compatibility: This build is intended to be used with Blender 3.0 Beta builds dated November 3, 2021 or later.
+    - Added: Forward compatibility support for Blender 3.0
+        - If a .blend file is saved in Blender 3.0 and then opened in an earlier version of Blender 2.8x or 2.9x, the addon will automatically update the .blend file so that FLIP Fluid objects are compatible and function correctly.
+        - We still recommend keeping Blender 3.0 .blend files and earlier versions in separate saves. Blender will warn that you may still experience data loss in the .blend file in areas/features outside of the FLIP Fluids addon.
+    - Bug Fix: Issues related to automatically setting Cycles ray visibility for FLIP Fluid/Inflow/Outflow/Force/Domain objects in recent builds of Blender 3.0.
+    - Bug Fix: Baking crash (Index Out Of Range or EXCEPTION_ACCESS_VIOLATION error) that could be possible when the _Remove Mesh Near Domain_ option is enabled.
+    - UI: The _Beginner Friendly Reminder_ and tooltip displayed in the Physics panel now adds a note that when this preference is enabled, some settings will be hidden.
 - **version 9.1.2 (Oct 18 2021)**
     - This is a minor update that mainly updates compatibility for Blender 3.0 Alpha.
     - Blender 3.0 Compatibility Update:
