@@ -10,7 +10,7 @@ All parameters in this panel must be set **before** baking for changes in the si
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Subdivisions</sub></b></td>
-    <td align="left"  width="600px"><sub>The level of detail of the generated surface mesh. This value is the number of times that the simulation grid cells are split. For example, a subdivision of 1 splits each grid cell into 2x2x2 blocks, and a subdivision of 2 splits each grid cell into 3x3x3 blocks. Higher subdivision levels result in a higher resolution mesh.</sub></td>
+    <td align="left"  width="600px"><sub>The level of detail of the generated surface mesh. This value is the number of times that the simulation voxels are split. For example, a subdivision of 1 splits each voxel into 2x2x2 blocks, and a subdivision of 2 splits each voxel into 3x3x3 blocks. Higher subdivision levels result in a higher resolution mesh.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Particle Scale</sub></b></td>
@@ -50,7 +50,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 <tr>
     <td align="right" width="200"><b><sub>Distance</sub></b></td>
-    <td align="left"  width="600px"><sub>Distance from domain boundary to remove mesh parts. This value is in number of grid cells. If a meshing volume object is set, this distance will be limited to 1 grid cell. This setting is only available if the <b><i>Remove Mesh Near Boundary</i></b> checkbox is <b><i>Enabled</i></b>.</sub></td>
+    <td align="left"  width="600px"><sub>Distance from domain boundary to remove mesh parts. This value is in number of voxels. If a meshing volume object is set, this distance will be limited to 1 voxel. This setting is only available if the <b><i>Remove Mesh Near Boundary</i></b> checkbox is <b><i>Enabled</i></b>.</sub></td>
   </tr>
 </table>
 
