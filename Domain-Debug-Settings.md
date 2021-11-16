@@ -26,7 +26,7 @@ Visualize the domain grids using this helpful tool.
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Draw Scale</sub></b></td>
-    <td align="left"  width="600px"><sub>The number of grid cells that a single viewport grid cell represents. For example, if set to 1, the viewport will display a 1:1 mapping of grid cells. If set to 2, each viewport grid cell will represent a 2x2x2 block of grid cells. If set to 3, each viewport grid cell will represent s 3x3x3 block of grid cells.</sub></td>
+    <td align="left"  width="600px"><sub>The number of voxels that a single voxel (grid spacing) in the viewport represents. For example, if set to 1, the viewport will display a 1:1 mapping of voxels. If set to 2, each viewport voxel will represent a 2x2x2 block of voxels. If set to 3, each viewport voxel will represent a 3x3x3 block of voxels.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Enable Grids</sub></b></td>
@@ -42,7 +42,7 @@ Visualize the domain grids using this helpful tool.
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Snap Offsets to Grid</sub></b></td>
-    <td align="left"  width="600px"><sub>If enabled, each of the X/Y/Z grids will be drawn so that they are aligned to the domain grid cell locations.</sub></td>
+    <td align="left"  width="600px"><sub>If enabled, each of the X/Y/Z grids will be drawn so that they are aligned to the domain voxel locations.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Display Bounds</sub></b></td>
