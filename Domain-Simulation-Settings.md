@@ -51,7 +51,7 @@ The resolution settings define how the domain grid is divided into voxels. These
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Resolution</sub></b></td>
-    <td align="left"  width="600px"><sub>The domain grid resolution. This value specifies the number of grid cells on the longest side of the domain bounding box. See the [[Debug Panel for grid visualization tools|Domain-Debug-Settings#grid-display-settings]].<br><b><i>Related Topic:</i></b> [[How to size your domain to maximize grid detail and simulation performance|Domain-Object-Settings#how-large-should-i-make-my-domain-object]].</sub></td>
+    <td align="left"  width="600px"><sub>The domain grid resolution. This value specifies the number of voxels on the longest side of the domain bounding box. See the [[Debug Panel for grid visualization tools|Domain-Debug-Settings#grid-display-settings]].<br><b><i>Related Topic:</i></b> [[How to size your domain to maximize grid detail and simulation performance|Domain-Object-Settings#how-large-should-i-make-my-domain-object]].</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Preview Resolution</sub></b></td>
@@ -62,8 +62,8 @@ The resolution settings define how the domain grid is divided into voxels. These
     <td align="left"  width="600px"><sub>Automatically set preview resolution based on recommendations.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Lock Cell Size</sub></b></td>
-    <td align="left"  width="600px"><sub>Lock the current grid cell size. If the domain bounding box is scaled to a different size, the domain <b>Resolution</b> will be automatically updated to maintain the current grid cell size when this option is enabled.<br>
+    <td align="right" width="200"><b><sub>Lock Voxel Size</sub></b></td>
+    <td align="left"  width="600px"><sub>Lock the current voxel size. If the domain bounding box is scaled to a different size, the domain <b>Resolution</b> will be automatically updated to maintain the current voxel size when this option is enabled.<br>
 <b><i>TIP:</i></b> enable this setting to maintain the same level of simulation detail when scaling the domain smaller/larger.</sub></td>
   </tr>
 </table>
