@@ -3,6 +3,8 @@
 
 ## Stable Releases
 
+- **version 1.2.0 (Nov 25 2021)**
+    - Placeholder for next stable version release.
 - **version 1.1.0 (Aug 20 2021)**
     - Blender 3.0 Compatibility: Blender 3.0 is still in development and is set to release in October 2021. At the moment, there are no known issues when using Blender 3.0 or the [Blender 3.0 Cycles-X branch](https://builder.blender.org/download/branches/) with this version of the FLIP Fluids addon.
         - Compatibility may break as Blender 3.0 is developed. Issues related to Blender 3.0 compatibility can be reported and tracked in this thread: [issue #535](https://github.com/rlguy/Blender-FLIP-Fluids/issues/535).
