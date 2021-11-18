@@ -378,6 +378,24 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.1.x, which correspond to the stable FLIP Fluids Version 1.1.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.1.4 (Nov 17 2021)**
+    - This will likely be the last experimental version before the release of the next stable version, FLIP Fluids v1.2.0 to be released on 25-nov-2021.
+        - At this point, it is unlikely that any changes in Blender 3.0 developments should break compatibility before the release on 03-dec-2021.
+        - At the moment, there are no known issues between this version of the FLIP Fluids addon and Blender 3.0.
+        - Issues related to Blender 3.0 compatibility can be reported and tracked in this thread: [issue #535](https://github.com/rlguy/Blender-FLIP-Fluids/issues/535).
+        - Experimental versions after the next stable release will continue in the 9.2.x series.
+    - Added: Functionality to preserve any UV Map Layers or Vertex Color Layers on the fluid mesh data ([issue #561](https://github.com/rlguy/Blender-FLIP-Fluids/issues/561)).
+        - Note: as the fluid meshes have dynamic topology, the values in the layers will not be transferred to the next frame. The layers will contain default data and should only be used procedurally.
+    - Added: Alternate surface tension solving method:
+        - Regular: Choose for general purpose surface tension effects. This option is the default and is the same method used in previous versions.
+        - Smooth: Choose for improved stability, smoother results, and improved cohesion in small-scale effects. Good for thin streams/strands of liquid and for high surface tension effects. Not recommended for highly chaotic fluid motion or large volumes of liquid as this can result in volume increase issues.
+    - Bug Fix: Issue where _Re-launch Bake After Crash_ command line bake feature could resume the simulation from an incorrect frame after an error is encountered.
+    - Bug Fix: _Re-launch Bake After Crash_ command line bake feature will no longer attempt to re-launch a simulation if a _Out of device/disk space_ error is encountered.
+    - Bug Fix: Issue where custom drawing of text in the grid visualization feature could display with inconsistent colors depending on Blender version.
+    - Bug Fix: Issue where building from source could display a _cmake_minimum_required() deprecation warning_.
+    - Bug Fix: Issue where the option to enable surface tension could be greyed out and not selectable.
+    - UI: Various reported typos and formatting in property tooltips (Thanks for the reports!).
+    - UI: Tooltips and documentation have been updated to use the term _Voxel_ rather than _Grid Cell_ for consistency.
 - **version 9.1.3 (Nov 03 2021)**
     - This is a minor update that mainly updates compatibility for Blender 3.0 Beta.
     - Blender 3.0 Compatibility: This build is intended to be used with Blender 3.0 Beta builds dated November 3, 2021 or later.
