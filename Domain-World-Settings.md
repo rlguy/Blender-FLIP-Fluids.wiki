@@ -1,7 +1,6 @@
 This page documents the domain settings for the 'FLIP Fluid World' panel.
 
 # Parameters
----
 
 All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
 
@@ -15,6 +14,7 @@ All parameters in this panel must be set **before** baking for changes in the si
 &nbsp;&nbsp;&nbsp;&nbsp;Set the physical size of the domain relative to the size of a Blender Unit in meters. If set to 1.0, this will mean that 1 Blender unit will be equivalent to 1.0 meters in the simulation.<br>
 <b>Absolute</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Set the physical size of the domain by specifying the size of the longest side of the domain in meters. If set to 12.0, the longest side of the domain will be equivalent to 12.0 meters long in the simulation.</sub></td>
+ </tr>
 </table>
 
 ### The importance of scale
@@ -150,6 +150,14 @@ Some force fields can be computationally intensive to compute and add a signific
     <td align="right" width="200"><b><sub>Accuracy</sub></b></td>
     <td align="left"  width="600px"><sub>Amount of accuracy when calculating surface tension. Increasing accuracy will produce more accurate simulation results and can help eliminating surface 'oscillation' artifacts but will require more simulation substeps which will lead to longer baking times.</sub></td>
   </tr>
+    <tr>
+    <td align="right" width="200"><b><sub>Surface Tension Solver</sub></b></td>
+    <td align="left"  width="600px"><sub>Surface tension solving method to use.<br>
+<b>Regular</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Choose for general purpose surface tension effects.<br>
+<b>Smooth</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Choose for improved stability, smoother results, and improved cohesion in small-scale effects. Good for thin streams/strands of liquid and for high surface tension effects. Not recommended for highly chaotic fluid motion or large volumes of liquid as this can result in volume increase issues.</sub></td>
+ </tr>
 <tr>
     <td align="right" width="200"><b><sub>Estimated Substeps (Info)</sub></b></td>
     <td align="left"  width="600px"><sub>Displays the estimated number of substeps per frame that the simulator will run in order to keep simulation stable during surface tension computation. This number will depend on domain resolution and size, framerate, amount of surface tension, and surface tension accuracy.<br>
