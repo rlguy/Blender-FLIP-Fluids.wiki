@@ -4,7 +4,63 @@
 ## Stable Releases
 
 - **version 1.2.0 (Nov 25 2021)**
-    - Placeholder for next stable version release.
+    - Blender 3.0 Compatibility: FLIP Fluids version 1.2.0 adds official compatibility support for Blender 3.0.
+        - Do not use older versions of the FLIP Fluids addon with Blender 3.0 as you may encounter severe compatibility issues.
+        - Blend File Compatibility: .blend files created in Blender 2.93 using FLIP Fluids 1.1.0 should be compatible in Blender 3.0 using FLIP Fluids 1.2.0.
+        - Forward compatibility support for Blender 3.0:
+            - If a .blend file is saved in Blender 3.0 and then opened in an earlier version of Blender 2.8x or 2.9x, the addon will automatically update the .blend file so that FLIP Fluid objects are compatible and function correctly.
+            - We still recommend keeping Blender 3.0 .blend files and earlier versions in separate saves. Blender will warn that you may still experience data loss in the .blend file in areas/features outside of the FLIP Fluids addon.
+    - Blender 3.1 Compatibility: Not officially supported.
+        - Added preliminary support for Blender 3.1 which is set to release on March 9, 2022.
+        - Compatibility may break as Blender 3.1 is developed. Issues related to Blender 3.1 compatibility can be reported and tracked in this thread: [issue #560](https://github.com/rlguy/Blender-FLIP-Fluids/issues/560).
+    - MacOS Compatibility: Added potential fixes to a rare issue where the FLIP Fluids Engine was not supported on older MacOS versions. If you are experiencing any compatibility issues on any MacOS version 2014 or later, please let us know.
+    - Added: Functionality to preserve any UV Map Layers or Vertex Color Layers on the fluid mesh data ([issue #561](https://github.com/rlguy/Blender-FLIP-Fluids/issues/561)).
+        - Note: as the fluid meshes have dynamic topology, the values in the layers will not be transferred to the next frame. The layers will contain default data and should only be used procedurally.
+    - Added: Alternate surface tension solving method:
+        - Regular: Choose for general purpose surface tension effects. This option is the default and is the same method used in previous versions.
+        - Smooth: Choose for improved stability, smoother results, and improved cohesion in small-scale effects. Good for thin streams/strands of liquid and for high surface tension effects. Not recommended for highly chaotic fluid motion or large volumes of liquid as this can result in volume increase issues.
+    - Added: _Report a Bug (GitHub)_ operator to the FLIP Fluid Preferences menu. 
+        - This operator will open the GitHub issue tracker and pre-fill the form with your system and version information.
+        - Not all information may be found out depending on system and Blender version.
+        - A GitHub account is required to post on the issue tracker.
+        - This operator can also be found in the _Blender > Help > FLIP Fluids_ menu.
+    - Added: _Copy System Information_ operator to the FLIP Fluid Preferences menu. 
+        - This operator will copy your system and version information to the clipboard.
+        - Paste this info when sending us a message through the Blender Market, support[at]flipfluids.com, or elsewhere.
+        - Not all information may be found out depending on system and Blender version.
+        - This operator can also be found in the _Blender > Help > FLIP Fluids_ menu.
+    - Added: (Experimental Motion Blur Support) Added an example .blend file to the [experimental builds package](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Experimental-Builds) to demonstrate how to use a new Blender 3.0 feature to render true motion blur on the liquid surface (motion_blur_rendering_example.blend).
+    - Added: Preset Scenes to the FLIP Fluids addon downloads. These are work-in-progress preset scenes for popular liquid types. More in development!
+        - See available presets on the [YouTube FLIP Fluids Preset Playlist](https://www.youtube.com/playlist?list=PL62tDrdcQTmc9C4TO7lkz-8QJmhIalNB6).
+    - Bug Fix: Issue where attribute error would be generated on addon initialization if Cycles addon was not enabled ([issue #552](https://github.com/rlguy/Blender-FLIP-Fluids/issues/552)).
+    - Bug Fix: Issue where IndexError would be generated if surface attributes were enabled, but not yet baked.
+    - Bug Fix: Issue where unsupported object types could be set as a FLIP Fluid object ([issue #556](https://github.com/rlguy/Blender-FLIP-Fluids/issues/556)).
+    - Bug Fix: Added workaround to issue where adding a Graph Editor Modifier to FLIP Fluids settings could bypass the property min/max values, generating an error during bake.
+        - This manual fix has only been added to certain settings where a user is more likely to add a graph modifier. Settings in the FLIP Fluid World panel, and settings in the Obstacle properties.
+        - A workaround for other settings can be to make sure the graph curve stays in the min/max range values.
+    - Bug Fix: Issue where objects could be incorrectly simplified into a cuboid ([issue #557](https://github.com/rlguy/Blender-FLIP-Fluids/issues/557)).
+    - Bug Fix: Issue where temporary stat cache files would not be processed and updated upon loading a .blend file ([issue #558](https://github.com/rlguy/Blender-FLIP-Fluids/issues/558)).
+    - Bug Fix: Error message generated if cache directory location was invalid on .blend file load.
+    - Bug Fix: Baking crash (Index Out Of Range or EXCEPTION_ACCESS_VIOLATION error) that could be possible when the _Remove Mesh Near Domain_ option is enabled.
+    - Bug Fix: Issue where _Re-launch Bake After Crash_ command line bake feature could resume the simulation from an incorrect frame after an error is encountered.
+    - Bug Fix: _Re-launch Bake After Crash_ command line bake feature will no longer attempt to re-launch a simulation if a _Out of device/disk space_ error is encountered.
+    - Bug Fix: Issue where custom drawing of text in the grid visualization feature could display with inconsistent colors depending on Blender version.
+    - Bug Fix: Issue where the option to enable surface tension could be grayed out and not selectable.
+    - Bug Fix: Issue where building from source could display a _cmake_minimum_required() deprecation warning_.
+    - Bug Fix: Issue where particles would not be jittered correctly if _Jitter Surface Particles_ option was disabled ([issue #564](https://github.com/rlguy/Blender-FLIP-Fluids/issues/564)).
+    - Bug Fix: UI Issue where color selector could be greyed out if the color attribute domain setting was enabled ([issue #565](https://github.com/rlguy/Blender-FLIP-Fluids/issues/565)).
+    - Bug Fix: (Blender 3.0) Missing _Documentation_ link in the preferences menu is now visible.
+    - Bug Fix: (Blender 3.0) Issue where automatic toggling of Cycles visibility options upon FLIP Fluid object creation was not functioning correctly.
+    - Bug Fix: (Blender 3.0) Issues related to automatically setting Cycles ray visibility for FLIP Fluid/Inflow/Outflow/Force/Domain objects.
+    - Bug Fix: (Blender 3.0) Issues related to immediate baking crashes.
+    - Bug Fix: (Blender 3.0) Issues related to immediate render crashes during initialization.
+    - Bug Fix: (Blender 3.0) Issues related to incorrect addon and simulation mesh initialization.
+    - Bug Fix: (Blender 3.0) Misc. errors during Blender startup.
+    - UI: The _Beginner Friendly Reminder_ and tooltip displayed in the Physics panel now adds a note that when this preference is enabled, some settings will be hidden.
+    - UI: Various reported typos and formatting in property tooltips (Thanks for the reports!).
+    - UI: Tooltips and documentation have been updated to use the term _Voxel_ rather than _Grid Cell_ for consistency.
+    - UI: Re-arrangements to the FLIP Fluids Preferences menu.
+    - Removed: Deprecated _Check For Updates_ operator.
 - **version 1.1.0 (Aug 20 2021)**
     - Blender 3.0 Compatibility: Blender 3.0 is still in development and is set to release in October 2021. At the moment, there are no known issues when using Blender 3.0 or the [Blender 3.0 Cycles-X branch](https://builder.blender.org/download/branches/) with this version of the FLIP Fluids addon.
         - Compatibility may break as Blender 3.0 is developed. Issues related to Blender 3.0 compatibility can be reported and tracked in this thread: [issue #535](https://github.com/rlguy/Blender-FLIP-Fluids/issues/535).
