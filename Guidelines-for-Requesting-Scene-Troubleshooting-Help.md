@@ -33,6 +33,8 @@ To receive help with a scene or simulation, you **must** attach a .blend file. D
 
 When submitting a request for help, you must _**always**_ provide the following information:
 
+_**Tip:** This information can be filled out and copied to your clipboard by using the topbar **Help > FLIP Fluids > Copy System Info** operator ([[Help and Support Operators|Preferences-Menu-Settings#help-and-support]])._
+
 - **Blender Version:**
 - **FLIP Fluids Version:**
 - **Operating System:**
