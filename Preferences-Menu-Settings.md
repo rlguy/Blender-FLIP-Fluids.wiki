@@ -87,7 +87,7 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Developer Tools</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable to unlock features that may be experimental, not yet completed, or considered unstable. Not recommended for production use. Currently these experimental features include geometry shading attributes, such as <a href="https://flipfluids.com/weekly-development-notes-55-new-geometry-attribute-features/">shading based on liquid velocity for example</a>.</sub></td>
+    <td align="left"  width="600px"><sub>Enable to unlock features that may be experimental, not yet completed, or considered unstable. Not recommended for production use. Currently these experimental features include geometry shading attributes, such as <a href="https://flipfluids.com/weekly-development-notes-55-new-geometry-attribute-features/">shading based on liquid velocity for example</a>.<br><b><i>Tip:</i></b> The velocity attribute can be used for testing a new feature in Blender 3.0 for rendering motion blur on the liquid surface (<a href="https://blenderartists.org/t/flip-fluids-addon-a-liquid-fluid-simulation-tool-for-blender/702503/1191">More Info</a>).</sub></td>
   </tr>
 </table>
 
