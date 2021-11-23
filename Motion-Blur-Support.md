@@ -1,17 +1,27 @@
 This page documents the current status of motion blur support.
 
-FLIP Fluids motion blur rendering is not currently supported due to limitations of the Blender software. Blender does not provide a method for a user or an addon/script to specify motion blur vectors on meshes that change topology between frames (such as fluids). We are actively looking for solutions and workarounds and hope to be able to support this as a feature in the future.
+## Experimental Motion Blur Support
 
-Since motion blur rendering is not possible, a popular workaround is to add motion blur as a post-processing effect using software such as Adobe After Effects, DaVinci Resolve, and ReelSmart Motion Blur.
+FLIP Fluids motion blur rendering is not completely supported due to limitations of the Blender software. As of Blender 3.0 and FLIP Fluids v1.2.0, a new addition to the Geometry Nodes and Attributes feature set allows the artist to set motion blur vectors on our generated surface meshes. This is currently only functional on the liquid surface (fluid_surface object) and not on whitewater particles. The Blender developers plan to add support for instanced whitewater particles in future development ([Feature proposal thread](https://devtalk.blender.org/t/explicit-instancing-proposal/20494)).
 
-Related topic: [[Limitations of the FLIP Fluids addon|limitations-of-the-FLIP-Fluids-addon]]
+[See this post for instructions and an example .blend file](https://blenderartists.org/t/flip-fluids-addon-a-liquid-fluid-simulation-tool-for-blender/702503/1191).
+
+Rendering of motion blur on the liquid surface is currently considered experimental due to a bug in Blender that can cause render crashes when using this feature ([Reported here: T88811, Jun 3 2021](https://developer.blender.org/T88811)). Experimental features and options can be unhidden from the UI with the [[Enable Developer Tools|Preferences-Menu-Settings#experimental-and-debug-tools]] option in the FLIP Fluids Addon Preferences menu.
+
+The motion blur data on the liquid surface mesh can also be [[exported to an Alembic (.abc) cache|Alembic-Export-Support]]. Blender will export this data automatically if the data is detected.
+
+Since motion blur rendering is not completely supported, a popular workaround is to add motion blur as a post-processing effect using software such as Adobe After Effects, DaVinci Resolve, and ReelSmart Motion Blur.
 
 ## Potential Workarounds for the Future
+
+**Update (25-nov-2021): this potential solution is no longer needed. See the topic above (_Experimental Motion Blur Support_).**
 
 - **Export motion blur data into an Alembic cache**. Blender developers are working on adding support for rendering motion blur data attached to an Alembic (.abc) cache: [Cycles: add support for rendering deformation motion blur from Alembic caches.](https://developer.blender.org/D2388). As of October 2019, there has been some recent developer activity on this feature. A potential workaround would be for us to add a feature to export the FLIP Fluids cache as an Alembic cache that contains motion blur data. Note: this would require us to develop our own Alembic exporter external to Blender's exporter since the internal exporter would not support exporting motion blur data.
 - **Implement whitewater particles as a Blender particle system**. Particle systems can be rendered with motion blur. The Blender Python API is currently not flexible enough for us to directly control the motion of a custom particle system for the whitewater feature. For this reason, the whitewater particles are implemented as vertex meshes, but unfortunately these cannot be rendered with motion blur. A workaround could be to have the simulator store (or convert) the whitewater simulation directly as a Blender Particle System Cache. This may require some reverse-engineering in order to understand the format of the particle system cache files. A downside of this method is that there can be some severe performance penalties for particle caches with a large amount of whitewater particles. Particle system cache files are much larger than our own compact file format and can lead to slow frame loading. However, this route may still be very useful for smaller amounts of whitewater.
 
 ### Attaching motion blur to an Alembic mesh
+
+**Update (25-nov-2021): this potential solution is no longer needed. There is now a solution in Blender for attaching motion blur data to an Alembic export. See the topic above (_Experimental Motion Blur Support_).**
 
 Blender now supports rendering motion blur on an Alembic cache that contains motion blur data ([D2388](https://developer.blender.org/D2388)).
 
