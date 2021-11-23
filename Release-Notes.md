@@ -434,6 +434,13 @@
 
 Experimental releases will give you access to the latest updates and features, but these builds may contain bugs and lack documentation. Please let us know what you think of the experimental builds or notice any problems, we love to hear your feedback! 
 
+### Experimental Versions 9.2.x
+
+Release notes for experimental version 9.2.x, which correspond to the stable FLIP Fluids Version 1.2.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
+
+- **version 9.2.1 (Nov 25 2021)**
+    - This experimental release corresponds with the stable 1.2.0 release and contains minimal changes. Refer to the 1.2.0 release notes.
+
 ### Experimental Versions 9.1.x
 
 Release notes for experimental version 9.1.x, which correspond to the stable FLIP Fluids Version 1.1.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
