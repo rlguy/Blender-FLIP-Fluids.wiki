@@ -40,6 +40,8 @@ If your bug/issue is related to a scene, you **must** attach a .blend file. Desc
 
 When submitting a bug report, you must _**always**_ provide the following information in your report:
 
+_**Tip:** This information can be filled out and copied to your clipboard by using the topbar **Help > FLIP Fluids > Copy System Info** operator ([[Help and Support Operators|Preferences-Menu-Settings#help-and-support]])._
+
 - **Blender Version:**
 - **FLIP Fluids Version:**
 - **Operating System:**
