@@ -54,13 +54,13 @@ For simulation systems targeted for use in scientific and engineering, check out
 
 ## Motion Blur Support
 
-FLIP Fluids motion blur rendering is not currently supported due to limitations in how addons can interact with the Blender renderers. Blender does not provide a method for a user or an addon/script to specify motion blur vectors on meshes that change topology between frames (such as fluids). We are actively looking for solutions and workarounds and hope to be able to support this as a feature in the future. More information can be found on this page: [[Motion Blur Support|Motion-Blur-Support]].
+FLIP Fluids motion blur rendering is not completely supported and is considered experimental due to limitations in how addons can interact with the Blender renderers. As of Blender 3.0 and FLIP Fluids v1.2.0 (25-nov-2021), new features allow for motion blur rendering on the liquid surface. Complete support will be added in future development of Blender. More information can be found on this page: [[Motion Blur Support|Motion-Blur-Support]].
 
-Since motion blur rendering is not possible, a popular workaround is to add motion blur as a post-processing effect using software such as Adobe After Effects, DaVinci Resolve, and ReelSmart Motion Blur.
+Since motion blur rendering is not completely supported, a popular workaround is to add motion blur as a post-processing effect using software such as Adobe After Effects, DaVinci Resolve, and ReelSmart Motion Blur.
 
 ## Force Field Support
 
-As of FLIP Fluids version 1.0.9, a new force field feature set was introduced into the addon. See the [[Force Field Object Settings|Force-Field-Object-Settings]] documentation for more info on our force field features.
+As of FLIP Fluids version 1.0.9 (26-nov-2020), a new force field feature set was introduced into the addon. See the [[Force Field Object Settings|Force-Field-Object-Settings]] documentation for more info on our force field features.
 
 However, there are some limitations to be aware about:
 
@@ -69,10 +69,6 @@ However, there are some limitations to be aware about:
 No, the built-in Blender force fields are not compatible with the FLIP Fluids addon. Our addon has limited access to Blender's force field system and due to this, we are not able to use these force fields within the simulator. Our force field system is a separate and custom built physics system that is implemented directly within our simulation engine.
 
 In addition to the limitations of Blender's force field system, many of the force field modes we have implemented are for creating popular effects that are not possible using Blender's internal force fields. Our force field modes differ from Blender's in that they are specifically designed towards use in liquid physics and creating popular liquid effects.
-
-### Experimental force field builds
-
-We are still in the process of developing additional force field modes to be released at a later date. Information on accessing and using experimental force field features can be found here: [[Experimental Builds|Experimental-Builds]].
 
 ## Multiple Fluid Interaction and Mixing Fluid Materials
 
