@@ -106,8 +106,25 @@ Our FLIP Fluids simulation engine is incredibly stable and simulation crashes un
   </tr>
 </table>
 
+### Help and Support
+
+Operators to help [[report a bug|Guidelines-for-Reporting-Bugs-and-Issues]] to GitHub and for retrieving your system information. Reports can also be sent through the Blender Market or to support[at]flipfluids.com.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Report a Bug (GitHub)</sub></b></td>
+    <td align="left"  width="600px"><sub>This operator will open the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/issues">FLIP Fluids GitHub issue tracker</a> and pre-fill the _New Issue_ form with your system and version information. Not all information may be found out depending on system and Blender version. A GitHub account is required to post on the issue tracker. This operator can also be found in the <i><b>Blender > Help > FLIP Fluids</b></i> menu.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Copy System Info</sub></b></td>
+    <td align="left"  width="600px"><sub>This operator will copy your system and version information to the clipboard. Paste this info when sending us a message through the Blender Market, support[at]flipfluids.com, or elsewhere. Not all information may be found out depending on system and Blender version. This operator can also be found in the <i><b>Blender > Help > FLIP Fluids</b></i> menu.</sub></td>
+  </tr>
+</table>
+
+<!--
 ### Deprecated Features
 
 The section will contain features that have been deprecated and hidden from the UI. These are features that are considered to be at an _end-of-life_ stage of development and will eventually be removed.
 
 Currently the only deprecated feature in this section is the older [[FLIP Fluids Preset panel (See topic for details)|Domain-Preset-Settings]].
+-->
