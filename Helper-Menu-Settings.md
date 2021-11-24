@@ -297,6 +297,6 @@ Controls how the simulation animation is played back in the viewport or render.
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Current Simulation Frame (info)</sub></b></td>
-    <td align="left"  width="600px"><sub>Displays the current simulation frame with the _Playback Mode_ and _Frame Offset_ applied.</sub></td>
+    <td align="left"  width="600px"><sub>Displays the current simulation frame with the <i>Playback Mode</i> and <i>Frame Offset</i> applied.</sub></td>
   </tr>
 </table>
