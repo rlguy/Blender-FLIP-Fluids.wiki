@@ -1,10 +1,10 @@
-_Last updated November 27th, 2021_
+_Last updated December 3rd, 2021_
 
 This document will detail the current FLIP Fluids product downloads available on the [Blender Market](https://blendermarket.com/products/flipfluids).
 
 ## Downloads
 
-- **FLIP_Fluids_addon_1.2.0_stable_(25_nov_2021).zip** - Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.79, 2.8+, 2.9+, and 3.0.
+- **FLIP_Fluids_addon_1.2.1_stable_(03_dec_2021).zip** - Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.79, 2.8+, 2.9+, and 3.0.
 - **Example_Scenes_Blender_2.8x_(25_nov_2021).zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.8+, 2.9+, and 3.0.
 - **Example_Scenes_Blender_2.79_(20_aug_2021).zip** - [[Example Scenes|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions]] for Blender 2.79.
 - **Preset_Scenes_(27_nov_2021).zip** - Work-In-Progress preset scenes for popular liquid types. More in development! [View the current presets on YouTube](https://www.youtube.com/watch?v=7oSWpinc_-I&list=PL62tDrdcQTmc9C4TO7lkz-8QJmhIalNB6).
