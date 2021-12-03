@@ -3,6 +3,13 @@
 
 ## Stable Releases
 
+- **version 1.2.1 (Dec 03 2021)**
+    - This version is a hotfix that mainly improves compatibility with older MacOS versions.
+    - MacOS Compatibility: Improved support for older [OS versions that are no longer receiving service updates from Apple](https://endoflife.date/macos).
+        - This mainly affects MacOS 10.13 (High Sierra) and earlier that were experiencing an _Unable to load fluid engine library_ error.
+        - If you are continuing to experience this error, please contact us.
+    - Bug Fix: Issue where the fluid surface mesh would be generated incorrectly if the _Meshing Against Obstacles_ option was disabled ([issue #567](https://github.com/rlguy/Blender-FLIP-Fluids/issues/567)).
+    - UI: Corrected attribute name listed in _Generate Source Color Attributes_ option tooltip.
 - **version 1.2.0 (Nov 25 2021)**
     - Blender 3.0 Compatibility: FLIP Fluids version 1.2.0 adds official compatibility support for Blender 3.0.
         - Do not use older versions of the FLIP Fluids addon with Blender 3.0 as you may encounter severe compatibility issues.
