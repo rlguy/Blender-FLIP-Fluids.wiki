@@ -20,7 +20,6 @@
       * [[Surface|Domain Surface Settings]]
       * [[Whitewater|Domain Whitewater Settings]]
       * [[World|Domain World Settings]]
-      * [[Presets (Deprecated)|Domain-Preset-Settings]]
       * [[Materials|Domain Material Settings]]
       * [[Advanced|Domain Advanced Settings]]
       * [[Debug|Domain Debug Settings]]
