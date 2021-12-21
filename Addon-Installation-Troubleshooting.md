@@ -1,4 +1,4 @@
-This topic will detail how to troubleshoot addon installation issues and show to how to:
+This topic will detail how to troubleshoot addon installation issues and show how to:
 - [[Verify your FLIP Fluids installation file|Addon-Installation-Troubleshooting#verifying-your-flip-fluids-installation-file]]
 - [[Locate your Blender addons directory|Addon-Installation-Troubleshooting#finding-your-blender-addons-directory]]
 - [[Verify your FLIP Fluids Blender installation|Addon-Installation-Troubleshooting#verifying-your-flip-fluids-blender-installation]]
