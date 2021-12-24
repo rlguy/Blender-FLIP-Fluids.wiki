@@ -55,7 +55,7 @@ See our [[Addon Installation Troubleshooting|Addon-Installation-Troubleshooting]
 
 #### Baking Error: AttributeError: 'array.array' object has no attribute 'tostring'
 
-If you are receiving this error message in Blender 2.93 or later, this will indicate that there is a compatibility error between your installed FLIP Fluids addon version and installed Blender version. You will need to update your FLIP Fluids addon version to v1.0.9b (06-APR-2021) or later. This version of the FLIP Fluids addon adds compatibility support for Blender 2.93+.
+If you are receiving this error message in Blender 2.93 or later, this will indicate that there is a compatibility error between your installed FLIP Fluids addon version and installed Blender version. You will need to update your FLIP Fluids addon version to at least v1.0.9b or later. FLIP Fluids version 1.0.9b adds compatibility support for Blender 2.93. FLIP Fluids version 1.2.0 adds compatibility support for Blender 3.0.
 
 #### Baking Error: 'The fluid engine version <0.0.9> is not compatible with the addon version <1.0.9>'
 
