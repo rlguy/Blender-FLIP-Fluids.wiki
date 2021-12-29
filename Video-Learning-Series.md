@@ -93,6 +93,7 @@ For weekly development updates, check out our <a href="http://flipfluids.com/blo
 
 Check out these excellent videos and resources from the FLIP Fluids community!
 
+- [Glass Water Toys: Liquid Spinner - The Tutorial](https://youtu.be/ucwpRIhiZqA) - In this tutorial, Glass Water Toys will show you how they create their mesmerizing liquid spinning devices! You'll find plenty of great explanations, tips, and tricks for using Blender and the FLIP Fluids addon in this video.
 - [Liandi CGI: Fluid flowing around object using a curve guide with Blender and FLIP Fluids](https://youtu.be/TW11ECL6B-A) - A helpful guide for setting up a curve guided force field simulation.
 - [The CG Essentials: Getting Started With FLIP Fluids For Blender](https://www.youtube.com/watch?v=JRIGxIc5yzA&list=PL0LADxPpmXN6LWeTM0-QvTdpVux9L8Wia&t=0s&ab_channel=TheCGEssentials) - A getting started playlist by Justin of The CG Essentials.
 - [Olav3D: FLIP Fluids Blender Simulation Addon, Overview](https://youtu.be/slj8iqdOcKw) - An overview of the FLIP Fluids addon demonstrating how to get started with installation, baking, and rendering using the [[Example Scenes|Example-Scene-Descriptions]].
