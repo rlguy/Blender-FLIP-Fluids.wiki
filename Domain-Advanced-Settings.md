@@ -138,7 +138,7 @@ This comparison is a cross section visualization the underwater movement of a vo
 [Animation (gfycat)](https://gfycat.com/grippingtightearthworm)
 
 - **FLIP (top)**: Due to the noise of FLIP and the dissipation of PIC that is mixed in, the vortex ring become disorganized in its rolling motion and rotational energy dissipates over time.
-- **APIC (right)**: APIC is better at conserving the rotation in both direction and energy. Is able to maintain rolling vortex ring within the fluid for a longer amount of time compared to FLIP.
+- **APIC (bottom)**: APIC is better at conserving the rotation in both direction and energy. Is able to maintain rolling vortex ring within the fluid for a longer amount of time compared to FLIP.
 
 ### Stream Comparison
 
