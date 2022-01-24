@@ -1,4 +1,4 @@
-Want to try the FLIP Fluids addon before buying the full [Blender Market Product](https://blendermarket.com/products/flipfluids)? Try out the **FLIP Fluids Demo** addon! The FLIP Fluids demo can do everything that the full version can and will let you create, run, and render your own fluid simulations with a small limitation.
+Want to try the FLIP Fluids addon before buying the [full marketplace product](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon)? Try out the **FLIP Fluids Demo** addon! The FLIP Fluids demo can do everything that the full version can and will let you create, run, and render your own fluid simulations with a small limitation.
 
 ### Limitations
 
@@ -14,4 +14,4 @@ Get started creating your first simulation with our [beginners guide](https://gi
 
 ### Have any questions?
 
-Feel free to send us a message on the [Blender Market](https://blendermarket.com/products/flipfluids), or send us an email at support@flipfluids.com. We're always glad to help!
+Feel free to send us a message on any of the [official marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon), or send us an email at support@flipfluids.com. We're always glad to help!
