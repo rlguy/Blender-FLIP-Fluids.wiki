@@ -1,0 +1,33 @@
+This page will detail the official marketplaces that sell the **FLIP Fluids addon**.
+
+## Where to buy the FLIP Fluids addon
+
+The FLIP Fluids addon is available on the following Marketplaces:
+
+- **Blender Market:** https://blendermarket.com/products/flipfluids
+- **Gumroad:** _Coming soon!_
+- **FlippedNormals:** _Coming soon!_
+
+## Frequently Asked Questions
+
+### How do I download the FLIP Fluids addon product files?
+
+Refer to these marketplace help topics depending on where you have purchased the FLIP Fluids addon:
+
+- **Blender Market:** [How to Find and Download Your Purchases](https://support.blendermarket.com/article/16-how-to-find-retrieve-purchases)
+- **Gumroad:** [How do I access my purchase?](https://customers.gumroad.com/article/199-how-do-i-access-my-purchase)
+- **FlippedNormals:** [How do I access my purchases?](https://help.flippednormals.com/article/40-how-do-i-access-my-purchases)
+
+### Are there any product differences between marketplaces?
+
+There are no differences in the product between marketplaces. On all marketplaces you will receive the same product, which includes the FLIP Fluids addon, supplementary files, support, and access to all future updates.
+
+### Are there any price differences between marketplaces?
+
+The base price of the FLIP Fluids addon across all marketplaces is $76 USD. There may be marketplace events where the addon is available at a discount sale price for a limited time.
+
+**Current Sales:** _There are no sales running at this time_.
+
+### Can the product be transferred between marketplaces?
+
+No, products are not transferable between marketplaces. You will only be able to access the FLIP Fluids addon on the marketplace where you have purchased the product.
