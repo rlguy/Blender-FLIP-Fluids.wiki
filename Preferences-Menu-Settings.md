@@ -108,7 +108,7 @@ Our FLIP Fluids simulation engine is incredibly stable and simulation crashes un
 
 ### Help and Support
 
-Operators to help [[report a bug|Guidelines-for-Reporting-Bugs-and-Issues]] to GitHub and for retrieving your system information. Reports can also be sent through the Blender Market or to support[at]flipfluids.com.
+Operators to help [[report a bug|Guidelines-for-Reporting-Bugs-and-Issues]] to GitHub and for retrieving your system information. Reports can also be sent through the marketplace messaging systems or to support[at]flipfluids.com.
 
 <table>
   <tr>
@@ -117,7 +117,7 @@ Operators to help [[report a bug|Guidelines-for-Reporting-Bugs-and-Issues]] to G
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Copy System Info</sub></b></td>
-    <td align="left"  width="600px"><sub>This operator will copy your system and version information to the clipboard. Paste this info when sending us a message through the Blender Market, support[at]flipfluids.com, or elsewhere. Not all information may be found out depending on system and Blender version. This operator can also be found in the <i><b>Blender > Help > FLIP Fluids</b></i> menu.</sub></td>
+    <td align="left"  width="600px"><sub>This operator will copy your system and version information to the clipboard. Paste this info when sending us a message through the marketplace messaging systems, support[at]flipfluids.com, or elsewhere. Not all information may be found out depending on system and Blender version. This operator can also be found in the <i><b>Blender > Help > FLIP Fluids</b></i> menu.</sub></td>
   </tr>
 </table>
 
