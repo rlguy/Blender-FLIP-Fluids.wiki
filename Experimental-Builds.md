@@ -9,10 +9,10 @@ Before using the experimental builds, we recommend having:
 
 ## Accessing the experimental builds
 
-The experimental build package can be found in your Blender Market FLIP Fluids account downloads and will be labeled as **Experimental_Builds_(unzip)_(date_updated).zip**. ([[See current product downloads|FLIP-Fluids-Downloads]]). 
+The experimental build package can be found in the [marketplace downloads](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files) and will be labeled as **Experimental_Builds_(unzip)_(date_updated).zip**. ([[See current product downloads|FLIP-Fluids-Downloads]]). 
 
 You will need to unzip this file to access the package contents. Inside the package you will find installation files and any example scenes specific to the experimental features. ([[Click here for package contents|FLIP-Fluids-Downloads#experimental-builds-package-contents]]).
-- [[How do I download the FLIP Fluids addon from the Blender Market?|Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market)]]
+- [[How do I download the FLIP Fluids addon product files?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files)]]
 - [[Addon Installation and Uninstallation|Addon-Installation-and-Uninstallation]]
 - [[Example Scene Descriptions|Example-Scene-Descriptions]]
 
