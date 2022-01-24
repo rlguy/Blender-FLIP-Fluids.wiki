@@ -1,14 +1,14 @@
-This document will detail guidelines on how to report bugs and issues found within the **FLIP Fluids** addon. We only support versions of the addon that have been distributed on the [Blender Market](https://blendermarket.com/products/flipfluids).
+This document will detail guidelines on how to report bugs and issues found within the **FLIP Fluids** addon. We only support versions of the addon that have been distributed on [Official Marketplaces of the FLIP Fluids Addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon).
 
-To get support for a bug or issue, a bug report must be filed to us either through the Blender Market messaging system or through the [GitHub Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues).
+To get support for a bug or issue, a bug report must be filed to us either through the [marketplace where you have purchased the FLIP Fluids addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon), through the [GitHub Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues), or or by email at **support[at]flipfluids.com**.
 
 ## Guidelines
 
-The following guidelines will give you some tips for how to create a good bug report. A good bug report allows us to track down the issue quickly and effectively so that the issue can be understood and responded to in a timely manner. If your bug report does not adhere to the following guidelines, you may be asked to resubmit your bug report. If you have any questions on how to file your bug report, please do not hesitate to ask us on the Blender Market or through email at _support[at]flipfluids.com_!
+The following guidelines will give you some tips for how to create a good bug report. A good bug report allows us to track down the issue quickly and effectively so that the issue can be understood and responded to in a timely manner. If your bug report does not adhere to the following guidelines, you may be asked to resubmit your bug report. If you have any questions on how to file your bug report, please do not hesitate to ask us on the marketplace or through email at _support[at]flipfluids.com_!
 
 ### Make sure that it is really a bug
 
-We can only offer support for bugs/issues for versions of the addon that have been distributed on the [Blender Market](https://blendermarket.com/products/flipfluids). We cannot offer support for custom builds or alternative versions.
+We can only offer support for bugs/issues for versions of the addon that have been distributed on the [official marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon). We cannot offer support for custom builds or alternative versions.
 
 Check the [[Scene Troubleshooting|Scene-Troubleshooting]] document to make sure that it is not a scene issue and is infact an issue with the addon. If possible, check if the bug still exists in the latest version of the addon.
 
@@ -24,7 +24,7 @@ It is very important that the bug is reproducible. If the bug is not reproducibl
 
 ### Attach a .blend file
 
-If your bug/issue is related to a scene, you **must** attach a .blend file. Describing the issue will not provide us enough information to work with in most cases. If reporting a bug through a Blender Market message, you may attach the .blend file directly to your message. If reporting a bug to the issue tracker, you will need to create .zip file of your scene in order to attach the file to the issue.
+If your bug/issue is related to a scene, you **must** attach a .blend file. Describing the issue will not provide us enough information to work with in most cases. If reporting a bug through a marketplace message, you may attach the .blend file directly to your message if possible, or send files to support[@]flipfluids.com. If reporting a bug to the issue tracker, you will need to create .zip file of your scene in order to attach the file to the issue.
 
 #### Scene File Guidelines
 - **Remove irrelevant data** - If textures and objects not related to the simulation are not needed to reproduce the bug, please remove them. This will keep the file size down and will make it easier for us to navigate your scene.
