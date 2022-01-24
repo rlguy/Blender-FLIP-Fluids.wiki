@@ -18,6 +18,8 @@ Refer to these marketplace help topics depending on where you have purchased the
 - **Gumroad:** [How do I access my purchase?](https://customers.gumroad.com/article/199-how-do-i-access-my-purchase)
 - **FlippedNormals:** [How do I access my purchases?](https://help.flippednormals.com/article/40-how-do-i-access-my-purchases)
 
+Related topic: [What is available in the current product downloads?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Downloads)
+
 ### Are there any product differences between marketplaces?
 
 There are no differences in the product between marketplaces. On all marketplaces you will receive the same product, which includes the FLIP Fluids addon, supplementary files, support, and access to all future updates.
