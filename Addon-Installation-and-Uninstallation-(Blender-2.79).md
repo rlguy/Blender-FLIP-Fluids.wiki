@@ -1,6 +1,6 @@
-These instructions will detail how to install or uninstall the [Blender Market](https://www.blendermarket.com/products/flipfluids) version of the FLIP Fluids addon for **Blender 2.79**. Instructions for Blender 2.8 can be found on this page: [[Addon Installation and Uninstallation (Blender 2.8)|Addon-Installation-and-Uninstallation]] 
+These instructions will detail how to install or uninstall the the FLIP Fluids addon for **Blender 2.79**. Instructions for Blender 2.8 can be found on this page: [[Addon Installation and Uninstallation (Blender 2.8)|Addon-Installation-and-Uninstallation]] 
 
-- [[How do I download the FLIP Fluids addon from the Blender Market?|Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market]]
+- [[How do I download the FLIP Fluids addon?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
 - [[What is available in the FLIP Fluids product downloads?|FLIP-Fluids-Downloads]]
 
 ## Installing the Addon
@@ -73,4 +73,4 @@ This error means that the fluid engine is in use and Blender is unable to remove
 
 #### Other Installation Errors
 
-Contact us on the Blender Market or at support[at]flipfluids.com. Please include the full error message. Error popups may not show the full error details. You can retrieve the full error message by opening the Blender System Console. You can open this in Windows with Blender > Window > Toggle System Console or on Linux/MacOS by running Blender from the terminal.
+Contact us on any of the [marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon) where you have purchased the FLIP Fluids addon or at support[at]flipfluids.com. Please include the full error message. Error popups may not show the full error details. You can retrieve the full error message by opening the Blender System Console. You can open this in Windows with Blender > Window > Toggle System Console or on Linux/MacOS by running Blender from the terminal.
