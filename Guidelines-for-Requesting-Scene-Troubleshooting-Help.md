@@ -1,10 +1,10 @@
-This document will detail guidelines on how to request help with troubleshooting simulation and scene issues in the **FLIP Fluids** addon. We can only support versions of the addon that have been distributed on the [Blender Market](https://blendermarket.com/products/flipfluids). Contact us for support with scene troubleshooting if you are having trouble with a simulation setup, need guidance on simulation settings, or require advice on how to execute an idea. 
+This document will detail guidelines on how to request help with troubleshooting simulation and scene issues in the **FLIP Fluids** addon. We can only support versions of the addon that have been distributed on [Official Marketplaces of the FLIP Fluids Addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon). Contact us for support with scene troubleshooting if you are having trouble with a simulation setup, need guidance on simulation settings, or require advice on how to execute an idea. 
 
-To get support for scene troubleshooting issues, you must contact us through the Blender Market messaging system. If you think that your scene issue is actually a bug, please [[submit a bug report|Guidelines-for-Reporting-Bugs-and-Issues]].
+To get support for scene troubleshooting issues, you must contact us through the marketplace messaging system. If you think that your scene issue is actually a bug, please [[submit a bug report|Guidelines-for-Reporting-Bugs-and-Issues]].
 
 ## Guidelines
 
-The following guidelines will give you some tips for how to request support effectively so that we can begin to help you quickly and efficiently. If your request does not adhere to the following guidelines, or you do not provide enough information, you may be asked to clarify some details or resubmit your request. If you have any questions on how to request scene troubleshooting support, please do not hesitate to ask us on the Blender Market or through email at _support[at]flipfluids.com_!
+The following guidelines will give you some tips for how to request support effectively so that we can begin to help you quickly and efficiently. If your request does not adhere to the following guidelines, or you do not provide enough information, you may be asked to clarify some details or resubmit your request. If you have any questions on how to request scene troubleshooting support, please do not hesitate to ask us on the marketplace or through email at _support[at]flipfluids.com_!
 
 ### Check the Documentation
 
@@ -16,7 +16,7 @@ If you are having trouble with certain simulation setting(s), take a look at the
 
 ### Attach a .blend file
 
-To receive help with a scene or simulation, you **must** attach a .blend file. Describing the issue will not provide us enough information to work with in most cases. You may attach a .blend file directly to your Blender Market message.
+To receive help with a scene or simulation, you **must** attach a .blend file. Describing the issue will not provide us enough information to work with in most cases. You may attach the .blend file directly to your marketplace message if possible, or send files to support[@]flipfluids.com.
 
 #### Scene File Guidelines
 - **Remove irrelevant data** - If textures and objects not related to the simulation are not needed to demonstrate the issue, please remove them. This will keep the file size down and will make it easier for us to navigate your scene.
