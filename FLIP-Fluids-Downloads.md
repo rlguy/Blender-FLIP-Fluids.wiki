@@ -1,6 +1,6 @@
-_Last updated December 21st, 2021_
+_Last updated January 24th, 2022_
 
-This document will detail the current FLIP Fluids product downloads available on the [Blender Market](https://blendermarket.com/products/flipfluids).
+This document will detail the current FLIP Fluids product downloads available on the [marketplace where you have purchased the FLIP Fluids addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon).
 
 ## Downloads
 
@@ -25,7 +25,7 @@ This section will display the main package contents of the [[Experimental Builds
 
 ### Related Topics
 
-- [[How do I download the FLIP Fluids addon from the Blender Market?|Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market]]
+- [[How do I download the FLIP Fluids addon product files?|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon]]
 - [[How do I install the FLIP Fluids addon?|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-and-Uninstallation]]
 - [[How do I update the FLIP Fluids addon?|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version]]
 - [[Release Notes|release-notes]]
