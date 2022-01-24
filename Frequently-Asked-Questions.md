@@ -1,7 +1,7 @@
 The purpose of this page is to provide responses to questions that we are frequently asked.
 
-- [How do I download the FLIP Fluids addon from the Blender Market?](Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market)
-- [I have purchase the FLIP Fluids addon but the product is not in my account orders.](Frequently-Asked-Questions#i-have-purchased-the-flip-fluids-addon-but-the-product-is-not-in-my-account-orders)
+- [Where can I buy the FLIP Fluids addon?](Frequently-Asked-Questions#where-can-i-buy-the-flip-fluids-addon)
+- [How do I download the FLIP Fluids addon?](Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-product-files)
 - [Are future version updates free?](Frequently-Asked-Questions#are-future-version-updates-free)
 - [How do I update the FLIP Fluids addon to a new version?](Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version)
 - [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
@@ -18,23 +18,15 @@ The purpose of this page is to provide responses to questions that we are freque
 
 ***
 
-### How do I download the FLIP Fluids addon from the Blender Market?
+### Where can I buy the FLIP Fluids addon
 
-Upon purchase you will be given download links and receive an email receipt containing download links. If you need to download at a later time then you will find product downloads in your Blender Market account 'Orders' page: https://blendermarket.com/account/orders
-
-![Blender Market Account Orders](http://rlguy.com/blender_flip_fluids/images/blender_market_account_orders.jpg "Blender Market Account Orders")
-
-A list of the current product downloads can be found [[here|FLIP-Fluids-Downloads]]
-
-If you have purchased the addon without an account, then you can use the Blender Market [Order Retrieval System](https://support.blendermarket.com/article/16-how-to-retrieve-your-purchase).
+See the [Official Marketplaces of the FLIP Fluids Addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon) page for where the FLIP Fluids addon is available for sale.
 
 ***
 
-### I have purchased the FLIP Fluids addon, but the product is not in my account orders.
+### How do I download the FLIP Fluids addon product files?
 
-See this help topic for how to retrieve your product purchase: [Blender Market Support: How to retrieve your purchase](https://support.blendermarket.com/article/16-how-to-retrieve-your-purchase).
-
-If you are still experiencing issues related to purchase orders or product downloads, you will need to contact the Blender Market administrators to resolve the problem. You may contact the Blender Market administrators at https://support.blendermarket.com/ by clicking the orange chat icon at the bottom right of the screen.
+See the [Official Marketplaces FAQ](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files) for how to download the FLIP Fluids addon product files.
 
 ***
 
@@ -110,7 +102,7 @@ Paraphrased from this [Twitter thread](https://twitter.com/MasonBlender/status/1
 
 #### What are the differences in how the FLIP Fluids addon and Mantaflow projects are developed?
 
-Mantaflow is funded and developed by the Blender Foundation. The FLIP Fluids addon is developed by a small team  independent of Blender and funded by sales through the [Blender Market](https://blendermarket.com/). Thanks to the generous amount of support from the Blender community, we have been able to continue development and improve our product on a full-time basis for over two years!
+Mantaflow is funded and developed by the Blender Foundation. The FLIP Fluids addon is developed by a small team independent of Blender and funded by sales though [official marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon) where the FLIP Fluids addon is sold. Thanks to the generous amount of support from the Blender community, we have been able to continue development and improve our product on a full-time basis for over two years!
 
 For more information on how the FLIP Fluids addon is developed, [see this comment](https://devtalk.blender.org/t/flip-fluids-as-the-next-official-fx-solver-in-blender-2-82/9984/2).
 
