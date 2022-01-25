@@ -18,7 +18,7 @@ The purpose of this page is to provide responses to questions that we are freque
 
 ***
 
-### Where can I buy the FLIP Fluids addon
+### Where can I buy the FLIP Fluids addon?
 
 See the [Official Marketplaces of the FLIP Fluids Addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon) page for where the FLIP Fluids addon is available for sale.
 
