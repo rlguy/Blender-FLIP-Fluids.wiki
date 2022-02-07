@@ -87,6 +87,9 @@ For weekly development updates, check out our <a href="http://flipfluids.com/blo
 <tr>
 <td width="45%"><a href="https://youtu.be/B_FgV9eKQXw"><b>FLIP Fluids Development Update 2020-2021</b></a></td><td>Another year of FLIP Fluids addon development has gone by! Check out our yearly development video for 2020-2021 covering new features and how to use them. #b3d!</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/KH1faiqE1d4"><b>FLIP Fluids Customer Reel 2021</b></a></td><td>We are proud to present the FLIP Fluids 2021 Customer Reel, a video made with love, made with Blender, made by amazing artists from all over the world! Visit the video description for full credits and links to help support and keep connected with the artists. <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Customer-Reel-2022">Click here for info on the 2022 Customer Reel!</a></td>
+</tr>
 </table>
 
 ## Community Videos and Resources:
