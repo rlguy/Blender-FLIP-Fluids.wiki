@@ -1,3 +1,11 @@
+**As of February 9th 2022, The FLIP Fluids Customer Reel 2021 project is now finished! Thank you to all the hard work of the participants, we had a wonderful time seeing what you have created, and with putting together the video.**
+
+View the 2021 Customer Reel here: **[FLIP Fluids Customer Reel 2021](https://youtu.be/KH1faiqE1d4)**
+
+We're already looking forward to the 2022 reel! **[[View the Guidelines Here: FLIP Fluids Customer Reel 2022|FLIP-Fluids-Customer-Reel-2022]]**
+
+---
+
 [Customer Reel 2021 information on flipfluids.com](https://flipfluids.com/customer-reel-guidelines)
 
 - **Submissions Open:** April 7th, 2021
