@@ -5,8 +5,8 @@ This page will detail the official marketplaces that sell the **FLIP Fluids addo
 The FLIP Fluids addon is available on the following Marketplaces:
 
 - **Blender Market:** https://blendermarket.com/products/flipfluids
-- **Gumroad:** _Coming soon!_
-- **FlippedNormals:** _Coming soon!_
+- **Gumroad:** https://flipfluids.gumroad.com/l/flipfluids
+- **FlippedNormals:** https://flippednormals.com/downloads/the-flip-fluids-addon-for-blender/ref/FLIPFluids/
 
 ## Frequently Asked Questions
 
