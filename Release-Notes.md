@@ -464,6 +464,10 @@ Release notes for experimental version 9.2.x, which correspond to the stable FLI
     - Added: Functionality to export a _vorticity_ attribute for the fluid surface. 
         - The attribute is a 3D vector type and can be accessed with the name _flip_vorticity_
         - Vorticity is a measure of local speed at which the liquid is rotating.
+    - Added: Operator to FLIP Fluids Helper menu to automatically set up motion blur rendering. This operator can be found in the sidebar under the _Geometry Nodes Tools_ submenu.
+        - This operator will set up everything needed for motion blur rendering and will check that the render engine is set to Cycles, that Cycles motion blur rendering is enabled, that necessary FLIP Fluids attributes are enabled, will initialize basic geometry node set ups on the fluid surface and whitewater (if enabled), and will check that the simulation mesh objects have motion blur rendering enabled.
+        - The operator will also display what changes were made to the .blend file in the Blender System Console window.
+        - This operator is best used before baking a simulation, as the attribute data may need to be baked.
     - Added: Functionality for the user to rename the addon folder from the default _flip_fluids_addon_ name in the Blender addons directory.
         - For advanced installation only. Can result in errors or incorrect behavior if misused.
         - To enable this functionality, the user must enable the _Allow Addon Directory Renaming_ option in the FLIP Fluids Preferences menu.
