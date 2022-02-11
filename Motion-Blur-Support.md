@@ -2,11 +2,11 @@ This page documents the current status of motion blur support.
 
 ## Experimental Motion Blur Support
 
-FLIP Fluids motion blur rendering is not completely supported due to limitations of the Blender software. As of Blender 3.0 and FLIP Fluids v1.2.0, a new addition to the Geometry Nodes and Attributes feature set allows the artist to set motion blur vectors on our generated surface meshes. This is currently only functional on the liquid surface (fluid_surface object) and not on whitewater particles. The Blender developers plan to add support for instanced whitewater particles in future development ([Feature proposal thread](https://devtalk.blender.org/t/explicit-instancing-proposal/20494)).
+FLIP Fluids motion blur rendering is not completely supported due to limitations of the Blender software.
 
-[See this post for instructions and an example .blend file](https://blenderartists.org/t/flip-fluids-addon-a-liquid-fluid-simulation-tool-for-blender/702503/1191).
+As of [FLIP Fluids Experimental version 9.2.2 (11-FEB-2022)](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Experimental-Builds) and [Blender 3.1 daily builds](https://builder.blender.org/download/daily/) dated February 3rd 2022 or later, motion blur on both the fluid surface and whitewater particles (using Blender 3.1's new pointcloud object type) are supported as experimental features. Refer to the [example files in the experimental builds package](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Downloads#experimental-builds-package-contents) for details on setting up motion blur rendering.
 
-Rendering of motion blur on the liquid surface is currently considered experimental due to a bug in Blender that can cause render crashes when using this feature ([Reported here: T88811, Jun 3 2021](https://developer.blender.org/T88811)). Experimental features and options can be unhidden from the UI with the [[Enable Developer Tools|Preferences-Menu-Settings#experimental-and-debug-tools]] option in the FLIP Fluids Addon Preferences menu.
+Rendering of motion blur on the liquid surface and whitewater is currently considered experimental due to a bug in Blender that can cause frequent render crashes when using this feature ([Reported here: T88811, Jun 3 2021](https://developer.blender.org/T88811)).
 
 The motion blur data on the liquid surface mesh can also be [[exported to an Alembic (.abc) cache|Alembic-Export-Support]]. Blender will export this data automatically if the data is detected.
 
