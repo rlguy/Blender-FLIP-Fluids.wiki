@@ -445,6 +445,39 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.2.x, which correspond to the stable FLIP Fluids Version 1.2.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.2.2 (Feb 11 2022)**
+    - This is the first experimental build since FLIP Fluids Stable 1.2.1 and mainly adds attribute functionality for whitewater particles.
+        - An installation of Blender 3.1 dated February 3rd 2022 or later is required to use these features.
+        - If using both stable and experimental versions, we recommend creating separate saves for .blend files between these versions.
+        - We recommend saving very frequently when working with attributes. There may be bugs that can cause crashes during attribute set up that we will need to report to the developers.
+        - Due to a bug that can cause frequent render crashes when using attributes ([T88811](https://developer.blender.org/T88811)), rendering from the command line will be necessary when using attribute features.
+    - Added: Whitewater attributes using Blender 3.1's new pointcloud object type. These options can be found in the FLIP Fluid Whitewater panel.
+        - Added functionality to export a 3D velocity vector attribute for whitewater particles as _flip_velocity_.
+        - Added functionality to export an integer stable ID attribute for whitewater particles as _flip_id_.
+        - Added functionality to export a float lifetime attribute for whitewater particles as _flip_lifetime_.
+        - Added example files to [experimental builds package](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Experimental-Builds) to demonstrate how to use these features.
+            - _0_whitewater-basic_pointcloud.blend_ - How to convert whitewater to a pointcloud object type.
+            - _1_surface_and_whitewater-basic_motion_blur.blend_ - How to set up basic motion blur on both the fluid surface and whitewater particles.
+            - _2_whitewater-velocity_attribute_shader.blend_ - How to shade whitewater particles based on velocity.
+            - _3_whitewater-id_attribute_random_particle_size.blend_ - How to use the stable ID attribute to randomize whitewater particle size and color.
+            - _4_whitewater-lifetime_attribute_based_particle_size.blend_ - How to use the lifetime attribute to scale down whitewater particles before they are despawned.
+    - Added: Functionality to export a _vorticity_ attribute for the fluid surface. 
+        - The attribute is a 3D vector type and can be accessed with the name _flip_vorticity_
+        - Vorticity is a measure of local speed at which the liquid is rotating.
+    - Added: Functionality for the user to rename the addon folder from the default _flip_fluids_addon_ name in the Blender addons directory.
+        - For advanced installation only. Can result in errors or incorrect behavior if misused.
+        - To enable this functionality, the user must enable the _Allow Addon Directory Renaming_ option in the FLIP Fluids Preferences menu.
+        - Directory name must not include special characters, including periods ('.').
+        - Can be used to install multiple versions of the FLIP Fluids addon alongside each other.
+            - It is very important that only one version of the addon is ever enabled at any time, or errors and incorrect behavior can result.
+            - To switch between versions, first disable the current version, enable the desired version, and either restart Blender or reload the .blend file.
+    - Bug Fix: File permission errors will now be displayed in a a popup message with user friendly information.
+    - Bug Fix: Added error popup that prevents user from setting more than one object as a Domain. Note: the user may still be able to add multiple domains if copying/pasting a domain object, but will presented with a popup error upon attempting to bake the simulation.
+    - Bug Fix: Fixed issue where simulation meshes would not update on a frame change if a custom whitewater instance object was set to no object.
+    - Bug Fix: Possible workaround to Blender issue where copying geometry nodes modifiers can result in a crash.
+    - Changes: _The FLIP Fluids Preferences > Enable Developer Tools_ option is now always enabled in experimental builds, regardless of whether this option is set. This means that experimental features will now always be unhidden in experimental versions.
+    - Documentation: Added [Official Marketplaces of the FLIP Fluids addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon) page including marketplaces FAQ.
+        - The FLIP Fluids addon is now available on the [Blender Market](https://blendermarket.com/products/flipfluids), [Gumroad](https://flipfluids.gumroad.com/l/flipfluids), and [FlippedNormals](https://flippednormals.com/downloads/the-flip-fluids-addon-for-blender/ref/FLIPFluids/).
 - **version 9.2.1 (Nov 25 2021)**
     - This experimental release corresponds with the stable 1.2.0 release and contains minimal changes. Refer to the 1.2.0 release notes.
 
