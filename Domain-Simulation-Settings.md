@@ -173,7 +173,7 @@ Before a simulation starts running, the addon exports all simulation settings an
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Update Settings on Resume</sub></b></td>
-    <td align="left"  width="600px"><sub>Update Simulation settings and meshes when resuming a bake. If Aenabled, the addon will re-export all simulation settings and mesh data. If disabled, the simulator will use the original settings and meshes from when the bake was last started.</sub></td>
+    <td align="left"  width="600px"><sub>Update Simulation settings and meshes when resuming a bake. If enabled, the addon will re-export all simulation settings and mesh data. If disabled, the simulator will use the original settings and meshes from when the bake was last started.</sub></td>
   </tr>
 </table>
 
