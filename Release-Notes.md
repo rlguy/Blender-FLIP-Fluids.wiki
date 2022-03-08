@@ -3,6 +3,8 @@
 
 ## Stable Releases
 
+- **version 1.3.0 (Mar 11 2022)**
+    - TBA
 - **version 1.2.1 (Dec 03 2021)**
     - This version is a hotfix that mainly improves compatibility with older MacOS versions.
     - MacOS Compatibility: Improved support for older [OS versions that are no longer receiving service updates from Apple](https://endoflife.date/macos).
@@ -440,6 +442,13 @@
 ## Experimental Releases
 
 Experimental releases will give you access to the latest updates and features, but these builds may contain bugs and lack documentation. Please let us know what you think of the experimental builds or notice any problems, we love to hear your feedback! 
+
+### Experimental Versions 9.3.x
+
+Release notes for experimental version 9.3.x, which correspond to the stable FLIP Fluids Version 1.3.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
+
+- **version 9.3.1 (Mar 11 2022)**
+    - This experimental release corresponds with the stable 1.3.0 release and contains minimal changes. Refer to the 1.2.0 release notes.
 
 ### Experimental Versions 9.2.x
 
