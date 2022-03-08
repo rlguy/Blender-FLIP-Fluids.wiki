@@ -404,6 +404,109 @@ Estimated cache size: 17.70 GB.<br>
 </sub></td>
 </table>
 
+# Attribute and Motion Blur Examples
+
+_Coming soon in FLIP Fluids 1.3.0_
+
+The following scenes provide simple and quick demonstrations for how to use Blender's recent attribute features in applications such as motion blur rendering, attribute based shading, and for use in geometry nodes. The features used in these example files require an installation of Blender 3.1 or later.
+
+These scenes focus on attribute setups for whitewater particles, but the same concepts apply to the liquid surface. Each scene contains detailed notes on the set up.
+
+## 0_whitewater-basic_pointcloud.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+<p>This example .blend file demonstrates a basic set up for converting
+the whitewater simulation meshes to pointcloud objects using a
+geometry node group.</p>
+
+<p>Blender 3.1's new pointcloud object type make rendering many points
+much more efficient in both render speed and memory usage compared
+to default particle instancing. Pointclouds will allow you to render
+more particles than you ever could before.</p>
+
+<p>Pointclouds also add support motion blur and attribute rendering,
+allowing for interesting effects.</p>
+
+</sub></td>
+<td width="60%" valign="top">
+<img src="http://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/0_basic_pointcloud_thumbnail.jpg">
+</sub></td>
+</table>
+
+## 1_surface_and_whitewater-basic_motion_blur.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+<p>This example .blend file demonstrates a basic motion blur set up
+for both the fluid surface and whitewater particles using geometry
+nodes. This type of motion blur is only available for the Cycles
+render engine.</p>
+</td>
+<td width="60%" valign="top">
+<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/1_basic_motion_blur_thumbnail.jpg">
+<p align="center"><a href="https://gfycat.com/tastydishonestamericanshorthair">Example Render</a></p>
+</sub></td>
+</table>
+
+## 2_whitewater-velocity_attribute_shader.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+<p>This example .blend file demonstrates a basic velocity based shader set 
+up for whitewater particles using attributes. This type of feature is 
+only available for the Cycles render engine.</p>
+
+<p>In addition to the velocity based shader, the velocity is also used
+to render the particles with motion blur.</p>
+</td>
+<td width="60%" valign="top">
+<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/2_whitewater_velocity_attribute_thumbnail.jpg">
+<p align="center"><a href="https://gfycat.com/necessarywhisperedbarbet">Example Render</a></p>
+</sub></td>
+</table>
+
+## 3_whitewater-id_attribute_random_particle_size.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+<p>This example .blend file demonstrates a basic geometry node set up
+for randomizing particle sizes using a FLIP ID attribute. This 
+Attribute is also used in a shader to randomize particle color. 
+This type of feature is only available for the Cycles render engine.</p>
+</td>
+<td width="60%" valign="top">
+<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/3_whitewater_id_attribute_thumbnail.jpg">
+<p align="center"><a href="https://gfycat.com/deliciousactualamericanlobster">Example Render</a></p>
+</sub></td>
+</table>
+
+## 4_whitewater-lifetime_attribute_based_particle_size.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+<p>This example .blend file demonstrates a basic geometry node set up
+for using the FLIP Lifetime attribute to scale down particles before
+they despawn.</p>
+
+<p>The lifetime attribute values are the time remaining before a particle 
+is removed from the simulation. When the lifetime value reaches 0.0, 
+the particle is removed. This attribute is also used in a shader to 
+change the color of the particle as its lifetime progresses. This type 
+of feature is only available for the Cycles render engine.</p>
+</td>
+<td width="60%" valign="top">
+<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/4_whitewater_lifetime_attribute_thumbnail.jpg">
+<p align="center"><a href="https://gfycat.com/portlyhoarsechipmunk">Example Render</a></p>
+</sub></td>
+</table>
+
 # Miscellaneous Examples
 
 ## my_first_simulation.blend
