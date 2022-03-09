@@ -5,7 +5,7 @@ Parameters
 
 All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
 
-### Mesh Generation Quality
+## Mesh Generation Quality
 
 <table>
   <tr>
@@ -18,7 +18,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 <table>
 
-### Meshing Volume
+## Meshing Volume
 
 <table>
 <tr>
@@ -41,7 +41,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 <table>
 
-### Meshing Against Boundary
+## Meshing Against Boundary
 
 <table>
   <tr>
@@ -54,7 +54,7 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
-### Meshing Against Obstacles
+## Meshing Against Obstacles
 
 The mesh generator creates a smooth interface between the fluid and obstacles, a nice improvement over the voxelization of the built-in Elbeem fluid simulator. For most cases, the default settings will generate the desired mesh result.
 
@@ -77,7 +77,7 @@ See this image post for a comparison between meshing modes: [Twitter: FLIPFluids
   </tr>
 <table>
 
-#### Which offset mode to use?
+### Which offset mode to use?
 
 The choice meshing offset mode will affect how the fluid-solid interface appears when rendering your simulation. In general we recommend:
 
@@ -85,6 +85,14 @@ The choice meshing offset mode will affect how the fluid-solid interface appears
 - **On Surface** - Use when both the obstacle and fluid are opaque or if the obstacle is not rendered. If this option is chosen when either the surface or obstacle is transparent, artifacts at the fluid-solid interface may appear due to z-fighting.
 - **Outside Surface** - Use when both the obstacle and fluid are transparent or if the obstacle is transparent and the fluid is opaque. If _Inside Surface_ is chosen for this case, the fluid penetration of the obstacle will be apparent.
 
-### Mesh Smoothing
+## Surface Attributes
+
+This submenu contains options to enable exporting simulation attributes for the surface mesh vertices. After baking, these attributes can then be accessed in a shader, in a geometry node network, or in other areas of Blender. 
+
+_**Warning:**_ These features are currently considered _unstable_ due to a bug in Blender which can cause frequent render crashes when using these features ([T88811](https://developer.blender.org/T88811)). [[Rendering from the command line|Rendering-from-the-Command-Line]] is necessary to fully prevent render crashes. To unhide these features from the UI, enable the [[Developer Tools option in the FLIP Fluids addon preferences menu|Preferences-Menu-Settings#experimental-and-debug-tools]].
+
+Refer to the [[Attributes and Data|Domain-Attributes-and-Data-Settings]] documentation for more information.
+
+## Mesh Smoothing
 - To produce a smoother mesh surface, try adding a [Blender Smooth Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/smooth.html) to the fluid surface object.
 - When the meshing subdivision level is set higher than 0, you might start seeing bumps in the surface mesh. This is caused by individual fluid particles being defined due to higher mesh quality. To smooth out these bumps, increase the number of repetitions using a smooth modifier.
