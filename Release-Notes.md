@@ -4,7 +4,55 @@
 ## Stable Releases
 
 - **version 1.3.0 (Mar 11 2022)**
-    - TBA
+    - Blender 3.1 Compatibility: FLIP Fluids version 1.3.0 adds official compatibility support for Blender 3.1.
+        - Blend File Compatibility: .blend files created in Blender 3.0 using FLIP Fluids 1.2.1 should be compatible in Blender 3.1 using FLIP Fluids 1.3.0.
+    - **Important notes:** The attribute and motion blur features contained in this release are currently considered _unstable_ due to a bug in Blender that can cause frequent render crashes.
+        - The bug is reported here: [T88811](https://developer.blender.org/T88811).
+        - [Rendering from the command line](Rendering-from-the-Command-Line) is necessary to fully prevent render crashes when using these features.
+        - We recommend saving frequently when working with attributes. There may be bugs that can cause crashes during attribute set up that will need to be reported to the Blender developers.
+        - These features are currently hidden from the UI. To unhide these features, enable the [Developer Tools](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Preferences-Menu-Settings#experimental-and-debug-tools) option in the FLIP Fluids Addon Preferences Menu.
+    - Added: Whitewater attributes using Blender 3.1's new point cloud object type. These options can be found in the FLIP Fluid Whitewater panel.
+        - Added functionality to export a 3D velocity vector attribute for whitewater particles as _flip_velocity_.
+        - Added functionality to export an integer stable ID attribute for whitewater particles as _flip_id_.
+        - Added functionality to export a float lifetime attribute for whitewater particles as _flip_lifetime_.
+        - Added [attribute and motion blur example scenes](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions#attribute-and-motion-blur-examples) containing detailed notes to demonstrate how to use attribute features.
+            - These scenes focus on attribute setups for whitewater particles, but the same concepts apply to the liquid surface.
+            - _0_whitewater-basic_pointcloud.blend_ - How to convert whitewater to a point cloud object type.
+            - _1_surface_and_whitewater-basic_motion_blur.blend_ - How to set up basic motion blur on both the fluid surface and whitewater particles.
+            - _2_whitewater-velocity_attribute_shader.blend_ - How to shade whitewater particles based on velocity.
+            - _3_whitewater-id_attribute_random_particle_size.blend_ - How to use the stable ID attribute to randomize whitewater particle size and color.
+            - _4_whitewater-lifetime_attribute_based_particle_size.blend_ - How to use the lifetime attribute to scale down whitewater particles before they are despawned.
+        - Added: Functionality to export a _vorticity_ attribute for the fluid surface. 
+            - The attribute is a 3D vector type and can be accessed with the name _flip_vorticity_.
+            - Vorticity is a measure of local speed at which the liquid is rotating and can be used as a measure of fluid turbulence and motion.
+        - Added: Operator to FLIP Fluids Helper menu to automatically set up motion blur rendering. This operator can be found in the sidebar under the _Geometry Nodes Tools_ submenu.
+            - This operator will set up everything needed for motion blur rendering and will check that the render engine is set to Cycles, that Cycles motion blur rendering is enabled, that necessary FLIP Fluids attributes are enabled, will initialize basic geometry node set ups on the fluid surface and whitewater (if enabled), and will check that the simulation mesh objects have motion blur rendering enabled.
+            - The operator will also display what changes were made to the .blend file in the Blender System Console window.
+            - This operator is best used before baking a simulation, as the attribute data may need to be baked.
+            - For information on what this operator does and how to set up motion blur rendering manually, refer to the _1_surface_and_whitewater-basic_motion_blur.blend_ example scene.
+        - Added: Functionality for the user to rename the addon folder from the default _flip_fluids_addon_ name in the Blender addons directory.
+            - For advanced installation only. Can result in errors or incorrect behavior if misused.
+            - To enable this functionality, the user must enable the _Allow Addon Directory Renaming_ option in the FLIP Fluids Preferences menu.
+            - Directory name must not include special characters, including periods ('.').
+            - Can be used to install multiple versions of the FLIP Fluids addon alongside each other.
+                - It is very important that only one version of the addon is ever enabled at any time, or errors and incorrect behavior can result.
+                - To switch between versions, first disable the current version, enable the desired version, and either restart Blender or reload the .blend file.
+        - Added: Simulation viewport/render visibility toggles, which could be difficult to notice, have now been copied to the FLIP Fluid Display Settings menu and Helper Quick Viewport Display menu.
+        - Added: An error message hint to set cache to location with write permissions if cache directory could not be created.
+        - Bug Fix: File permission errors will now be displayed in a a popup message with user friendly information.
+        - Bug Fix: Added error popup that prevents user from setting more than one object as a Domain. Note: the user may still be able to add multiple domains if copying/pasting a domain object, but will presented with a popup error upon attempting to bake the simulation.
+        - Bug Fix: Fixed issue where simulation meshes would not update on a frame change if a custom whitewater instance object was set to no object.
+        - Bug Fix: Possible workaround to Blender issue where copying geometry nodes modifiers can result in a crash.
+        - Bug Fix: Fixed issue where certain file extensions were not being deleted from cache, causing issues in the load latest frame features.
+        - Bug Fix: Fixed issue where the simulation could continue running in the background after closing Blender.
+        - Bug Fix: Fixed issue where a domain FLIP object type could be changed or removed while a simulation is running, resulting in errors.
+        - Bug Fix: Fixed issue where force field curve/empty objects would not be affected by the Helper > Remove objects operator.
+        - Bug Fix: Fixed issue where surface mesh would be generated 1/8th of a voxel outside of the domain bounds
+        - Bug Fix: The _FLIP Fluid Cache > Make Absolute_ path operator now functions on an unsaved .blend file.
+        - UI Fix: Added +/- operators to Helper Cache Directory to be consistent with the domain cache settings.
+        - Documentation: Added [Domain Attributes Settings](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings).
+        - Documentation: Added [Official Marketplaces of the FLIP Fluids addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon) page including marketplaces FAQ.
+            - The FLIP Fluids addon is now available on the [Blender Market](https://blendermarket.com/products/flipfluids), [Gumroad](https://flipfluids.gumroad.com/l/flipfluids), and [FlippedNormals](https://flippednormals.com/downloads/the-flip-fluids-addon-for-blender/ref/FLIPFluids/).
 - **version 1.2.1 (Dec 03 2021)**
     - This version is a hotfix that mainly improves compatibility with older MacOS versions.
     - MacOS Compatibility: Improved support for older [OS versions that are no longer receiving service updates from Apple](https://endoflife.date/macos).
