@@ -85,7 +85,7 @@ The choice meshing offset mode will affect how the fluid-solid interface appears
 - **On Surface** - Use when both the obstacle and fluid are opaque or if the obstacle is not rendered. If this option is chosen when either the surface or obstacle is transparent, artifacts at the fluid-solid interface may appear due to z-fighting.
 - **Outside Surface** - Use when both the obstacle and fluid are transparent or if the obstacle is transparent and the fluid is opaque. If _Inside Surface_ is chosen for this case, the fluid penetration of the obstacle will be apparent.
 
-## Surface Attributes
+## Surface Geometry Attributes
 
 This submenu contains options to enable exporting simulation attributes for the surface mesh vertices. After baking, these attributes can then be accessed in a shader, in a geometry node network, or in other areas of Blender. 
 
