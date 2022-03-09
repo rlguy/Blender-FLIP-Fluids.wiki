@@ -97,3 +97,5 @@ Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attrib
 ### Motion Blur Rendering
 
 By generating velocity attributes, the simulation can be rendered with motion blur. Refer to the [[Basic Surface and Whitewater Motion Blur example scene|Example-Scene-Descriptions#1_surface_and_whitewater-basic_motion_blurblend]] for details on how to set up your simulation for motion blur rendering.
+
+Motion blur rendering can also be set up with the [[Initialize Motion Blur operator|Helper-Menu-Settings#geometry-node-tools]] operator in the FLIP Fluids Helper sidebar menu.
