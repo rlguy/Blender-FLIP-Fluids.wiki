@@ -47,7 +47,7 @@ This section will display the main package contents of the [[Experimental Builds
         - 3_whitewater-id_attribute_random_particle_size.blend
         - 4_whitewater-lifetime_attribute_based_particle_size.blend
     - installation_files
-        - FLIP_Fluids_addon_9.3.0_experimental_(11_mar_2022).zip
+        - FLIP_Fluids_addon_9.3.1_experimental_(11_mar_2022).zip
         - Older experimental versions can be found in the **Older_Versions_(unzip)_(date).zip** file
 
 ### Related Topics
