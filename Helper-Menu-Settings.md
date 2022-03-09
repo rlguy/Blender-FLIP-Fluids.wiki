@@ -218,6 +218,23 @@ However, if you are not familiar with the command line, this can be intimidating
 - [[Baking from the command line|Baking-from-the-Command-Line]]
 - [[Rendering from the command line|Rendering-from-the-Command-Line]]
 
+### Geometry Node Tools
+
+This section contains operations related to geometry nodes. These features require an installation of Blender 3.1 or later.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Initialize Motion Blur</sub></b></td>
+    <td align="left"  width="600px"><sub>This operator will automatically set up everything necessary for motion blur rendering. This operator checks that the render engine is set to Cycles, that Cycles  motion blur rendering is enabled, that necessary FLIP Fluids attributes are enabled, will initialize basic geometry node set ups on the fluid surface and whitewater, and will check that the simulation mesh objects have motion blur rendering enabled.<br>
+    The operator will also display what changes were made to the .blend file in the Blender System Console window. On Windows, this window can be opened with <i>Window > Toggle System Console</i> or by running Blender from the terminal on macOS/Linux.<br>
+    This operator is best used before baking a simulation, as the attribute data may need to be baked.</sub></td>
+  </tr>
+</table>
+
+#### Related Documentation:
+- [[Domain Attributes Documentation|Domain-Attributes-and-Data-Settings]]
+- For details on what this operator does and how to set up motion blur rendering manually, refer to the [[Surface and Whitewater Basic Motion Blur example scene|Example-Scene-Descriptions#1_surface_and_whitewater-basic_motion_blurblend]]
+
 ### Beginner Tools and Tips:
 
 This section contains options links that are helpful to beginners (and experienced users too!). Refer to the [[Preferences: Recommended for Beginners|Preferences-Menu-Settings#highly-recommended-for-beginners]] topic for documentation on these options.
