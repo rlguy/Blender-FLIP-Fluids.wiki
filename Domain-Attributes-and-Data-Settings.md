@@ -1,1 +1,99 @@
-[Placeholder]
+This page documents the current simulation attributes that can be generated for the fluid surface and whitewater particles during simulation baking. 
+
+An attribute in the FLIP Fluids addon can be thought of an extra layer of data values that are attached to the vertices of the surface mesh, or attached to the whitewater particles. These attributes can then be accessed in Blender within a shader using the [Attribute Node](https://docs.blender.org/manual/en/latest/render/shader_nodes/input/attribute.html), or within Geometry nodes, or in other areas of Blender where attributes are supported.
+
+Attributes allow for the creation of interesting effects. For example, you can shade the liquid based on fluid speed, use the velocity attribute for motion blur rendering, use the ID attribute to randomize whitewater particle size, use the lifetime attribute to fade out whitewater particles as they despawn, and much more.
+
+### Enabling Attribute Features
+
+These features are currently considered _unstable_ due to a bug in Blender that can cause frequent render crashes. To unhide these features from the UI, enable the [[Developer Tools option in the FLIP Fluids addon preferences menu|Preferences-Menu-Settings#experimental-and-debug-tools]].
+
+After enabling the Developer Tools option, attribute options for the fluid surface can be found in the [[FLIP Fluids Surface pane|Domain-Surface-Settings]] and for whitewater, in the [[FLIP Fluid Whitewater panel|Domain-Whitewater-Settings]].
+
+### Compatibility Notes
+
+For the full FLIP Fluids addon attribute feature set, an installation of Blender 3.1 or later is required. Attributes can also be used in Blender 2.93 and Blender 3.0, but their applications are limited (only supported on liquid surface, motion blur for whitewater is not supported).
+
+#### Render Stability
+
+Currently, there is a bug in Blender which can cause frequent render crashes when using attribute features ([reported here: T88811](https://developer.blender.org/T88811)). 
+
+These render crashes can be fully prevented by [[rendering from the command line|Rendering-from-the-Command-Line]]. The [[FLIP Fluids Helper Sidebar menu|Helper-Menu-Settings#command-line-tools]] contains operators that can help you automatically set up or launch a command line render.
+
+#### Render Compatibility
+
+At the moment, only the Cycles render engine is supported. Attribute functionality for other renderers such as Eevee may be added in future Blender development.
+
+Surface Attributes
+---
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate Velocity Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid 3D vector velocity attributes for the fluid surface. After baking, the velocity vectors (in m/s) can be accessed in Blender using the name <b><i>flip_velocity</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output. Export this attribute if motion blur rendering is required. If the 3D velocity direction is not needed, use the <b><i>Generate Speed Attributes</i></b> option instead.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate Speed Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid speed attributes for the fluid surface. After baking, the speed values (in m/s) can be accessed in Blender using the name <b><i>flip_speed</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate Vorticity Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid 3D vorticity vector attributes for the fluid surface. After baking, the vorticity vectors can be accessed in Blender using the name <b><i>flip_vorticity</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output.<br> Fluid vorticity can be thought of as a measure of rotation, where the length of the vector is local rotation speed and the direction is the axis of rotation. The magnitude of vorticity can be helpful for determining areas where the liquid is in turbulent motion.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate Age Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid age attributes for the fluid surface. After baking, the age values (in seconds) can be accessed in Blender using the name <b><i>flip_age</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. Fluid is spawned with an initial age of 0.0 and increases according to time within the simulation.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate Color Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid color attributes for the fluid surface. Each Inflow/Fluid object can be set to assign color to the generated fluid. After baking, the color values (RGB, each in range 0.0 - 1.0) can be accessed in Blender using the name <b><i>flip_color</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Color</i></b> output.<br>
+    This feature is currently experimental/incomplete and applications may be limited. Useful only for very basic varying color liquid effects. Best used when there are smooth transitions of color.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate Source ID Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid source identifiers for the fluid surface. Each Inflow/Fluid object can be set to assign a source ID value to the generated fluid. After baking, the ID values (integers) can be accessed in Blender using the name <b><i>flip_source_id</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.<br>
+    This feature is currently experimental/incomplete and applications may be limited. Useful for identifying liquid that spawns from different sources, but may not be useful for situations where the liquid mixes.</sub></td>
+  </tr>
+<table>
+
+### Surface Attribute Limitations
+
+The following surface attributes are not currently supported when using the [[sheeting effects feature|Domain-World-Settings#sheeting-effects]]: **Age**, **Color**, **Source ID**.
+
+Whitewater Attributes
+---
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate Velocity Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate 3D vector velocity attributes for the whitewater particles. After baking, the velocity vectors (in m/s) can be accessed in Blender using the name <b><i>flip_velocity</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output. Export this attribute if motion blur rendering is required. Not supported on instanced particles, only supported on point clouds.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate ID Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate stable ID attributes for the whitewater particles. After baking, the ID values can be accessed in Blender using the name <b><i>flip_id</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. Use where consistent particle attributes are needed between frames, such as for varying particle size or varying color. Not supported on instanced particles, only supported on point clouds.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate Lifetime Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate lifetime attributes for the whitewater particles. After baking, the lifetime values can be accessed in Blender using the name <b><i>flip_lifetime</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. The lifetime of a particle starts with a value determined by the whitewater simulator and counts down to 0.0. When the lifetime of a particle reaches 0.0, it will be removed from the simulation. Not supported on instanced particles, only supported on point clouds.</sub></td>
+  </tr>
+</table>
+
+### Whitewater Pointclouds
+
+Attributes for whitewater particles are only supported with Blender Point Cloud objects, which are available in Blender 3.1 or later. The FLIP Fluids addon whitewater meshes can be converted to a point cloud using the [Mesh to Points](https://docs.blender.org/manual/en/dev/modeling/geometry_nodes/mesh/mesh_to_points.html) geometry node.
+
+## How to Use Attributes
+
+Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] provide simple and quick demonstrations for how to use Blender's attribute features in applications such as motion blur rendering, attribute based shading, and for use in geometry nodes. Each scene contains detailed notes on the set up.
+
+**Tips:**
+- If you are new to attributes and geometry nodes in Blender, searching for a guide on how to use Blender's geometry nodes can help with understanding how attributes can be interacted with and used in Blender. Make sure to search for a guide that uses Blender 3.0 or later, as the geometry node workflow had some large changes since this version.
+- When using attributes in a shader, the following nodes can be useful:
+    - [Vector Math Node](https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/vector/vector_math.html#vector-math-node) - Setting this node to compute the vector length will be useful to convert a 3D vector attribute to a scalar value (such as converting velocity to speed).
+    - [Map Range Node](https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/utilities/map_range.html) - Useful for mapping from one range of values to a [0.0 - 1.0] range of values. For example, you may want to converts a large range of speed values to a range between 0.0 and 1.0 to be input into another node.
+    - [Color Ramp Node](https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/color/color_ramp.html) - Useful for converting a range of [0.0 - 1.0] to a color gradient.
+- [Blender's Spreadsheet Editor](https://docs.blender.org/manual/en/latest/editors/spreadsheet.html) window can be useful for verifying that attributes are being correctly added to your object. When viewing attributes on the fluid surface make sure you are viewing the Mesh Vertex data. When viewing attributes on whitewater make sure you are viewing the Point Cloud data.
+
+### Motion Blur Rendering
+
+By generating velocity attributes, the simulation can be rendered with motion blur. Refer to the [[Basic Surface and Whitewater Motion Blur example scene|Example-Scene-Descriptions#1_surface_and_whitewater-basic_motion_blurblend]] for details on how to set up your simulation for motion blur rendering.
