@@ -246,6 +246,14 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 This UI section lists the [[FLIP Fluid Obstacle|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings]] objects present in the scene with their corresponding [[Whitewater Influence and Dust Emission Strength|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings#parameters]] parameters.
 
+## Whitewater Geometry Attributes
+
+This submenu contains options to enable exporting simulation attributes for the whitewater particles. After baking, these attributes can then be accessed in a shader, in a geometry node network, or in other areas of Blender. 
+
+_**Warning:**_ These features are currently considered _unstable_ due to a bug in Blender which can cause frequent render crashes when using these features ([T88811](https://developer.blender.org/T88811)). [[Rendering from the command line|Rendering-from-the-Command-Line]] is necessary to fully prevent render crashes. To unhide these features from the UI, enable the [[Developer Tools option in the FLIP Fluids addon preferences menu|Preferences-Menu-Settings#experimental-and-debug-tools]].
+
+Refer to the [[Attributes and Data|Domain-Attributes-and-Data-Settings]] documentation for more information.
+
 ## Whitewater Rendering Tips
 
 Whitewater in the FLIP Fluids addon, Blender's fluid simulators, and many other simulation systems are simulated and rendered using particles, and are also often rendered as spheres. In your render, you may be seeing the individual spheres of the whitewater particles that are being simulated. The trick to getting good looking whitewater renders are a combination of high resolution (high detail simulation), simulating a large number of whitewater particles, and rendering the particles as very small spheres. Here are some tips:
