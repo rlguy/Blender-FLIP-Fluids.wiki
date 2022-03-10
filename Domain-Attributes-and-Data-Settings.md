@@ -99,3 +99,11 @@ Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attrib
 By generating velocity attributes, the simulation can be rendered with motion blur. Refer to the [[Basic Surface and Whitewater Motion Blur example scene|Example-Scene-Descriptions#1_surface_and_whitewater-basic_motion_blurblend]] for details on how to set up your simulation for motion blur rendering.
 
 Motion blur rendering can also be set up with the [[Initialize Motion Blur operator|Helper-Menu-Settings#geometry-node-tools]] operator in the FLIP Fluids Helper sidebar menu.
+
+### Vortex Fluid Enhancements Shader
+
+The [Vortex Fluid Enhancements](https://blendermarket.com/products/vortex) shader procedurally adds animated detail to the liquid, using the velocity attribute data of the fluid surface. The waves and ripples added by this shader move along with the flow of the liquid, forming realistic shapes and patterns that you would normally only get if the fluid resolution was much, much higher.
+
+To use Vortex with the FLIP Fluids addon, simply connect the ```flip_velocity``` attribute from a Cycles Attribute Node to the Vortex Flow shader. Refer to the [Vortex Documentation](https://blendermarket.com/products/vortex/docs) for details.
+
+[Vortex - Fluid Enhancements by Emiel Witting](https://blendermarket.com/products/vortex) is available on the Blender Market.
