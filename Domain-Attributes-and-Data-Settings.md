@@ -8,7 +8,7 @@ Attributes allow for the creation of interesting effects. For example, you can s
 
 These features are currently considered _unstable_ due to a bug in Blender that can cause frequent render crashes. To unhide these features from the UI, enable the [[Developer Tools option in the FLIP Fluids addon preferences menu|Preferences-Menu-Settings#experimental-and-debug-tools]].
 
-After enabling the Developer Tools option, attribute options for the fluid surface can be found in the [[FLIP Fluids Surface pane|Domain-Surface-Settings]] and for whitewater, in the [[FLIP Fluid Whitewater panel|Domain-Whitewater-Settings]].
+After enabling the Developer Tools option, attribute options for the fluid surface can be found in the [[FLIP Fluids Surface panel|Domain-Surface-Settings]] and for whitewater, in the [[FLIP Fluid Whitewater panel|Domain-Whitewater-Settings]].
 
 ### Compatibility Notes
 
