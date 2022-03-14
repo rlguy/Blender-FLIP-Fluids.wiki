@@ -4,9 +4,9 @@ This page documents the current status of motion blur support.
 
 FLIP Fluids motion blur rendering is not completely supported due to limitations of the Blender software.
 
-As of [FLIP Fluids Experimental version 9.2.2 (11-FEB-2022)](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Experimental-Builds) and [Blender 3.1 daily builds](https://builder.blender.org/download/daily/) dated February 3rd 2022 or later, motion blur on both the fluid surface and whitewater particles (using Blender 3.1's new pointcloud object type) are supported as experimental features. Refer to the [example files in the experimental builds package](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Downloads#experimental-builds-package-contents) for details on setting up motion blur rendering.
+As of [FLIP Fluids 1.3.0 (11-MAR-2022)](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Release-Notes) and Blender 3.1, motion blur rendering on both the fluid surface and whitewater particles are supported as experimental features. Refer to the [Attribute and Motion Blur Example Scenes](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions#attribute-and-motion-blur-examples) for details on setting up motion blur rendering.
 
-Rendering of motion blur on the liquid surface and whitewater is currently considered experimental due to a bug in Blender that can cause frequent render crashes when using this feature ([Reported here: T88811, Jun 3 2021](https://developer.blender.org/T88811)).
+Rendering of motion blur on the liquid surface and whitewater is currently considered unstable due to a bug in Blender that can cause frequent render crashes when using this feature ([Reported here: T88811, Jun 3 2021](https://developer.blender.org/T88811)).
 
 The motion blur data on the liquid surface mesh can also be [[exported to an Alembic (.abc) cache|Alembic-Export-Support]]. Blender will export this data automatically if the data is detected.
 
