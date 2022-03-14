@@ -406,8 +406,6 @@ Estimated cache size: 17.70 GB.<br>
 
 # Attribute and Motion Blur Examples
 
-_Coming soon in FLIP Fluids 1.3.0_
-
 The following scenes provide simple and quick demonstrations for how to use Blender's recent attribute features in applications such as motion blur rendering, attribute based shading, and for use in geometry nodes. The features used in these example files require an installation of Blender 3.1 or later.
 
 These scenes focus on attribute setups for whitewater particles, but the same concepts apply to the liquid surface. Each scene contains detailed notes on the set up.
