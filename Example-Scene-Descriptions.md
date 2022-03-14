@@ -410,6 +410,8 @@ The following scenes provide simple and quick demonstrations for how to use Blen
 
 These scenes focus on attribute setups for whitewater particles, but the same concepts apply to the liquid surface. Each scene contains detailed notes on the set up.
 
+Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Settings]] for more information on attributes and the FLIP Fluids addon.
+
 ## 0_whitewater-basic_pointcloud.blend
 
 <table>
