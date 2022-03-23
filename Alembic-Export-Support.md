@@ -2,7 +2,7 @@ Exporting to the Alembic (.abc) cache can be useful for archiving simulation dat
 
 ## How to export to an Alembic (.abc) cache
 
-The FLIP Fluids simulation meshes can then be exported through the Blender topbar with **_Blender > File > Export > Alembic (.abc)_**.
+The FLIP Fluids simulation meshes can be exported through the Blender topbar with **_Blender > File > Export > Alembic (.abc)_**.
 
 ### Alembic export in Blender 2.8x
 
