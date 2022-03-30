@@ -10,7 +10,7 @@
     - Bug Fix: Fixed issue where Force Field Resolution setting could change upon reloading a .blend file.
     - Bug Fix: Fixed macOS/Linux UI issue where the copy render command operator would not be selectable.
     - Improvement: The Initialize Motion Blur operator will now generate a geometry node group that will inherit the material set on the fluid surface so that the material does not need to be set manually.
-        - This uses the [https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/material/set_material_index.html] geometry node.
+        - This uses the [Set Material Index](https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/material/set_material_index.html) geometry node.
         - This node is not yet supported for whitewater objects (pointclouds) and you will need to set the material in the geometry node modifier manually.
     - UI: Added user-friendly error popup hint if a KeyError: 'advanced' error is encountered upon starting a bake. 
         - This error means that either the FLIP Fluids addon version is not compatible with Blender or if Blender was not restarted to complete installation.
