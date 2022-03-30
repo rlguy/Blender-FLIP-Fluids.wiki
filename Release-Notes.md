@@ -3,6 +3,19 @@
 
 ## Stable Releases
 
+- **version 1.3.1 (Mar 30 2022)**
+    - FLIP Fluids version 1.3.1 is a small update the mainly includes an important [Sheeting Effects Feature](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#sheeting-effects) fix and a few other small changes.
+    - Bug Fix: Fixed issue where sheeting thickness value displayed in the UI did not match the value used when running a simulation. 
+        - This resulted in the sheeting feature generating splashes that were too thick and could add more liquid to the simulation than necessary.
+    - Bug Fix: Fixed issue where Force Field Resolution setting could change upon reloading a .blend file.
+    - Bug Fix: Fixed macOS/Linux UI issue where the copy render command operator would not be selectable.
+    - Improvement: The Initialize Motion Blur operator will now generate a geometry node group that will inherit the material set on the fluid surface so that the material does not need to be set manually.
+        - This uses the [https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/material/set_material_index.html] geometry node.
+        - This node is not yet supported for whitewater objects (pointclouds) and you will need to set the material in the geometry node modifier manually.
+    - UI: Added user-friendly error popup hint if a KeyError: 'advanced' error is encountered upon starting a bake. 
+        - This error means that either the FLIP Fluids addon version is not compatible with Blender or if Blender was not restarted to complete installation.
+    - UI: Removed forgotten 'debugging text' from UI and command line output.
+    - UI: Command line output and UI have been updated to include the Blender timeline frame number of the simulation.
 - **version 1.3.0 (Mar 11 2022)**
     - Blender 3.1 Compatibility: FLIP Fluids version 1.3.0 adds official compatibility support for Blender 3.1.
         - Blend File Compatibility: .blend files created in Blender 3.0 using FLIP Fluids 1.2.1 should be compatible in Blender 3.1 using FLIP Fluids 1.3.0.
@@ -495,8 +508,10 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.3.x, which correspond to the stable FLIP Fluids Version 1.3.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.3.2 (Mar 30 2022)**
+    - This experimental release corresponds with the stable 1.3.1 release and contains minimal changes. Refer to the 1.3.1 release notes.
 - **version 9.3.1 (Mar 11 2022)**
-    - This experimental release corresponds with the stable 1.3.0 release and contains minimal changes. Refer to the 1.2.0 release notes.
+    - This experimental release corresponds with the stable 1.3.0 release and contains minimal changes. Refer to the 1.3.0 release notes.
 
 ### Experimental Versions 9.2.x
 
