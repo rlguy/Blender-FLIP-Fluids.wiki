@@ -174,7 +174,7 @@ Use these operators to quickly organize your FLIP Fluid objects and simulation m
 
 ### Command Line Tools
 
-These are my favorite tools! The most stable way to bake and render a simulation or scene in Blender is through the command line. Baking and rendering from the command line bypasses the need for Blender to load and manage the viewport and graphical interface. This reduces RAM usage and improves stability since potential conflicts with the interface are eliminated. Baking and rendering from the command line can also be faster! 
+These are our favorite tools! The most stable way to bake and render a simulation or scene in Blender is through the command line. Baking and rendering from the command line bypasses the need for Blender to load and manage the viewport and graphical interface. This reduces RAM usage and improves stability since potential conflicts with the interface are eliminated. Baking and rendering from the command line can also be faster! 
 
 However, if you are not familiar with the command line, this can be intimidating or complicated. Our command line operators help automate the process of launching a simulation baking or rendering task as easy as possible. The command line rendering tool doesn't just apply for a FLIP Fluids simulation, you can use these operators in other scenes too!
 
