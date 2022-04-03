@@ -185,7 +185,7 @@ See these steps for troubleshooting this issue:
 
 ![stats_panel_geometry](http://rlguy.com/blender_flip_fluids/images/wiki_general/stats_panel_geometry.jpg)
 
-If there is no geometry generated when there should be, there may be issues unrelated to rendering. If you are still experiencing issues, feel free to contact us a support@flipfluids.com for [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]].
+If there is no geometry generated when there should be, there may be issues unrelated to rendering. If you are still experiencing issues, feel free to contact us at support@flipfluids.com for [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]].
 
 ---
 
