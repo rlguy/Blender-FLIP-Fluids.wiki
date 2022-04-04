@@ -28,6 +28,7 @@ Our goal is to improve on many aspects of the built-in Blender fluid simulator s
       * [[Display|Domain Display Settings]]
       * [[Surface|Domain Surface Settings]]
       * [[Whitewater|Domain Whitewater Settings]]
+      * [[Attributes|Domain-Attributes-and-Data-Settings]]
       * [[World|Domain World Settings]]
       * [[Materials|Domain Material Settings]]
       * [[Advanced|Domain Advanced Settings]]
