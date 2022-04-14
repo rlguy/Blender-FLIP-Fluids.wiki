@@ -33,6 +33,7 @@ The base price of the FLIP Fluids addon across all marketplaces is $76 USD. Ther
 **Current Sales: Spring Sale 2022** 
 - [25% off on The Blender Market](https://blendermarket.com/products/flipfluids) during April 13th - April 18th.
 - [25% off on Gumroad](https://flipfluids.gumroad.com/l/flipfluids) during April 13th - April 18th.
+- [25% off on FlippedNormals](https://flippednormals.com/downloads/the-flip-fluids-addon-for-blender/ref/FLIPFluids/) during April 13th - April 18th.
 
 ### Can the product be transferred between marketplaces?
 
