@@ -23,6 +23,9 @@ If you are new to FLIP Fluids or Blender 2.8+, start with this series! Further v
 <tr>
 <td width="45%"><a href="https://youtu.be/NjV9C2NZy6c"><b>Solving 5 Common Issues</b></a></td><td>We've gathered five of the most common issues that are faced when using our FLIP Fluids addon and show you how to solve them: volume loss, mesh flickering, finding the helper menu, small inflows not generating liquid, how to turn an inflow on/off, and more tips and tricks!</a></td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/bXhMpzERHpk"><b>Episode 4: Mastering Force Fields</a></b></td><td>In this episode you will learn how to manipulate gravity, let fluid flow along a path, generate a whirlpool, and more using our point, surface, volume, and curve guided force fields!</td>
+</tr>
 </table>
 
 Please subscribe to our new [FLIP Fluids YouTube Channel](https://www.youtube.com/c/flipfluids)!
