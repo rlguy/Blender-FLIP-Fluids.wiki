@@ -3,6 +3,7 @@ Want to try the FLIP Fluids addon before buying the [full marketplace product](h
 ### Limitations
 
 - Simulation meshes are watermarked with _FLIP Fluids Demo_ text
+    - Note: the watermark of the demo is baked directly into the simulation meshes. If you install the full version of the addon and load a simulation cache created with the demo version, you will need to re-bake the simulation to remove the watermark.
 
 ### Getting Started
 
