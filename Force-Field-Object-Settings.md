@@ -144,6 +144,25 @@ A **Surface Force** directs fluid towards or away from the surface of an object 
 
 A **Surface Force** object must be created from a Blender Mesh object. The surface force mesh object may contain [[non-manifold geometry|Manifold-Meshes]], such as a planar mesh. The surface force mesh is allowed to contain changing topology between frames.
 
+#### Enabled Sides
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Front</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable force field on the front-facing polygons. This is the side where face normals point outwards.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Back</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable force field on the back-facing polygons. This is the side opposite of the face normal.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Edge</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable force field on planar edges. These are the edges of the surface that are not connected to any other polygons. Must have either one of <i>Back</i> or <i>Front<i> sides enabled for edge attraction to be enabled.<br> <b>Tip:</b> Disable this option if you want the fluid to be attracted to the surface while still being able to flow off the edges of the surface. This option is similar to the <i>Curve Guide Force</i> object <i>Endcaps</i> option.</sub></td>
+  </tr>
+</table>
+
+#### Anti Gravity
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Gravity Scale</sub></b></td>
