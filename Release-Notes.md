@@ -508,6 +508,22 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.3.x, which correspond to the stable FLIP Fluids Version 1.3.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.3.3 (May 25 2022)**
+    - Blender 3.2 and 3.3 Compatibility: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and Blender 3.2 and 3.3.
+    - Added: Functionality to the _Surface Force Field_ object for selectively generating force vector fields based on front/backfacing triangle direction as well as against planar edges ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Force-Field-Object-Settings#enabled-sides)). Notes:
+        - Enabled Sides: Front - Enable force field on the front-facing polygons. This is the side where face normals point outwards.
+        - Enabled Sides: Back - Enable force field on the back-facing polygons. This is the side opposite of the face normal.
+        - Enabled Sides: Edge - Enable force field on planar edges. These are the edges of the surface that are not connected to any other polygons. Must have either one of _Back_ or _Front_ sides enabled for edge attraction to be enabled. Tip: Disable this option if you want the fluid to be attracted to the surface while still being able to flow off the edges of the surface.
+    - Bug Fix: Added optimizations to prevent the addon from slowing down the Blender UI when the addon is not in use ([issue #582](https://github.com/rlguy/Blender-FLIP-Fluids/issues/582)).
+    - Bug Fix: Fixed issue where surface/whitewater motion blur could be rendered incorrectly on the first frame of an animation.
+    - Bug Fix: Fixed possible AttributeError that could be triggered when deleting an object when a domain is present in the scene.
+    - Bug Fix: Fixed issues where cache paths saved on Windows may not load on macOS/Linux due to backslashes in filepath.
+    - Bug Fix: Fixed error that could be triggered when using the _Create Domain_ operator when a thin object is selected.
+    - Bug Fix: Fixed issue where _Create Domain_ operator could automatically adjust resolution too high for force fields that are allowed to be planar surface or points.
+    - Bug Fix: Fixed issue where resuming a simulation could resume with incorrect _Source ID_ attribute values on the fluid surface.
+    - UI: The _Select Domain_ operator will now still be accessible when the _Helper > Select Objects_ panel is collapsed.
+    - UI: Added a _Restart Required_ warning to the FLIP Fluids sidebar menu to prevent user from setting up a simulation and triggering errors before installation is complete.
+    - UI: Expanded _Obstacle > Inverse_ option tooltip to improve on explaining what this option does ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Inverse-Workflow)).
 - **version 9.3.2 (Mar 30 2022)**
     - This experimental release corresponds with the stable 1.3.1 release and contains minimal changes. Refer to the 1.3.1 release notes.
 - **version 9.3.1 (Mar 11 2022)**
