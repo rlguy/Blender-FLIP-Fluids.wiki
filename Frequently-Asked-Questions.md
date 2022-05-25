@@ -80,6 +80,8 @@ Over the past year since it's official release, Blender Mantaflow has come a lon
 
 Many of the aspects described in the topic below are still relevant reasons why our FLIP Fluids addon remains one of the [Blender Market's best selling products](https://blendermarket.com/products?sort_sales=desc) and a popular choice as a liquid simulation tool for Blender.
 
+_**Update:** The most recent weekly report from the Mantaflow maintainer was posted in September 2021 ([view report here](https://wiki.blender.org/wiki/User:Sebbas/Reports/2021#September_06_-_10)). According to a Blender developer, the Mantaflow fluid simulator currently has no active developer and current bugs will be marked as Known Issues ([developer comment here](https://developer.blender.org/T77170#1354402) | [known issues here](https://developer.blender.org/maniphest/query/23lZtvwLxSu_/#R))._
+
 #### What are the benefits to your FLIP Fluids addon, compared to Blender's new built in Mantaflow solver?
 
 Paraphrased from this [Twitter thread](https://twitter.com/MasonBlender/status/1228761234855485440) (February 15, 2020).
