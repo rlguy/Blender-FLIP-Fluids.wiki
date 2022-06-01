@@ -178,6 +178,8 @@ These are our favorite tools! The most stable way to bake and render a simulatio
 
 However, if you are not familiar with the command line, this can be intimidating or complicated. Our command line operators help automate the process of launching a simulation baking or rendering task as easy as possible. The command line rendering tool doesn't just apply for a FLIP Fluids simulation, you can use these operators in other scenes too!
 
+#### Command Line Bake
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Launch Bake (Windows OS only)</sub></b></td>
@@ -189,13 +191,22 @@ However, if you are not familiar with the command line, this can be intimidating
     <td align="left"  width="600px"><sub>Click to copy the command line baking command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the baking task. You will need to save your .blend file before running this command. This feature is supported on Windows/MacOS/Linux.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Lauch Render (Windows OS only)</sub></b></td>
+    <td align="right" width="200"><b><sub>Render After Bake</sub></b></td>
+    <td align="left"  width="600px"><sub>When enabled, automatically start a command line animation render after the command line bake process is completed. This option also offers a selection between a normal command line render or to launch a frame by frame batch file render.</sub></td>
+  </tr>
+</table>
+
+#### Command Line Animation Render
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Launch Render (Windows OS only)</sub></b></td>
     <td align="left"  width="600px"><sub>Automatically launch a new command line window and start rendering the scene. You will need to save your .blend file before running this operator. Any unsaved changes will not take effect in the command line render. After launching the render, you may close Blender and the render will keep running.<br>
 <b><i>Notes:</i></b> Depending on system security settings, this automatic command line rendering feature may be considered a security risk and may not start. If this is the case, see the documentation below on copying the rendering command and starting the command line render manually.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Copy Render Command</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to copy the command line rendering command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the rendering task. You will need to save your .blend file before running this command. This feature is supported on Windows/MacOS/Linux.</sub></td>
+    <td align="left"  width="600px"><sub>Click to copy the command line animation rendering command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the rendering task. You will need to save your .blend file before running this command. This feature is supported on Windows/MacOS/Linux.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Generate Batch File (Windows OS only)</sub></b></td>
@@ -211,6 +222,29 @@ However, if you are not familiar with the command line, this can be intimidating
   <tr>
     <td align="right" width="200"><b><sub>Open Output Folder (Windows OS only)</sub></b></td>
     <td align="left"  width="600px"><sub>(Folder icon) Open the render output folder in your Windows filebrowser.</sub></td>
+  </tr>
+</table>
+
+#### Command Line Frame Render
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Launch Frame Render (Windows OS only)</sub></b></td>
+    <td align="left"  width="600px"><sub>Automatically launch a new command line window and begin rendering a single frame. This operator will render the current timeline frame.<br>
+    <i><b>Notes:</b></i> The .blend file should be saved before using this operator in order for render and simulation settings to take effect. However, it is not required to save the .blend file if you are only changing a frame in the timeline or if changing the <i>Open Image After Render</i> or <i>Close CMD Window After Render</i> options. 
+        Depending on system security settings, this automatic command line rendering feature may be considered a security risk and may not start. If this is the case, see the documentation below on copying the rendering command and starting the command line render manually.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Copy Render Command</sub></b></td>
+    <td align="left"  width="600px"><sub>Click to copy the command line single frame rendering command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the rendering task. You will need to save your .blend file before running this command. This feature is supported on Windows/MacOS/Linux.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Open Image After Render (Windows OS only)</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, the command line script will automatically open the image using the default image program of your OS after the render is completed.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Close CMD Window After Render (Windows OS only)</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, the command line window will be automatically closed after the render is completed.</sub></td>
   </tr>
  </table>
 
