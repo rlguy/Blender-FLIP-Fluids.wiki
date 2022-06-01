@@ -508,6 +508,26 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.3.x, which correspond to the stable FLIP Fluids Version 1.3.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.3.4 (Jun 01 2022)**
+    - This experimental version is a release candidate for the next stable FLIP Fluids version 1.4.0 to be released shortly before the release of Blender 3.2 (June 8th 2022).
+    - Blender 3.2 and 3.3 Compatibility: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and Blender 3.2 and 3.3.
+    - Added: _Render After Bake_ option to the [Helper > Command Line Tools](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools) sidebar to automatically start a command line animation render after the command line bake process is completed.
+        - This option offers a selection between a normal command line render or to launch a frame by frame batch file render.
+        - Automatically launching the command line process is supported on Windows only. For MacOS/Linux, the _Copy Bake Command_ operator can be used to copy the command to the clipboard so that it can be manually pasted in a terminal window.
+    - Added: _Launch Frame Render_ option to the [Helper > Command Line Tools](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools) sidebar to automatically launch a command line render for a single frame.
+        - This operator will render the current timeline frame.
+        - If the _Open Image After Render_ option is enabled, the command line script will automatically open the image using the default image program of your OS after the render is completed.
+        - If the _Close CMD Window After Render_ option is enabled, the command line window will be automatically closed after the render is completed.
+        - The .blend file should be saved before using this operator in order for render and simulation settings to take effect. However, it is not required to save the .blend file if you are only changing a frame in the timeline or if changing the two above settings.
+        - This operator is supported on Windows only. For MacOS/Linux, the _Copy Render Command_ operator can be used to copy the command to the clipboard so that it can be manually pasted in a terminal window. The above two options are not supported on MacOS/Linux.
+    - Added: Age and Color surface attribute blending options to the [FLIP Fluid Surface > Geometry Attributes](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings#surface-attributes) menu.
+        - These options control the amount of smoothing when blending the Age or Color attributes during simulation. Higher values result in smoother attribute transitions at the cost of simulation performance. The blending value represents the blending radius in number of voxels.
+    - Bug Fix: Fixed issue where generated surface attribute data could be incorrect on the under-side of the surface mesh, or in the direction that the liquid was flowing.
+    - Change: The generated batch file render window will no longer close after completing the render.
+    - Change: The [Helper > Initialize Motion Blur](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#geometry-node-tools) sidebar operator will now generate a separate geometry node group for each whitewater particle type (foam/bubble/spray/dust) instead of a single group.
+        - Note: if using this operator on a simulation set up where you had used this operator previously, you may want to check for duplicate geometry node groups in the modifiers panel and delete the old one.
+    - Change: The [FLIP Fluid World > Viscosity Accuracy](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#viscosity) now has a soft maximum value of 4. The value can still be manually set up to a maximum of 6, but we would in general not recommend setting this value above 4 in any case as there are greatly diminishing returns in visual accuracy.
+    - Improvement: Age and Color attribute generation is now optimized and multithreaded.
 - **version 9.3.3 (May 25 2022)**
     - Blender 3.2 and 3.3 Compatibility: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and Blender 3.2 and 3.3.
     - Added: Functionality to the _Surface Force Field_ object for selectively generating force vector fields based on front/backfacing triangle direction as well as against planar edges ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Force-Field-Object-Settings#enabled-sides)). Notes:
