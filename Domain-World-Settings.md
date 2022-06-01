@@ -134,6 +134,10 @@ Some force fields can be computationally intensive to compute and add a signific
 <b><i>NOTE:</i></b> The viscosity value does not correspond to any real-life physical quantity. It is just a number that specifies the amount of viscosity.<br>
 <b><i>TIP:</i></b> The viscosity method is highly accurate for high viscosity fluids that buckle and coil and this level of accuracy will increase simulation time. For very low viscosity or thin fluids, enabling the viscosity solver can be overkill. A trick to bypass the solver for very low viscosity fluids is to instead increase the [[PIC/FLIP Ratio setting in the Advanced Panel|Domain-Advanced-Settings#simulation-stability]]. This will lower the accuracy of the simulation which naturally results in a more viscous looking fluid. Try comparing the default value of 0.05 with a value of 1.0 to get an idea for how this changes the behaviour of the fluid.</sub></td>
   </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Accuracy</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of accuracy of the viscosity solver. Decrease to speed up baking at the cost of viscosity accuracy. Increase to improve accuracy at the cost of baking speed. High viscosity thick or stiff fluids benefit the most from increasing accuracy. Low viscosity thin fluids can often work well at the lowest accuracy. Setting above a value of 4 may have greatly diminishing returns on improvement and is not recommended.</sub></td>
+  </tr>
 </table>
 
 ## Surface Tension
@@ -148,7 +152,8 @@ Some force fields can be computationally intensive to compute and add a signific
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Accuracy</sub></b></td>
-    <td align="left"  width="600px"><sub>Amount of accuracy when calculating surface tension. Increasing accuracy will produce more accurate simulation results and can help eliminating surface 'oscillation' artifacts but will require more simulation substeps which will lead to longer baking times.</sub></td>
+    <td align="left"  width="600px"><sub>Amount of accuracy when calculating surface tension. Increasing accuracy will produce more accurate simulation results and can help eliminating surface 'oscillation' artifacts but will require more simulation substeps which will lead to longer baking times.<br>
+    <b><i>TIP:</i></b> The amount of accuracy required for a smooth surface tends to increase as the amount of surface tension increases. For high surface tension effects, you may need to increase this value to 100% in order to reduce surface artifacts.</sub></td>
   </tr>
     <tr>
     <td align="right" width="200"><b><sub>Surface Tension Solver</sub></b></td>
