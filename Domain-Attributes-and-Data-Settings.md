@@ -45,9 +45,17 @@ Surface Attributes
     <td align="left"  width="600px"><sub>Generate fluid age attributes for the fluid surface. After baking, the age values (in seconds) can be accessed in Blender using the name <b><i>flip_age</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. Fluid is spawned with an initial age of 0.0 and increases according to time within the simulation.</sub></td>
   </tr>
   <tr>
+    <td align="right" width="200"><b><sub>Age Attribute Blending</sub></b></td>
+    <td align="left"  width="600px"><sub>Control the amount of smoothing when blending the Age attribute during simulation. Higher values result in smoother attribute transitions at the cost of simulation performance. The blending value represents the blending radius in number of voxels.</sub></td>
+  </tr>
+  <tr>
     <td align="right" width="200"><b><sub>Generate Color Attributes</sub></b></td>
     <td align="left"  width="600px"><sub>Generate fluid color attributes for the fluid surface. Each Inflow/Fluid object can be set to assign color to the generated fluid. After baking, the color values (RGB, each in range 0.0 - 1.0) can be accessed in Blender using the name <b><i>flip_color</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Color</i></b> output.<br>
     This feature is currently experimental/incomplete and applications may be limited. Useful only for very basic varying color liquid effects. Best used when there are smooth transitions of color.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Color Attribute Blending</sub></b></td>
+    <td align="left"  width="600px"><sub>Control the amount of smoothing when blending the Color attribute during simulation. Higher values result in smoother attribute transitions at the cost of simulation performance. The blending value represents the blending radius in number of voxels.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Generate Source ID Attributes</sub></b></td>
