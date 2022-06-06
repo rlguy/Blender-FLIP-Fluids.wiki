@@ -208,7 +208,7 @@ Estimated bake time: 11h30m run on an Intel i7-7700 @ 3.60GHz CPU at a final res
 
 # Force Field Examples
 
-The following scenes showcase the [[FLIP Fluids force field feature set|Force-Field-Object-Settings]] first introduced in version 1.0.9. These scenes are only compatible with Blender 2.82+ (and 2.90).
+The following scenes showcase the [[FLIP Fluids force field feature set|Force-Field-Object-Settings]] first introduced in version 1.0.9. These scenes are only compatible with Blender 2.82 or later.
 
 All force field example scenes contain detailed notes about the simulation setup and settings.
 
