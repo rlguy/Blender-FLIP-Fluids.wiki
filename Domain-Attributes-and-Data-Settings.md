@@ -45,22 +45,38 @@ Surface Attributes
     <td align="left"  width="600px"><sub>Generate fluid age attributes for the fluid surface. After baking, the age values (in seconds) can be accessed in Blender using the name <b><i>flip_age</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. Fluid is spawned with an initial age of 0.0 and increases according to time within the simulation.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Age Attribute Blending</sub></b></td>
-    <td align="left"  width="600px"><sub>Control the amount of smoothing when blending the Age attribute during simulation. Higher values result in smoother attribute transitions at the cost of simulation performance. The blending value represents the blending radius in number of voxels.</sub></td>
+    <td align="right" width="200"><b><sub>Age Attribute Smoothing</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of smoothing when transferring the age attribute to the surface mesh. Higher values result in smoother attribute transitions at the cost of simulation performance. The smoothing value represents the search radius for nearby particles in number of voxels.</sub></td>
   </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate Source ID Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid source identifiers for the fluid surface. Each Inflow/Fluid object can be set to assign a source ID value to the generated fluid. After baking, the ID values (integers) can be accessed in Blender using the name <b><i>flip_source_id</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.<br>
+    This feature is currently experimental/incomplete and applications may be limited. Useful for identifying liquid that spawns from different sources, but may not be useful for situations where the liquid mixes. This feature may be removed in future addon versions.</sub></td>
+  </tr>
+  </table>
+
+  <table>
   <tr>
     <td align="right" width="200"><b><sub>Generate Color Attributes</sub></b></td>
     <td align="left"  width="600px"><sub>Generate fluid color attributes for the fluid surface. Each Inflow/Fluid object can be set to assign color to the generated fluid. After baking, the color values (RGB, each in range 0.0 - 1.0) can be accessed in Blender using the name <b><i>flip_color</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Color</i></b> output.<br>
     This feature is currently experimental/incomplete and applications may be limited. Useful only for very basic varying color liquid effects. Best used when there are smooth transitions of color.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Color Attribute Blending</sub></b></td>
-    <td align="left"  width="600px"><sub>Control the amount of smoothing when blending the Color attribute during simulation. Higher values result in smoother attribute transitions at the cost of simulation performance. The blending value represents the blending radius in number of voxels.</sub></td>
+    <td align="right" width="200"><b><sub>Color Attribute Smoothing</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of smoothing when transferring the age attribute to the surface mesh. Higher values result in smoother attribute transitions at the cost of simulation performance. The smoothing value represents the search radius for nearby particles in number of voxels.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Generate Source ID Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate fluid source identifiers for the fluid surface. Each Inflow/Fluid object can be set to assign a source ID value to the generated fluid. After baking, the ID values (integers) can be accessed in Blender using the name <b><i>flip_source_id</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.<br>
-    This feature is currently experimental/incomplete and applications may be limited. Useful for identifying liquid that spawns from different sources, but may not be useful for situations where the liquid mixes.</sub></td>
+    <td align="right" width="200"><b><sub>Enable Mixing</sub></b></td>
+    <td align="left"  width="600px"><sub>Simulate basic color mixing. If enabled, particles will absorb color attributes from nearby particles. If disabled, particles will hold a static color value that does not change.<br>
+    <i><b>Notes:</b></i> This feature mixes colors using RGB additive blending, which is not physically accurate. Due to this, colors may not mix accurately compared to real-life color mixing such as paints. For example, mixing blue and yellow paint results in a green tone, but with RGB additive mixing this results in a shade of grey. RGB mixing can still produce acceptable results if the selected colors are closer or next to each other on the color wheel, such as Red/Orange/Yellow or Blue/Light-Blue. Colors that are on opposite sides will not mix well and will average to the center of the wheel to result in a shade of grey.<br> <b>We are looking at solutions for physically accurate color blending and this will arrive in a later update</b>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Mix Rate</sub></b></td>
+    <td align="left"  width="600px"><sub>Controls how quickly particles will absorb color from nearby particles. Higher values will cause colors to mix and spread more quickly. Lower values will cause colors to mix and spread more slowly.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Mix Radius</sub></b></td>
+    <td align="left"  width="600px"><sub>Radius in which a particle can absorb color from nearby particles. Increasing this value can result in smoother mixing transitions at the cost of simulation performance. This value is the search radius of nearby particles in number of voxels.</sub></td>
   </tr>
 <table>
 
