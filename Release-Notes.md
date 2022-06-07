@@ -3,6 +3,55 @@
 
 ## Stable Releases
 
+- **version 1.4.0 (Jun 07 2022)**
+    - Blender 3.2 Compatibility: FLIP Fluids version 1.4.0 adds official compatibility support for Blender 3.2.
+        - Blend File Compatibility: .blend files created in Blender 3.1 using FLIP Fluids 1.3.0 or 1.3.1 should be compatible in Blender 3.2 using FLIP Fluids 1.4.0.
+    - Blender 3.3 Compatibility: At this moment there are no known compatibility issues between FLIP Fluids 1.4.0 and Blender 3.3, but this may change as Blender 3.3 develops. Issues related to Blender 3.3 compatibility can be reported and tracked in this thread: [issue #581](https://github.com/rlguy/Blender-FLIP-Fluids/issues/581).
+    - **Important notes:** The attribute and motion blur features contained in this release are currently considered _unstable_ due to a bug in Blender that can cause frequent render crashes.
+        - The bug is reported here: [T88811](https://developer.blender.org/T88811).
+        - [Rendering from the command line](Rendering-from-the-Command-Line) is necessary to fully prevent render crashes when using these features.
+        - These features are currently hidden from the UI. To unhide these features, enable the [Developer Tools](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Preferences-Menu-Settings#experimental-and-debug-tools) option in the FLIP Fluids Addon Preferences Menu.
+        - Refer to the [Domain Attributes Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings) for more details.
+    - Added: Age and Color surface attribute smoothing options to the [FLIP Fluid Surface > Geometry Attributes](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings#surface-attributes) menu.
+        - These options control the amount of smoothing when transferring the Age/Color attribute to the surface mesh. Higher values result in smoother attribute transitions at the cost of simulation performance. The smoothing value represents the search radius for nearby particles in number of voxels.
+    - Added: Features for basic Color attribute mixing ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings#surface-color-attributes-and-color-attribute-mixing)).
+        - Enable Mixing: Simulate basic color mixing. If enabled, particles will absorb color attributes from nearby particles. If disabled, particles will hold a static color value that does not change.
+            - Notes: This feature mixes colors using RGB additive blending, which is not physically accurate. Due to this, colors may not mix accurately compared to real-life color mixing such as paints. For example, mixing blue and yellow paint results in a green tone, but with RGB additive mixing this results in a shade of grey. RGB mixing can still produce acceptable results if the selected colors are closer or next to each other on the color wheel, such as Red/Orange/Yellow or Blue/Light-Blue. Colors that are on opposite sides will not mix well and will average to the center of the wheel to result in a shade of grey.
+            - We are looking at solutions for physically accurate color blending and this will arrive in a later update.
+        - Mix Rate: Controls how quickly particles will absorb color from nearby particles. Higher values will cause colors to mix and spread more quickly. Lower values will cause colors to mix and spread more slowly.
+        - Mix Radius: Radius in which a particle can absorb color from nearby particles. Increasing this value can result in smoother mixing transitions at the cost of simulation performance. This value is the search radius of nearby particles in number of voxels.
+    - Added: Functionality to the _Surface Force Field_ object for selectively generating force vector fields based on front/backfacing triangle direction as well as against planar edges ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Force-Field-Object-Settings#enabled-sides)). Notes:
+        - Enabled Sides: Front - Enable force field on the front-facing polygons. This is the side where face normals point outwards.
+        - Enabled Sides: Back - Enable force field on the back-facing polygons. This is the side opposite of the face normal.
+        - Enabled Sides: Edge - Enable force field on planar edges. These are the edges of the surface that are not connected to any other polygons. Must have either one of _Back_ or _Front_ sides enabled for edge attraction to be enabled. Tip: Disable this option if you want the fluid to be attracted to the surface while still being able to flow off the edges of the surface.
+    - Added: _Render After Bake_ option to the [Helper > Command Line Tools](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools) sidebar to automatically start a command line animation render after the command line bake process is completed.
+        - This option offers a selection between a normal command line render or to launch a frame by frame batch file render.
+        - Automatically launching the command line process is supported on Windows only. For MacOS/Linux, the _Copy Bake Command_ operator can be used to copy the command to the clipboard so that it can be manually pasted in a terminal window.
+    - Added: _Launch Frame Render_ option to the [Helper > Command Line Tools](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools) sidebar to automatically launch a command line render for a single frame.
+        - This operator will render the current timeline frame.
+        - If the _Open Image After Render_ option is enabled, the command line script will automatically open the image using the default image program of your OS after the render is completed.
+        - If the _Close CMD Window After Render_ option is enabled, the command line window will be automatically closed after the render is completed.
+        - The .blend file should be saved before using this operator in order for render and simulation settings to take effect. However, it is not required to save the .blend file if you are only changing a frame in the timeline or if changing the two above settings.
+        - This operator is supported on Windows only. For MacOS/Linux, the _Copy Render Command_ operator can be used to copy the command to the clipboard so that it can be manually pasted in a terminal window. The above two options are not supported on MacOS/Linux.
+    - Bug Fix: Fixed error messages due to compatibility issues when using the addon in Blender 3.2.
+    - Bug Fix: Fixed crash that could occur when exporting animated simulation objects in Blender 3.2.
+    - Bug Fix: Fixed issue where generated surface attribute data could be incorrect on the under-side of the surface mesh, or in the direction that the liquid was flowing.
+    - Bug Fix: Fixed issue where surface/whitewater motion blur could be rendered incorrectly on the first frame of an animation.
+    - Bug Fix: Fixed possible AttributeError that could be triggered when deleting an object when a domain is present in the scene.
+    - Bug Fix: Fixed issues where cache paths saved on Windows may not load on macOS/Linux due to backslashes in filepath.
+    - Bug Fix: Fixed error that could be triggered when using the _Create Domain_ operator when a thin object is selected.
+    - Bug Fix: Fixed issue where _Create Domain_ operator could automatically adjust resolution too high for force fields that are allowed to be planar surface or points.
+    - Bug Fix: Fixed issue where resuming a simulation could resume with incorrect _Source ID_ attribute values on the fluid surface.
+    - Change: The generated batch file render window will no longer close after completing the render.
+    - Change: The [Helper > Initialize Motion Blur](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#geometry-node-tools) sidebar operator will now generate a separate geometry node group for each whitewater particle type (foam/bubble/spray/dust) instead of a single group.
+        - Note: if using this operator on a simulation set up where you had used this operator previously, you may want to check for duplicate geometry node groups in the modifiers panel and delete the old one.
+    - Change: The [FLIP Fluid World > Viscosity Accuracy](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#viscosity) now has a soft maximum value of 4. The value can still be manually set up to a maximum of 6, but we would in general not recommend setting this value above 4 in any case as there are greatly diminishing returns in visual accuracy.
+    - Improvement: Age and Color attribute generation is now optimized and multithreaded.
+    - Improvement: Added optimizations to prevent the addon from slowing down the Blender UI when the addon is not in use ([issue #582](https://github.com/rlguy/Blender-FLIP-Fluids/issues/582)).
+    - UI: The _Select Domain_ operator will now still be accessible when the _Helper > Select Objects_ panel is collapsed.
+    - UI: Added a _Restart Required_ warning to the FLIP Fluids sidebar menu to prevent user from setting up a simulation and triggering errors before installation is complete.
+    - UI: Expanded _Obstacle > Inverse_ option tooltip to improve on explaining what this option does ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Inverse-Workflow)).
+    - UI: Updated inline UI documentation links for when the [Preferences > UI Options > Display Documentation Links in UI](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Preferences-Menu-Settings#ui-options) option is enabled.
 - **version 1.3.1 (Mar 30 2022)**
     - FLIP Fluids version 1.3.1 is a small update the mainly includes an important [Sheeting Effects Feature](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#sheeting-effects) fix and a few other small changes.
     - Bug Fix: Fixed issue where sheeting thickness value displayed in the UI did not match the value used when running a simulation. 
@@ -503,6 +552,13 @@
 ## Experimental Releases
 
 Experimental releases will give you access to the latest updates and features, but these builds may contain bugs and lack documentation. Please let us know what you think of the experimental builds or notice any problems, we love to hear your feedback! 
+
+### Experimental Versions 9.4.x
+
+Release notes for experimental version 9.4.x, which correspond to the stable FLIP Fluids Version 1.4.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
+
+- **version 9.4.1 (Jun 07 2022)**
+    - This experimental release corresponds with the stable 1.4.0 release and contains minimal changes. Refer to the 1.4.0 release notes.
 
 ### Experimental Versions 9.3.x
 
