@@ -55,6 +55,8 @@ Surface Attributes
   </tr>
   </table>
 
+  ##### Surface Color Attributes and Color Attribute Mixing
+
   <table>
   <tr>
     <td align="right" width="200"><b><sub>Generate Color Attributes</sub></b></td>
