@@ -84,7 +84,7 @@ Surface Attributes
 
 ### Surface Attribute Limitations
 
-The following surface attributes are not currently supported when using the [[sheeting effects feature|Domain-World-Settings#sheeting-effects]]: **Age**, **Color**, **Source ID**.
+The following surface attributes are not currently supported when using the [[sheeting effects feature|Domain-World-Settings#sheeting-effects]]: **Source ID**.
 
 Whitewater Attributes
 ---
