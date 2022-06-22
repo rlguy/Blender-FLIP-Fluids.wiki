@@ -4,7 +4,7 @@ This page documents the current status of motion blur support.
 
 FLIP Fluids motion blur rendering is not completely supported due to limitations of the Blender software.
 
-As of [FLIP Fluids 1.3.0 (11-MAR-2022)](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Release-Notes) and Blender 3.1, motion blur rendering on both the fluid surface and whitewater particles are supported as experimental features. Refer to the [Attribute and Motion Blur Example Scenes](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions#attribute-and-motion-blur-examples) for details on setting up motion blur rendering.
+As of [FLIP Fluids 1.3.0 (11-MAR-2022)](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Release-Notes) and Blender 3.1, motion blur rendering on both the fluid surface and whitewater particles are supported as experimental features. Refer to the [Attribute Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings) and [Attribute and Motion Blur Example Scenes](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions#attribute-and-motion-blur-examples) for details on setting up motion blur rendering.
 
 Rendering of motion blur on the liquid surface and whitewater is currently considered unstable due to a bug in Blender that can cause frequent render crashes when using this feature ([Reported here: T88811, Jun 3 2021](https://developer.blender.org/T88811)).
 
