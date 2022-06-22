@@ -84,7 +84,8 @@ Surface Attributes
 
 ### Surface Attribute Limitations
 
-The following surface attributes are not currently supported when using the [[sheeting effects feature|Domain-World-Settings#sheeting-effects]]: **Source ID**.
+- The following surface attributes are not currently supported when using the [[sheeting effects feature|Domain-World-Settings#sheeting-effects]]: **Source ID**.
+- Surface attributes when the [[Surface > Particle Scale|Domain-Surface-Settings#mesh-generation-quality]] value is greater or less than the default value of 1.0 are not yet supported.
 
 Whitewater Attributes
 ---
