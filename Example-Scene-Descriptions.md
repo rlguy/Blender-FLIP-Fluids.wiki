@@ -412,7 +412,7 @@ These scenes focus on attribute setups for whitewater particles, but the same co
 
 Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Settings]] for more information on attributes and the FLIP Fluids addon.
 
-## 0_whitewater-basic_pointcloud.blend
+## 0_basic_pointcloud.blend
 
 <table>
 <tr>
@@ -436,7 +436,7 @@ allowing for interesting effects.</p>
 </sub></td>
 </table>
 
-## 1_surface_and_whitewater-basic_motion_blur.blend
+## 1_basic_motion_blur.blend
 
 <table>
 <tr>
@@ -452,7 +452,7 @@ render engine.</p>
 </sub></td>
 </table>
 
-## 2_whitewater-velocity_attribute_shader.blend
+## 2_velocity_shader.blend
 
 <table>
 <tr>
@@ -470,7 +470,7 @@ to render the particles with motion blur.</p>
 </sub></td>
 </table>
 
-## 3_whitewater-id_attribute_random_particle_size.blend
+## 3_id_random_point_size.blend
 
 <table>
 <tr>
@@ -486,7 +486,7 @@ This type of feature is only available for the Cycles render engine.</p>
 </sub></td>
 </table>
 
-## 4_whitewater-lifetime_attribute_based_particle_size.blend
+## 4_lifetime_based_point_size.blend
 
 <table>
 <tr>
