@@ -87,7 +87,7 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Developer Tools</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable to unlock features that may be experimental, not yet completed, or considered unstable. Not recommended for production use. Currently these experimental features include surface and whitewater attributes for use in shaders and geometry nodes in Blender 3.1 or later (<a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings">More Info</a>).<br><b><i>Note</i>:<b> Command line rendering is recommended for effects using surface and whitewater attributes. Due to a current bug in Blender (<a href="https://developer.blender.org/T88811">T88811</a>), rendering of attributes can cause render crashes.</sub></td>
+    <td align="left"  width="600px"><sub>Enable to unlock features that may be experimental, not yet completed, or considered unstable. Not recommended for production use. Currently these experimental features include surface and whitewater attributes for use in shaders, geometry nodes, and motion blur in Blender 3.1 or later (<a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings">More Info</a>).<br><b><i>Note</i>:<b> Command line rendering is recommended for effects using surface and whitewater attributes. Due to a current bug in Blender (<a href="https://developer.blender.org/T88811">T88811</a>), rendering of attributes can cause render crashes.</sub></td>
   </tr>
 </table>
 
