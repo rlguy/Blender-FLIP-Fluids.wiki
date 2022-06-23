@@ -87,6 +87,7 @@ Surface Attributes
 - The following surface attributes are not currently supported when using the [[sheeting effects feature|Domain-World-Settings#sheeting-effects]]: **Source ID**.
 - The following surface attributes are not currently supported when using the [[upscale simulation to a higher resolution feature|Domain-Simulation-Settings#upscaling-a-simulation-to-a-higher-resolution]]: **Age**, **Color**, **Source ID**.
 - Surface attributes when the [[Surface > Particle Scale|Domain-Surface-Settings#mesh-generation-quality]] value is greater or less than the default value of 1.0 are not yet supported.
+- Surface attributes are not supported for the surface preview mesh. Only the final surface mesh can hold attribute data.
 
 Whitewater Attributes
 ---
