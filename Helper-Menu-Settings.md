@@ -267,7 +267,7 @@ This section contains operations related to geometry nodes. These features requi
 
 #### Related Documentation:
 - [[Domain Attributes Documentation|Domain-Attributes-and-Data-Settings]]
-- For details on what this operator does and how to set up motion blur rendering manually, refer to the [[Surface and Whitewater Basic Motion Blur example scene|Example-Scene-Descriptions#1_surface_and_whitewater-basic_motion_blurblend]]
+- For details on what this operator does and how to set up motion blur rendering manually, refer to the [[Basic Motion Blur example scene|Example-Scene-Descriptions#1_basic_motion_blurblend]]
 
 ### Beginner Tools and Tips:
 
