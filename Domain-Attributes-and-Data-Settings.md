@@ -113,7 +113,9 @@ Attributes for whitewater particles are only supported with Blender Point Cloud 
 
 ## How to Use Attributes
 
-Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] provide simple and quick demonstrations for how to use Blender's attribute features in applications such as motion blur rendering, attribute based shading, and for use in geometry nodes. Each scene contains detailed notes on the set up.
+Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] provide simple and quick demonstrations for how to use Blender's attribute features in applications such as motion blur rendering, attribute based shading, and for use in geometry nodes. The basic setups example scenes contains detailed notes.
+
+For a video explanation of attributes, see our **2021 - 2022 FLIP Fluids Addon Development Video ([beginning at timestamp 7:06](https://youtu.be/icoPAy2BEYE?t=426))**.
 
 **Tips:**
 - If you are new to attributes and geometry nodes in Blender, searching for a guide on how to use Blender's geometry nodes can help with understanding how attributes can be interacted with and used in Blender. Make sure to search for a guide that uses Blender 3.0 or later, as the geometry node workflow had some large changes since this version.
