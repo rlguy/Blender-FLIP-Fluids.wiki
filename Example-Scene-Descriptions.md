@@ -408,11 +408,13 @@ Estimated cache size: 17.70 GB.<br>
 
 The following scenes provide simple and quick demonstrations for how to use Blender's recent attribute features in applications such as motion blur rendering, attribute based shading, and for use in geometry nodes. The features used in these example files require an installation of Blender 3.1 or later.
 
-These scenes focus on attribute setups for whitewater particles, but the same concepts apply to the liquid surface. Each scene contains detailed notes on the set up.
+## Basic Setups
+
+These scenes provide minimal and basic setups that contain detailed notes - useful for learning the fundamentals of how to use attributes in Blender! These scenes focus on attribute setups for whitewater particles, but the same concepts apply to the liquid surface.
 
 Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Settings]] for more information on attributes and the FLIP Fluids addon.
 
-## 0_basic_pointcloud.blend
+### 0_basic_pointcloud.blend
 
 <table>
 <tr>
@@ -436,7 +438,7 @@ allowing for interesting effects.</p>
 </sub></td>
 </table>
 
-## 1_basic_motion_blur.blend
+### 1_basic_motion_blur.blend
 
 <table>
 <tr>
@@ -452,7 +454,7 @@ render engine.</p>
 </sub></td>
 </table>
 
-## 2_velocity_shader.blend
+### 2_velocity_shader.blend
 
 <table>
 <tr>
@@ -470,7 +472,7 @@ to render the particles with motion blur.</p>
 </sub></td>
 </table>
 
-## 3_id_random_point_size.blend
+### 3_id_random_point_size.blend
 
 <table>
 <tr>
@@ -486,7 +488,7 @@ This type of feature is only available for the Cycles render engine.</p>
 </sub></td>
 </table>
 
-## 4_lifetime_based_point_size.blend
+### 4_lifetime_based_point_size.blend
 
 <table>
 <tr>
@@ -504,6 +506,105 @@ of feature is only available for the Cycles render engine.</p>
 <td width="60%" valign="top">
 <img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/4_whitewater_lifetime_attribute_thumbnail.jpg">
 <p align="center"><a href="https://gfycat.com/portlyhoarsechipmunk">Example Render</a></p>
+</sub></td>
+</table>
+
+### Full Setups
+
+Scenes from our **2021 - 2022 FLIP Fluids Addon Development Video ([beginning at timestamp 7:06](https://youtu.be/icoPAy2BEYE?t=426))**.
+
+These scenes provide full render setups and more complex node groups that expand on the concepts within our basic attribute examples. For notes on the basics of attributes, refer to the _Basic Setups_ example scenes.
+
+Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Settings]] for more information on attributes and the FLIP Fluids addon.
+
+### surface_age.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+<p>Example using the Surface Age attribute.</p>
+
+<p>The age attribute measures how long the fluid has existed in the simulation. Age values are measured in seconds and start at a value of 0.0s when the fluid is spawned from a Fluid or Inflow object.</p>
+</td>
+<td width="60%" valign="top">
+<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/surface_age_attribute_thumbnail.jpg">
+<p align="center"><a href="https://youtu.be/icoPAy2BEYE?t=532">Timestamp at 8:52</a></p>
+</sub></td>
+</table>
+
+### surface_color.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+<p>Example using the Surface Color attribute including color blending and mixing.</p>
+
+<p>Color attributes allow for you to set a color for each Fluid or Inflow object. Enabling the color mixing feature allows for colors to blend together!</p>
+</td>
+<td width="60%" valign="top">
+<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/surface_color_attribute_thumbnail.jpg">
+<p align="center"><a href="https://youtu.be/icoPAy2BEYE?t=545">Timestamp at 9:05</a></p>
+</sub></td>
+</table>
+
+### surface_velocity.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+<p>Example using the Surface Velocity attribute.</p>
+
+<p>In this shader, fast moving fluid glows a bright green.</p>
+</td>
+<td width="60%" valign="top">
+<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/surface_velocity_attribute_thumbnail.jpg">
+<p align="center"><a href="https://youtu.be/icoPAy2BEYE?t=606">Timestamp at 10:06</a></p>
+</sub></td>
+</table>
+
+### surface_vorticity.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+<p>Example using the Surface Vorticity attribute.</p>
+
+<p>Fluid vorticity can be thought of as a measure of rotation - or how swirly or turbulent the liquid is in an area. In this shader, the glowing red color shows where the liquid is most turbulent.</p>
+</td>
+<td width="60%" valign="top">
+<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/surface_vorticity_attribute_thumbnail.jpg">
+<p align="center"><a href="https://youtu.be/icoPAy2BEYE?t=623">Timestamp at 10:23</a></p>
+</sub></td>
+</table>
+
+### whitewater_lifetime.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+<p>Example using the Whitewater Lifetime attribute.</p>
+
+<p>The lifetime attribute values are the time remaining before a particle is removed from the simulation. When the lifetime value reaches 0.0, 
+the particle is removed. In this shader, whitewater particles transition from blue to green as their lifetimes decrease.</p>
+</td>
+<td width="60%" valign="top">
+<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/whitewater_lifetime_attribute_thumbnail.jpg">
+<p align="center"><a href="https://youtu.be/icoPAy2BEYE?t=644">Timestamp at 10:44</a></p>
+</sub></td>
+</table>
+
+### whitewater_velocity.blend
+
+<table>
+<tr>
+<td width="60%" valign="top">
+<p>Example using the Whitewater Velocity attribute.</p>
+
+<p>Similar to the velocity attribute on the fluid surface, whitewater particles can also be shaded based on their motion.</p>
+</td>
+<td width="60%" valign="top">
+<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/whitewater_velocity_attribute_thumbnail.jpg">
+<p align="center"><a href="https://youtu.be/icoPAy2BEYE?t=717">Timestamp at 11:57</a></p>
 </sub></td>
 </table>
 
