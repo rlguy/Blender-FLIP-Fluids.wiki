@@ -68,6 +68,34 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 
 Visit the <a href="https://www.youtube.com/channel/BlenderPhysicsVideos">Blender Physics YouTube Channel</a> for more creative **FLIP Fluids** videos!
 
+## Artists Reels
+
+<table>
+<tr>
+<td width="45%"><a href="https://youtu.be/FARyt4s3T7E"><b>FLIP Fluids Customer Reel 2020</b></a></td><td>We are proud to present the FLIP Fluids 2020 Customer Reel! We thank all participants that put in so much hard work, and countless hours of simulation baking and rendering to help us create this video. Visit the video description for full credits and links to help support and keep connected with the artists. <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Customer-Reel-2021">Click here for info on the 2021 Customer Reel!</a></td>
+</tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/KH1faiqE1d4"><b>FLIP Fluids Customer Reel 2021</b></a></td><td>We are proud to present the FLIP Fluids 2021 Customer Reel, a video made with love, made with Blender, made by amazing artists from all over the world! Visit the video description for full credits and links to help support and keep connected with the artists. <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Customer-Reel-2022">Click here for info on the 2022 Customer Reel!</a></td>
+</tr>
+</table>
+
+## Development Updates
+
+<table>
+<tr>
+<td width="45%"><a href="https://youtu.be/jsbzb9RfwPE"><b>FLIP Fluids Development Update 2018-2019</b></a></td><td>Take a look at our development video that covers some of the cool new things we have been able to add to the add-on during our first year on the Blender Market: 2x speed increase, Blender 2.80 support, surface tension, sheeting, and more!</td>
+</tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/0GzoMKN7_aE"><b>FLIP Fluids Development Update 2019-2020</b></a></td><td>Another wonderful year has just passed and in this development update we'll cover: our new homepage, upcoming force fields feature, 2020 customer reel, and more!</td>
+</tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/B_FgV9eKQXw"><b>FLIP Fluids Development Update 2020-2021</b></a></td><td>Another year of FLIP Fluids addon development has gone by! Check out our yearly development video for 2020-2021 covering new features and how to use them.</td>
+</tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/B_FgV9eKQXw"><b>FLIP Fluids Development Update 2021-2022</b></a></td><td>What a great year of development - both for the FLIP Fluids Addon and for Blender! Check out our yearly development video for 2021-2022 covering new features and how to use them.</td>
+</tr>
+</table>
+
 ## Miscellaneous Videos
 
 <table>
@@ -77,37 +105,4 @@ Visit the <a href="https://www.youtube.com/channel/BlenderPhysicsVideos">Blender
 <tr>
 <td width="45%"><a href="https://youtu.be/TK94_SvbvnQ"><b>10 tips and tricks to improve your FLIP Fluids workflow in Blender</b></a></td><td>Our favourite tips and tricks! Also available as a <a href="https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow">written article</a>.</td>
 </tr>
-<tr>
-<td width="45%"><a href="https://youtu.be/jsbzb9RfwPE"><b>FLIP Fluids Development Update 2018-2019</b></a></td><td>Take a look at our development video that covers some of the cool new things we have been able to add to the add-on during our first year on the Blender Market: 2x speed increase, Blender 2.80 support, surface tension, sheeting, and more!</td>
-</tr>
-<tr>
-<td width="45%"><a href="https://youtu.be/0GzoMKN7_aE"><b>FLIP Fluids Development Update 2019-2020</b></a></td><td>Another wonderful year has just passed and in this development update we'll cover: our new homepage, upcoming force fields feature, 2020 customer reel, and more!<br><br>
-For weekly development updates, check out our <a href="http://flipfluids.com/blog">FLIP Fluids development blog</a></td>
-</tr>
-<tr>
-<td width="45%"><a href="https://youtu.be/FARyt4s3T7E"><b>FLIP Fluids Customer Reel 2020</b></a></td><td>We are proud to present the FLIP Fluids 2020 Customer Reel! We thank all participants that put in so much hard work, and countless hours of simulation baking and rendering to help us create this video. Visit the video description for full credits and links to help support and keep connected with the artists. <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Customer-Reel-2021">Click here for info on the 2021 Customer Reel!</a></td>
-</tr>
-<tr>
-<td width="45%"><a href="https://youtu.be/B_FgV9eKQXw"><b>FLIP Fluids Development Update 2020-2021</b></a></td><td>Another year of FLIP Fluids addon development has gone by! Check out our yearly development video for 2020-2021 covering new features and how to use them. #b3d!</td>
-</tr>
-<tr>
-<td width="45%"><a href="https://youtu.be/KH1faiqE1d4"><b>FLIP Fluids Customer Reel 2021</b></a></td><td>We are proud to present the FLIP Fluids 2021 Customer Reel, a video made with love, made with Blender, made by amazing artists from all over the world! Visit the video description for full credits and links to help support and keep connected with the artists. <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Customer-Reel-2022">Click here for info on the 2022 Customer Reel!</a></td>
-</tr>
 </table>
-
-## Community Videos and Resources:
-
-Check out these excellent videos and resources from the FLIP Fluids community!
-
-- [Glass Water Toys: Liquid Spinner - The Tutorial](https://youtu.be/ucwpRIhiZqA) - In this tutorial, Glass Water Toys will show you how they create their mesmerizing liquid spinning devices! You'll find plenty of great explanations, tips, and tricks for using Blender and the FLIP Fluids addon in this video.
-- [Liandi CGI: Fluid flowing around object using a curve guide with Blender and FLIP Fluids](https://youtu.be/TW11ECL6B-A) - A helpful guide for setting up a curve guided force field simulation.
-- [The CG Essentials: Getting Started With FLIP Fluids For Blender](https://www.youtube.com/watch?v=JRIGxIc5yzA&list=PL0LADxPpmXN6LWeTM0-QvTdpVux9L8Wia&t=0s&ab_channel=TheCGEssentials) - A getting started playlist by Justin of The CG Essentials.
-- [Olav3D: FLIP Fluids Blender Simulation Addon, Overview](https://youtu.be/slj8iqdOcKw) - An overview of the FLIP Fluids addon demonstrating how to get started with installation, baking, and rendering using the [[Example Scenes|Example-Scene-Descriptions]].
-- [Creating Curling Waves in Blender](https://youtu.be/SWhPJmfLzNo) - A video overview by Grant Wilk of Remington Graphics
-- [The Future of Fluid Simulations](https://youtu.be/XENN7cE-77c) - Grant Wilk, host of CGC Weekly explains the FLIP simulation method
-- [Creating Wave Simulations with FLIP Fluids](https://80.lv/articles/creating-wave-simulations-with-blenders-flip-fluids/) - an interview with Lucas Veber
-- Rigid Body Dynamics + FLIP Fluids workflow ([Part 1](https://youtu.be/3EfgsciQ5rM) | [Part 2](https://youtu.be/xLe3KosGGvU)) - Tutorial by Lawrence Jaeger
-- [Combining FLIP Fluids with an endless ocean workflow](https://youtu.be/8_aPHD9qe74) - An in-depth tutorial series by Tom Allen
-- [Fluid Hoomans, how to use animated characters with FLIP Fluids](https://youtu.be/aWxUC1HC8No) - Tutorial by Defaced Productions
-- [Blender – improve render stability 100% by rendering from the command line](https://todornikolov.com/blender-improve-render-stability-100-by-rendering-from-the-command-line/) - Tutorial by Todor Nikolov
-- [FLIP Fluids common settings compilation (resolution, smoothing, surface tension, sheeting, PIC/FLIP ratio, viscosity)](https://youtu.be/jKOfsg6TUZ4) - A comprehensive comparison by Steve E Miller.
