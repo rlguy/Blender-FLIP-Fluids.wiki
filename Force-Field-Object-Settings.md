@@ -2,6 +2,8 @@
 
 Related documentation topic: [[FLIP Fluids World: Force Field Resolution|Domain-World-Settings#force-field-resolution]]
 
+**[FLIP Fluids Complete Guide Episode 4: Mastering Force Fields](https://youtu.be/bXhMpzERHpk)**
+
 ## Creating a Force Field
 
 Creating a force field object is similar to creating other object types in the simulator (Fluid/Inflow/Outflow/Obstacle): 
