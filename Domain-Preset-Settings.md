@@ -1,4 +1,4 @@
-As of FLIP Fluids vrsion 1.2.0, the deprecated presets feature has been removed from the addon. A work-in-progress set of preset .blend files can be accessed from the [[product downloads|FLIP-Fluids-Downloads]].
+As of FLIP Fluids version 1.2.0, the deprecated presets feature has been removed from the addon. A work-in-progress set of preset .blend files can be accessed from the [[product downloads|FLIP-Fluids-Downloads]].
 
 ---
 
