@@ -1,4 +1,4 @@
-_Last updated June 24rd, 2022_
+_Last updated July 7th, 2022_
 
 This document will detail the current FLIP Fluids product downloads available on the [marketplace where you have purchased the FLIP Fluids addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon).
 
@@ -31,7 +31,7 @@ This document will detail the current FLIP Fluids product downloads available on
     <td><sub>Work-In-Progress preset scenes for popular liquid types. More in development! <a href="https://www.youtube.com/watch?v=7oSWpinc_-I&list=PL62tDrdcQTmc9C4TO7lkz-8QJmhIalNB6">View the current presets on YouTube</a>.</sub></td>
   </tr>
   <tr>
-    <td><sub><b>Experimental_Builds_(unzip)_(07_jun_2022).zip</b></sub></td>
+    <td><sub><b>Experimental_Builds_(unzip)_(07_jul_2022).zip</b></sub></td>
     <td><sub>Experimental builds and example scenes for the latest features, fixes, and other improvements. Unzip this file to access package contents. Please read before using: <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Experimental-Builds">Experimental Builds</a>.</sub></td>
   </tr>
   <tr>
@@ -49,4 +49,5 @@ This section will display the main package contents of the [[Experimental Builds
         - No example scenes specific to this experimental build.
     - installation_files
         - FLIP_Fluids_addon_9.4.1_experimental_(07_jun_2022).zip
+        - FLIP_Fluids_addon_9.4.2_experimental_(07_jul_2022).zip
         - Older experimental versions can be found in the **Older_Versions_(unzip)_(date).zip** file
