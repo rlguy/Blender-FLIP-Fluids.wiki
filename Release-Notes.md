@@ -557,6 +557,36 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.4.x, which correspond to the stable FLIP Fluids Version 1.4.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.4.2 (Jul 07 2022)**
+    - This experimental release adds bug fixes and mainly improves support for attributes and command line tools.
+    - Added: Expanded support for fluid surface attributes.
+        - Option to generate accurate velocity-based surface attributes against obstacles. Notes:
+            - Velocity-based attributes are the velocity, speed, and vorticity attributes of the fluid surface.
+            - If this option is enabled, correct velocity-based attributes will be generated at the interface where the liquid and obstacles meet, but at the cost of simulation performance.
+            - If disabled, velocity-based attributes where liquid and obstacles meet may be incorrect and may contain motion blur spikes or shading artifacts.
+            - This option only needs to be enabled if rendering with velocity-based shaders and/or motion blur where the liquid-obstacle interface is visible, such as when there are transparent/invisible obstacles.
+        - Attributes are now supported when using the [Upscale Domain Resolution on Resume feature](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Simulation-Settings#upscaling-a-simulation-to-a-higher-resolution). Previously, attributes would be initialized to a default values on resume when using this feature.
+        - Attributes are now supported when using the [Sheeting Effects feature](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#sheeting-effects). Previously, newly created fluid particle attributes would be initialized to a default value.
+        - Attributes are now supported when the [FLIP Fluid Surface > Particle Scale](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Surface-Settings#mesh-generation-quality) is greater or less than the default value of 1.0. Previously, using larger or smaller values could result in shading artifacts or missing attribute data.
+        - Exceptions: The _Source ID_ attribute will not be supported in the above changes. This attribute is deprecated and is being replaced by a similar attribute that expands functionality and improves use cases.
+    - Added: Expanded command line operator support to MacOS and Linux (previously Windows-only features). Notes:
+        - Operators that automatically launch a new command line window processes are now supported on MacOS and Linux.
+        - These operators include the _Bake Simulation_, _Render Animation_, and _Render Frame_ features.
+        - These operators can be found in the [FLIP Fluids Sidebar > Command Line Tools menu](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools).
+        - Linux notes: 
+            - These features rely on and assume that the _xterm_ terminal emulator is available on the PATH in your Linux distribution.
+            - If the option to open image file after rendering a frame is enabled, the _xdg-open_ program will be used to open the file.
+    - Added: Shortcut operator to the _Blender > Help > FLIP Fluids_ submenu that opens the FLIP Fluids addon preferences. 
+    - Added: Functionality to preserve Color Attribute mesh data groups between frames in Blender 3.2. Note: the Color Attribute group functions similarly to the deprecated Vertex Color group in Blender 3.1 and earlier.
+    - Bug Fix: Fixed error that could be triggered if a simulation mesh contained a Vertex Color group in a .blend file created in Blender 3.1 or earlier that was opened in Blender 3.2 or later.
+    - Bug Fix: Fixed UI issue where cache info stats could display a vorticity attribute entry when the vorticity attribute was not enabled.
+    - Bug Fix: Fixed error that could be triggered if a surface/whitewater mesh object was in edit mode while starting/resetting a bake.
+    - Bug Fix: Fixed issue where resuming from an earlier savestate and ending the simulation before the frame completes may not update the most recent savestate to the correct frame.
+    - Bug Fix: Fixed misc errors that could be triggered in the OTOY Octane Render for Blender 3.1 version when the renderer was set to _Octane_.
+    - Change: Reduced log filename length to a max character length to prevent filepaths from becoming to long in order to reduce Windows OS path length related issues. 
+    - Improvement: improved accuracy and performance of color attribute to mesh transfer.
+    - UI: _Initialize Motion Blur_ operator in the sidebar now cannot be used without first enabling the _Preferences > Developer Tools_ option. This sidebar menu will now prompt the user to enable the developer tools option. This change will only affect future stable versions as the developer tools option is not relevant in experimental versions.
+    - UI: removed redundant _Render Tools_ menu from sidebar.
 - **version 9.4.1 (Jun 07 2022)**
     - This experimental release corresponds with the stable 1.4.0 release and contains minimal changes. Refer to the 1.4.0 release notes.
 
