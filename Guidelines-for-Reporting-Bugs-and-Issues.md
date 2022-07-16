@@ -27,9 +27,8 @@ It is very important that the bug is reproducible. If the bug is not reproducibl
 If your bug/issue is related to a scene, you **must** attach a .blend file. Describing the issue will not provide us enough information to work with in most cases. If reporting a bug through a marketplace message, you may attach the .blend file directly to your message if possible, or send files to support[@]flipfluids.com. If reporting a bug to the issue tracker, you will need to create .zip file of your scene in order to attach the file to the issue.
 
 #### Scene File Guidelines
-- **Remove irrelevant data** - If textures and objects not related to the simulation are not needed to reproduce the bug, please remove them. This will keep the file size down and will make it easier for us to navigate your scene.
-- **Set a relative cache directory** - please set your cache directory to be relative to the .blend file (_ex:_ ```//flip_fluid_cache```).
-- **Provide a link to large scene files** - if your .blend file is too large to be attached to the bug report, please provide a link to the file using an alternative hosting service such as [Dropbox](www.dropbox.com).
+- **Remove irrelevant data** - Try to remove as many elements of the .blend file that are irrelevant to the issue. If there are textures and objects that are not related to the simulation or are not needed to reproduce the bug, remove them. This will keep the file size down and will make it easier for us to navigate your scene and narrow down what could be causing the issue.
+- **Provide a link to large scene files** - if your .blend file is too large to be attached to the bug report, please provide a link to the file using an alternative hosting service such as [Dropbox](www.dropbox.com) or use [WeTransfer](https://wetransfer.com/) and send the file to support[at]flipfluids.com.
 - **Scene content must be _Safe For Work_** - Please ensure that your scene does not contain content that would be considered inappropriate when viewed in a public office setting.
 
 ### Be Complete
