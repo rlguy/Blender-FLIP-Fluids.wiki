@@ -557,6 +557,18 @@ Experimental releases will give you access to the latest updates and features, b
 
 Release notes for experimental version 9.4.x, which correspond to the stable FLIP Fluids Version 1.4.0. These versions contain the latest features, fixes, and improvements. Please read our [[Experimental Builds|Experimental-Builds]] documentation before testing these versions.
 
+- **version 9.4.3 (Aug 05 2022)**
+    - This version mainly adds a new physically-based color mixing mode.
+    - Blender 3.3 and 3.4 Compatibility: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and Blender 3.3 and 3.4.
+    - Added: New "Mixbox" color mixing mode for the fluid surface attributes.
+        - Mixbox is a tool developed by Secret Weapons for simulating physically-based pigment mixing. Learn more about the Mixbox technology here: [Secret Weapons - Mixbox](https://scrtwpns.com/mixbox/).
+        - The Mixbox features are installed and activated through a plugin. Installation instructions:
+            1. **Download the plugin** - The plugin file can be found in the [Experimental Builds Package](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Experimental-Builds) and is labeled as ```Mixbox.plugin```.
+            2. **Open addon preferences** - Open the FLIP Fluids addon preferences menu (_Help > FLIP Fluids > FLIP Fluids Preferences_). 
+            3. **Install the plugin** - Navigate to the _Preferences > Mixbox Color Blending Plugin_ submenu. Click the _Install Mixbox Plugin_ operator, select the ```Mixbox.plugin``` file, and click _Install Mixbox_.
+        - After installation you may delete or archive the ```Mixbox.plugin``` file.
+        - The Mixbox color mixing mode can be set in the _Domain > FLIP Fluid Surface > Geometry Attributes_ menu.
+    - UI: Fixed command line operator tooltips to remove note on Windows OS exclusivity.
 - **version 9.4.2 (Jul 07 2022)**
     - This experimental release adds bug fixes and mainly improves support for attributes and command line tools.
     - Added: Expanded support for fluid surface attributes.
