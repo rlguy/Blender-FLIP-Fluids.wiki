@@ -6,7 +6,7 @@ The Windows operating systems are officially supported.
 
 ### Mac
 
-The MacOS operating systems are officially supported in Blender 2.79 and Blender 2.83+. Due to a [Blender bug](https://developer.blender.org/T68243) in versions 2.80, 2.81, and 2.82, these versions cannot be supported on MacOS.
+The MacOS operating systems are officially supported in Blender 2.83+. Due to a [Blender bug](https://developer.blender.org/T68243) in versions 2.80, 2.81, and 2.82, these versions cannot be supported on MacOS.
 
 ### Linux
 
