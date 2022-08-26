@@ -84,6 +84,8 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
 
 ### Experimental and Debug Tools
 
+#### Developer Tools
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Developer Tools</sub></b></td>
