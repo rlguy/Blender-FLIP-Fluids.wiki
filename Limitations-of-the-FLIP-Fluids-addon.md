@@ -22,7 +22,7 @@ If you want to try out the addon to see if it's right for you, install our [[Fre
 
 Tip: If your effect involves a small area of dynamic liquid within a large ocean, you will likely need to resort to visual effects tricks. Rather than simulating the entire section of ocean, you will want to simulate smaller local fluid simulation effects and composite into larger ocean footage or blend with a larger ocean plane generated with the [Blender Ocean Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/simulate/ocean.html).
 
-**Time Scale:** The FLIP Fluids simulator is designed for time scale ranging from seconds to a low number of minutes. It is not designed for time scales of days or months.
+**Time Scale:** The FLIP Fluids simulator is designed for time scales ranging from seconds to a low number of minutes. It is not designed for time scales of hours, days, or months.
 
 These scale and time limitations are common to many fluid simulation systems that are used in computer graphics software.
 
