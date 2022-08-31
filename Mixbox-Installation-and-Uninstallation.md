@@ -119,7 +119,7 @@ For a video guide, watch this tutorial by Olav3D Tutorials: [[3.2] Blender Tutor
 
 5. Render the simulation.
     - Due to an open bug in Blender (reported here: [T88811](https://developer.blender.org/T88811)), rendering attributes within the Blender UI can result in frequent crashes or incorrect rendered frames.
-    - To workaround this issue, rendering from the command line is necessary for complete render stability.
+    - To work around this issue, rendering from the command line is necessary for complete render stability.
     - The FLIP Fluids sidebar menu contains [[Command Line Tools|Helper-Menu-Settings#command-line-tools]] to help you automatically launch a command line animation or frame render.
 
 ![command_line_tools](https://user-images.githubusercontent.com/4285191/187760789-db5c5c8b-6ad3-47c5-9c0d-aa6308c814df.jpg)
