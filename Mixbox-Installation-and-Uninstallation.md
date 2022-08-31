@@ -7,7 +7,7 @@
 
 # What is the FLIP Fluids Mixbox Plugin?
 
-The **FLIP Fluids Mixbox plugin** is an optional feature set that simulated the physically based mixing of colors to help you create vibrate multi-color simulations. 
+The **FLIP Fluids Mixbox plugin** is an optional feature set that simulates the physically based mixing of colors to help you create vibrate multi-color simulations. 
 
 The Mixbox pigment mixing technology is developed by Secret Weapons. Learn more about Mixbox here: https://scrtwpns.com/mixbox/
 
