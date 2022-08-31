@@ -1,80 +1,158 @@
-These instructions will detail how to install or uninstall the FLIP Fluids addon for **Blender 2.8+** or later. Instructions for Blender 2.79 can be found on this page: [[Addon Installation and Uninstallation (Blender 2.79)|Addon-Installation-and-Uninstallation-(Blender-2.79)]].
+_This page will detail installation instructions for **FLIP Fluids version 1.5.0 (07-SEP-2022) or later**. For earlier versions, refer to [[this page|Addon-Installation-and-Uninstallation-(FLIP-Fluids-1.0.5-to-1.4.0)]]_
 
-- [Video Tutorial: Installing the FLIP Fluids addon in Blender 2.8](https://youtu.be/eaU9vb63lGw?t=95)
+---
+
+- [Installation Instructions](#installation-instructions)
+  * [Quick Installation Instructions](#quick-installation-instructions)
+  * [Detailed Installation Instructions](#detailed-installation-instructions)
+  * [Installing the FLIP Fluids Mixbox color blending plugin](#installing-the-flip-fluids-mixbox-color-blending-plugin)
+  * [Installation Troubleshooting](#installation-troubleshooting)
+- [Uninstallation Instructions](#uninstallation-instructions)
+  * [Quick Uninstallation Instructions](#quick-uninstallation-instructions)
+  * [Detailed Uninstallation Instructions](#detailed-uninstallation-instructions)
+- [Updating the FLIP Fluids Addon](#updating-the-flip-fluids-addon)
+
+# Installation Instructions
+
+Installing the FLIP Fluids addon is similar to installing other addons in Blender. You will need the FLIP Fluids addon installation file to proceed with the installation. This file can be found in the product downloads and is a zip file. Blender addon zip files are installed directly should not be extracted before installation.
+
+**Related Topics**:
+- [Video Tutorial: Installing the FLIP Fluids addon in Blender](https://youtu.be/eaU9vb63lGw?t=95)
 - [[How do I download the FLIP Fluids addon?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
 - [[What is available in the FLIP Fluids product downloads?|FLIP-Fluids-Downloads]]
 
-## Installing the Addon
+## Quick Installation Instructions
 
-Only one version of the addon should be installed at a time. If you are updating the addon to a new version, the previous version must be first [[uninstalled|Addon-Installation-and-Uninstallation#uninstalling-the-addon]].
+The following steps are brief instructions for how to install the FLIP Fluids addon. For detailed instructions with screenshots, see the [Detailed Installation Instructions](#detailed-installation-instructions) below.
 
-The easiest way to install the FLIP Fluids addon is to do so through directly through Blender:
+_**Important:**_ Only one version of the addon should be installed at a time. If you are updating the addon to a newer version, such as from the demo or an older version, first uninstall the previous version of the addon. Refer to the [Uninstallation Instructions](#uninstallation-instructions).
 
-1. Open the _Blender User Preferences_ menu and select the _Add-ons_ tab (**_Edit > Preferences... > Add-ons_**)
-2. Click the **_Install..._** button at the top of the _Add-ons_ menu. This will open a file menu where you can select the FLIP Fluids addon installation .zip file. If you have a browser extension that automatically extracts .zip files, you will need to re-compress the addon folder into a .zip file before installing.
+1. Restart or open Blender.
+2. Open the Blender addon preferences menu (_**Edit > Preferences > Add-ons**_).
+3. Click the _**Install...**_ operator and select the FLIP Fluids addon installation file.
+4. Enable the addon by activating the checkbox.
+5. Expand the FLIP Fluids preferences and click the _**Complete Installation**_ operator.
+6. (Optional) Install the FLIP Fluids Mixbox color blending plugin. See [[Mixbox Installation Instructions|Mixbox-Installation-and-Uninstallation]] for more information.
 
-<p align="center">
-  <img src="http://rlguy.com/blender_flip_fluids/images/wiki_installation_blender28/install_from_file.jpg" width="800px">
-</p>
+The FLIP Fluids addon has now been installed.
 
-3. After installing the addon file, Blender will filter the addons list to only show the FLIP Fluids addon. Click the checkbox next to the title to **_enable the addon_**
+## Detailed Installation Instructions
 
-<p align="center">
-  <img src="http://rlguy.com/blender_flip_fluids/images/wiki_installation_blender28/install_enable_addon.jpg" width="800px">
-</p>
+_**Important:**_ Only one version of the addon should be installed at a time. If you are updating the addon to a newer version, such as from the demo or an older version, first uninstall the previous version of the addon. Refer to the [Uninstallation Instructions](#uninstallation-instructions).
 
-4. Restart Blender. A Blender restart is required to complete the installation.
+1. Download the FLIP Fluids addon installation file from the product downloads.
+    - [[How do I download the FLIP Fluids addon product files?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
+2. Restart or Open Blender.
+3. Open the Blender preferences menu (_**Edit > Preferences**_).
 
-## Uninstalling the Addon
+![blender_preferences_menu](https://user-images.githubusercontent.com/4285191/187788902-07e0a353-d8df-4fb5-8b20-fcb7815c585d.jpg)
 
-Only one version of the addon should be installed at a time. If you are updating the addon to a new version, the previous version must be first uninstalled. The easiest way to uninstall the addon is to do so directly through Blender:
+4. Select the _**Add-ons**_ tab.
 
-1. **_Restart Blender_**. To ensure that the addon uninstalls correctly and without errors, Blender should be restarted after using the addon.
-2. Open the _Blender User Preferences_ menu and select the _Add-ons_ tab (**_Edit > Preferences... > Add-ons_**)
-3. Search for the FLIP Fluids addon and click the **_Remove_** button to remove the addon from Blender
+![blender_preferences_addons_tab](https://user-images.githubusercontent.com/4285191/187789111-24584e46-e10d-4cbb-ad75-c3494db7c065.jpg)
 
-<p align="center">
-  <img src="http://rlguy.com/blender_flip_fluids/images/wiki_installation_blender28/install_remove_addon.jpg" width="800px">
-</p>
+5. Click the _**Install...**_ operator to open the file browser.
 
-_Note: If you are updating the addon to a new version, Blender should be restarted after uninstalling the previous version. This will ensure that all loaded scripts from the previous version are properly unloaded and do not cause any conflicts with the new version._
+![blender_addons_install_operator](https://user-images.githubusercontent.com/4285191/187789361-eb776854-823c-4745-9361-69d13d93220b.jpg)
 
-## Updating the Addon
+6. Select the FLIP Fluids addon installation file and click _**Install Add-on**_. Blender may pause for a few seconds while the files are installed to your system.
 
-Before updating to a new version, you must first uninstall the previous version. The safest way to update to a new version is to:
+![install_addon_file](https://user-images.githubusercontent.com/4285191/187789783-3655dde2-b522-4e3b-b523-869cc9db6f0a.jpg)
 
-1. Restart Blender
-2. Uninstall previous version
-3. Restart Blender
-4. Install new version
-5. Restart Blender
+7. Blender should now automatically filter to display only the FLIP Fluids addon. If you do not see this display, search for _**FLIP Fluids**_ in the addon search bar.
 
-## Troubleshooting
+![search_flip_fluids](https://user-images.githubusercontent.com/4285191/187790367-b376d25c-6c55-489c-97a7-243ba6d6070e.jpg)
 
-See our [[Addon Installation Troubleshooting|Addon-Installation-Troubleshooting]] documentation for how to verify your FLIP Fluids installation file, verify your FLIP Fluids installation, and for how to manually install the FLIP Fluids addon.
+8. Enable the FLIP Fluids addon by activating the checkbox. Blender may pause for a few seconds while the files are loaded into Blender.
 
-#### Baking Error: AttributeError: 'array.array' object has no attribute 'tostring'
+![enable_flip_fluids_checkbox](https://user-images.githubusercontent.com/4285191/187790593-efd0ea52-89ed-4aef-b4f2-2780427e6812.jpg)
 
-If you are receiving this error message in Blender 2.93 or later, this will indicate that there is a compatibility error between your installed FLIP Fluids addon version and installed Blender version. You will need to update your FLIP Fluids addon version to at least v1.0.9b or later. FLIP Fluids version 1.0.9b adds compatibility support for Blender 2.93. FLIP Fluids version 1.2.0 adds compatibility support for Blender 3.0.
+9. Expand the FLIP Fluids preferences menu by clicking the triangle icon.
 
-#### Baking Error: 'The fluid engine version <0.0.9> is not compatible with the addon version <1.0.9>'
+![expand_flip_fluids_preferences](https://user-images.githubusercontent.com/4285191/187790927-94d38208-eb3b-4ae9-8af9-01aa0042444a.jpg)
 
-If you are receiving this error message (or a similar error) when trying to use the _Bake_ operator, this may indicate that multiple versions of the FLIP Fluids addon are installed on your version of Blender and that a new installation was not able to overwrite an older file due to the previous version being in use.
+10. Click the _**Complete Installation**_ operator to finish installing the FLIP Fluids addon. Alternatively, Blender may be restarted to complete the installation process.
 
-The first thing to try is to restart Blender and test if the error still persists. If you are still getting an error message, uninstall and reinstall the addon. Make sure to follow the installation guide of restarting Blender before and after installation (See [[Updating the Addon|Addon-Installation-and-Uninstallation#updating-the-addon]]).
+![flip_fluids_complete_installation](https://user-images.githubusercontent.com/4285191/187791243-2d11f53e-ade0-441c-95b5-10e41ec28098.jpg)
 
-#### Installation error: 'RNA_Types' object has no attribute 'PHYSICS_PT_add'
+11. After completing the installation, the full FLIP Fluids addon preferences are now available and the addon is now ready to be used.
 
-This error is caused by a conflict with the Blend4Web addon. You will need to disable the Blend4Web addon to use the FLIP Fluids addon. This error has been reported to the Blend4Web developers [here](https://github.com/TriumphLLC/Blend4Web/issues/21).
+![flip_fluids_full_preferences](https://user-images.githubusercontent.com/4285191/187791683-48514384-0b90-41dd-bf46-a4ef35604e4b.jpg)
 
-#### Installation error: 'cannot import name MappingProxyType'
+12. Upon closing Blender, your enabled addons and preferences will be automatically saved by default. To manually save the preferences now, click the **☰** icon in the lower left corner and select _**Save Preferences**_.
 
-This error can be caused by placing the FLIP Fluids addon files in the incorrect location, such as directly in the ```scripts/addons``` directory instead of in the correct ```scripts/addons/flip_fluids_addon``` subfolder. To fix this error, delete the file ```scripts/addons/types.py``` which is causing a conflict with Blender's script files.
+![manually_save_preferences](https://user-images.githubusercontent.com/4285191/187792217-550b454c-c416-4395-b9d5-ed4845e88c50.jpg)
 
-#### Uninstallation error: '_[WinError 5]_ Access is Denied'
+13. (Optional) Install the FLIP Fluids Mixbox color blending plugin. See [[Mixbox Installation Instructions|Mixbox-Installation-and-Uninstallation]] for more information.
 
-This error means that the fluid engine is in use and Blender is unable to remove it. Simply restart Blender and try again.
+## Installing the FLIP Fluids Mixbox color blending plugin
 
-#### Other Installation Errors
+The FLIP Fluids Mixbox plugin is an optional feature set that simulates the physically based mixing of colors to help you create vibrant multi-color simulations. The Mixbox pigment mixing technology is developed by Secret Weapons. Learn more about Mixbox here: https://scrtwpns.com/mixbox/
 
-Contact us on any of the [marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon) where you have purchased the FLIP Fluids addon or at support[at]flipfluids.com. Please include the full error message. Error popups may not show the full error details. You can retrieve the full error message by opening the Blender System Console. You can open this in Windows with Blender > Window > Toggle System Console or on Linux/MacOS by running Blender from the terminal.
+Refer to the [[Mixbox Installation and Uninstallation|Mixbox-Installation-and-Uninstallation]] documentation for more details.
+
+## Installation Troubleshooting
+
+Issues and errors related to installing the FLIP Fluids addon are rare, but may occur due to incorrect installation, unexpected system configurations, or bugs within Blender. Refer to the [[Addon Installation Troubleshooting|Addon-Installation-Troubleshooting]] documentation for how to verify your FLIP Fluids addon installation file, verify your FLIP Fluids installation, and for how to manually install the FLIP Fluids addon.
+
+Are you experiencing issues related to installing the FLIP Fluids addon? Do not hesitate to contact us on any of the [marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon) where you have purchased the FLIP Fluids addon or at support[at]flipfluids.com. Please check for and include any error message. You can retrieve full error message by opening the Blender System Console window. This window can be opened on Windows with _**Blender > Window > Toggle System Console**_ or on Linux/MacOS by [launching Blender from the command line](https://docs.blender.org/manual/en/latest/advanced/command_line/launch/index.html).
+
+# Uninstallation Instructions
+
+Uninstalling the FLIP Fluids addon is similar to uninstalling other addons in Blender. It is important to uninstall any previous versions of the FLIP Fluids addon before installing a new version. Only one version of the FLIP Fluids addon should be installed at any time.
+
+## Quick Uninstallation Instructions
+
+The following steps are brief instructions for how to uninstall the FLIP Fluids addon. For detailed instructions with screenshots, see the [Detailed Uninstallation Instructions](#detailed-uninstallation-instructions) below.
+
+1. Restart or open Blender. If Blender is already open, restarting before uninstallation is important to ensure that all addon files can be removed and that no files are in use.
+2. Open the Blender addon preferences menu (_**Edit > Preferences > Add-ons**_) and search for _**FLIP Fluids**_
+3. Disable the addon by deactivating the checkbox.
+4. Expand the addon preferences and select the _**Remove**_ operator.
+
+The FLIP Fluids addon has now been uninstalled.
+
+## Detailed Uninstallation Instructions
+
+1. Restart or open Blender. If Blender is already open, restarting before uninstallation is important to ensure that all addon files can be removed and that no files are in use.
+2. Open the Blender preferences menu (_**Edit > Preferences**_).
+
+![blender_preferences_menu](https://user-images.githubusercontent.com/4285191/187788902-07e0a353-d8df-4fb5-8b20-fcb7815c585d.jpg)
+
+3. Select the _**Add-ons**_ tab.
+
+![blender_preferences_addons_tab](https://user-images.githubusercontent.com/4285191/187789111-24584e46-e10d-4cbb-ad75-c3494db7c065.jpg)
+
+4. Search for _**FLIP Fluids**_ in the addon search bar.
+
+![search_flip_fluids_uninstall](https://user-images.githubusercontent.com/4285191/187794614-02f3c0ee-6697-4e9c-8e86-025f39a19b3b.jpg)
+
+5. Disable the addon by deactivating the checkbox.
+
+![flip_fluids_deactivate](https://user-images.githubusercontent.com/4285191/187794715-c81c849e-2969-404e-b300-f4787e4fed13.jpg)
+
+6. Expand the addon preferences by clicking on the triangle icon.
+
+![expand_preferences_uninstall](https://user-images.githubusercontent.com/4285191/187794857-66f66cce-8ac0-49e6-93fa-a49b02eaef39.jpg)
+
+7. Click the _**Remove**_ operator to delete the addon from your system.
+
+![flip_fluids_remove](https://user-images.githubusercontent.com/4285191/187794980-17599b22-8e12-4503-8e16-edbccd937579.jpg)
+
+The FLIP Fluids addon has now been uninstalled.
+
+# Updating the FLIP Fluids Addon
+
+Refer to the following instructions for how to update the FLIP Fluids addon to a new version:
+
+1. Download the FLIP Fluids addon installation file from the product downloads.
+    - [[How do I download the FLIP Fluids addon product files?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
+2. Open or restart Blender.
+3. Uninstall the currently installed version of the FLIP Fluids addon (See [Uninstallation Instructions](#uninstallation-instructions)).
+4. Install the new version of the FLIP Fluids addon (See [Installation Instructions](#uninstallation-instructions)).
+
+The FLIP Fluids addon is in constant development and periodically receives updates to add new features, bug fixes, and compatibility support for newer versions of Blender. Newer versions of Blender often require changes in the FLIP Fluids addon for complete compatibility support. 
+
+New versions of the FLIP Fluids addon that add support for a new version of Blender are typically released within a few days of the Blender release. Often, the alpha and beta releases of the next version of Blender as well as new addon features and bug fixes can be tested months in advance in [[experimental builds of the FLIP Fluids addon|Experimental-Builds]].
+
+To see if a newer version of the FLIP Fluids addon is available, check the list of currently available [[product downloads|FLIP-Fluids-Downloads]].
