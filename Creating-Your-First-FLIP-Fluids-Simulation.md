@@ -185,7 +185,7 @@ Viscosity in this simulator is a value that controls the liquid's resistance to 
 
 Our goal in this section will be to create a smooth liquid with a low viscosity that looks like flowing paint. We'll begin where we left off in the _**my_first_simulation.blend**_ guide. The final step of the previous simulation setup can be downloaded here: **[my_first_simulation_step_5.blend](https://www.dropbox.com/s/5fjky0cqfl6jgij/my_first_simulation_step_5.blend?dl=1)**.
 
-In this setup we will set the Blender timeline range to _**Start=1**_ and _**End=250**_ to speed up baking, but you can set the frame range to be as short or as long as you like.
+In this setup we will set the Blender timeline range to _**Start=1**_ and _**End=120**_ to speed up baking, but you can set the frame range to be as short or as long as you like.
 
 ## Step 1. Enable the Viscosity Feature
 
