@@ -14,10 +14,20 @@
   * [Step 3. Enable the Surface Tension Feature](#step-3-enable-the-surface-tension-feature)
   * [Step 4. Increasing Resolution and Simulation Detail](#step-4-increasing-resolution-and-simulation-detail)
       - [A note on increasing resolution](#a-note-on-increasing-resolution)
+- [Example 2: Thick Viscous Liquids](#example-2--thick-viscous-liquids)
+  * [Introduction](#introduction-2)
+  * [Step 1. Adjust Simulation Settings](#step-1-adjust-simulation-settings)
+  * [Step 2. Add Friction to the Obstacle](#step-2-add-friction-to-the-obstacle)
+  * [Step 3. Increasing resolution to prevent mesh flickering](#step-3-increasing-resolution-to-prevent-mesh-flickering)
+  * [Step 4. Using a Cylinder Inflow to Prevent Stuttering](#step-4-using-a-cylinder-inflow-to-prevent-stuttering)
+- [Conclusion](#conclusion)
+  * [What to Try Next?](#what-to-try-next)
 
 # Introduction
 
-In this guide, you will learn how to create a basic fluid simulation scene using the FLIP Fluids addon. In this simple scene, we will show you how to create a FLIP Fluid Domain, add an Inflow object that emits fluid, and add a solid Obstacle that the fluid can interact with. We will also show you some basic modifications to the simulation settings that affects how the liquid will look and behave.
+In this guide, you will learn how to create a basic fluid simulation scene using the FLIP Fluids addon. In this simple scene, we will show you how to create a FLIP Fluid Domain, add an Inflow object that emits fluid, and add a solid Obstacle that the fluid can interact with. We will also show you some basic modifications to the simulation settings that affect how the liquid will look and behave, and how to solve common issues that you may encounter.
+
+This guide will cover just a small number of settings in the FLIP Fluids addon. Our video guides and tutorials cover many more topics, concepts, and tips for how to use the FLIP Fluids addon. Check out our [[Video Learning Series|Video-Learning-Series]]!
 
 ## Prerequisites
 
@@ -271,8 +281,115 @@ Something to be aware of when increasing resolution, is that this can sometimes 
 
 #### A note on increasing resolution
 
-After seeing the result of the simulation at 120 resolution, you may be tempted to further increase the resolution value to try for an even better result. Increasing resolution can increase simulation time by a huge amount, and depending on the effect, raising the resolution can result in greatly diminishing returns on quality. As an example, the 120 resolution test took us about **15 minutes** to simulate and a 250 resolution test took about **4.5 hours**! [Click here for the result](https://user-images.githubusercontent.com/4285191/188227009-5159ca34-8142-4bb0-acc3-e872240421d8.mp4). This render looks very similar to the 120 resolution render. Was the additional hours of simulation worth the added detail? Some may even prefer the 120 resolution result._
+After seeing the result of the simulation at 120 resolution, you may be tempted to further increase the resolution value to try for an even better result. Increasing resolution can increase simulation time by a huge amount, and depending on the effect, raising the resolution can result in greatly diminishing returns on quality. As an example, the 120 resolution test took us about **15 minutes** to simulate and a 250 resolution test took about **4.5 hours**! [Click here for the result](https://user-images.githubusercontent.com/4285191/188227009-5159ca34-8142-4bb0-acc3-e872240421d8.mp4). This render looks very similar to the 120 resolution render. Was the additional hours of simulation worth the added detail? Some may even prefer the 120 resolution result.
 
 Sometimes creating a quick lower quality effect will be the right choice for you, and sometimes it's just fun to experiment with high resolutions and seeing the result after running a simulation overnight. It's up to you as the artist to decide what you prefer and on how much time to budget towards creating an effect.
 
+# Example 2: Thick Viscous Liquids
 
+In this example, we'll show you how modify the setup in last example to create a thick buckling paint simulation.
+
+![thick_viscous_liquid_progress](https://user-images.githubusercontent.com/4285191/188241132-6db2395b-fa66-43e4-85f2-fb15c543ea2b.jpg)
+
+## Introduction
+
+Our goal in this example will be to create a thick liquid with a high viscosity that looks like thick buckling paint as if it was squeezed from a tube. Some of the instructions in this example will be similar to the previous examples and you may want to have followed the guide up to this point before starting this example as these instructions may be more brief and in less detail.
+
+We will continue to use and modify the setup in the previous example. The final step of the previous simulation setup can be downloaded here: **[my_first_simulation_smooth_viscous_liquid_step_4.blend](https://www.dropbox.com/s/fd463endjb48ia7/my_first_simulation_smooth_viscous_liquid_step_4.blend?dl=1)**.
+
+## Step 1. Adjust Simulation Settings
+
+First, let's start by changing a few settings of the previous example.
+
+1. **Adjust domain settings**
+    - For this example, we will want a more narrow fluid stream like the nozzle of a paint tube. We will scale down the inflow object by half. In this example we have set the _**scale = (x=0.125, y=0.125, z=0.125)**_.
+    - Set the domain resolution back to the default value of _**65**_ so we can test and iterate quickly.
+    - Disable the **Surface Tension** feature. Surface tension forces will be less applicable to this thicker paint fluid and will not be needed.
+    - We want to create a higher viscosity liquid, so we should raise the viscosity value. Let's start by trying a _**Base**_ viscosity value of _**10**_
+    - ![thick_liquid_adjust_settings](https://user-images.githubusercontent.com/4285191/188232597-48267602-5bf2-4aef-9e22-92892a46692a.jpg)
+
+2. **Bake the simulation**
+   - Let's bake the simulation to see how this change of settings affected the simulation.
+   - ![thick_viscous_liquid_step_1](https://user-images.githubusercontent.com/4285191/188233210-3f6410e7-0c0a-4b38-b77b-3c0d1524fd05.jpg)
+
+3. **Result:**
+   - This is a good start! The higher viscosity causes the fluid to buckle similar to a thick paint squeezed from a tube. Something that can be improved is that the liquid flows down the obstacle too quickly. Unlike the thin paint in the previous example, you would expect a thicker paint to be stickier and adhere more to the obstacle. In the next section we'll show you a setting to improve on this setup.
+
+**Blend File: [my_first_simulation_thick_viscous_liquid_step_1.blend](https://www.dropbox.com/s/071ymmvjii88cds/my_first_simulation_thick_viscous_liquid_step_1.blend?dl=1) | [Viewport Animation](https://user-images.githubusercontent.com/4285191/188233966-a946def0-d34c-466e-8020-82b18ff4a7a7.mp4)**
+
+## Step 2. Add Friction to the Obstacle
+
+Adding friction to the obstacle (and also to the domain walls) will help fluid '_stick_' to solid surfaces.
+
+1. **Set obstacle friction and re-bake the simulation**
+    - Select the _**Obstacle**_ object.
+    - In the physics properties, let's try a maximum _**Friction**_ value of _**1.0**_.
+    - Re-bake the simulation and view the results.
+    - ![set_obstacle_friction](https://user-images.githubusercontent.com/4285191/188234360-3e6ff09f-67f2-4917-8729-ce9c1db3bc2d.jpg)
+
+2. **Result:**
+    - The thick paint sticks much better to the obstacle and no longer runs down the side of the obstacle. But there are some problems with the mesh surface. Notice how there is a lot of flickering where different parts of the liquid stream touch and combine. This flickering is the result of low mesh detail due to a coarse simulation grid and we will show you how to improve this in the next section by increasing the simulation resolution.
+
+**Blend File: [my_first_simulation_thick_viscous_liquid_step_2.blend](https://www.dropbox.com/s/nb4zk9rl90aegn0/my_first_simulation_thick_viscous_liquid_step_2.blend?dl=1) | [Viewport Animation](https://user-images.githubusercontent.com/4285191/188235624-95bbb077-a5e2-4448-8dce-15f7efc56323.mp4)**
+
+## Step 3. Increasing resolution to prevent mesh flickering
+
+We will increase the simulation resolution to see if this fixes the surface flickering issue. Surface flickering is more noticeable in highly viscous fluids that move more slowly though the grid voxels. Increasing the simulation resolution results in smaller voxels which results in less noticeable flickering artifacts. 
+
+_**Note:** In extreme cases, increasing resolution may not completely solve the flickering issue and if this is the case, the mesh generation quality should also be increased. This can be done by increasing the _**[Domain > FLIP Fluid Surface > Subdivisions](Domain-Surface-Settings#mesh-generation-quality)**_ value from the default _**1**_ to a value of _**2**_. We will not use this setting in this example, but it could be something to try in your experiments._
+
+1. **Increase resolution and re-bake the simulation**
+    - Let's try setting the domain _**Resolution**_ to _**120**_ and re-baking the simulation.
+
+2. **Result:**
+    - The reduced flickering is much better and the viscous buckling has more realistic motion due to the improved accuracy, but now there is a new problem. The surface appears to have many ridges along the fluid stream. In the next section we will show you how to solve this issue by using a different choice of inflow object shape.
+    - ![stream_stuttering_ridges](https://user-images.githubusercontent.com/4285191/188239116-dfd7d398-70d4-4292-ade2-dde35f128379.jpg)
+
+**Blend File: [my_first_simulation_thick_viscous_liquid_step_3.blend](https://www.dropbox.com/s/mxpb2ejqmucrtw2/my_first_simulation_thick_viscous_liquid_step_3.blend?dl=1) | [Viewport Animation](https://user-images.githubusercontent.com/4285191/188237729-945c32ae-7f4a-492a-ad92-e5b29465eadd.mp4)**
+
+## Step 4. Using a Cylinder Inflow to Prevent Stuttering
+
+The surface ridges and stuttering effect can be solved by using a different choice of object shape. This stuttering effect happens because fluid is only emitted from the inflow shape once per frame (or once per frame substep). If the fluid is being emitted too quickly or if the simulation is at a higher resolution, the curvature of the spherical inflow can be noticeable as it is emitted in discrete steps, especially if the inflow is a smaller size.
+
+To solve this issue, we will instead use a cylinder shape for an inflow. For thinner fluid streams, a cylinder shape is often a good choice for an inflow as there is no curvature along the length in the direction that the fluid is emitted.
+
+1. **Replace the spherical inflow with a cylinder object**
+    - Delete the inflow object and add a small cylinder shape in its place.
+    - Set this cylinder as an inflow with the same velocity direction.
+    - In this example we have set the _**scale = (x=0.125, y=0.125, z=0.2)**_, _**location = (x=0, y=0, z=3.5)**_, and _**Inflow Velocity = (x=0, y=0, z=-2)**_.
+    - ![inflow_cylinder](https://user-images.githubusercontent.com/4285191/188239399-43aa774e-6547-4fee-a10d-3c3f71fbd01e.jpg)
+
+2. **Bake the simulation**
+    - Let's re-bake the simulation to see how this changes the result.
+    - ![thick_viscous_liquid_step_4](https://user-images.githubusercontent.com/4285191/188239833-927273f1-17df-44ab-a169-7607a276f0e9.jpg)
+
+3. **Result:**
+    - That looks much better! The fluid stream now flows consistently and I think this is good as a final result.
+    - For the final Blend file we will include a very basic render setup.
+    - ![thick_viscous_liquid_render](https://user-images.githubusercontent.com/4285191/188239962-26e14e56-e618-4257-833a-757a8f599068.jpg)
+
+**Blend File: [my_first_simulation_smooth_viscous_liquid_step_4.blend](https://www.dropbox.com/s/3fpgvpdq0c4bma8/my_first_simulation_thick_viscous_liquid_step_4.blend?dl=1) | [Viewport Animation](https://user-images.githubusercontent.com/4285191/188240294-cf227519-f6a3-4bc7-8db9-1b3912e9ee60.mp4)** | **[Example Render](https://user-images.githubusercontent.com/4285191/188240452-fdab94a0-3447-4bea-8870-c581815b8c14.mp4)**
+
+There are a lot of additional changes that you can try out in your own experiments. Try lower or higher viscosity values, narrower or thicker inflows, or try using higher mesh quality settings as mentioned in the previous step. Try different inflow or obstacle shapes or different render setups and camera techniques. There are so many possibilities!
+
+# Conclusion
+
+This concludes the guide on creating your first FLIP Fluids simulation! There are many more simulation settings that can be used to customize and fine-tune the look and behavior of your fluid. With this guide, we have only experimented with just a small number of settings. There is much more to learn, so visit the [Documentation and Wiki](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/wiki) to see more of what the FLIP Fluids addon can do!
+
+Our video guides and tutorials cover many more topics, concepts, and tips for how to use the FLIP Fluids addon. Check out our [[Video Learning Series|Video-Learning-Series]]!
+
+## What to Try Next?
+
+There are a lot of features of the FLIP Fluids addon to experiment with and in this section, we'll add some notes and links to help give you ideas for what to try, what to experiment with, and what documentation topics to check out.
+
+- Don't know where to start in the wiki? Here is a collection of our most recommended topics to help you learn how to use the FLIP Fluids simulator effectively: [[The Most Important Documentation Topics|home#the-most-important-documentation-topics]]
+- Try using different shapes or more complex geometry for your Inflow and Obstacle objects.
+    - To ensure that your objects work correctly with the simulation, make sure that the geometry is closed/manifold/watertight. We have info and tools to help you diagnose and debug issues related to geometry ([[more info|Manifold-Meshes]]).
+    - In addition to the geometry requirement, thin parts of obstacles should also be sufficiently thick in order to be resolved on the simulation grid. This helps prevents leakage through obstacles ([[more info|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Scene-Troubleshooting#thin-obstacles-leaking-fluid]]).
+- Try animating the motion of the Inflow and Obstacle objects. If the motion of your object animation is more complex than just keyframed location/rotation/scale such as with parented relations or armatures, make sure that the [[Export Animated Mesh option|Obstacle-Object-Settings#mesh-data-export]] is enabled so that the animation is correctly exported to the simulator.
+- Try keyframing simulation settings. For example, to turn an inflow on and off, the _Enabled_ option can be keyframed. Almost all simulation settings can be keyframed! If you right click on a setting and an _Insert Keyframe_ option appears, keyframing this setting is supported.
+- Try the [[Whitewater Simulation feature|Domain-Whitewater-Settings]] to simulate large scale water effects with foam, bubble, and spray particles. Our [[Complete Guide Series|Video-Learning-Series]] covers using and rendering with this feature and we even have a full episode specializing on how to use whitewater in your simulations.
+- Experiment with rendering and baking from the command line. Fluid simulations can generate a lot of geometry and Blender can become unstable and crash when rendering huge scenes.
+    - Rendering from the command line is the most stable method of rendering in Blender and prevents nearly all bugs in Blender related to render crashes or incorrect renders.
+    - Using the command line may sound intimidating if you are not familiar with these Blender features, but we have a [[Command Line Toolset|Helper-Menu-Settings#command-line-tools]] in the FLIP Fluids sidebar menu that helps you automatically launch command line processes.
+    - We highly recommend becoming comfortable with these tools!
