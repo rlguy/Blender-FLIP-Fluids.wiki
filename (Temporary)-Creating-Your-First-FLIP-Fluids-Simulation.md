@@ -6,6 +6,14 @@
   * [Step 3. Create a FLIP Fluids Inflow object](#step-3-create-a-flip-fluids-inflow-object)
   * [Step 4. Create a FLIP Fluids Obstacle object](#step-4-create-a-flip-fluids-obstacle-object)
   * [Step 5. Run the simulation](#step-5-run-the-simulation)
+- [Modifying Your First FLIP Fluids Addon Simulation](#modifying-your-first-flip-fluids-addon-simulation)
+- [Example 1: Smooth Viscous Liquids](#example-1--smooth-viscous-liquids)
+  * [Introduction](#introduction-1)
+  * [Step 1. Enable the Viscosity Feature](#step-1-enable-the-viscosity-feature)
+  * [Step 2. Smoothing the Fluid Surface](#step-2-smoothing-the-fluid-surface)
+  * [Step 3. Enable the Surface Tension Feature](#step-3-enable-the-surface-tension-feature)
+  * [Step 4. Increasing Resolution and Simulation Detail](#step-4-increasing-resolution-and-simulation-detail)
+      - [A note on increasing resolution](#a-note-on-increasing-resolution)
 
 # Introduction
 
@@ -151,9 +159,120 @@ Next, we will run our simulation! This process is called _**Baking**_. The simul
 
 # Modifying Your First FLIP Fluids Addon Simulation
 
-In this guide we will show you some simple modifications to your simulation settings to improve on your first simulation and show you how to create different types of liquids.
+In this section we will guide you through some simple modifications to your simulation settings to improve on your first simulation and show you how to create different types of liquids.
 
-## Smooth viscous liquids
+# Example 1: Smooth Viscous Liquids
 
-Let's build upon the _**my_first_simulation.blend**_ simulation and try out the viscosity feature! Viscosity in this simulator is a value that controls the liquid's resistance to flow. Our previous simulation had a lot of motion and was a bit chaotic. Adding some viscosity to the liquid creates internal friction within the liquid that has the effect of making the fluid look '_thin_' like oil or paint at low viscosity values or look '_thick_' like honey or molasses at higher viscosity values.
+Let's build upon the _**my_first_simulation.blend**_ simulation setup and try out the viscosity feature! In this example, we'll show you how start with a basic viscosity simulation and incrementally transform it into a smooth flowing liquid paint by using basic features of the simulator.
+
+![smooth_viscous_liquid_progress](https://user-images.githubusercontent.com/4285191/188225875-a27c2f1c-517b-4e60-afd7-1b71e807c0ea.jpg)
+
+## Introduction
+
+Viscosity in this simulator is a value that controls the liquid's resistance to flow. Our previous simulation had a lot of motion and was a bit chaotic. Adding some viscosity to the liquid creates internal friction within the liquid that has the effect of making the fluid look '_thin_' like oil or paint at low viscosity values or look '_thick_' like honey or molasses at higher viscosity values. Learn more about viscosity in the [[World > Viscosity documentation|Domain-World-Settings#viscosity]].
+
+Our goal in this section will be to create a smooth liquid with a low viscosity that looks like flowing paint. We'll begin where we left off in the _**my_first_simulation.blend**_ guide. The final step of the previous simulation setup can be downloaded here: **[my_first_simulation_step_5.blend](https://www.dropbox.com/s/5fjky0cqfl6jgij/my_first_simulation_step_5.blend?dl=1)**.
+
+In this setup we will set the Blender timeline range to _**Start=1**_ and _**End=250**_ to speed up baking, but you can set the frame range to be as short or as long as you like.
+
+## Step 1. Enable the Viscosity Feature
+
+1. **Open the Domain FLIP Fluid World panel**
+    - Select the Domain object and expand the _**FLIP Fluid World**_ panel.
+    - The World panel contains settings related to the physical properties of the liquid and how it will behave within the domain. Learn more in the [[Domain World Settings documentation|Domain-World-Settings]].
+    - ![open_world_panel](https://user-images.githubusercontent.com/4285191/188203651-8dd9fa32-eef2-4755-9cf8-cb567fb6fd32.jpg)
+
+2. **Enable and set the liquid viscosity**
+    - Expand the _**Viscosity**_ menu and activate the _**Enable Viscosity**_ checkbox.
+    - The default viscosity value of 5 will likely be too thick for a liquid that should look like paint. Let's try setting the _**Base**_ viscosity to a value of _**0.01**_.
+    - ![enable_set_viscosity](https://user-images.githubusercontent.com/4285191/188204904-48fe2b36-78c3-40d9-9ee8-c0f1ca1317ef.jpg)
+
+3. **Open the FLIP Fluids sidebar helper menu**
+    - The FLIP Fluids addon includes a sidebar helper menu that contains common operators, settings, and tools to help you set up, run, and render your simulation. This step and menu is optional to use, but can be convenient to use in your workflow. For example, this sidebar menu contains a _Bake_ operator at the top that you may use instead of scrolling up and down through the domain settings and can also be used when the domain is not selected.
+    - To open the Blender sidebar, press the hotkey _**N**_ or click this small arrow icon in the upper right corner of the viewport:
+    - ![expand_sidebar](https://user-images.githubusercontent.com/4285191/188206284-48e7cedc-6608-4dcc-9b70-930d10a93512.jpg)
+    - To display the FLIP Fluids addon sidebar, select the _**FLIP Fluids**_ tab.
+    - ![flip_fluids_sidebar](https://user-images.githubusercontent.com/4285191/188206598-07d2b1be-b075-498b-b93a-f7e29d9424fd.jpg)
+    - Learn more about this sidebar menu in the [[FLIP Fluids Helper Menu documentation|Helper-Menu-Settings]].
+
+4. **Bake the Simulation**
+    - Let's begin baking the simulation using the sidebar _**Bake**_ operator to see how the simulation looks. Reset the bake if needed.
+    - ![bake_simulation_sidebar](https://user-images.githubusercontent.com/4285191/188207636-6dcfd3ce-a01a-41c3-a6ff-9b0fdcc2c8ba.jpg)
+
+5. **Result** 
+    - The baked simulation looks okay, but does not look necessarily like paint. The viscous motion looks alright, but fluid surface looks '_bumpy_' or ' _chunky_', not really like a smooth flowing paint liquid at all. In the following sections we will show you ways to improve on this result.
+    - ![smooth_viscous_liquid_result_step_1](https://user-images.githubusercontent.com/4285191/188209429-5db38746-0472-40b8-b480-35212766ab1e.jpg)
+
+**Blend File: [my_first_simulation_smooth_viscous_liquid_step_1.blend](https://www.dropbox.com/s/vamud1s7gnon9pz/my_first_simulation_smooth_viscous_liquid_step_1.blend?dl=1) | [Viewport Animation](https://user-images.githubusercontent.com/4285191/188209308-f105a6f5-ac6f-4cfd-91f4-021821391734.mp4)**
+
+## Step 2. Smoothing the Fluid Surface
+
+1. **Access the fluid surface smooth modifier**
+    - The Blender _**Smooth Modifier**_ can be used to add some smoothing to the geometry of objects. The FLIP Fluids surface mesh object is automatically set up with a smooth modifier as smoothing is commonly used in liquid simulations.
+    - To access the smooth modifier, select the _**fluid_surface**_ object and select the _**Modifier Properties**_ tab.
+    - ![fluid_surface_smooth_modifier](https://user-images.githubusercontent.com/4285191/188210883-6d4038ed-a5ff-4c64-af02-78169614d9c9.jpg)
+
+2. **Increase Smooth Modifier Settings**
+    - By default, the smooth modifier will be set to add no amount of smoothing to the surface mesh.
+    - The amount of smoothing can be adjusted with the _**Factor**_ and _**Repeat**_ values. The values used will depend on the effect and desired results, but in general a larger repeat value will be needed for meshes that have denser polycounts such is in higher detailed simulations. Adjusting the modifier values do not require re-baking the simulation, so it is quick and easy to experiment with the values.
+    - In this example we have set _**Factor = 1.5**_ and _**Repeat = 8**_.
+    - ![fluid_surface_smooth_modifier_values](https://user-images.githubusercontent.com/4285191/188212227-db31dff3-451d-4e58-ad64-6ef94e9ed6c1.jpg)
+
+5. **Result** 
+    - The surface is certainly smoother than the last result and is starting to looking more like liquid paint, but there are still some problems. It would be a lot nicer if the surface was even smoother, but increasing the smooth modifier values further does not fix this. The motion of the liquid could be smoother as well and notice how the edges of the fluid look a bit jagged as it flows across the obstacle - in a liquid paint, you would expect the edges to be more rounded. In the next section, we'll show you how to adjust the simulation settings to improve on this result.
+
+**Blend File: [my_first_simulation_smooth_viscous_liquid_step_2.blend](https://www.dropbox.com/s/sbcurlptivlpgb8/my_first_simulation_smooth_viscous_liquid_step_2.blend?dl=1) | [Viewport Animation](https://user-images.githubusercontent.com/4285191/188213627-bc5762de-f0a2-4308-ba07-cc9ba58dfac5.mp4)**
+
+## Step 3. Enable the Surface Tension Feature
+
+The Surface tension feature in this simulator is another _World_ property of the liquid and this feature simulates the natural cohesion of surface molecules that cause fluids to form into beads, drip, and add an elastic look to splashes. Depending the the type of liquid, surface tension can be an important property of the liquid for realism and often works well in combination with low viscosity liquids. In this example, surface tension will help smooth out the motion and shape of our liquid paint simulation. Learn more about surface tension in the [[World > Surface Tension documentation|Domain-World-Settings#surface-tension]].
+
+1. **Enable and set the liquid surface tension**
+    - Navigate to the _**Domain > FLIP Fluid World**_ panel and expand the _**Surface Tension**_ menu.
+    - Activate the _**Enable Surface Tension**_ checkbox.
+    - In this example, we'll set the _**Base**_ surface tension value to _**0.5**_.
+    - ![enable_set_surface_tension](https://user-images.githubusercontent.com/4285191/188216095-207fcaca-ce70-4f7d-8a37-59379c192635.jpg)
+
+2. **Bake the simulation**
+    - Reset the simulation if needed and begin baking the simulation.
+    - ![surface_tension_result](https://user-images.githubusercontent.com/4285191/188216504-e74c67c4-7688-4aae-bd68-89e61f4a8976.jpg)
+
+3. **Result:**
+    - The simulation is looking a lot more like liquid paint now! Surface tension really helped smooth out the liquid motion and curvature of the edges. There's one last thing we can do in the next section, and that is to increase the simulation detail for a final finished result.
+
+**Blend File: [my_first_simulation_smooth_viscous_liquid_step_3.blend](https://www.dropbox.com/s/iw2yrihaivizcuc/my_first_simulation_smooth_viscous_liquid_step_3.blend?dl=1) | [Viewport Animation](https://user-images.githubusercontent.com/4285191/188217866-7e52b21a-5aac-4a51-8b0b-f8819b523312.mp4)**
+
+## Step 4. Increasing Resolution and Simulation Detail
+
+In the previous examples we were using the default simulation resolution of 65 which is often quick to compute but can be low in detail. Initial experimentation at a low resolution is usually a good idea for speeding up iteration and testing a simulation effect. Physics simulations can often require a lot of testing with different values and setups, and being able to test an idea quickly can be very important for your workflow.
+
+Once you're happy with the motion and look of your liquid, it is common to increase the simulation resolution and re-bake for a final result. The resolution value controls how finely the domain is split up into a 3D grid of voxels. Higher resolution values generate a more detailed grid, which results in more detailed physics calculations within the simulator which in turn produces a more detailed simulation result. Learn more about the simulation grid in this documentation topic: [[What is the domain simulation grid?|Domain-Simulation-Settings#what-is-the-domain-simulation-grid]]
+
+Something to be aware of when increasing resolution, is that this can sometimes affect the behavior and result of the simulation - the fluid may not flow exactly the same as the low resolution simulation. This is due to the nature of how physics simulations are calculated and is something to keep in mind when working with simulations. In our example, increasing resolution should not change the motion very much. For more information, see this documentation topic: [[Scene Troubleshooting: Fluid behavior changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]].
+
+1. **Increase Domain resolution**
+    - Select the Domain object and navigate to the _**FLIP Fluid Simulation**_ panel at the top of the domain settings.
+    - Let's try increasing the _**Resolution**_ value to _**120**_. This will almost double the amount of physics detail compared to the original resolution of 65.
+    - Alternatively, the resolution can also be set in the FLIP Fluids sidebar helper menu.
+    - ![increase_domain_resolution](https://user-images.githubusercontent.com/4285191/188221273-28362d03-a340-4195-b3d7-1921ddfb5002.jpg)
+
+2. **Bake the simulation**
+    - Begin running the simulation.
+    - As you increase resolution, the time required to bake the simulation will increase. As you raise the resolution higher, the bake time will increase quickly by a large factor.
+    - The low detail simulations at 65 resolution took us less than a few minutes to run and increasing to 120 took about 15 minutes. This may be a good point to take a quick break and wait for the bake to finish!
+    - ![smooth_viscous_liquid_120_res](https://user-images.githubusercontent.com/4285191/188222257-f793ad97-7a84-4f7c-8d4a-0bcbcfe5f39a.jpg)
+
+3. **Result:**
+    - The final result looks great! Increasing the simulation resolution resulted in an even smoother flow and I think it was worth the extra time to simulate. 
+    - A next step could be to set up the scene to be rendered, but this will not be covered in this guide. Rendering and creating render setups is a huge topic in Blender and there are many resources to be found online to guide you through this process. Our [[beginner video tutorials|Video-Learning-Series]] also cover the basics of setting up your scenes and simulations for rendering. For the final .blend file in this example, we will include a very basic render setup for this scene.
+    - ![smooth_viscous_liquid_render](https://user-images.githubusercontent.com/4285191/188223306-723ebf14-f0f8-4d40-be23-cc292bcf1af0.jpg)
+
+**Blend File: [my_first_simulation_smooth_viscous_liquid_step_4.blend](https://www.dropbox.com/s/fd463endjb48ia7/my_first_simulation_smooth_viscous_liquid_step_4.blend?dl=1) | [Viewport Animation](https://user-images.githubusercontent.com/4285191/188223418-a6324c94-13e1-4b49-bded-da93601c48aa.mp4)** | **[Example Render](https://user-images.githubusercontent.com/4285191/188223458-ff963558-81da-4c99-8463-95adc6e4f097.mp4)**
+
+#### A note on increasing resolution
+
+After seeing the result of the simulation at 120 resolution, you may be tempted to further increase the resolution value to try for an even better result. Increasing resolution can increase simulation time by a huge amount, and depending on the effect, raising the resolution can result in greatly diminishing returns on quality. As an example, the 120 resolution test took us about **15 minutes** to simulate and a 250 resolution test took about **4.5 hours**! [Click here for the result](https://user-images.githubusercontent.com/4285191/188227009-5159ca34-8142-4bb0-acc3-e872240421d8.mp4). This render looks very similar to the 120 resolution render. Was the additional hours of simulation worth the added detail? Some may even prefer the 120 resolution result._
+
+Sometimes creating a quick lower quality effect will be the right choice for you, and sometimes it's just fun to experiment with high resolutions and seeing the result after running a simulation overnight. It's up to you as the artist to decide what you prefer and on how much time to budget towards creating an effect.
+
 
