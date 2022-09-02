@@ -1,0 +1,159 @@
+- [Introduction](#introduction)
+  * [Prerequisites](#prerequisites)
+- [Creating Your First FLIP Fluids Addon Simulation](#creating-your-first-flip-fluids-addon-simulation)
+  * [Step 1. Start a new Blend file](#step-1-start-a-new-blend-file)
+  * [Step 2. Create the FLIP Fluids Domain object](#step-2-create-the-flip-fluids-domain-object)
+  * [Step 3. Create a FLIP Fluids Inflow object](#step-3-create-a-flip-fluids-inflow-object)
+  * [Step 4. Create a FLIP Fluids Obstacle object](#step-4-create-a-flip-fluids-obstacle-object)
+  * [Step 5. Run the simulation](#step-5-run-the-simulation)
+
+# Introduction
+
+In this guide, you will learn how to create a basic fluid simulation scene using the FLIP Fluids addon. In this simple scene, we will show you how to create a FLIP Fluid Domain, add an Inflow object that emits fluid, and add a solid Obstacle that the fluid can interact with. We will also show you some basic modifications to the simulation settings that affects how the liquid will look and behave.
+
+## Prerequisites
+
+To follow this guide effectively, you will need:
+
+- An installation of Blender.
+    - [Download Blender here](https://www.blender.org/download/).
+- A basic understanding of how to use Blender and the user interface.
+- [[An installation of the FLIP Fluids addon|Addon-Installation-and-Uninstallation]].
+    - This guide is also compatible with the free [[FLIP Fluids Demo addon|FLIP-Fluids-Demo-Addon]].
+
+# Creating Your First FLIP Fluids Addon Simulation
+
+Lets get started! In this guide, we will mainly be focusing on interacting with the following areas of the Blender user interface:
+
+1. **The 3D Viewport** - For adding, selecting, and manipulating scene objects.
+2. **The Physics Properties Panel** - For interacting with the FLIP Fluids addon simulation settings.
+
+    - ![blender_interface](https://user-images.githubusercontent.com/4285191/188005669-3fb02bf9-8ab4-45b5-8850-d3a13494183e.jpg)
+
+## Step 1. Start a new Blend file
+
+First, we will start off with opening a new Blend file. We will save this file as _**my_first_simulation.blend**_. Saving the Blend file is not necessary, but will ensure we don't lose any simulation progress if we accidentally close the .blend file.
+
+## Step 2. Create the FLIP Fluids Domain object
+
+Next, we will create the simulation _**Domain**_ object. The simulation domain is the volume where the fluid will be simulated. Fluid cannot exist outside of the domain object. The domain object must be cuboid shaped and aligned to the Blender x/y/z axis'.
+
+1. **Select the default cube**
+    - We will use this cube object as our domain. If your scene does not have a default cube, create a cube and select it.
+    - To keep our scene organized, let's rename this object to _**Domain**_.
+
+    - ![select_default_cube](https://user-images.githubusercontent.com/4285191/188007030-9f176c5a-b4b7-45fa-8e6b-a5cb027d8738.jpg)
+
+2. **Set this object as a FLIP Fluid object**
+    - In the _**Physics Properties**_ panel, click the _**FLIP Fluid**_ button. This will set the selected object as a FLIP Fluid simulation object.
+
+    - ![add_flip_fluid_object](https://user-images.githubusercontent.com/4285191/188007598-3af1b65e-10f3-46f4-bac1-a9b19734deba.jpg)
+
+3. **Set FLIP Fluid object type to Domain**
+    - In the _**Type**_ dropdown list, select _**Domain**__. This will activate the object as a domain object. 
+    - The physics panel will now contain many panels and settings to control the simulation. We will only need to focus on small number of these settings in this guide.
+
+    - ![set_flip_fluid_domain](https://user-images.githubusercontent.com/4285191/188008449-489b98a3-834b-4cc3-8e7a-cbefcbbe8662.jpg)
+
+4. **Set Domain Size and Location**
+    - Now We will scale the domain object to the size we want. Let's scale the domain to be twice as large and move the domain so that the floor is touching the Z origin.
+    - In this example, we have used _**scale = (x=2, y=2, z=2)**_ and _**location = (x=0, y=0, z=2)**_. Inside of the simulator, each Blender unit is considered to be 1 meter wide by default. The domain object in this example is 4 Blender units long, so the simulation size will be 4 meters long.
+
+    - ![scale_and_move_domain](https://user-images.githubusercontent.com/4285191/188009758-3458552a-8258-430b-8bf0-a58c8566102a.jpg)
+
+    - The exact physical dimensions and other properties of the of the simulation grid can be viewed in the _**Domain > FLIP Fluid Simulation > Grid Info**_ section. For more information and an explanation about the simulation grid, hover over the **?** icons for tooltips or visit the [[Domain Simulation Grid documentation|Domain-Simulation-Settings#grid-info]].
+
+    - ![simulation_grid_info](https://user-images.githubusercontent.com/4285191/188011129-61437b03-973c-47dc-858c-7d4e969dc273.jpg)
+
+Now we have finished creating our domain object.
+
+**Blend File: [my_first_simulation_step_2.blend](https://www.dropbox.com/s/fgrdjjcswxsvnj3/my_first_simulation_step_2.blend?dl=1)**
+
+## Step 3. Create a FLIP Fluids Inflow object
+
+Next, we will create an _**Inflow**_ object. Inflow objects continuously emit fluid into the simulation domain. In this example, our inflow object will be spherical in shape. We will place the inflow object near the top of the domain and tell it to emit fluid downwards.
+
+1. **Create an Icosphere object**
+    - We will start by creating a new Blender Icosphere object that will act as our inflow. We will scale the object smaller place the object near the top of the domain.
+    - In this example, we have used _**scale = (x=0.25, y=0.25, z=0.25)**_ and _**location = (x=0, y=0, z=3.5)**_.
+    - To keep our scene organized, let's rename this object to _**Inflow**_.
+    - ![add_icosphere](https://user-images.githubusercontent.com/4285191/188012985-3c157390-0161-4ca1-8d6a-debd461d1e9b.jpg)
+
+2. **Set this object as a FLIP Fluid Inflow object**
+    - Similarly to how we created the domain, we will select the Inflow object and then click the _**FLIP Fluid**_ button. This time, instead of setting the type as Domain, we will set the _**Type**_ to _**Inflow**_. The physics panel will now contain settings to configure the inflow object.
+    - ![set_flip_fluid_inflow](https://user-images.githubusercontent.com/4285191/188013454-488ce56f-b669-4187-8909-f9cd4e373978.jpg)
+
+3. **Set the direction of the inflow object**
+    - By default, the inflow will emit fluid and drop it in the direction of gravity. We want to have the inflow emit fluid downwards a bit more quickly and we will do this by setting the _**Inflow Velocity**_ vector. 
+    - In our example, the floor of the domain is in the _**Z-**_ direction, so we will set the _**Z**_ component of the _**Inflow Velocity**_ vector to a negative value of _**-2.0**_. Inflow velocity values are in units of meters per second (m/s).
+    - ![set_inflow_velocity](https://user-images.githubusercontent.com/4285191/188014399-3b9600e6-99e6-4a99-b884-710a930b7f76.jpg)
+
+Now we have finished creating our Inflow object.
+
+**Blend File: [my_first_simulation_step_3.blend](https://www.dropbox.com/s/hsatnzn5eq8v97g/my_first_simulation_step_3.blend?dl=1)**
+
+## Step 4. Create a FLIP Fluids Obstacle object
+
+Next, we will create an **Obstacle** object. Obstacle objects act as solids for the fluid to interact with. In this example, our obstacle object will be spherical dome placed off-center at the domain floor.
+
+1. **Create an icosphere object**
+    - We will start by creating a new Blender Icosphere object that will act as our obstacle. We will want this object to be fairly smooth, so we will set the subdivisions to **5** in the _**Add Ico Sphere**_ properties. 
+    - We will double the scale and place the object closer to one of the bottom corners of the domain. We will position the object so just a smaller portion of the sphere pokes through the domain floor. This will be our dome. 
+    - In this example, we have used _**scale = (x=2, y=2, z=2)**_ and _**location = (x=0.5, y=0.5, z=-0.5)**_.
+    - To keep our scene organized, let's rename this object to _**Obstacle**_.
+    - ![add_icosphere_obstacle](https://user-images.githubusercontent.com/4285191/188016025-51f529a2-5c87-45f7-b1e2-fd02a9590323.jpg)
+
+2. **Set the object as a FLIP Fluid Obstacle object**
+    - Similarly to how we created the Inflow, we will select the Obstacle object and then click the _**FLIP Fluid**_ button. This time, instead of setting the type as Inflow, we will set the _**Type**_ to _**Obstacle**_. The physics panel will now contain settings to configure the obstacle object. We will just leave these settings as is.
+    - ![set_flip_fluid_obstacle](https://user-images.githubusercontent.com/4285191/188016727-6d63369b-dc16-4a04-bdd9-badaf9048784.jpg)
+
+Now we have finished creating our Obstacle object.
+
+**Blend File: [my_first_simulation_step_4.blend](https://www.dropbox.com/s/j73lilveod5ln9k/my_first_simulation_step_4.blend?dl=1)**
+
+## Step 5. Run the simulation
+
+Next, we will run our simulation! This process is called _**Baking**_. The simulator will _**Bake*__ the fluid into an animated sequence of meshes that will become our fluid surface. Depending on how complex and detailed a simulation is, the baking time may range from a few minutes to many hours. Most of the simulations we will be running in this guide are simple with a low level of detail, so the baking process for these simulation should not take longer than a few minutes.
+
+1. **Set the frame range**
+    - By default, the simulator will bake the range of frames that are set in the Blender timeline. For now we will just leave these to the default values of _**Start=1**_ and _**End=250**_ for this guide.
+    - ![blender_timeline](https://user-images.githubusercontent.com/4285191/188017915-a07d2c48-a356-4dd6-a623-f4eb4192e60d.jpg)
+
+2. **Begin baking the simulation**
+    - Select the Domain object to display the domain settings in the physics panel. Click the _**Bake**_ operator to begin baking the simulation.
+    - ![start_bake_operator](https://user-images.githubusercontent.com/4285191/188018657-3d3fe632-dd65-4811-9c9b-cabb66181ded.jpg)
+
+3. **Wait for the simulation to finish baking**
+    - While you are waiting for the simulator to finish baking, let's take a look at and try out some of the baking features of the FLIP Fluids addon!
+    - While the simulation is baking, you can play/scrub through the timeline to see how the simulation is progressing.
+    - ![baking_scrub_timeline](https://user-images.githubusercontent.com/4285191/188019178-c72e9281-b313-4303-ab7f-2dd5a6ca8c56.jpg) 
+    - The bake operator will display the percentage of the simulation that has been completed, the number of frames processed, and the most recent timeline frame that the simulator has finished.
+    - ![bake_operator_progress](https://user-images.githubusercontent.com/4285191/188019882-51dd1c00-01e6-4049-aa92-84f51f8241b4.jpg)
+    - You can stop/pause the simulator at any time.
+    - ![stop_baking](https://user-images.githubusercontent.com/4285191/188020140-ea17e4d1-12a3-42be-9512-6c3f4103500e.jpg)
+    - And resume baking at a later time. You can change most simulation settings before resuming the simulation.
+    - ![resume_baking](https://user-images.githubusercontent.com/4285191/188020466-3bdfcf5a-8959-462c-b1d7-1ba34dfa658e.jpg)
+    - You can even change the simulation settings and resume the simulation from an earlier frame. See the [[Savestates documentation|Domain-Simulation-Settings#savestates]] for more details.
+    - ![resume_from_savestate](https://user-images.githubusercontent.com/4285191/188021067-b696b4fe-5297-400e-886c-a18b340d0fd0.jpg)
+    - Or if you want to start over, you can use the _**Reset**_ operator to clear the simulation. This operator will give you a confirmation warning and once the simulation is reset, the simulation will have been deleted permanently.
+    - ![reset_bake](https://user-images.githubusercontent.com/4285191/188021575-bcf8e88b-4595-45e2-b98b-15a8097aefe0.jpg)
+    - The baked simulation results are stored in an external directory called the _**cache**_. Expand the the _**Domain > FLIP Fluid Cache**_ panel to view the current caching location and other settings. See the [[FLIP Fluid Cache documentation|Domain-Cache-Settings]] for more details.
+    - By default, if the Blend file is saved before running a simulation, the cache directory will be named according to your Blend file name and located in the same location as your Blend file. Similar to other caching systems in Blender, if you move your Blend file, you will also want to move the cache directory. Alternatively, you may also set a specific cache directory location or load another cache by using the file selector icon.
+    - ![cache_directory](https://user-images.githubusercontent.com/4285191/188022640-51b620b6-47ae-4a43-9967-9d7e82135e86.jpg)
+    - While your simulation is running, or after it has finished, you can view statistics about the simulation for either the entire cache or a specific frame by expanding the _**Domain > FLIP Fluid Stats**_ panel. See the [[FLIP Fluid Stats documentation|Domain-Stats-Settings]] for more details.
+    - ![flip_fluid_stats](https://user-images.githubusercontent.com/4285191/188023149-6ab5bb01-5b73-4ce1-8578-d1cb23b499ed.jpg)
+
+**Congratulations!** You have just run your first FLIP Fluids simulation! It's not perfect and doesn't look too impressive, but this is just a simple example and a good start. In the next section, we will look at ways we can modify and improve our simple simulation scene to create different types of liquids.
+
+![my_first_simulation_complete](https://user-images.githubusercontent.com/4285191/188024579-5106cc8b-5869-43b9-a4d2-b153f1b21144.jpg)
+
+**Blend File: [my_first_simulation_step_5.blend](https://www.dropbox.com/s/5fjky0cqfl6jgij/my_first_simulation_step_5.blend?dl=1) | [Example Animation](https://user-images.githubusercontent.com/4285191/188025204-38282929-98cf-4791-9e41-694ad065a6b6.mp4)**
+
+# Modifying Your First FLIP Fluids Addon Simulation
+
+In this guide we will show you some simple modifications to your simulation settings to improve on your first simulation and show you how to create different types of liquids.
+
+## Smooth viscous liquids
+
+Let's build upon the _**my_first_simulation.blend**_ simulation and try out the viscosity feature! Viscosity in this simulator is a value that controls the liquid's resistance to flow. Our previous simulation had a lot of motion and was a bit chaotic. Adding some viscosity to the liquid creates internal friction within the liquid that has the effect of making the fluid look '_thin_' like oil or paint at low viscosity values or look '_thick_' like honey or molasses at higher viscosity values.
+
