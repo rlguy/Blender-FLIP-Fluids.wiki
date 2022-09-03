@@ -331,6 +331,7 @@ Adding friction to the obstacle (and also to the domain walls) will help fluid '
 
 2. **Result:**
     - The thick paint sticks much better to the obstacle and no longer runs down the side of the obstacle. But there are some problems with the mesh surface. Notice how there is a lot of flickering where different parts of the liquid stream touch and combine. This flickering is the result of low mesh detail due to a coarse simulation grid and we will show you how to improve this in the next section by increasing the simulation resolution.
+    - ![thick_viscous_fluid_friction](https://user-images.githubusercontent.com/4285191/188249281-e65deaef-3a32-4cc1-b3ce-61b895651eef.jpg)
 
 **Blend File: [my_first_simulation_thick_viscous_liquid_step_2.blend](https://www.dropbox.com/s/nb4zk9rl90aegn0/my_first_simulation_thick_viscous_liquid_step_2.blend?dl=1) | [Viewport Animation](https://user-images.githubusercontent.com/4285191/188235624-95bbb077-a5e2-4448-8dce-15f7efc56323.mp4)**
 
