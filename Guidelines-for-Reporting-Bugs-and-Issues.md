@@ -51,11 +51,9 @@ _**Tip:** This information can be filled out and copied to your clipboard by usi
 
 example:
 
-- **Blender Version:** Blender 2.79 (5d8ac9)
+- **Blender Version:** Blender 3.4
 - **FLIP Fluids Version:** 1.0.4
 - **Operating System:** Windows 10
 - **CPU:** Intel i7-7700 @ 3.60GHz
 - **GFX:** GTX 1080, 8GB
 - **RAM:** 32GB
-
-**_Note:_** The Blender version hash (ex: 5d8ac9) can be found by clicking the top left Blender logo icon and selecting _About Blender_. In older versions of Blender, the version hash can be found in the upper-right corner of the splash screen when you start up Blender. The addon version can be found in the Blender addon preferences menu.
