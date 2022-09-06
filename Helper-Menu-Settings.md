@@ -182,13 +182,13 @@ However, if you are not familiar with the command line, this can be intimidating
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Launch Bake (Windows OS only)</sub></b></td>
+    <td align="right" width="200"><b><sub>Launch Bake</sub></b></td>
     <td align="left"  width="600px"><sub>Automatically launch a new command line window and start baking the simulation. You will need to save your .blend file before running this operator. Any unsaved changes will not take effect in the command line bake. After launching the baking task, you may close Blender and the bake will keep running. If you want to view your simulation progress, you can open your scene and scrub through the timeline as you normally would.<br>
 <b><i>Notes:</i></b> Depending on system security settings, this automatic command line baking feature may be considered a security risk and may not start. If this is the case, see the documentation below on copying the baking command and starting the command line bake manually.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Copy Bake Command</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to copy the command line baking command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the baking task. You will need to save your .blend file before running this command. This feature is supported on Windows/MacOS/Linux.</sub></td>
+    <td align="left"  width="600px"><sub>Click to copy the command line baking command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the baking task. You will need to save your .blend file before running this command.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Render After Bake</sub></b></td>
@@ -200,13 +200,13 @@ However, if you are not familiar with the command line, this can be intimidating
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Launch Render (Windows OS only)</sub></b></td>
+    <td align="right" width="200"><b><sub>Launch Render</sub></b></td>
     <td align="left"  width="600px"><sub>Automatically launch a new command line window and start rendering the scene. You will need to save your .blend file before running this operator. Any unsaved changes will not take effect in the command line render. After launching the render, you may close Blender and the render will keep running.<br>
 <b><i>Notes:</i></b> Depending on system security settings, this automatic command line rendering feature may be considered a security risk and may not start. If this is the case, see the documentation below on copying the rendering command and starting the command line render manually.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Copy Render Command</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to copy the command line animation rendering command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the rendering task. You will need to save your .blend file before running this command. This feature is supported on Windows/MacOS/Linux.</sub></td>
+    <td align="left"  width="600px"><sub>Click to copy the command line animation rendering command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the rendering task. You will need to save your .blend file before running this command.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Generate Batch File (Windows OS only)</sub></b></td>
@@ -229,17 +229,17 @@ However, if you are not familiar with the command line, this can be intimidating
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Launch Frame Render (Windows OS only)</sub></b></td>
+    <td align="right" width="200"><b><sub>Launch Frame Render</sub></b></td>
     <td align="left"  width="600px"><sub>Automatically launch a new command line window and begin rendering a single frame. This operator will render the current timeline frame.<br>
     <i><b>Notes:</b></i> The .blend file should be saved before using this operator in order for render and simulation settings to take effect. However, it is not required to save the .blend file if you are only changing a frame in the timeline or if changing the <i>Open Image After Render</i> or <i>Close CMD Window After Render</i> options. 
         Depending on system security settings, this automatic command line rendering feature may be considered a security risk and may not start. If this is the case, see the documentation below on copying the rendering command and starting the command line render manually.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Copy Render Command</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to copy the command line single frame rendering command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the rendering task. You will need to save your .blend file before running this command. This feature is supported on Windows/MacOS/Linux.</sub></td>
+    <td align="left"  width="600px"><sub>Click to copy the command line single frame rendering command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the rendering task. You will need to save your .blend file before running this command.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Open Image After Render (Windows OS only)</sub></b></td>
+    <td align="right" width="200"><b><sub>Open Image After Render</sub></b></td>
     <td align="left"  width="600px"><sub>If enabled, the command line script will automatically open the image using the default image program of your OS after the render is completed.</sub></td>
   </tr>
   <tr>
@@ -260,7 +260,7 @@ This section contains operations related to geometry nodes. These features requi
   <tr>
     <td align="right" width="200"><b><sub>Initialize Motion Blur</sub></b></td>
     <td align="left"  width="600px"><sub>This operator will automatically set up everything necessary for motion blur rendering. This operator checks that the render engine is set to Cycles, that Cycles  motion blur rendering is enabled, that necessary FLIP Fluids attributes are enabled, will initialize basic geometry node set ups on the fluid surface and whitewater, and will check that the simulation mesh objects have motion blur rendering enabled.<br>
-    The operator will also display what changes were made to the .blend file in the Blender System Console window. On Windows, this window can be opened with <i>Window > Toggle System Console</i> or by running Blender from the terminal on macOS/Linux.<br>
+    The operator will also display what changes were made to the .blend file in the Blender System Console window. On Windows, this window can be opened with <i>Window > Toggle System Console</i> or by running Blender from the terminal on MacOS/Linux.<br>
     This operator is best used before baking a simulation, as the attribute data may need to be baked.</sub></td>
   </tr>
 </table>
