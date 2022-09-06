@@ -1,21 +1,45 @@
-The FLIP Fluids Helper Menu contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the FLIP Fluids tab within Blender's sidebar area.
+- [FLIP Fluids Sidebar Helper Menu](#flip-fluids-sidebar-helper-menu)
+  * [How can I find the Blender Sidebar?](#how-can-i-find-the-blender-sidebar-)
+- [Helper Menu Operators and Settings](#helper-menu-operators-and-settings)
+  * [Bake Simulation](#bake-simulation)
+  * [Add/Remove Objects](#add-remove-objects)
+    + [Create Domain Operator](#create-domain-operator-additional-notes)
+    + [Object Display](#object-display)
+  * [Select Objects](#select-objects)
+  * [Organize Outliner](#organize-outliner)
+  * [Command Line Tools](#command-line-tools) <- _(Highly Recommended!)_
+    + [Command Line Bake](#command-line-bake)
+    + [Command Line Animation Render](#command-line-animation-render)
+    + [Command Line Frame Render](#command-line-frame-render)
+    + [Related Documentation:](#related-documentation)
+  * [Geometry Node Tools](#geometry-node-tools)
+    + [Related Documentation:](#related-documentation-1)
+  * [Beginner Tools and Tips:](#beginner-tools-and-tips-)
+  * [Viewport Display Operators](#viewport-display-operators)
+  * [Simulation Playback](#simulation-playback)
+    + [Override Frame Settings](#override-frame-settings)
+    + [Hold Frame Settings](#hold-frame-settings)
+    + [Playback Offset Settings](#playback-offset-settings)
 
-### How can I find the Blender Sidebar?
+---
 
-The Blender Sidebar area is part of the 3D viewport.
+# FLIP Fluids Sidebar Helper Menu
 
-- **Blender 2.8+**: Expand the sidebar area with the hotkey **N**. The sidebar menus and tabs will be found on the right side of the viewport.
-- **Blender 2.79**: Expand the sidebar area with the hotkey **T**. The sidebar menus and tabs will be found on the left side of the viewport.
+The FLIP Fluids Sidebar Helper Menu contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the **FLIP Fluids** tab within Blender's sidebar area.
 
-## Helper Menu Operators and Settings
+## How can I find the Blender Sidebar?
+
+The Blender Sidebar area is part of the 3D viewport. Expand the sidebar area with the hotkey **N**. The sidebar menus and tabs will be found on the right side of the viewport.
+
+# Helper Menu Operators and Settings
 
 This section will detail the operators and settings of the FLIP Fluids Helper Menu.
 
-### Bake Simulation
+## Bake Simulation
 
 The bake simulation operators (Start, resume, and reset simulation) are a copy of the bake operators found in the [[Domain Simulation panel|Domain-Simulation-Settings]] and cache directory operators found in the [[Domain Cache panel|Domain-Cache-Settings#current-cache-directory]]. This section of the Helper Menu is handy if you want to control your simulation baking without having the domain object selected!
 
-### Add/Remove Objects
+## Add/Remove Objects
 
 This set of operators will help you create a domain object or add all selected objects as a FLIP Fluid simulation type. If you have many objects that you want to set as a FLIP Fluid object type, use these operators so that you will not have to set each object one by one.
 
@@ -50,7 +74,7 @@ This set of operators will help you create a domain object or add all selected o
   </tr>
  </table>
 
-#### Create Domain Operator (Additional Notes)
+### Create Domain Operator (Additional Notes)
 
 The '_smart_' **Create Domain** operator will generate a domain object depending on the context of what objects are selected and what type of objects are in your scene. Here are the specific details for how this operator will generate your domain:
 
@@ -69,8 +93,7 @@ The '_smart_' **Create Domain** operator will generate a domain object depending
     - Helpful feature: If there are FLIP Fluid objects present in your scene that are too small to show up on the simulation grid ([[See this topic|Scene-Troubleshooting#small-inflow-not-emitting-fluid-low-resolution-simulation]]), the domain resolution will be automatically increased so that the smallest object will have enough grid coverage.
         - This is just a simple method that uses the object's bounding box and works best on basic geometry (ex: icospheres, cubes). This feature may not work as well for more complex geometry and is unable to detect thin-walled objects in many cases.
 
-
-#### Object Display
+### Object Display
 
 Use these operators to quickly toggle between _solid_ or _wireframe_ viewport display for an object.
 
@@ -98,7 +121,7 @@ Use these operators to quickly toggle between _solid_ or _wireframe_ viewport di
   </tr>
  </table>
 
-### Select Objects
+## Select Objects
 
 Use these operators to quickly select FLIP Fluid simulation objects or simulation mesh objects. If you have a large simulation or a heavy scene, the viewport can become laggy and responsiveness of selecting objects in your scene can suffer. These operators will select these common objects faster than selecting by hand in the viewport. Being able to select the simulation meshes quickly will be helpful for setting materials, for example.
 
@@ -149,7 +172,7 @@ Use these operators to quickly select FLIP Fluid simulation objects or simulatio
   </tr>
  </table>
 
-### Organize Outliner
+## Organize Outliner
 
 Use these operators to quickly organize your FLIP Fluid objects and simulation meshes into separate collections (or unlink objects from these collections back into a flat list).
 
@@ -172,13 +195,13 @@ Use these operators to quickly organize your FLIP Fluid objects and simulation m
   </tr>
  </table>
 
-### Command Line Tools
+## Command Line Tools
 
 These are our favorite tools! The most stable way to bake and render a simulation or scene in Blender is through the command line. Baking and rendering from the command line bypasses the need for Blender to load and manage the viewport and graphical interface. This reduces RAM usage and improves stability since potential conflicts with the interface are eliminated. Baking and rendering from the command line can also be faster! 
 
 However, if you are not familiar with the command line, this can be intimidating or complicated. Our command line operators help automate the process of launching a simulation baking or rendering task as easy as possible. The command line rendering tool doesn't just apply for a FLIP Fluids simulation, you can use these operators in other scenes too!
 
-#### Command Line Bake
+### Command Line Bake
 
 <table>
   <tr>
@@ -196,7 +219,7 @@ However, if you are not familiar with the command line, this can be intimidating
   </tr>
 </table>
 
-#### Command Line Animation Render
+### Command Line Animation Render
 
 <table>
   <tr>
@@ -225,7 +248,7 @@ However, if you are not familiar with the command line, this can be intimidating
   </tr>
 </table>
 
-#### Command Line Frame Render
+### Command Line Frame Render
 
 <table>
   <tr>
@@ -248,11 +271,11 @@ However, if you are not familiar with the command line, this can be intimidating
   </tr>
  </table>
 
-#### Related Documentation:
+### Related Documentation:
 - [[Baking from the command line|Baking-from-the-Command-Line]]
 - [[Rendering from the command line|Rendering-from-the-Command-Line]]
 
-### Geometry Node Tools
+## Geometry Node Tools
 
 This section contains operations related to geometry nodes. These features require an installation of Blender 3.1 or later.
 
@@ -265,16 +288,16 @@ This section contains operations related to geometry nodes. These features requi
   </tr>
 </table>
 
-#### Related Documentation:
+### Related Documentation:
 - [[Domain Attributes Documentation|Domain-Attributes-and-Data-Settings]]
 - For details on what this operator does and how to set up motion blur rendering manually, refer to the [[Basic Motion Blur example scene|Example-Scene-Descriptions#1_basic_motion_blurblend]]
 
-### Beginner Tools and Tips:
+## Beginner Tools and Tips:
 
 This section contains options links that are helpful to beginners (and experienced users too!). Refer to the [[Preferences: Recommended for Beginners|Preferences-Menu-Settings#highly-recommended-for-beginners]] topic for documentation on these options.
 
 
-### Viewport Display Operators
+## Viewport Display Operators
 
 These operators help you quickly control how the simulation results are displayed in viewport. 
 
@@ -296,7 +319,7 @@ For the surface/whitewater display settings, refer to the FLIP Fluid Display pan
   </tr>
 </table>
 
-### Simulation Playback
+## Simulation Playback
 
 Controls how the simulation animation is played back in the viewport or render.
 
@@ -313,7 +336,7 @@ Controls how the simulation animation is played back in the viewport or render.
   </tr>
 </table>
 
-#### Override Frame Settings
+### Override Frame Settings
 
 <table>
   <tr>
@@ -326,7 +349,7 @@ Controls how the simulation animation is played back in the viewport or render.
   </tr>
 </table>
 
-#### Hold Frame Settings
+### Hold Frame Settings
 
 <table>
   <tr>
@@ -339,7 +362,7 @@ Controls how the simulation animation is played back in the viewport or render.
   </tr>
 </table>
 
-#### Playback Offset Settings
+### Playback Offset Settings
 
 <table>
   <tr>
