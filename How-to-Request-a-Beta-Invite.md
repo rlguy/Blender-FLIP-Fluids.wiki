@@ -1,4 +1,4 @@
-_**NOTE: Applications are now closed. We are no longer accepting applications for the FLIP Fluids Beta program. The FLIP Fluids addon will be available to the public on release (date to be announced).**_
+_**NOTE: Applications are now closed. We are no longer accepting applications for the FLIP Fluids Beta program. The FLIP Fluids addon will be available to the public on release (May 1st, 2018).**_
 
 Only a limited number of testing slots are available. To become a participant of the **FLIP Fluids** beta, you will need to receive an invite.
 
