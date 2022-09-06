@@ -43,8 +43,8 @@ _**Tip:** This information can be filled out and copied to your clipboard by usi
 
 example:
 
-- **Blender Version:** Blender 2.79
-- **FLIP Fluids Version:** 1.0.4
+- **Blender Version:** Blender 3.4
+- **FLIP Fluids Version:** 1.5.0
 - **Operating System:** Windows 10
 - **CPU:** Intel i7-7700 @ 3.60GHz
 - **GFX:** GTX 1080, 8GB
