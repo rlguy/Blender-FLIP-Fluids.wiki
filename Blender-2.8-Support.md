@@ -1,9 +1,8 @@
-_**Current Status:** (December 7th, 2020)_
+_**Current Status:** (September 7th, 2022)_
 - _**Windows:**_ Fully supported in Blender 2.81 and later, including 2.9+
 - _**Linux:**_ Fully supported in Blender 2.81 and later, including 2.9+
 - _**MacOS:**_ Fully supported in Blender 2.83 and later, including 2.9+
     - Due to a [Blender bug](https://developer.blender.org/T68243) in versions 2.80, 2.81, and 2.82, these versions cannot be supported on MacOS
-- _**Also fully supported in Blender 2.79 for Windows/Linux/MacOS**_
 - _Not fully supported in Blender 2.80_
 
 # Blender 2.80 support
