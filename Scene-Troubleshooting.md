@@ -210,22 +210,16 @@ The Blender interface **must be locked** during render to prevent render crashes
 
 Stable and crash-free rendering is not possible due to a severe bug in Blender 2.80. Blender version 2.81 or higher is recommended. A workaround that can help improve stability is to lock the Blender interface during render (**Blender > Render > Lock Interface**).
 
-#### Blender 2.79
-
-Set the _Render Display_ to _Full Screen_ ([**Blender Render Properties Documentation**](https://docs.blender.org/manual/en/2.79/render/output/render_panel.html#display)).
-
-_**Note:** This workaround will only work if your are running a scene within a single window. If you are running a Blender scene on multiple windows/monitors, any extra windows should be closed before beginning a render. You will still be able to run multiple instances of Blender while rendering._ 
-
 #### Rendering from the command line
 
-The most stable way to render large simulations is to render from the command line. See this document for instructions: **[[Rendering from the Command Line|Rendering-from-the-Command-Line]]**.
+The most stable way to render large simulations is to render from the command line. The FLIP Fluids sidebar menu contains command line tool operators to help you automatically set up a command line render. See this document for instructions: **[[Rendering from the Command Line|Rendering-from-the-Command-Line]]**.
 
 ---
 
 ### Export to Alembic cache is not exporting animated meshes
 
 Short answers: 
-- Fluid surface and whitewater meshes must contain a modifier for Blender recognize these objects as animated meshes for export
-- In Blender 2.8x, the blender interface must be locked during export to prevent crashes (**Blender > Render > Lock Interface**)
+- Fluid surface and whitewater meshes must contain a modifier for Blender recognize these objects as animated meshes for export.
+- In Blender 2.8x or later, the Blender interface must be locked during export to prevent crashes (**Blender > Render > Lock Interface**).
 
 For full details, see this documentation topic: **[[Alembic Export Support|Alembic-Export-Support]]**.
