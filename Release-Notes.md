@@ -110,7 +110,7 @@
     - Displays the status of the pressure and viscosity solver: success/failure status, solver iterations, estimated error, and stress level.
     - The solver stats can be viewed for individual frames or viewed as a summary over the entire cache.
 - Added: Expanded command line operator support to MacOS and Linux (previously Windows-only features). Notes:
-    - Operators that automatically launch a new command line window processes are now supported on MacOS and Linux.
+    - Operators that automatically launch new command line window processes are now supported on MacOS and Linux.
     - These operators include the _Bake Simulation_, _Render Animation_, and _Render Frame_ features.
     - These operators can be found in the [FLIP Fluids Sidebar > Command Line Tools menu](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools).
     - Linux notes: 
