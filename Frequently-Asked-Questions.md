@@ -138,7 +138,7 @@ As of FLIP Fluids version 1.0.9, force fields are supported using our own force 
 
 ### Does the FLIP Fluids simulator support mixing multiple fluids and materials?
 
-See [[Limitations of the FLIP Fluids addon: Multiple Fluid Interaction and Mixing Fluid Materials|Limitations-of-the-FLIP-Fluids-addon#usage-in-scientific-or-engineering-simulations]]
+See [[Limitations of the FLIP Fluids addon: Multiple Fluid Interaction and Mixing Fluid Materials|Limitations-of-the-FLIP-Fluids-addon##multiple-fluid-interaction-and-mixing-fluid-materials]]
 
 ***
 
