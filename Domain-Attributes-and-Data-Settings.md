@@ -126,8 +126,8 @@ Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attrib
 
 **Video Guides**
 - Overview of simulation attributes: **2021 - 2022 FLIP Fluids Addon Development Video ([beginning at timestamp 7:06](https://youtu.be/icoPAy2BEYE?t=426))**.
-- [FLIP Fluids: Installing and Using Mixbox Color Blending Features](Example-Scene-Descriptions#attribute-and-motion-blur-examples)
-- Olav3D Tutorials: [[3.2] Blender Tutorial: Mixing Paint Colors With FLIP Fluids](https://youtu.be/_uG6qUYGyBE)
+- [FLIP Fluids: Installing and Using Mixbox Color Blending Features](Example-Scene-Descriptions#attribute-and-motion-blur-examples).
+- Olav3D Tutorials: [[3.2] Blender Tutorial: Mixing Paint Colors With FLIP Fluids](https://youtu.be/_uG6qUYGyBE).
 
 **Tips:**
 - If you are new to attributes and geometry nodes in Blender, searching for a guide on how to use Blender's geometry nodes can help with understanding how attributes can be interacted with and used in Blender. Make sure to search for a guide that uses Blender 3.0 or later, as the geometry node workflow had some large changes since this version.
