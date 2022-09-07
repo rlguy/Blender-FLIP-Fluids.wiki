@@ -72,9 +72,11 @@ In addition to the limitations of Blender's force field system, many of the forc
 
 ## Multiple Fluid Interaction and Mixing Fluid Materials
 
-_**Update:**_ As of FLIP Fluids 1.5.0 (07-sep-2022), mixed/blended color attribute features and basic variable viscosity features have been added. However, these features are hidden by default due to a current bug in Blender that can cause frequent render crashes and incorrect renders when using these features. See the [[Domain Attributes Documentation|Domain-Attributes-and-Data-Settings]] for a workaround to this bug and how to enable these features.
+_**Update:**_ As of FLIP Fluids 1.5.0 (07-sep-2022), mixed/blended color attribute features and basic variable viscosity features have been added. However, these features are hidden by default due to a current bug in Blender that can cause frequent render crashes or incorrect renders when using these features. See the [[FLIP Fluids Preferences > Developer Tools|Preferences-Menu-Settings#developer-tools]] documentation for affected features, a workaround to this bug, and how to enable these features.
 
 ~At the moment, there is no support for multiple fluid simulation and mixing fluid materials in the FLIP Fluids simulator. The simulator is limited to a single fluid (and single viscosity) throughout the domain. Support for multiple fluid interaction is one of the most popular requests. We hope that we can add this in the future, but is not being actively worked on at the moment. This is a complex subject in fluid simulation and may require a significant amount of time for research and development, and some aspects of this feature may be outside of the scope of the FLIP Fluids project.~
+
+At the moment, multi-liquid simulation features only support color blending and variable viscosity. Features such as variable surface tension, variable density, volumetric liquid attributes, and separated liquid meshes are not implemented and some aspects of these features may be outside of the scope of the FLIP Fluids addon project.
 
 ## UV Mapping Support 
 
