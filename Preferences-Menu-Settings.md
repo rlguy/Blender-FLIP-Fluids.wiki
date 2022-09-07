@@ -91,7 +91,7 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
 Current bugs in Blender or stability issues in Blender can affect some features of the FLIP Fluids addon. Since these features are affected by an issue that is outside of our control, these features will be hidden by default. Enable the developer tools option to unhide these features.
 
 **Current Issues:** An open bug in Blender ([T88811 (03-jun-2021)](https://developer.blender.org/T88811)) that can cause frequent render crashes or incorrect renders will affect the following features of the FLIP Fluids addon and are hidden by default: 
-- Rendering of surface or whitewater attributes including color blending simulations.
+- Rendering of surface or whitewater attributes including color blending simulations and motion blur rendering.
     - These features are located in the _Domain > FLIP Fluid Surface > Geometry Attributes_ panel as well as in the _Fluid_ and _Inflow_ object properties.
     - [[See Domain Attributes documentation|Domain-Attributes-and-Data-Settings]] for more information on attributes in Blender.
 - Rendering variable viscosity simulation features.
