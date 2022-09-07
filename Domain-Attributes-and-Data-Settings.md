@@ -20,7 +20,7 @@ For the full FLIP Fluids addon attribute feature set, an installation of FLIP Fl
 
 - Attribute rendering is currently supported in both the Cycles and Eevee renderer. However, motion blur rendering is only supported in the Cycles renderer. Attributes are not supported on volumetric materials.
 - Motion blur will not be visible in the viewport render mode and is only supported in full image or animation renders.
-- Attribute rendering for whitewater particles are only supported on Blender Point Cloud object types. See the [[Whitewater Point Clouds|#whitewater-point-clouds]] topic below for more information.
+- Attribute rendering for whitewater particles are only supported on Blender Point Cloud object types. See the [[Whitewater Point Clouds|Domain-Attributes-and-Data-Settings#whitewater-point-clouds]] topic below for more information.
 - A current bug in Blender can cause frequent render crashes or incorrect renders when using attribute features. Rendering form the command line is necessary to fully prevent these issues. See the [[FLIP Fluids Preferences > Developer Tools|Preferences-Menu-Settings#developer-tools]] documentation for affected features and a workaround to this bug.
     - The FLIP Fluids sidebar helper menu contains [[command line tool operators|Helper-Menu-Settings#command-line-tools]] to help you automatically launch a command line render:
     - ![command_line_tools](https://user-images.githubusercontent.com/4285191/188955742-cfbd8fe2-325b-49d6-af20-506ae46382c7.jpg)
