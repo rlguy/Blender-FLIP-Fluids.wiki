@@ -116,7 +116,7 @@ Attributes for whitewater particles are only supported with Blender Point Cloud 
 - See the [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] for basic Blend file setups and how to use attributes on whitewater particles.
 - Whitewater Point Clouds can also be set up automatically with the [[Initialize Motion Blur operator|Helper-Menu-Settings#geometry-node-tools]] operator in the FLIP Fluids Helper sidebar menu. If you do not wish to render with motion blur, you may disable velocity attribute, disable motion blur rendering, or set the motion blur scale to 0.
 
-**Particle scale and materials note:** Once the whitewater meshes have been converted to point cloud objects, the geometry node group's particle scale or radius will override the FLIP Fluids whitewater particle scale settings and material settings. To change the whitewater particle scale/radius or materials, adjust the settings in the geometry node modifier or in the geometry node group.
+**Particle scale and materials note:** Once the whitewater meshes have been converted to point cloud objects, the geometry node group's particle scale/radius/materials will override the FLIP Fluids whitewater particle scale settings and material settings. To change the whitewater particle scale/radius or materials, adjust the settings in the geometry node modifier or in the geometry node group.
 
 ![whitewater_particle_scale](https://user-images.githubusercontent.com/4285191/188954302-cf74ec2e-3d5f-40fb-af98-d4e0f6de322f.jpg)
 
