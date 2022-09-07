@@ -1,31 +1,33 @@
-This page documents the current simulation attributes that can be generated for the fluid surface and whitewater particles during simulation baking. 
+This page documents the current simulation attributes that can be generated for the fluid surface and whitewater particles during simulation baking.
+
+# Introduction
 
 An attribute in the FLIP Fluids addon can be thought of an extra layer of data values that are attached to the vertices of the surface mesh, or attached to the whitewater particles. These attributes can then be accessed in Blender within a shader using the [Attribute Node](https://docs.blender.org/manual/en/latest/render/shader_nodes/input/attribute.html), or within Geometry nodes, or in other areas of Blender where attributes are supported.
 
 Attributes allow for the creation of interesting effects. For example, you can shade the liquid based on fluid speed, use the velocity attribute for motion blur rendering, use the ID attribute to randomize whitewater particle size, use the lifetime attribute to fade out whitewater particles as they despawn, and much more.
 
-### Enabling Attribute Features
+## Enabling Attribute Features
 
-These features are currently considered _unstable_ due to a bug in Blender that can cause frequent render crashes. To unhide these features from the UI, enable the [[Developer Tools option in the FLIP Fluids addon preferences menu|Preferences-Menu-Settings#experimental-and-debug-tools]].
+A current bug in Blender can cause frequent render crashes or incorrected renders when using these attribute features. Since these features are affected by an issue that is outside of our control, these features will be hidden by default. Enable the developer tools option to unhide these features.
 
-After enabling the Developer Tools option, attribute options for the fluid surface can be found in the [[FLIP Fluids Surface panel|Domain-Surface-Settings]] and for whitewater, in the [[FLIP Fluid Whitewater panel|Domain-Whitewater-Settings]].
+See the [[FLIP Fluids Preferences > Developer Tools|Preferences-Menu-Settings#developer-tools]] documentation for affected features, a workaround to this bug, and how to enable these features.
 
-### Compatibility Notes
+## Compatibility Notes
 
-For the full FLIP Fluids addon attribute feature set, an installation of Blender 3.1 or later is required. Attributes can also be used in Blender 2.93 and Blender 3.0, but their applications are limited (only supported on liquid surface, motion blur for whitewater is not supported).
+For the full FLIP Fluids addon attribute feature set, an installation of FLIP Fluids version 1.5.0 or later and an installation of Blender 3.1 or later is required. Attributes can also be used in Blender 2.93 and Blender 3.0, but their applications are limited (only supported on liquid surface, motion blur for whitewater is not supported).
 
-#### Render Stability
+### Render Compatibility Notes
 
-Currently, there is a bug in Blender which can cause frequent render crashes when using attribute features ([reported here: T88811](https://developer.blender.org/T88811)). 
+- Attribute rendering is currently supported in both the Cycles and Eevee renderer. However, motion blur rendering is only supported in the Cycles renderer. Attributes are not supported on volumetric materials.
+- Motion blur will not be visible in the viewport render mode and is only supported in full image or animation renders.
+- Attribute rendering for whitewater particles are only supported on Blender Point Cloud object types. See the [[Whitewater Point Clouds|#whitewater-point-clouds]] topic below for more information.
+- A current bug in Blender can cause frequent render crashes or incorrect renders when using attribute features. Rendering form the command line is necessary to fully prevent these issues. See the [[FLIP Fluids Preferences > Developer Tools|Preferences-Menu-Settings#developer-tools]] documentation for affected features and a workaround to this bug.
+    - The FLIP Fluids sidebar helper menu contains [[command line tool operators|Helper-Menu-Settings#command-line-tools]] to help you automatically launch a command line render:
+    - ![command_line_tools](https://user-images.githubusercontent.com/4285191/188955742-cfbd8fe2-325b-49d6-af20-506ae46382c7.jpg)
 
-These render crashes can be fully prevented by [[rendering from the command line|Rendering-from-the-Command-Line]]. The [[FLIP Fluids Helper Sidebar menu|Helper-Menu-Settings#command-line-tools]] contains operators that can help you automatically set up or launch a command line render.
+# Attribute Properties
 
-#### Render Compatibility
-
-At the moment, only the Cycles render engine is supported. Attribute functionality for other renderers such as Eevee may be added in future Blender development.
-
-Surface Attributes
----
+## Surface Attributes
 
 <table>
   <tr>
@@ -55,7 +57,7 @@ Surface Attributes
   </tr>
   </table>
 
-  ##### Surface Color Attributes and Color Attribute Mixing
+### Surface Color Attributes and Color Attribute Mixing
 
   <table>
   <tr>
@@ -89,8 +91,7 @@ Surface Attributes
 - Surface attributes when the [[Surface > Particle Scale|Domain-Surface-Settings#mesh-generation-quality]] value is greater or less than the default value of 1.0 are not yet supported.
 - Surface attributes are not supported for the surface preview mesh. Only the final surface mesh can hold attribute data.
 
-Whitewater Attributes
----
+## Whitewater Attributes
 
 <table>
   <tr>
@@ -107,15 +108,26 @@ Whitewater Attributes
   </tr>
 </table>
 
-### Whitewater Pointclouds
+### Whitewater Point Clouds
 
-Attributes for whitewater particles are only supported with Blender Point Cloud objects, which are available in Blender 3.1 or later. The FLIP Fluids addon whitewater meshes can be converted to a point cloud using the [Mesh to Points](https://docs.blender.org/manual/en/dev/modeling/geometry_nodes/mesh/mesh_to_points.html) geometry node.
+Attributes for whitewater particles are only supported with Blender Point Cloud objects, which are available in Blender 3.1 or later. The FLIP Fluids addon whitewater meshes can be converted to a point cloud using the [Mesh to Points](https://docs.blender.org/manual/en/dev/modeling/geometry_nodes/mesh/mesh_to_points.html) geometry node. At the moment, only spherical points are supported when using point clouds.
+
+**Related Documentation**
+- See the [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] for basic Blend file setups and how to use attributes on whitewater particles.
+- Whitewater Point Clouds can also be set up automatically with the [[Initialize Motion Blur operator|Helper-Menu-Settings#geometry-node-tools]] operator in the FLIP Fluids Helper sidebar menu. If you do not wish to render with motion blur, you may disable velocity attribute, disable motion blur rendering, or set the motion blur scale to 0.
+
+**Particle scale and materials note:** Once the whitewater meshes have been converted to point cloud objects, the geometry node group's particle scale or radius will override the FLIP Fluids whitewater particle scale settings and material settings. To change the whitewater particle scale/radius or materials, adjust the settings in the geometry node modifier or in the geometry node group.
+
+![whitewater_particle_scale](https://user-images.githubusercontent.com/4285191/188954302-cf74ec2e-3d5f-40fb-af98-d4e0f6de322f.jpg)
 
 ## How to Use Attributes
 
 Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] provide simple and quick demonstrations for how to use Blender's attribute features in applications such as motion blur rendering, attribute based shading, and for use in geometry nodes. The basic setups example scenes contains detailed notes.
 
-For a video explanation of attributes, see our **2021 - 2022 FLIP Fluids Addon Development Video ([beginning at timestamp 7:06](https://youtu.be/icoPAy2BEYE?t=426))**.
+**Video Guides**
+- Overview of simulation attributes: **2021 - 2022 FLIP Fluids Addon Development Video ([beginning at timestamp 7:06](https://youtu.be/icoPAy2BEYE?t=426))**.
+- [FLIP Fluids: Installing and Using Mixbox Color Blending Features](Example-Scene-Descriptions#attribute-and-motion-blur-examples)
+- Olav3D Tutorials: [[3.2] Blender Tutorial: Mixing Paint Colors With FLIP Fluids](https://youtu.be/_uG6qUYGyBE)
 
 **Tips:**
 - If you are new to attributes and geometry nodes in Blender, searching for a guide on how to use Blender's geometry nodes can help with understanding how attributes can be interacted with and used in Blender. Make sure to search for a guide that uses Blender 3.0 or later, as the geometry node workflow had some large changes since this version.
@@ -130,6 +142,8 @@ For a video explanation of attributes, see our **2021 - 2022 FLIP Fluids Addon D
 By generating velocity attributes, the simulation can be rendered with motion blur. Refer to the [[Basic Surface and Whitewater Motion Blur example scene|Example-Scene-Descriptions#1_surface_and_whitewater-basic_motion_blurblend]] for details on how to set up your simulation for motion blur rendering.
 
 Motion blur rendering can also be set up with the [[Initialize Motion Blur operator|Helper-Menu-Settings#geometry-node-tools]] operator in the FLIP Fluids Helper sidebar menu.
+
+![initialize_motion_blur](https://user-images.githubusercontent.com/4285191/188956249-13002dbc-27bc-41d7-a59a-a0ef40128715.jpg)
 
 ### Vortex Fluid Enhancements Shader
 
