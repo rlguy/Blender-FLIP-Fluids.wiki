@@ -54,9 +54,14 @@ For simulation systems targeted for use in scientific and engineering, check out
 
 ## Motion Blur Support
 
-FLIP Fluids motion blur rendering is not completely supported and is considered experimental due to limitations in how addons can interact with the Blender renderers. As of Blender 3.0 and FLIP Fluids v1.2.0 (25-nov-2021), new features allow for motion blur rendering on the liquid surface. Complete support will be added in future development of Blender. More information can be found on this page: [[Motion Blur Support|Motion-Blur-Support]].
+_**Update:**_ As of FLIP Fluids 1.5.0 (07-sep-2022) in Blender 3.1 or later, Cycles motion blur support has been improved and is supported on both the liquid surface and whitewater (foam/bubble/spray) particles by exporting and using the FLIP Fluids velocity attribute. However, these features are hidden by default due to a current bug in Blender that can cause frequent render crashes or incorrect renders when using these features. See the [[FLIP Fluids Preferences > Developer Tools|Preferences-Menu-Settings#developer-tools]] documentation for affected features, a workaround to this bug, and how to enable these features.
 
-Since motion blur rendering is not completely supported, a popular workaround is to add motion blur as a post-processing effect using software such as Adobe After Effects, DaVinci Resolve, and ReelSmart Motion Blur.
+**Related Documentation**
+- See the [[Domain Attributes documentation|Domain-Attributes-and-Data-Settings]] for how to enable the velocity attributes.
+- See our [[Motion Blur and Attributes example files|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] for basic Blend file setups including notes.
+- See the [[FLIP Fluids Sidebar Helper > Geometry Node Tools > Initialize Motion Blur|Helper-Menu-Settings#geometry-node-tools]]  operator to automatically set up motion blur rendering.
+
+Alternative: A popular workaround is to add motion blur as a post-processing effect using software such as Adobe After Effects, DaVinci Resolve, and ReelSmart Motion Blur.
 
 ## Force Field Support
 
