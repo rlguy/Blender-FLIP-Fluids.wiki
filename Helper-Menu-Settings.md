@@ -25,7 +25,7 @@
 
 The FLIP Fluids Sidebar Helper Menu contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the **FLIP Fluids** tab within Blender's sidebar area.
 
-![expand_sidebar_icon](https://user-images.githubusercontent.com/4285191/188991563-4b08cb12-5063-4d3a-98e4-c94d63247a11.jpg)
+![flip_fluids_sidebar](https://user-images.githubusercontent.com/4285191/188996330-8ccfb629-90d4-4311-9a69-14251e3f7c50.jpg)
 
 ## How can I find the Blender Sidebar?
 
