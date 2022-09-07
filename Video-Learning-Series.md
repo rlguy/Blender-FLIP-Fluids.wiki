@@ -26,9 +26,12 @@ If you are new to FLIP Fluids or Blender 2.8+, start with this series! Further v
 <tr>
 <td width="45%"><a href="https://youtu.be/bXhMpzERHpk"><b>Episode 4: Mastering Force Fields</a></b></td><td>In this episode you will learn how to manipulate gravity, let fluid flow along a path, generate a whirlpool, and more using our point, surface, volume, and curve guided force fields!</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/uuPNqYvjc9g"><b>Mixbox in the FLIP Fluids Addon</a></b></td><td>Learn how to install and use the new FLIP Fluids Mixbox plugin! The Mixbox technology is a physically-based color blending tool developed by <a href="https://scrtwpns.com/mixbox/">Secret Weapons</a> and our plugin based around this tool helps you create vibrant multi-color simulations.</td>
+</tr>
 </table>
 
-Please subscribe to our new [FLIP Fluids YouTube Channel](https://www.youtube.com/c/flipfluids)!
+Please subscribe to our [FLIP Fluids YouTube Channel](https://www.youtube.com/c/flipfluids)!
 
 ## BlenderPhysics: Creative Learning Series
 
