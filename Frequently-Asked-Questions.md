@@ -113,7 +113,7 @@ For more information on how the FLIP Fluids addon is developed, [see this commen
 
 ### Why are some features hidden behind the Developer Tools option?
 
-Current bugs in Blender or stability issues in Blender can affect some features of the FLIP Fluids addon. Since these features are affected by an issue that is outside of our control, these features will be hidden by default. Enable the developer tools option in the FLIP Fluids preferences menu to unhide these features. The preferences menu can be opened with _**Help > FLIP Fluids > FLIP Fluids Preferences**_
+Current bugs in Blender or stability issues in Blender can affect some features of the FLIP Fluids addon. Since these features are affected by an issue that is outside of our control, these features will be hidden by default. Enable the developer tools option in the FLIP Fluids preferences menu to unhide these features. The preferences menu can be opened with _**Help > FLIP Fluids > FLIP Fluids Preferences**_.
 
 For the current issues, affected features, and workarounds, see the **[[Preferences > Developer Tools|Preferences-Menu-Settings#developer-tools]]** documentation.
 
