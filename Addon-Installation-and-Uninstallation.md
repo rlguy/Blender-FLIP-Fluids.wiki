@@ -89,7 +89,7 @@ _**Important:**_ Only one version of the addon should be installed at a time. If
 
 The FLIP Fluids Mixbox plugin is an optional feature set that simulates the physically based mixing of colors to help you create vibrant multi-color simulations. The Mixbox pigment mixing technology is developed by Secret Weapons. Learn more about Mixbox here: https://scrtwpns.com/mixbox/
 
-Refer to the [[Mixbox Installation and Uninstallation|Mixbox-Installation-and-Uninstallation]] documentation for more details.
+Refer to the [[Mixbox Installation and Uninstallation|Mixbox-Installation-and-Uninstallation]] documentation or watch our [installation and usage guide](https://youtu.be/uuPNqYvjc9g) for more details.
 
 ## Installation Troubleshooting
 
