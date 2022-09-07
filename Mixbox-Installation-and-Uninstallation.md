@@ -22,6 +22,7 @@ Installing the FLIP Fluids plugin is quick and easy! You will need the Mixbox pl
 The Mixbox color blending features require FLIP Fluids version 1.5.0 or later and Blender 2.93 or later. These features are only available in the full version of the FLIP Fluids addon ([See supported marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon)).
 
 **Related Documentation:**
+- [[How do I install the FLIP Fluids addon?|Addon-Installation-and-Uninstallation]]
 - [[How do I download the FLIP Fluids addon product files?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
 - Video Guide: [FLIP Fluids YouTube: Installing and Using the Mixbox Plugin](https://youtu.be/uuPNqYvjc9g)
 
