@@ -92,7 +92,7 @@
 - Added: New _Mixbox_ color mixing mode for the fluid surface attributes.
     - Mixbox is a tool developed by Secret Weapons for simulating physically-based pigment mixing. Learn more about the Mixbox technology here: [Secret Weapons - Mixbox](https://scrtwpns.com/mixbox/).
     - The Mixbox features are installed within the FLIP Fluids addon preferences menu by using the _Mixbox.plugin_ file.
-    - See the [Mixbox Installation Instructions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Mixbox-Installation-and-Uninstallation) for how to install, uninstall, and use the Mixbox features.
+    - See the [Mixbox Installation Instructions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Mixbox-Installation-and-Uninstallation) or [video guide](https://youtu.be/uuPNqYvjc9g) for how to install, uninstall, and use the Mixbox features.
     - The Mixbox color mixing mode can be set in the _Domain > FLIP Fluid Surface > Geometry Attributes_ menu.
     - This is currently a hidden feature due to a bug in Blender. See _Important Notes on Activating Hidden Features_ above.
 - Added: Basic variable viscosity simulation feature.
