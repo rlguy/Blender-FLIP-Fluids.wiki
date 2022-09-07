@@ -1,5 +1,22 @@
 This documentation topic will detail the settings, info, and links in the FLIP Fluids Preferences Menu. This menu can be found in Blender's Add-on preferences menu.
 
+- [How do I find the FLIP Fluids Preferences Menu?](#how-do-i-find-the-flip-fluids-preferences-menu)
+- [Addon Info](#addon-info)
+- [Preferences Settings](#preferences-settings)
+  * [UI Options](#ui-options)
+    + [FLIP Fluids Helper Menu](#flip-fluids-helper-menu)
+  * [Command Line Tools](#command-line-tools)
+  * [Sounds](#sounds)
+    + [Customize your own alarm sound](#customize-your-own-alarm-sound)
+  * [Experimental and Debug Tools](#experimental-and-debug-tools)
+    + [Developer Tools](#developer-tools)
+    + [Engine Mode](#engine-mode)
+    + [Allow Addon Directory Renaming](#allow-addon-directory-renaming)
+  * [Mixbox Color Blending Plugin](#mixbox-color-blending-plugin)
+  * [Help and Support](#help-and-support)
+  * [Info and Links](#info-and-links)
+  * [Warnings and Errors](#warnings-and-errors)
+
 # How do I find the FLIP Fluids Preferences Menu?
 
 Navigate to the Blender Add-ons preferences with **Edit > Preferences** and select the **Add-ons** tab. You will be able to find the FLIP Fluids addon preferences by entering **FLIP Fluids** in the search box.
