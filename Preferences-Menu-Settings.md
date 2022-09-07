@@ -34,7 +34,7 @@ This section is common to all addons and displays information about the installe
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Internet</sub></b></td>
-    <td align="left"  width="600px"><sub>Links to our documentation/wiki, and a link to info on how to report a bug to us.</sub></td>
+    <td align="left"  width="600px"><sub>Links to our documentation/wiki.</sub></td>
   </tr>
  </table>
 
