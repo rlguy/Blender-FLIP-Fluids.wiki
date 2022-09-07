@@ -6,10 +6,13 @@ Navigate to the Blender Add-ons preferences with **Edit > Preferences** and sele
 
 _**Shortcut:**_ Use the **Help > FLIP Fluids > FLIP Fluids Preferences** operator to quickly navigate to the addon preferences menu.
 
+![preferences_shortcut](https://user-images.githubusercontent.com/4285191/188977261-246a7b39-f39d-4d03-be5c-80b0fc02c17d.jpg)
+
 # Addon Info
 
 This section is common to all addons and displays information about the installed addon. If you are sending us a message and are not sure which version of the addon you have installed, send us a screenshot of this info section. Feel free to send us a message at support[at]flipfluids.com anytime!
 
+![addon_info](https://user-images.githubusercontent.com/4285191/188978338-cbbaf127-797b-46f0-8995-d42a15385f2f.jpg)
 
 <table>
   <tr>
@@ -18,7 +21,7 @@ This section is common to all addons and displays information about the installe
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Location</sub></b></td>
-    <td align="left"  width="600px"><sub>This field displays where you can find our addon within Blender. Most of the addon's operations can be accused using the FLIP Fluid operator found in the physics properties menu: <b><i>Properties > Physics > FLIP Fluid</i></b>.</sub></td>
+    <td align="left"  width="600px"><sub>This field displays where you can find our addon within Blender. Most of the addon's operations can be accessed using the FLIP Fluid operator found in the physics properties menu: <b><i>Properties > Physics > FLIP Fluid</i></b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>File</sub></b></td>
@@ -44,7 +47,9 @@ The FLIP Fluids addon contains a few preferences for configuration.
 
 ## UI Options
 
-If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend trying out these settings:
+If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend trying out these settings.
+
+![ui_options](https://user-images.githubusercontent.com/4285191/188979285-177f2f43-8d8e-4401-bdff-8d8644d62282.jpg)
 
 <table>
   <tr>
@@ -61,12 +66,15 @@ These settings can also be activated through the [[FLIP Fluids Helper Menu|Helpe
 
 ### FLIP Fluids Helper Menu
 
-The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the FLIP Fluids tab within Blender's toolshelf area.
+The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the FLIP Fluids tab within Blender's sidebar area in the 3d viewport (expand with the hotkey '**N**').
+
+![flip_fluids_sidebar](https://user-images.githubusercontent.com/4285191/188979556-0786cad3-574c-4ca9-9c15-181e9c5a0688.jpg)  
+![ui_options](https://user-images.githubusercontent.com/4285191/188979738-d46776fb-6756-44f0-862d-5b9fc551aa94.jpg)
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Enable Helper Toolbox</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable the FLIP Fluids Helper Toolbox menu.</sub></td>
+    <td align="right" width="200"><b><sub>Enable Helper Sidebar</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable the FLIP Fluids Helper Sidebar menu.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Panel Category</sub></b></td>
@@ -77,6 +85,10 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
 
 ## Command Line Tools
 
+Preferences related to the FLIP Fluids sidebar [[Command Line Tools|Helper-Menu-Settings#command-line-tools]].
+
+![command_line_tools_options](https://user-images.githubusercontent.com/4285191/188980551-2da291d5-f425-434b-8158-fa501684df6a.jpg)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Re-launch Bake After Crash</sub></b></td>
@@ -84,7 +96,34 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
   </tr>
 </table>
 
+## Sounds
+
+![sounds_preferences](https://user-images.githubusercontent.com/4285191/188981370-2aab2280-7c6a-42e3-9dbf-475757f98c3c.jpg)
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Play alarm after simulation finishes</sub></b></td>
+    <td align="left"  width="600px"><sub>Play an alarm sound when the simulation baking process completes. The alarm will sound on both a successful bake as well as a bake where an error is encountered. This feature may not work correctly if a Blender crash is encountered.</sub></td>
+  </tr>
+    <tr>
+    <td align="right" width="200"><b><sub>Test Alarm (operator)</sub></b></td>
+    <td align="left"  width="600px"><sub>Click to test and play the alarm sound.</sub></td>
+  </tr>
+</table>
+
+### Customize your own alarm sound
+
+You can replace the sound file with your own custom alarm sound:
+- Navigate to your Blender addons folder. The location of the addon files can be found in the _Addon Info > File_ section above.
+- Place your sound file in the ```addons/flip_fluids_addon/resources/sounds/alarm/``` directory.
+    - Not all file formats and encodings have been tested and support may be limited. Use the Ogg or Wav format if possible.
+- Edit the ```sound_data.json``` file with a text editor and set the **filename** and **length** (in seconds).
+
+![customize_alarm_sound](https://user-images.githubusercontent.com/4285191/188982819-513d814d-4ab1-4e7e-8483-889b4616ca3e.jpg)
+
 ## Experimental and Debug Tools
+
+![experimental_and_debug_options](https://user-images.githubusercontent.com/4285191/188983689-00af34f1-2f47-486b-a925-5505825e5b6f.jpg)
 
 ### Developer Tools
 
@@ -121,9 +160,33 @@ Our FLIP Fluids simulation engine is incredibly stable and simulation crashes un
   </tr>
 </table>
 
+### Allow Addon Directory Renaming
+
+- Enables functionality to rename the addon folder from the default ```flip_fluids_addon``` name in the Blender addons directory.
+- For advanced installation only. Can result in errors or incorrect behavior if misused.
+- Directory name must not include special characters, including periods ('.').
+- Can be used to install multiple versions of the FLIP Fluids addon alongside each other.
+    - It is very important that only one version of the addon is ever enabled at any time, or errors and incorrect behavior can result.
+    - To switch between versions, first disable the current version, enable the desired version, and either restart Blender or reload the .blend file.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Allow Addon Directory Renaming</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable to allow renaming of the default FLIP Fluids addon folder name.</sub></td>
+  </tr>
+</table>
+
+## Mixbox Color Blending Plugin
+
+The FLIP Fluids Mixbox plugin is an optional feature set that simulates the physically based mixing of colors to help you create vibrate multi-color simulations. Refer to the [[FLIP Fluids Mixbox Installation Instructions|Mixbox-Installation-and-Uninstallation]].
+
+![mixbox_color_blending_plugin](https://user-images.githubusercontent.com/4285191/188985383-660de3c1-3531-4c5e-9e97-be8cae5fe421.jpg)
+
 ## Help and Support
 
-Operators to help [[report a bug|Guidelines-for-Reporting-Bugs-and-Issues]] to GitHub and for retrieving your system information. Reports can also be sent through the marketplace messaging systems or to support[at]flipfluids.com.
+This section contains useful support links as well as operators to help [[report a bug|Guidelines-for-Reporting-Bugs-and-Issues]] to GitHub and for retrieving your system information. Reports can also be sent through the marketplace messaging systems or to support[at]flipfluids.com.
+
+![help_and_support](https://user-images.githubusercontent.com/4285191/188985917-3bd859b4-618b-4f3f-8278-23ffaaf96b03.jpg)
 
 <table>
   <tr>
@@ -136,10 +199,30 @@ Operators to help [[report a bug|Guidelines-for-Reporting-Bugs-and-Issues]] to G
   </tr>
 </table>
 
-<!--
-## Deprecated Features
+## Info and Links
 
-The section will contain features that have been deprecated and hidden from the UI. These are features that are considered to be at an _end-of-life_ stage of development and will eventually be removed.
+Info and links about the FLIP Fluids addon and our social media pages.
 
-Currently the only deprecated feature in this section is the older [[FLIP Fluids Preset panel (See topic for details)|Domain-Preset-Settings]].
--->
+![info_and_links](https://user-images.githubusercontent.com/4285191/188986096-62f10d3c-f2a1-4862-b3c6-d15a77081eb2.jpg)
+
+- [[Documentation and Wiki|home]]
+- [[Recommended Documentation Topics|home#the-most-important-documentation-topics]]
+- [FLIP Fluids Homepage](https://flipfluids.com/)
+- [Facebook](https://www.facebook.com/FLIPFluids/) | [Twitter](https://twitter.com/FLIPFluids) | [Instagram](https://www.instagram.com/flip.fluids) | [YouTube](https://www.youtube.com/FLIPFluids)
+
+## Warnings and Errors
+
+Some features of the FLIP Fluids addon may be affected by current bugs in Blender. If these features are detected as being used, an info box containing information, workarounds, and links will be displayed in the addon UI. These options can be enabled to dismiss these warning or errors and prevent them from being displayed.
+
+![warnings_and_errors](https://user-images.githubusercontent.com/4285191/188988865-6117ccb2-4be0-4868-b0b8-560d44ad299e.jpg)
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Dismiss render crash bug warnings</sub></b></td>
+    <td align="left"  width="600px"><sub>Dissmiss warnings in UI when features are enabled that can trigger a bug in Blender (<a href="https://developer.blender.org/T88811">T88811</a>) that can cause frequent render crashes or incorrect renders. The workaround to this issue is to render from the command line. See the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools">FLIP Fluids sidebar helper menu for tools to help automatically launch a cmd render.</a></sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Dismiss persistent data warnings</sub></b></td>
+    <td align="left"  width="600px"><sub>Dismiss warning in the UI when the Cycles Persistent Data option is enabled. This render option is not compatible with the simulation meshes and can cause render crashes, incorrect renders, or static renders. The workaround to this issue is to render from the command line. See the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools">FLIP Fluids sidebar helper menu for tools to help automatically launch a cmd render.</sub></td>
+  </tr>
+</table>
