@@ -21,13 +21,13 @@ If you are new to FLIP Fluids or Blender 2.8+, start with this series! Further v
 <td width="45%"><a href="https://youtu.be/ni5vUSQXmHI"><b>Episode 3b: Mastering Bubbles, Spray, and Dust</a></b></td><td>In part 2 of this 2 part episode, we will help you understand how to set up the simulator for bubbles, spray, and dust particles. We will also explain how the difference whitewater settings can affect particle generation.</td>
 </tr>
 <tr>
-<td width="45%"><a href="https://youtu.be/NjV9C2NZy6c"><b>Solving 5 Common Issues</b></a></td><td>We've gathered five of the most common issues that are faced when using our FLIP Fluids addon and show you how to solve them: volume loss, mesh flickering, finding the helper menu, small inflows not generating liquid, how to turn an inflow on/off, and more tips and tricks!</a></td>
+<td width="45%"><a href="https://youtu.be/NjV9C2NZy6c"><b>Guide: Solving 5 Common Issues</b></a></td><td>We've gathered five of the most common issues that are faced when using our FLIP Fluids addon and show you how to solve them: volume loss, mesh flickering, finding the helper menu, small inflows not generating liquid, how to turn an inflow on/off, and more tips and tricks!</a></td>
 </tr>
 <tr>
 <td width="45%"><a href="https://youtu.be/bXhMpzERHpk"><b>Episode 4: Mastering Force Fields</a></b></td><td>In this episode you will learn how to manipulate gravity, let fluid flow along a path, generate a whirlpool, and more using our point, surface, volume, and curve guided force fields!</td>
 </tr>
 <tr>
-<td width="45%"><a href="https://youtu.be/uuPNqYvjc9g"><b>Mixbox in the FLIP Fluids Addon</a></b></td><td>Learn how to install and use the new FLIP Fluids Mixbox plugin! The Mixbox technology is a physically-based color blending tool developed by <a href="https://scrtwpns.com/mixbox/">Secret Weapons</a> and our plugin based around this tool helps you create vibrant multi-color simulations.</td>
+<td width="45%"><a href="https://youtu.be/uuPNqYvjc9g"><b>Guide: Mixbox in the FLIP Fluids Addon</a></b></td><td>Learn how to install and use the new FLIP Fluids Mixbox plugin! The Mixbox technology is a physically-based color blending tool developed by <a href="https://scrtwpns.com/mixbox/">Secret Weapons</a> and our plugin based around this tool helps you create vibrant multi-color simulations.</td>
 </tr>
 </table>
 
