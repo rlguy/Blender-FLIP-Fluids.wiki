@@ -112,7 +112,7 @@ See this document for how to use the Inflow **[[Constrain Fluid Velocity|Inflow-
 
 ### Small inflow not emitting fluid (low resolution simulation)
 
-If the domain resolution is low and the inflow mesh is small/narrow, fluid may not be emitted when baking the simulation. This is because inflow calculations are run on a grid where the [[domain resolution|Domain-Simulation-Settings#domain-resolution-settings]] defines how detailed the grid is. If the domain resolution is too low, then calculations might not show up effectively on the grid and the inflow will not emit fluid. The solution is to either increase the size of the inflow mesh or increase the the simulation resolution.
+If the domain resolution is low and the inflow mesh is small/narrow, fluid may not be emitted when baking the simulation. This is because inflow calculations are run on a grid where the [[domain resolution|Domain-Simulation-Settings#domain-resolution-settings]] defines how detailed the grid is ([[What is the simulation grid?|Domain-Simulation-Settings#what-is-the-domain-simulation-grid]]). If the domain resolution is too low, then calculations might not show up effectively on the grid and the inflow will not emit fluid. The solution is to either increase the size of the inflow mesh or increase the the simulation resolution.
 
 The inflow thickness/size should be at least one voxel large to begin emitting fluid. _Tip_: You can visualize the domain grid by enabling the [[Display Grid setting in the Debug Panel|Domain-Debug-Settings#grid-display-settings]].
 
