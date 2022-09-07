@@ -25,6 +25,7 @@ The Mixbox color blending features require FLIP Fluids version 1.5.0 or later an
 - [[How do I install the FLIP Fluids addon?|Addon-Installation-and-Uninstallation]]
 - [[How do I download the FLIP Fluids addon product files?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
 - Video Guide: [FLIP Fluids YouTube: Installing and Using the Mixbox Plugin](https://youtu.be/uuPNqYvjc9g)
+- [[Why is this feature hidden behind the Developer Tools option?|Preferences-Menu-Settings#developer-tools]]
 
 ## Quick Installation Instructions
 
