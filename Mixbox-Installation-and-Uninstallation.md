@@ -23,6 +23,7 @@ The Mixbox color blending features require FLIP Fluids version 1.5.0 or later an
 
 **Related Documentation:**
 - [[How do I download the FLIP Fluids addon product files?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
+- Video Guide: [FLIP Fluids YouTube: Installing and Using the Mixbox Plugin](https://youtu.be/uuPNqYvjc9g)
 
 ## Quick Installation Instructions
 
@@ -82,7 +83,9 @@ The FLIP Fluids Mixbox plugin has now been uninstalled and the Mixbox features h
 
 This section will provide a brief overview of how to enable the FLIP Fluids Mixbox color blending feature and how to create a basic material shader for rendering. The Mixbox color blending feature is a part of the attributes feature set. Refer to the [[Domain Attribute and Data Settings|Domain-Attributes-and-Data-Settings]] documentation for more information.
 
-For a video guide, watch this tutorial by Olav3D Tutorials: [[3.2] Blender Tutorial: Mixing Paint Colors With FLIP Fluids](https://youtu.be/_uG6qUYGyBE).
+**Video Guides:**
+- FLIP Fluids YouTube: [Installing and Using the Mixbox Plugin](https://youtu.be/uuPNqYvjc9g)
+- Olav3D Tutorials: [[3.2] Blender Tutorial: Mixing Paint Colors With FLIP Fluids](https://youtu.be/_uG6qUYGyBE)
 
 1. Enable Mixbox color mixing in the Domain settings.
     - Select the Domain object.
