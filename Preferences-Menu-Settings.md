@@ -1,10 +1,12 @@
 This documentation topic will detail the settings, info, and links in the FLIP Fluids Preferences Menu. This menu can be found in Blender's Add-on preferences menu.
 
-#### How do I find the FLIP Fluids Preferences Menu?
+# How do I find the FLIP Fluids Preferences Menu?
 
-Navigate to the Blender Add-ons preferences with **Blender > Edit > Preferences** and select the **Add-ons** tab. You will be able to find the FLIP Fluids addon preferences by entering **FLIP Fluids** in the search box.
+Navigate to the Blender Add-ons preferences with **Edit > Preferences** and select the **Add-ons** tab. You will be able to find the FLIP Fluids addon preferences by entering **FLIP Fluids** in the search box.
 
-## Addon Info
+_**Shortcut:**_ Use the **Help > FLIP Fluids > FLIP Fluids Preferences** operator to quickly navigate to the addon preferences menu.
+
+# Addon Info
 
 This section is common to all addons and displays information about the installed addon. If you are sending us a message and are not sure which version of the addon you have installed, send us a screenshot of this info section. Feel free to send us a message at support[at]flipfluids.com anytime!
 
@@ -36,11 +38,11 @@ This section is common to all addons and displays information about the installe
   </tr>
  </table>
 
-## Preferences Settings
+# Preferences Settings
 
 The FLIP Fluids addon contains a few preferences for configuration.
 
-### UI Options
+## UI Options
 
 If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend trying out these settings:
 
@@ -57,7 +59,7 @@ If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend 
 
 These settings can also be activated through the [[FLIP Fluids Helper Menu|Helper-Menu-Settings]].
 
-#### FLIP Fluids Helper Menu
+### FLIP Fluids Helper Menu
 
 The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the FLIP Fluids tab within Blender's toolshelf area.
 
@@ -73,7 +75,7 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
   </tr>
 </table>
 
-### Command Line Tools
+## Command Line Tools
 
 <table>
   <tr>
@@ -82,18 +84,29 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
   </tr>
 </table>
 
-### Experimental and Debug Tools
+## Experimental and Debug Tools
 
-#### Developer Tools
+### Developer Tools
+
+Current bugs in Blender or stability issues in Blender can affect some features of the FLIP Fluids addon. Since these features are affected by an issue that is outside of our control, these features will be hidden by default. Enable the developer tools option to unhide these features.
+
+**Current Issues:** An open bug in Blender ([T88811 (03-jun-2021)](https://developer.blender.org/T88811)) that can cause frequent render crashes or incorrect renders will affect the following features of the FLIP Fluids addon and are hidden by default: 
+- Rendering of surface or whitewater attributes including color blending simulations.
+    - These features are located in the _Domain > FLIP Fluid Surface > Geometry Attributes_ panel as well as in the _Fluid_ and _Inflow_ object properties.
+    - [[See Domain Attributes documentation|Domain-Attributes-and-Data-Settings]] for more information on attributes in Blender.
+- Rendering variable viscosity simulation features.
+    - These features are located in the _Domain > FLIP Fluid World > Viscosity_ panel as well as in the _Fluid_ and _Inflow_ object properties.
+
+**Workaround:** When using these features, rendering from the command line will be necessary to prevent this bug and for complete render stability. The FLIP Fluids sidebar helper menu contains command line tools to help you automatically set up and launch a command line render ([read more](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools)).
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Developer Tools</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable to unlock features that may be experimental, not yet completed, or considered unstable. Not recommended for production use. Currently these experimental features include surface and whitewater attributes for use in shaders, geometry nodes, and motion blur in Blender 3.1 or later (<a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings">More Info</a>).<br><b><i>Note</i>:<b> Command line rendering is recommended for effects using surface and whitewater attributes. Due to a current bug in Blender (<a href="https://developer.blender.org/T88811">T88811</a>), rendering of attributes can cause render crashes.</sub></td>
+    <td align="left"  width="600px"><sub>Enable to unlock features that may be affected by issues related to known bugs in Blender or issues related to Blender stability.</sub></td>
   </tr>
 </table>
 
-#### Engine Mode
+### Engine Mode
 
 The FLIP Fluids addon contains two versions of the simulation engine:
 1. **The Debug Engine**: This engine is slightly slower, but is able to generate errors that may be helpful to us if you are experiencing a sudden crash during simulation.
@@ -108,7 +121,7 @@ Our FLIP Fluids simulation engine is incredibly stable and simulation crashes un
   </tr>
 </table>
 
-### Help and Support
+## Help and Support
 
 Operators to help [[report a bug|Guidelines-for-Reporting-Bugs-and-Issues]] to GitHub and for retrieving your system information. Reports can also be sent through the marketplace messaging systems or to support[at]flipfluids.com.
 
@@ -124,7 +137,7 @@ Operators to help [[report a bug|Guidelines-for-Reporting-Bugs-and-Issues]] to G
 </table>
 
 <!--
-### Deprecated Features
+## Deprecated Features
 
 The section will contain features that have been deprecated and hidden from the UI. These are features that are considered to be at an _end-of-life_ stage of development and will eventually be removed.
 
