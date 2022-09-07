@@ -1,16 +1,15 @@
 This page documents the current status of motion blur support.
 
-## Experimental Motion Blur Support
+## Current Motion Blur Support
 
-FLIP Fluids motion blur rendering is supported but is considered _unstable_ due to limitations of the Blender software.
+As of FLIP Fluids 1.5.0 (07-sep-2022) in Blender 3.1 or later, Cycles motion blur support has been improved and is supported on both the liquid surface and whitewater (foam/bubble/spray) particles by exporting and using the FLIP Fluids velocity attribute. However, these features are hidden by default due to a current bug in Blender that can cause frequent render crashes or incorrect renders when using these features. See the [[FLIP Fluids Preferences > Developer Tools|Preferences-Menu-Settings#developer-tools]] documentation for affected features, a workaround to this bug, and how to enable these features.
 
-As of [FLIP Fluids 1.3.0 (11-MAR-2022)](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Release-Notes) and Blender 3.1, motion blur rendering on both the fluid surface and whitewater particles are supported as experimental features. Refer to the [Attribute Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings) and [Attribute and Motion Blur Example Scenes](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions#attribute-and-motion-blur-examples) for details on setting up motion blur rendering.
+**Related Documentation**
+- See the [[Domain Attributes documentation|Domain-Attributes-and-Data-Settings]] for how to enable the velocity attributes.
+- See our [[Motion Blur and Attributes example files|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] for basic Blend file setups including notes.
+- See the [[FLIP Fluids Sidebar Helper > Geometry Node Tools > Initialize Motion Blur|Helper-Menu-Settings#geometry-node-tools]]  operator to automatically set up motion blur rendering.
 
-Rendering of motion blur on the liquid surface and whitewater is currently considered unstable due to a bug in Blender that can cause frequent render crashes when using this feature ([Reported here: T88811, Jun 3 2021](https://developer.blender.org/T88811)). Until this is fixed, [[rendering from the command line|Rendering-from-the-Command-Line]] is necessary to fully prevent crashes.
-
-The motion blur data on the liquid surface mesh can also be [[exported to an Alembic (.abc) cache|Alembic-Export-Support]]. Blender will export this data automatically if the data is detected.
-
-Since motion blur rendering is not completely stable, a popular workaround is to add motion blur as a post-processing effect using software such as Adobe After Effects, DaVinci Resolve, and ReelSmart Motion Blur.
+Alternative: A popular workaround is to add motion blur as a post-processing effect using software such as Adobe After Effects, DaVinci Resolve, and ReelSmart Motion Blur.
 
 ## Potential Workarounds for the Future
 
