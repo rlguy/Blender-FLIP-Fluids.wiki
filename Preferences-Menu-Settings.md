@@ -195,7 +195,7 @@ Our FLIP Fluids simulation engine is incredibly stable and simulation crashes un
 
 ## Mixbox Color Blending Plugin
 
-The FLIP Fluids Mixbox plugin is an optional feature set that simulates the physically based mixing of colors to help you create vibrate multi-color simulations. Refer to the [[FLIP Fluids Mixbox Installation Instructions|Mixbox-Installation-and-Uninstallation]].
+The FLIP Fluids Mixbox plugin is an optional feature set that simulates the physically based mixing of colors to help you create vibrant multi-color simulations. Refer to the [[FLIP Fluids Mixbox Installation Instructions|Mixbox-Installation-and-Uninstallation]].
 
 ![mixbox_color_blending_plugin](https://user-images.githubusercontent.com/4285191/188985383-660de3c1-3531-4c5e-9e97-be8cae5fe421.jpg)
 
