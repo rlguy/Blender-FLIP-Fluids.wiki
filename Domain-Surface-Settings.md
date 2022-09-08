@@ -1,5 +1,14 @@
 This page documents the domain settings for the **FLIP Fluid Surface** panel.
 
+- [Parameters](#parameters)
+  * [Surface Mesh](#surface-mesh)
+  * [Meshing Volume](#meshing-volume)
+  * [Meshing Against Boundary](#meshing-against-boundary)
+  * [Meshing Against Obstacles](#meshing-against-obstacles)
+    + [Which offset mode to use?](#which-offset-mode-to-use)
+  * [Surface Geometry Attributes](#surface-geometry-attributes)
+  * [Mesh Smoothing](#mesh-smoothing)
+
 # Parameters
 
 All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
