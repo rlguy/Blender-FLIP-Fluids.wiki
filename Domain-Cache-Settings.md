@@ -1,9 +1,23 @@
-This page documents the domain settings for the 'FLIP Fluid Cache' panel.
+This page documents the domain settings for the **FLIP Fluid Cache** panel.
 
-Parameters
----
+![image](https://user-images.githubusercontent.com/4285191/189235152-bf3a7a9b-5d38-47da-a4be-807dabe34070.png)
+
+- [Parameters](#parameters)
+  * [Current Cache Directory](#current-cache-directory)
+  * [Link Existing Exported Geometry](#link-existing-exported-geometry)
+  * [Cache Operators](#cache-operators)
+    + [Moving, renaming, and copying the cache](#moving--renaming--and-copying-the-cache)
+  * [Crash Protection Features](#crash-protection-features)
+    + [Closing Blender while a simulation is running](#closing-blender-while-a-simulation-is-running)
+  * [File and Data Protection Features](#file-and-data-protection-features)
+
+# Parameters
 
 ## Current Cache Directory
+
+The baked simulation results are stored in an external directory called the _**cache**_. By default, if the Blend file is saved before running a simulation, the cache directory will be named according to your Blend file name and located in the same location as your Blend file. Similar to other caching systems in Blender, if you move your Blend file, you will also want to move the cache directory. Alternatively, you may also set a specific cache directory location or load another cache by using the file selector icon.
+
+![image](https://user-images.githubusercontent.com/4285191/189235070-4dacce9e-2a46-4cf8-8590-4742efe5c76b.png)
 
 <table>
   <tr>
@@ -18,9 +32,15 @@ Parameters
     <td align="right" width="200"><b><sub>Make Absolute</sub></b></td>
     <td align="left"  width="600px"><sub>Convert the cache directory path to an absolute path.</sub></td>
   </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Match Filename</sub></b></td>
+    <td align="left"  width="600px"><sub>Set the cache directory name to correspond to the Blend filename. Note: this will not rename an existing cache directory.</sub></td>
+  </tr>
 </table>
 
 ## Link Existing Exported Geometry
+
+![image](https://user-images.githubusercontent.com/4285191/189235461-ad58af43-7e60-4178-8626-85bb215412d9.png)
 
 <table>
   <tr>
@@ -51,10 +71,12 @@ Parameters
 
 ## Cache Operators
 
+![image](https://user-images.githubusercontent.com/4285191/189235496-4225de63-5994-4b77-9d3b-6f47a58bc247.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Free</sub></b></td>
-    <td align="left"  width="600px"><sub>Delete cache files excluding logfiles and exported settings/meshes.</sub></td>
+    <td align="left"  width="600px"><sub>Delete cache files excluding logfiles and exported settings/meshes. Notes: The cache file size size value may not be accurate to the actual file size of the simulation cache on your system and is only an estimate. For an accurate cache size, view this information using the filesystem of your OS. Typically, the difference between this size value and the total value is not significant.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Clear log files</sub></b></td>
