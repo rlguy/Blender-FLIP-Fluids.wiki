@@ -1,4 +1,22 @@
-This page documents the domain settings for the 'FLIP Fluid Simulation' panel.
+This page documents the domain settings for the **FLIP Fluid Simulation** panel. This is one of the panels you will find yourself visiting frequently as it contains important settings for setting up your simulation!
+
+- [Parameters](#parameters)
+- [Bake Operators](#bake-operators)
+  * [Is your simulation bake running slowly?](#is-your-simulation-bake-running-slowly)
+  * [Baking from the Command Line](#baking-from-the-command-line)
+- [Domain Simulation Grid](#domain-simulation-grid)
+  * [Resolution](#resolution)
+    + [Upscaling a simulation to a higher resolution](#upscaling-a-simulation-to-a-higher-resolution)
+  * [Simulation Method](#simulation-method)
+  * [World Scale](#world-scale)
+  * [Grid Info](#grid-info)
+    + [What is the domain simulation grid?](#what-is-the-domain-simulation-grid)
+- [Frame Rate and Time Settings](#frame-rate-and-time-settings)
+- [More Bake Settings](#more-bake-settings)
+  * [Frame Range](#frame-range)
+  * [Settings and Mesh Export](#settings-and-mesh-export)
+    + [Skip Mesh Re-Export](#skip-mesh-re-export)
+  * [Savestates](#savestates)
 
 Parameters
 ---
@@ -6,6 +24,14 @@ Parameters
 All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
 
 ## Bake Operators
+
+Operators to control simulation baking. Tip: The [[FLIP Fluids Helper Sidebar menu|Helper-Menu-Settings]] also contains a copy of these operators as a convenient way to control baking without needing to select the domain.
+
+![image](https://user-images.githubusercontent.com/4285191/189234016-e6f5854e-a8b2-42dd-a4b0-1e8e165cd768.png)
+
+![image](https://user-images.githubusercontent.com/4285191/189233101-9b360d3a-68b8-4478-a070-6d4f4f041bb6.png)
+
+![image](https://user-images.githubusercontent.com/4285191/189234081-03214c3c-33e8-41a5-9adf-04fe5e71e901.png)
 
 <table>
   <tr>
@@ -44,6 +70,8 @@ It is possible to bake a simulation from the command line. See the [[Baking from
 
 The FLIP Fluids simulator is a grid based simulator where physics calculations are run and stored on a 3D grid of voxels. This group of settings defines the resolution and physical size of the simulation grid, and may be some of the most important settings in your simulation. See the [[Grid Info|Domain-Simulation-Settings#grid-info]] topic below for a more detailed explanation of the grid.
 
+![image](https://user-images.githubusercontent.com/4285191/189233174-f2efc4fe-8fb3-49f5-ba2b-db8902c0b0bd.png)
+
 ### Resolution
 
 The resolution settings define how the domain grid is divided into voxels. These settings define how much '_physics_' detail can be resolved in your simulation. 
@@ -70,6 +98,8 @@ The resolution settings define how the domain grid is divided into voxels. These
 
 #### Upscaling a simulation to a higher resolution
 
+![image](https://user-images.githubusercontent.com/4285191/189233233-0e9469a7-a00a-40cd-8730-ffac4666422f.png)
+
 When resuming a bake from a paused state, the simulation can be upscaled to a higher resolution. Simply stop/pause your simulation, increase resolution, and then resume baking. The simulator will automatically upscale the simulation data to the new resolution.
 
 This is a helpful workflow feature to save time for certain simulation effects. Useful for if you have a simulation that takes some time to generate motion before you want to render the animation. For example, the initial motion and fill of a river could be simulated at a low resolution quickly, and then upscaled and continued at a higher final resolution ([See animation example](https://gfycat.com/affectionatespectacularindigobunting)).
@@ -83,15 +113,21 @@ Select which simulation method to use, FLIP or APIC.
 
 Refer to the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] documentation for examples and comparisons.
 
+![image](https://user-images.githubusercontent.com/4285191/189233297-caf42de3-c353-439b-8d3d-1f15340a5e1e.png)
+
 ### World Scale
 
 The world scale settings define the physical size of the domain grid, which is an important factor for realistic and predictable results in your simulation. These settings help make sure that your liquids flow at realistic speeds. Refer to the [[World Size|Domain-World-Settings#world-size]] documentation for a detailed explanation for how these settings work.
+
+![image](https://user-images.githubusercontent.com/4285191/189233318-c80f1021-7251-4bf3-9a1e-db54bbb4e1f5.png)
 
 ### Grid Info
 
 #### What is the domain simulation grid?
 
 This section displays information about your simulation grid and contains tooltips to help explain the important aspects of the grid.
+
+![image](https://user-images.githubusercontent.com/4285191/189233371-ef49f7d8-499a-40a5-b370-e680f68e6578.png)
 
 <table>
   <tr>
@@ -122,6 +158,8 @@ Related topic: [[How large should I make my domain object?|Domain-Object-Setting
 
 Setting a correct frame rate ensures that your rendered simulation will run at the desired speed. Adjusting the _speed_, or _time scale_, of the simulation can help with creating nice slow motion effects.
 
+![image](https://user-images.githubusercontent.com/4285191/189233415-5ea1926e-d631-4d31-8aa2-d48ef03e7cd6.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Frame Rate Mode</sub></b></td>
@@ -144,6 +182,8 @@ Setting a correct frame rate ensures that your rendered simulation will run at t
 ## More Bake Settings
 
 This section will describe the settings under the expandable **More Bake Settings** section.
+
+![image](https://user-images.githubusercontent.com/4285191/189233672-4d6242dd-41f4-4d6e-852f-9db38e18513c.png)
 
 ### Frame Range
 
@@ -185,6 +225,8 @@ In this section, you can filter simulation objects by motion type and contains a
 - **Keyframed** - Objects with simple keyframed location/rotation/scale or f-curves
 - **Animated** - Objects with complex motion such as parented animation or armatures. These are objects whose simulation properties have the _Export Animated Mesh_ option enabled.
 
+![image](https://user-images.githubusercontent.com/4285191/189233797-568eb8f9-df74-4fd3-90ce-a397bb1a73bf.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Export Animated Mesh</sub></b></td>
@@ -203,12 +245,13 @@ In this section, you can filter simulation objects by motion type and contains a
   </tr>
 </table>
 
-
 ### Savestates
 
 A **Savestate** is a set of files that stores the current state of a simulation at the end of a frame. Savestate files are used inside the addon to resume a simulation instead of starting from the beginning. The addon will always store the savestate for the last computed frame. This is how the addon is able resume a simulation where you last left off.
 
 The savestates feature can really help speed up your workflow when you want to see how the effects of changing settings will affect the result in the middle of the simulation. By using this workflow feature effectively and in appropriate situations, you can save a lot of time by avoid having to re-simulate from the beginning of the simulation. This feature is also helpful for correcting errors in the middle of a simulation, such as if you forgot to enable an object as an obstacle for example.
+
+![image](https://user-images.githubusercontent.com/4285191/189233957-e416bdbe-4dca-44c9-a921-b19bc060b578.png)
 
 <table>
   <tr>
