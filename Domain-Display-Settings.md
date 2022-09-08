@@ -1,9 +1,40 @@
-This page documents the domain settings for the 'FLIP Fluid Display Settings' panel.
+This page documents the domain settings for the **FLIP Fluid Display Settings** panel. These settings will control how the simulation is displayed in the viewport and rendered.
 
-Parameters
----
+- [Parameters](#parameters)
+  * [Simulation Visibility](#simulation-visibility)
+  * [Surface Display Settings](#surface-display-settings)
+  * [Whitewater Display Settings](#whitewater-display-settings)
+    + [Particle Display Settings](#particle-display-settings)
+    + [Particle Object Settings](#particle-object-settings)
+      - [Whitewater Object Settings](#whitewater-object-settings)
+      - [Foam Object Settings](#foam-object-settings)
+      - [Bubble Object Settings](#bubble-object-settings)
+      - [Spray Object Settings](#spray-object-settings)
+      - [Dust Object Settings](#dust-object-settings)
+  * [Render Tools](#render-tools)
 
-### Surface Display Settings
+# Parameters
+
+All parameters in this panel can be set before or after baking a simulation.
+
+## Simulation Visibility
+
+![image](https://user-images.githubusercontent.com/4285191/189237330-005d3510-db0d-44dd-a24b-d99231c43d5e.png)
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Show In Viewport</sub></b></td>
+    <td align="left"  width="600px"><sub>If disabled, the addon will not load the simulation results into the viewport. Disable to speed up timeline playback when you are working on other areas of your scene.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Show In Render</sub></b></td>
+    <td align="left"  width="600px"><sub>If disabled, the addon will not load the simulation results into the render. Disable to speed up render tests when the simulation does not need to be visible.</sub></td>
+  </tr>
+</table>
+
+## Surface Display Settings
+
+![image](https://user-images.githubusercontent.com/4285191/189237348-f5b0b8fd-0b2d-4537-8c50-a803e67e86ed.png)
 
 <table>
   <tr>
@@ -28,7 +59,9 @@ Parameters
   </tr>
 </table>
 
-### Whitewater Display Settings
+## Whitewater Display Settings
+
+![image](https://user-images.githubusercontent.com/4285191/189237413-f2ccea36-8624-4c6c-8693-b3a7044040f9.png)
 
 <table>
   <tr>
@@ -53,7 +86,9 @@ Parameters
   </tr>
 </table>
 
-#### Particle Display Settings
+### Particle Display Settings
+
+![image](https://user-images.githubusercontent.com/4285191/189237442-68c3507f-51be-42ba-9a0d-8d82d7daac80.png)
 
 <table>
   <tr>
@@ -106,7 +141,9 @@ Parameters
   </tr>
 </table>
 
-#### Particle Object Settings
+### Particle Object Settings
+
+![image](https://user-images.githubusercontent.com/4285191/189237480-640a4064-5744-4cdb-bf72-8b6c5f5b78d9.png)
 
 <table>
   <tr>
@@ -119,7 +156,9 @@ Parameters
   </tr>
 </table>
 
-##### Whitewater Object Settings
+**Note:** If you have converted the whitewater meshes to the Point Cloud object type, the geometry node settings will override these particle object settings. See this topic for more information: [Domain Attributes > Whitewater Point Clouds](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings#whitewater-point-clouds).
+
+#### Whitewater Object Settings
 
 <sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Whitewater</b>.</sub>
 
@@ -144,7 +183,9 @@ Parameters
   </tr>
 </table>
 
-##### Foam Object Settings
+
+
+#### Foam Object Settings
 
 <sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub>
 
@@ -169,7 +210,7 @@ Parameters
   </tr>
 </table>
 
-##### Bubble Object Settings
+#### Bubble Object Settings
 
 <sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub>
 
@@ -194,7 +235,7 @@ Parameters
   </tr>
 </table>
 
-##### Spray Object Settings
+#### Spray Object Settings
 
 <sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub>
 
@@ -219,7 +260,7 @@ Parameters
   </tr>
 </table>
 
-##### Dust Object Settings
+#### Dust Object Settings
 
 <sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub>
 
@@ -244,7 +285,9 @@ Parameters
   </tr>
 </table>
 
-### Render Tools
+## Render Tools
+
+![image](https://user-images.githubusercontent.com/4285191/189237532-30a97d74-4f61-46dc-ae9a-be55a36eb368.png)
 
 <table>
   <tr>
