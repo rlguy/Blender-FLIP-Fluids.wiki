@@ -1,28 +1,51 @@
-This page documents settings for the domain object. The domain object should be created from a cube object and must be aligned to the Blender x/y/z axis'. There can only be one domain object in a single Blend file.
+This page documents settings for the **FLIP Fluid Domain** object. The simulation domain is the volume where the fluid will be simulated. Fluid cannot exist outside of the domain object. The domain object contains a large number of settings to control the fluid simulation.
 
-Panels
----
+Need help with how to create a FLIP Fluid Domain? Take a look at our getting started guide: [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]].
+
+- [Domain Object Requirements](#domain-object-requirements)
+- [Domain Panels](#domain-panels)
+- [Cache Meshes](#cache-meshes)
+- [Notes and Tips](#notes-and-tips)
+  * [I am new to FLIP Fluids or fluid simulation, how do I start learning what all of these settings do?](#i-am-new-to-flip-fluids-or-fluid-simulation--how-do-i-start-learning-what-all-of-these-settings-do)
+    + [But there are so many domain settings! Which ones should I use?](#but-there-are-so-many-domain-settings-which-ones-should-i-use)
+    + [What settings need to be set before baking?](#what-settings-need-to-be-set-before-baking-)
+  * [How large should I make my domain object?](#how-large-should-i-make-my-domain-object)
+    + [Tips on reducing domain size](#tips-on-reducing-domain-size)
+
+# Domain Object Requirements
+
+- The domain object should be created from a cuboid shaped object.
+- The domain object must be aligned to the Blender X/Y/Z axis' and cannot be rotated.
+- The location of the domain object cannot be keyframed or animated.
+- The domain object should not contain any modifiers.
+- There can only be one domain object in a single Blend file.
+
+# Domain Panels
+
+The many domain settings are split into collapsible panels, each with their own documentation page.
+
+![image](https://user-images.githubusercontent.com/4285191/189241068-34e46fb8-f1a2-43f4-8e91-0b34624540f5.png)
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Simulation-Settings">Simulation Settings</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Adjust the domain resolution and frame rate, and begin running a fluid simulation.</sub></td>
+    <td align="left"  width="600px"><sub>Adjust the domain grid resolution, physical size, frame rate, begin running a fluid simulation, and control other important aspects of baking.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Cache-Settings">Cache Settings</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Set and manage the simulation cache directory.</sub></td>
+    <td align="left"  width="600px"><sub>Simulation results are stored in an external location called the "Cache". Set and manage the simulation cache directory in this panel.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Display-Settings">Display Settings</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Adjust how the fluid and whitewater will be displayed in the viewport and during a render.</sub></td>
+    <td align="left"  width="600px"><sub>Adjust how the simulation will be displayed in the viewport and during a render.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Surface-Settings">Surface Settings</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Configure mesh generation settings for the fluid surface.</sub></td>
+    <td align="left"  width="600px"><sub>Configure mesh generation and data settings for the fluid surface.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Whitewater-Settings">Whitewater Settings</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Enable and configure the whitewater solver.</sub></td>
+    <td align="left"  width="600px"><sub>Enable and configure the whitewater simulation to generate foam, bubbles, spray, and dust particles.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Attributes-and-Data-Settings">Attributes</a></sub></b></td>
@@ -30,30 +53,31 @@ Panels
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-World-Settings">World Settings</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Adjust world size, gravity, and viscosity settings.</sub></td>
+    <td align="left"  width="600px"><sub>Adjust settings related to the world that the fluid lives in as well as properties of the liquid will affect how the fluid behaves within the simulation.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Material-Settings">Material Settings</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Apply Blender materials to the fluid surface and whitewater particles</sub></td>
+    <td align="left"  width="600px"><sub>Apply Blender materials to the fluid surface and whitewater particles.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Advanced-Settings">Advanced Settings</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Configure frame substeps, stability, multithreading, performance, and optimization settings.</sub></td>
+    <td align="left"  width="600px"><sub>Configure frame substeps, stability, multithreading, performance, optimization settings, and more.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Debug-Settings">Debug Settings</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Tools for debugging the domain grid, fluid particles, and solid obstacles.</sub></td>
+    <td align="left"  width="600px"><sub>Tools for debugging the domain grid, fluid particles, force fields, and solid obstacles.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Stats-Settings">Stats Settings</a></sub></b></td>
-    <td align="left"  width="600px"><sub>View simulation, timing, and mesh statistics.</sub></td>
+    <td align="left"  width="600px"><sub>View simulation, solving status, timing, and mesh statistics.</sub></td>
   </tr>
 </table>
 
-Cache Meshes
----
+# Cache Meshes
 
-The fluid surface and whitewater meshes are loaded into Blender from the simulation cache and are stored into following child objects of the domain:
+The fluid surface and whitewater meshes are loaded into Blender from the simulation cache and are stored in the _**FLIPMeshes**_ collection.
+
+![image](https://user-images.githubusercontent.com/4285191/189239978-c4e42d7c-fd30-4cbf-88b1-e3bf2c515e65.png)
 
 <table>
   <tr>
@@ -72,17 +96,24 @@ The fluid surface and whitewater meshes are loaded into Blender from the simulat
     <td align="right" width="200"><b><sub>whitewater_spray</sub></b></td>
     <td align="left"  width="600px"><sub>Vertex only meshes representing the whitewater spray particles will be stored in this object.</sub></td>
   </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>whitewater_dust</sub></b></td>
+    <td align="left"  width="600px"><sub>Vertex only meshes representing the whitewater dust particles will be stored in this object.</sub></td>
+  </tr>
 </table>
 
-### Notes:
-* The _whitewater_foam_, _whitewater_bubble_, and _whitewater_spray_ objects will only be present if the whitewater simulation feature is enabled. See [[Domain Whitewater Settings|Domain-Whitewater-Settings]]
+**Simulation Mesh Notes**
+* The _whitewater_foam_, _whitewater_bubble_, _whitewater_spray_, and _whitewater_dust_ objects will only be present if the whitewater simulation feature is enabled. See [[Domain Whitewater Settings|Domain-Whitewater-Settings]].
 * To keep a persistent copy of a loaded frame mesh in your .blend file, you may simply copy and paste (CTRL+C, CTRL+V) the loaded mesh to create a separate Blender object. This can be useful for still rendering and for editing a single mesh that won't be reloaded from the simulation cache.
+* To export an animated simulation for archiving simulations, for exporting to other software, or for sending to a render farm, used Blender's Alembic exporter. See [[Alembic Export Support|Alembic-Export-Support]].
 
-## I am new to FLIP Fluids or fluid simulation, how do I start learning what all of these settings do?
+# Notes and Tips
 
-We suggest starting with small simple experiments and not to get too ambitious with your first project. You might have the urge to recreate that scene from Pirates of the Caribbean: Dead Man's Chest where there is a ship rising out of the water and an animated octopus with a full crew of monsters and also the ropes need to splash the water too and it's all in an infinite ocean and it's going to be great, but we suggest scaling back and learning the basics. Learning a new tool can take a bit of time and jumping into a large project right away can lead to frustration.
+## I am new to the FLIP Fluids addon or fluid simulation, how do I start learning what all of these settings do?
 
-_**Tip:** For beginners, we recommend turning on the **Beginner Friendly Mode** in the FLIP Fluids addon preferences menu. This mode will hide the more advanced settings so that you can focus on the common settings that used the most!_
+We suggest starting with small simple experiments and not to get too ambitious with your first project. You might have the urge to jump right in and create a huge complex simulation scene, but we suggest scaling back and learning the basics first. Learning a new tool can take a bit of time and jumping into a large project right away can lead to frustration.
+
+We suggest beginning with our getting started guide: [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]].
 
 To learn what a setting does, start by creating a basic scene. Maybe just a ball of fluid dropping, or an inflow pouring into a cube. Read along with the documentation to get an idea of what the parameter does and try only adjusting a single parameter at a time to test how it works. Lowering the resolution to speed up simulation will help you test and compare different parameter values quickly.
 
@@ -92,7 +123,7 @@ In addition to learning through experimentation and documentation, you can check
 
 The FLIP Fluids addon contains a lot of different settings to customize how the fluid looks and behaves. Many of the settings are for specific use cases and do not need to be changed for most scenarios and effects. The default values are set up so that they work well with a domain that is roughly the width of four Blender units or more. For many simulation setups, you'll not need to change very many settings outside the default values.
 
-With all of these settings, the UI can be intimidating to a new user of the addon. For beginners, we suggest enabling the _Beginner Friendly Mode_ in the addon preferences. This option will hide all but the most basic and commonly used settings.
+With all of these settings, the UI can be intimidating to a new user of the addon. For beginners, you may enable the _Beginner Friendly Mode_ in the addon preferences. This option will hide all but the most basic and commonly used settings.
 
 ### What settings need to be set before baking?
 
