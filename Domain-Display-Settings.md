@@ -88,8 +88,6 @@ All parameters in this panel can be set before or after baking a simulation.
 
 ### Particle Display Settings
 
-![image](https://user-images.githubusercontent.com/4285191/189237442-68c3507f-51be-42ba-9a0d-8d82d7daac80.png)
-
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Display Settings Mode</sub></b></td>
