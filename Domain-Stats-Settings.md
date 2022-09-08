@@ -184,7 +184,7 @@ Statistics for when the _**Inflow Display Mode**_ is set to _**Frame Info**_. Th
 
 Statistics for the major solvers of the simulator. Currently this includes the pressure solver and viscosity solver if enabled. This section can be viewed to see the solver status during a frame.
 
-For additional notes and information on the solvers, see the topic above: [[Additional Solver Notes|#additional-solver-notes]].
+For additional notes and information on the solvers, see the topic above: [[Additional Solver Notes|Domain-Stats-Settings#additional-solver-notes]].
 
 ![image](https://user-images.githubusercontent.com/4285191/189206640-7fd52fc2-0f6b-442f-a4e2-3dce5a4a5378.png)
 
