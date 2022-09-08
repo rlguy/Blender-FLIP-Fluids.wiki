@@ -8,8 +8,11 @@ The [[FLIP Fluids Helper > Command Line Tools|https://github.com/rlguy/Blender-F
 
 The FLIP Fluids addon contains command line tool operators to automatically launch a command line window to start rendering the animation.
 1. Save your .blend file
-2. Open the FLIP Fluids toolshelf menu (Hotkey **N**).
+2. Open the FLIP Fluids sidebar helper menu (Hotkey **N**).
 3. In the **Command Line Tools** section, click the **Launch Render** operator.
+
+![image](https://user-images.githubusercontent.com/4285191/189245342-3b899c21-5b24-4010-bfc5-af10372bb0f3.png)
+
 
 ## Manually Starting a Command Line Render
 
