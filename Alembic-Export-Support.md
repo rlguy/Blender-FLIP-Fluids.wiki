@@ -23,3 +23,5 @@ If you would like to test Alembic export using the FLIP Fluids addon in your wor
 When rendering a FLIP Fluids simulation, the addon will automatically set up whitewater rendering by instancing icosphere particles (or another object) over the mesh vertices. An important note for rendering the Alembic whitewater cache is that you will need to set up the particle instancing manually since the addon does not have control over these objects. The whitewater Alembic meshes are vertex-only meshes where each vertex represents the location of a particle. 
 
 Blender Documentation for how to instance particles over an object vertices can be found here: https://docs.blender.org/manual/en/latest/scene_layout/object/properties/instancing/verts.html
+
+In Blender 3.1, vertex meshes can be converted to a new Point Cloud object type which greatly improves render efficiency in both render time and resource requirements. See the [[Domain Attributes > Whitewater Point Clouds|Domain-Attributes-and-Data-Settings#whitewater-point-clouds]] topic for more information.
