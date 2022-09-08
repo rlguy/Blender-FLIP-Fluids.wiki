@@ -43,7 +43,7 @@ Our goal is to improve on many aspects of the built-in Blender fluid simulator s
 
 ### Menu Documentation
 
-* [[FLIP Fluids Helper Menu (Toolshelf)|Helper-Menu-Settings]]
+* [[FLIP Fluids Helper Menu (Sidebar)|Helper-Menu-Settings]]
 * [[FLIP Fluids Preferences|Preferences-Menu-Settings]]
 
 ### Technical Support
