@@ -1,9 +1,15 @@
-This page documents the domain settings for the 'FLIP Fluid Materials' panel.
+This page documents the domain settings for the **FLIP Fluid Materials** panel.
+
+- [Parameters](#parameters)
+  * [Fluid Materials](#fluid-materials)
+  * [Material Library](#material-library)
 
 Parameters
 ---
 
 ### Fluid Materials
+
+![image](https://user-images.githubusercontent.com/4285191/189236386-f362a493-ee45-4d52-9296-51b256c11f7e.png)
 
 <table>
   <tr>
@@ -32,7 +38,11 @@ _**Tip:** Materials can also be set by applying a material directly to the fluid
 
 _**Tip:** A good material in general for whitewater particles is a white Diffuse shader. This shader is quick to compute in Cycles. Another good alternative to increase the brightness of whitewater particles is to use an emission shader._
 
+**Note:** If the whitewater simulation meshes have been converted to a Blender Point Cloud object type, the material set in the geometry node network will override the material set in both these settings and the material set on the objects. In this case, the material will need to be set in either the geometry node modifier or geometry node group. For more information, see the [[Attributes > Whitewater Point Clouds|Domain-Attributes-and-Data-Settings#whitewater-point-clouds]] documentation.
+
 ### Material Library
+
+![image](https://user-images.githubusercontent.com/4285191/189236421-1de260cb-3772-430c-b570-ac1a58b2893d.png)
 
 <table>
   <tr>
