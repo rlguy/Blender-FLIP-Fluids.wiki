@@ -1,10 +1,28 @@
-This page documents the domain settings for the 'FLIP Fluid World' panel.
+This page documents the domain settings for the **FLIP Fluid World** panel. The World panel contains parameters that define the physical 'world' that the liquid lives in as well as properties of the liquid that affect it's behavior. All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
 
-# Parameters
+- [World Size](#world-size)
+  * [The importance of scale](#the-importance-of-scale)
+    + [How to use Relative and Absolute world scaling in your workflow](#how-to-use-relative-and-absolute-world-scaling-in-your-workflow)
+    + [When not to alter the world scaling option](#when-not-to-alter-the-world-scaling-option)
+    + [Tips on simulating small world sizes](#tips-on-simulating-small-world-sizes)
+- [Gravity and Force Fields](#gravity-and-force-fields)
+  * [Force Field Resolution](#force-field-resolution)
+  * [Which force field resolution should I choose?](#which-force-field-resolution-should-i-choose)
+    + [Static Force Field Objects](#static-force-field-objects)
+    + [Dynamic Force Field Objects](#dynamic-force-field-objects)
+      - [Simple Force Fields](#simple-force-fields)
+      - [Complex Force Fields](#complex-force-fields)
+- [Viscosity](#viscosity)
+  * [Variable Viscosity Notes](#variable-viscosity-notes)
+- [Surface Tension](#surface-tension)
+- [Sheeting Effects](#sheeting-effects)
+- [Boundary Friction](#boundary-friction)
 
-All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
+# World Size
 
-## World Size
+These parameters control the physical size of the domain that the liquid is simulated in. This is an important factor for accurate fluid motion and speed as liquid will be animated differently if simulated in a small glass versus a large swimming pool.
+
+![image](https://user-images.githubusercontent.com/4285191/189213509-f7b6883e-fd83-4a43-984a-2d9b0f196bb3.png)
 
 <table>
   <tr>
@@ -17,13 +35,13 @@ All parameters in this panel must be set **before** baking for changes in the si
  </tr>
 </table>
 
-### The importance of scale
+## The importance of scale
 
 The simulation world size is an important factor for realistic and predictable results in simulation. The world size tells the simulator how large the physical domain space should be. Setting an appropriate scale will ensure that your fluid moves at realistic speeds and can make the difference between simulating a small mug of coffee and a large section of a beach.
 
 Another important factor is to ensure that animated objects that interact with the fluid are also moving at realistic speeds. Be aware that changing the world size will also affect the calculated speeds of your objects.
 
-#### How to use Relative and Absolute world scaling in your workflow
+### How to use Relative and Absolute world scaling in your workflow
 
 The world scaling UI has been designed so that you can switch seamlessly between Relative and Absolute mode. The UI will also display the exact X, Y, and Z dimensions of your domain in meters so that you can confirm the physical size of your domain.
 
@@ -37,11 +55,11 @@ Here is an example workflow. Let's say you have a boat model in your scene and t
 
 Now that you have set the Absolute scale and switched to Relative scale, the domain will always have a consistent scale when resizing your domain where your boat is always simulated as 36.0 meters long. So easy!
 
-#### When not to alter the world scaling option
+### When not to alter the world scaling option
 
 The world scale should not be altered from the default if the fluid will react to other Blender simulation systems such as the rigid body simulator. In this case, the simulation should be modeled to scale where 1 Blender Unit = 1 Meter. This is so that the FLIP Fluids simulation will have the same simulation scale as the other Blender simulation systems. Keep in mind that the frame rate in all systems will need to be the same so that timing is also consistent.
 
-#### Tips on simulating small world sizes
+### Tips on simulating small world sizes
 
 The FLIP simulation method excels at simulating large splashy bodies of water and the default settings are set up nicely for these types of large scale scenarios. For small world sizes that are roughly less than 0.5 meters, you may need to adjust some settings to achieve better results. Here are some tips on how to improve setups when using small world scales:
 - The FLIP simulation method is naturally chaotic and splashy, which may not be ideal for small fluids. Increasing the [[PIC/FLIP Ratio in the Advanced Settings Panel|Domain-Advanced-Settings#simulation-stability]] will help calm down your fluids to look more realistic at small scales.
@@ -49,7 +67,11 @@ The FLIP simulation method excels at simulating large splashy bodies of water an
 - Small scale fluid effects are often animated in slow motion. At real-time speeds, small fluid effects will often move a large distance between frames which can result in a loss of visual detail for the viewer. Simulating in slow motion can help show the beautiful motion of your simulated fluid. Another benefit of slow motion fluid simulations is that they can be quicker to process due to less motion between frames resulting in a lower number of substeps (see above tip). The speed of the simulation can be adjusted using the [[Speed parameter in the FLIP Fluid Simulation panel|Domain-Simulation-Settings#time-settings]].
 - As simulation scales become smaller, simulating surface tension forces become more important for realism. [[See the surface tension documentation below|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#surface-tension]].
 
-## Gravity and Force Fields
+# Gravity and Force Fields
+
+These parameters control how forces generated by gravity or by [[Force Field Objects|Force-Field-Object-Settings]] are resolved on the simulation grid ([[What is the simulation grid?|Domain-Simulation-Settings#what-is-the-domain-simulation-grid]]).
+
+![image](https://user-images.githubusercontent.com/4285191/189213586-5b8772f9-7616-49e8-b9b8-9a83f3e22523.png)
 
 <table>
   <tr>
@@ -70,11 +92,11 @@ The FLIP simulation method excels at simulating large splashy bodies of water an
   </tr>
 </table>
 
-### Force Field Resolution
+## Force Field Resolution
 
 The _Force Field Resolution_ option is an optimization setting that can be used to speed up force field computation. Similar to many other simulation calculations, force fields calculations are stored on a 3D grid where the resolution value denotes how many voxels that the longest side of the domain is divided into. However, unlike many other simulation caclulations, the force field resolution can be lower than the domain resolution. A lower force field resolution will be quicker to compute as there are less grid voxels to calculate. 
 
-_**Note:** The size of a voxel in a 3D simulation grid can be thought of as a single unit of detail, or the minimum amount of detail that the simulator will be able to resolve. Similar to how the size of a pixel in a 2D image defines the minimum amount of detail that can be seen in a picture._
+_**Note:** The size of a voxel in a 3D simulation grid can be thought of as a single unit of detail, or the minimum amount of detail that the simulator will be able to resolve. Similar to how the size of a pixel in a 2D image defines the minimum amount of detail that can be seen in a picture. [[Read more about the simulation grid here||Domain-Simulation-Settings#what-is-the-domain-simulation-grid]]._
 
 The _Force Field Resolution_ option provides four level of detail presets for the force field grid:
 
@@ -93,23 +115,23 @@ The _Force Field Resolution_ option provides four level of detail presets for th
   </tr>
 </table>
 
-### Which force field resolution should I choose?
+## Which force field resolution should I choose?
 
 Choosing the right force field resolution will optimize your simulation to maximize performance while keeping a sufficient level of physics detail. This section will provide general guidelines for which resolution mode to choose.
 
-#### Static Force Field Objects
+### Static Force Field Objects
 
 For force field objects that are static (not moving), force field calculations will only need to be computed once, typically on the first frame of a simulation. A single force field computation over the entire animation will not have a significant impact on the total bake time of the simulation. For simulations where all force field objects are static, choose **Ultra** for the highest level of detail and accuracy.
 
-#### Dynamic Force Field Objects
+### Dynamic Force Field Objects
 
 For force field objects that are dynamic (animated/keyframed), force field calculations will need to be re-computed on every frame. Depending on the force field mode, dynamic objects can add a significant amount of time to the simulation due to their need to be re-computed.
 
-##### Simple Force Fields
+#### Simple Force Fields
 
 Some force fields are less computationally intensive to compute than others. The following force field modes are considered to be simple and relatively quick to compute: **Point Forces**, **Vortex Forces**, **Turbulence Force**. If your simulation contains only dynamic objects that are simple force fields, choose **Ultra** for the highest level of detail and accuracy.
 
-##### Complex Force Fields
+#### Complex Force Fields
 
 Some force fields can be computationally intensive to compute and add a significant amount of time to the simulation. The following force field modes are considered to be complex and can take a long time to compute: **Surface Forces**, **Volume Forces**, and less as much **Curve Guided Forces**. If your simulation contains at least one of these types of force field using a dynamic object, you will need to choose the right resolution to balance simulation performance and level of detail. Here are some general guidelines and tips for how to choose a suitable resolution:
 
@@ -119,12 +141,20 @@ Some force fields can be computationally intensive to compute and add a signific
 - **Low Resolution Domains:** A low resolution domain, such as resolutions less than 150, contain a relatively low amount of voxels compared to higher resolution domains. A low amount of voxels can be quite quick to compute the force field calculations. If your domain is low resolution, setting the force field resolution to _**High**_ or _**Ultra**_ can often be a good choice.
 - **High Resolution Domains:** A high resolution domain, such as resolutions greater than 250, contain a much larger amount of voxels compared to lower resolutions. A high amount of voxels can take quite a long time to compute. If your domain is high resolution, setting the force field resolution to _**Low**_ or _**Medium**_ can often be a good choice.
 
-## Viscosity
+# Viscosity
+
+Viscosity in this simulator is a value that controls the liquid's resistance to flow. Adding some viscosity to the liquid creates internal friction within the liquid that has the effect of making the fluid look 'thin' like oil or paint at low viscosity values or look 'thick' like honey or molasses at higher viscosity values.
+
+![image](https://user-images.githubusercontent.com/4285191/189214183-948bb6de-c236-4273-9e9d-a6af0047abe4.png)
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Viscosity</sub></b></td>
     <td align="left"  width="600px"><sub>Enable the viscosity solver.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Variable Viscosity</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable the variable viscosity solver for mixed viscosity simulations. After enabling, each Fluid/Inflow object can be set to assign a viscosity value to the generated fluid. When enabled, viscosity value attributes will also be generated for the fluid surface. After baking, the viscosity values can be accessed in a Cycles Attribute Node with the name <b>flip_viscosity</b> from the <i>Fac</i> output. See the additional notes on variable viscosity for important information about this feature.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Viscosity</sub></b></td>
@@ -140,14 +170,27 @@ Some force fields can be computationally intensive to compute and add a signific
   </tr>
 </table>
 
-## Surface Tension
+## Variable Viscosity Notes
+
+- This feature is currently affected by a bug in Blender and is hidden by default. Unhide this feature by enabling the _Developer Tools_ option in the addon preferences. See the [[Preferences > Developer Tools documentation|Preferences-Menu-Settings#developer-tools]] for more information on how to enable this feature, the features affected by this bug, and how to work around this issue.
+- Variable viscosity simulations can put a lot of additional stress on the viscosity solver that 'solves' the fluid viscosity equations. When the solver becomes too stressed, it can fail. It is normal and okay for the solver to fail infrequently and is sometimes unavoidable. However, if the solver fails frequently and on multiple consecutive frames, this can indicate that the simulation is too complex for the current settings and can result in an unstable simulation. The solution to reduce solver failures is to increase the number of simulation substeps during a frame ([What are substeps?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other)).
+- Symptoms of an unstable viscosity simulation can be stuttering fluid motion, viscosity not being applied, fluid suspended in air, or other unexpected behavior.
+- The status of the viscosity solver can be viewed in the [[Domain > Stats > Solver Stats|Domain-Stats-Settings#cache-solver-stats]] info panel. 
+- See the [[Stats > Additional Solver Notes|Domain-Stats-Settings#additional-solver-notes]] topic for more information and how to diagnose and resolve issues related to solver stress and solver failures.
+- ![image](https://user-images.githubusercontent.com/4285191/189212430-77e6152c-33a2-4bc6-ade4-d46f0f6f6a6b.png)
+
+# Surface Tension
+
+Surface Tension in this simulator is a property of the liquid and simulates the natural cohesion of surface molecules that cause fluids to form into beads, drip, and add an elastic look to splashes. Depending the the type of liquid, surface tension can be an important property of the liquid for realism and often works well in combination with low viscosity liquids.
+
+![image](https://user-images.githubusercontent.com/4285191/189214296-03191653-2fff-47c7-b568-9d6fdd719102.png)
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Surface Tension</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable the surface tension solver. Surface tensions forces help create realistic small-scale effects by simulating the natural cohesion of surface molecules that cause fluids to form into beads, drip, and add an elastic look to splashes.<br>
-<b><i>TIP:</i></b> Fluid sheeting in combination with surface tension can help create beautiful splashing effects! <a href="https://youtu.be/1IDQSGk7rcA">See comparison video</a><br>
-<b><i>NOTE:</i></b> The visual amount of tension on the fluid is dependant on the size of the simulation domain. For example, a surface tension value may appear large in a small domain size, but if the same value is used in a larger domain, the fluid may appear with a visually low amount of surface tension.<br>
+    <td align="left"  width="600px"><sub>Enable the surface tension solver.<br>
+<b><i>TIP:</i></b>Surface tension in combination with sheeting can help create beautiful splashing effects! <a href="https://youtu.be/1IDQSGk7rcA">See comparison video</a>. Surface tension in combination with low viscosity fluids can help create smooth small-scale liquid flows.<br>
+<b><i>NOTE:</i></b> The visual amount of tension on the fluid is dependent on the size of the simulation domain. For example, a surface tension value may appear large in a small domain size, but if the same value is used in a larger domain, the fluid may appear with a visually low amount of surface tension.<br>
 <b><i>NOTE:</i></b> The surface tension value does not correspond to any real-life physical quantity. It is just a number that specifies the amount of surface tension.</sub></td>
   </tr>
   <tr>
@@ -171,12 +214,16 @@ Some force fields can be computationally intensive to compute and add a signific
   </tr>
 </table>
 
-## Sheeting Effects
+# Sheeting Effects
+
+The Sheeting Effects feature fills in gaps between fluid particles to help preserve thin fluid sheets and splashes. This option helps prevent holes in the fluid surface as splashes stretch out and grow.
+
+![image](https://user-images.githubusercontent.com/4285191/189214689-94d0bfe6-1ed7-4356-ad1d-20d6979c2720.png)
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Sheeting Effects</sub></b></td>
-    <td align="left"  width="600px"><sub>Enables sheeting/gap-filling feature. Fluid sheeting fills in gaps between particles to help preserve this fluid sheets and splashes.<br>
+    <td align="left"  width="600px"><sub>Enables sheeting/gap-filling feature. Fluid sheeting fills in gaps between particles to help preserve thin fluid sheets and splashes.<br>
 <b><i>TIP:</i></b> Fluid sheeting in combination with surface tension can help create beautiful splashing effects! <a href="https://youtu.be/1IDQSGk7rcA">See comparison video</a></sub></td>
   </tr>
   <tr>
@@ -192,7 +239,11 @@ Some force fields can be computationally intensive to compute and add a signific
   </tr>
 </table>
 
-## Boundary Friction
+# Boundary Friction
+
+This parameter controls the amount of friction on the boundary walls. Friction values for obstacle objects can be set in the [[Obstacle object settings|Obstacle-Object-Settings]].
+
+![image](https://user-images.githubusercontent.com/4285191/189214819-02689853-c0f7-4e79-abec-469e867970c8.png)
 
 <table>
   <tr>
