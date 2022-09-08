@@ -4,6 +4,7 @@
 #### Guides and Info
 
 * [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
+    * [[How to Install the Mixbox Plugin|Mixbox-Installation-and-Uninstallation]]
 * [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]
 * [[Frequently Asked Questions|Frequently-Asked-Questions]]
 * [[Scene Troubleshooting|Scene-Troubleshooting]]
