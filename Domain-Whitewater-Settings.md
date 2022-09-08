@@ -2,6 +2,21 @@ This page documents the domain settings for the **FLIP Fluid Whitewater** panel.
 
 Video Guides: **[Part A: Mastering Foam](https://youtu.be/RLPPS_w8Bjo) | [Part B: Mastering Bubbles/Spray/Dust](https://youtu.be/ni5vUSQXmHI)**
 
+- [Parameters](#parameters)
+  * [Whitewater Particles](#whitewater-particles)
+  * [Whitewater Emission Settings](#whitewater-emission-settings)
+  * [Whitewater Particle Settings](#whitewater-particle-settings)
+    + [Foam](#foam)
+    + [Bubble](#bubble)
+    + [Spray](#spray)
+    + [Dust](#dust)
+    + [Particle Lifespan Settings](#particle-lifespan-settings)
+    + [Particle Behavior at Domain Boundary](#particle-behavior-at-domain-boundary)
+  * [Obstacle Settings](#obstacle-settings)
+  * [Particle Display Settings](#particle-display-settings)
+  * [Whitewater Geometry Attributes](#whitewater-geometry-attributes)
+  * [Whitewater Rendering Tips](#whitewater-rendering-tips)
+
 # Parameters
 
 ![image](https://user-images.githubusercontent.com/4285191/189227710-93a56055-47f0-43e1-87d6-2c6bcc504c5a.png)
