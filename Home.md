@@ -13,7 +13,8 @@ Our goal is to improve on many aspects of the built-in Blender fluid simulator s
 ### Guides and Info
 
 * [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
-* [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]
+    * [[How to Install the Mixbox Plugin|Mixbox-Installation-and-Uninstallation]]
+* **[[Getting Started Guide: Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]**
 * [[Frequently Asked Questions|Frequently-Asked-Questions]]
 * [[Scene Troubleshooting|Scene-Troubleshooting]]
 * [[Example Scene Descriptions|Example-Scene-Descriptions]]
