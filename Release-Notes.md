@@ -95,7 +95,7 @@
     - See the [Mixbox Installation Instructions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Mixbox-Installation-and-Uninstallation) or [video guide](https://youtu.be/uuPNqYvjc9g) for how to install, uninstall, and use the Mixbox features.
     - The Mixbox color mixing mode can be set in the _Domain > FLIP Fluid Surface > Geometry Attributes_ menu.
     - This is currently a hidden feature due to a bug in Blender. See _Important Notes on Activating Hidden Features_ above.
-- Added: Basic variable viscosity simulation feature.
+- Added: Basic variable viscosity simulation feature ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#viscosity)).
     - Variable viscosity can be enabled in the _Domain > World > Viscosity_ settings.
     - After enabling, each Fluid or Inflow object can be set to emit a different viscosity value.
     - After enabling, a viscosity attribute will be generated for the fluid surface and can be accessed within a shader or other areas of Blender with the name _**flip_viscosity**_.
@@ -106,7 +106,7 @@
         - Increasing simulation substeps will often be required to keep the simulation stable when using this feature. We would recommend increasing the minimum substeps to around 2 - 4 to start with, or higher depending on the complexity of the simulation.
         - Factors that can increase solver stress: higher resolutions, larger differences between viscosity values, higher amounts of fluid motion, complexity of simulation (complex obstacle geometry and/or rapid motion of obstacles), and lower frame rates.
     - This is currently a hidden feature due to a bug in Blender. See _Important Notes on Activating Hidden Features_ above.
-- Added: Solver stats to the _Domain > FLIP Fluid Stats_ menu.
+- Added: Solver stats to the _Domain > FLIP Fluid Stats_ menu ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Stats-Settings#cache-solver-stats)).
     - Displays the status of the pressure and viscosity solver: success/failure status, solver iterations, estimated error, and stress level.
     - The solver stats can be viewed for individual frames or viewed as a summary over the entire cache.
 - Added: Expanded command line operator support to MacOS and Linux (previously Windows-only features). Notes:
