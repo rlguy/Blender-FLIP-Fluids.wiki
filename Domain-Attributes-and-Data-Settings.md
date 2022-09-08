@@ -1,5 +1,21 @@
 This page documents the current simulation attributes that can be generated for the fluid surface and whitewater particles during simulation baking.
 
+- [Introduction](#introduction)
+  * [Enabling Attribute Features](#enabling-attribute-features)
+  * [Compatibility Notes](#compatibility-notes)
+    + [Render Compatibility Notes](#render-compatibility-notes)
+- [Attribute Properties](#attribute-properties)
+  * [Surface Attributes](#surface-attributes)
+    + [Velocity Based Attributes](#velocity-based-attributes)
+    + [Surface Color Attributes and Color Attribute Mixing](#surface-color-attributes-and-color-attribute-mixing)
+    + [Other Attributes](#other-attributes)
+    + [Surface Attribute Limitations](#surface-attribute-limitations)
+  * [Whitewater Attributes](#whitewater-attributes)
+    + [Whitewater Point Clouds](#whitewater-point-clouds)
+  * [How to Use Attributes](#how-to-use-attributes)
+    + [Motion Blur Rendering](#motion-blur-rendering)
+    + [Vortex Fluid Enhancements Shader](#vortex-fluid-enhancements-shader)
+
 # Introduction
 
 An attribute in the FLIP Fluids addon can be thought of an extra layer of data values that are attached to the vertices of the surface mesh, or attached to the whitewater particles. These attributes can then be accessed in Blender within a shader using the [Attribute Node](https://docs.blender.org/manual/en/latest/render/shader_nodes/input/attribute.html), or within Geometry nodes, or in other areas of Blender where attributes are supported.
@@ -29,41 +45,48 @@ For the full FLIP Fluids addon attribute feature set, an installation of FLIP Fl
 
 ## Surface Attributes
 
+Surface attributes are generated on the vertices of the fluid surface mesh. The options to generate surface attributes are located in the [[Domain > FLIP Fluid Surface > Geometry Attributes|Domain-Surface-Settings#surface-geometry-attributes]] panel with the exception of the variable viscosity attribute which can be enabled in the [[Domain > FLIP Fluid World > Viscosity|Domain-World-Settings#viscosity]] panel.
+
+![image](https://user-images.githubusercontent.com/4285191/189220165-6039d6c4-5830-4518-b2db-02c036c2ed34.png)
+
+### Velocity Based Attributes
+
+This set of attributes are based on and derived from the fluid velocity data within the simulation. 
+
+![image](https://user-images.githubusercontent.com/4285191/189219919-1dc6867e-aa32-44f7-a799-fbddea9afcc0.png)
+
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Generate Velocity Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate fluid 3D vector velocity attributes for the fluid surface. After baking, the velocity vectors (in m/s) can be accessed in Blender using the name <b><i>flip_velocity</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output. Export this attribute if motion blur rendering is required. If the 3D velocity direction is not needed, use the <b><i>Generate Speed Attributes</i></b> option instead.</sub></td>
+    <td align="right" width="200"><b><sub>Velocity Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid 3D vector velocity attributes for the fluid surface. After baking, the velocity vectors (in m/s) can be accessed in Blender using the name <b><i>flip_velocity</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output. Export this attribute if motion blur rendering is required. If the 3D velocity direction is not needed, use the <b><i>Generate Speed Attributes</i></b> option instead.</sub></td>
   </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Generate Speed Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate fluid speed attributes for the fluid surface. After baking, the speed values (in m/s) can be accessed in Blender using the name <b><i>flip_speed</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.</sub></td>
+<tr>
+    <td align="right" width="200"><b><sub>Speed Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid speed attributes for the fluid surface. After baking, the speed values (in m/s) can be accessed in Blender using the name <b><i>flip_speed</i></b>. If using in a Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Generate Vorticity Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate fluid 3D vorticity vector attributes for the fluid surface. After baking, the vorticity vectors can be accessed in Blender using the name <b><i>flip_vorticity</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output.<br> Fluid vorticity can be thought of as a measure of rotation, where the length of the vector is local rotation speed and the direction is the axis of rotation. The magnitude of vorticity can be helpful for determining areas where the liquid is in turbulent motion.</sub></td>
+    <td align="left"  width="600px"><sub>Generate fluid 3D vorticity vector attributes for the fluid surface. After baking, the vorticity vectors can be accessed in Blender using the name <b><i>flip_vorticity</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output.<br> Fluid vorticity can be thought of as a measure of rotation, where the length of the vector is local rotation speed and the direction is the axis of rotation. The magnitude of vorticity (vector math length node) can be helpful for determining areas where the liquid is in turbulent motion.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Generate Age Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate fluid age attributes for the fluid surface. After baking, the age values (in seconds) can be accessed in Blender using the name <b><i>flip_age</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. Fluid is spawned with an initial age of 0.0 and increases according to time within the simulation.</sub></td>
+    <td align="right" width="200"><b><sub>Generate Against Obstacles</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate velocity-based attribute data against obstacles. If enabled, correct attributes will be generated where the liquid and obstacles meet, but at the cost of simulation performance. If disabled, attributes where liquid and obstacles meet may be incorrect. This option is only needed if rendering with velocity-based shaders and/or motion blur where the liquid-obstacle interface will be visible such as when there are transparent fluids or transparent/invisible obstacles in the render.</sub></td>
   </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Age Attribute Smoothing</sub></b></td>
-    <td align="left"  width="600px"><sub>Amount of smoothing when transferring the age attribute to the surface mesh. Higher values result in smoother attribute transitions at the cost of simulation performance. The smoothing value represents the search radius for nearby particles in number of voxels.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Generate Source ID Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate fluid source identifiers for the fluid surface. Each Inflow/Fluid object can be set to assign a source ID value to the generated fluid. After baking, the ID values (integers) can be accessed in Blender using the name <b><i>flip_source_id</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.<br>
-    This feature is currently experimental/incomplete and applications may be limited. Useful for identifying liquid that spawns from different sources, but may not be useful for situations where the liquid mixes. This feature may be removed in future addon versions.</sub></td>
-  </tr>
-  </table>
+</table>
 
 ### Surface Color Attributes and Color Attribute Mixing
 
-  <table>
+This section enables generation of the color attribute as well as parameters to control how colors are blended/mixed within the simulator.
+
+**Related Documentation**
+- [[Mixbox Installation and Usage Guide|Mixbox-Installation-and-Uninstallation]]
+
+![image](https://user-images.githubusercontent.com/4285191/189220409-d2ff5140-e3a1-4a37-a26f-d15707aadc9d.png)
+
+<table>
   <tr>
-    <td align="right" width="200"><b><sub>Generate Color Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate fluid color attributes for the fluid surface. Each Inflow/Fluid object can be set to assign color to the generated fluid. After baking, the color values (RGB, each in range 0.0 - 1.0) can be accessed in Blender using the name <b><i>flip_color</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Color</i></b> output.<br>
-    This feature is currently experimental/incomplete and applications may be limited. Useful only for very basic varying color liquid effects. Best used when there are smooth transitions of color.</sub></td>
+    <td align="right" width="200"><b><sub>Color Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid color attributes for the fluid surface. Each Inflow/Fluid object can be set to assign color to the generated fluid. After baking, the color values (RGB, each in range 0.0 - 1.0) can be accessed in Blender using the name <b><i>flip_color</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Color</i></b> output.<br></sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Color Attribute Smoothing</sub></b></td>
@@ -71,8 +94,7 @@ For the full FLIP Fluids addon attribute feature set, an installation of FLIP Fl
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Enable Mixing</sub></b></td>
-    <td align="left"  width="600px"><sub>Simulate basic color mixing. If enabled, particles will absorb color attributes from nearby particles. If disabled, particles will hold a static color value that does not change.<br>
-    <i><b>Notes:</b></i> This feature mixes colors using RGB additive blending, which is not physically accurate. Due to this, colors may not mix accurately compared to real-life color mixing such as paints. For example, mixing blue and yellow paint results in a green tone, but with RGB additive mixing this results in a shade of grey. RGB mixing can still produce acceptable results if the selected colors are closer or next to each other on the color wheel, such as Red/Orange/Yellow or Blue/Light-Blue. Colors that are on opposite sides will not mix well and will average to the center of the wheel to result in a shade of grey.<br> <b>We are looking at solutions for physically accurate color blending and this will arrive in a later update</b>.</sub></td>
+    <td align="left"  width="600px"><sub>Simulate color mixing/blending. If enabled, particles will absorb color attributes from nearby particles. If disabled, particles will hold a static color value that does not change.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Mix Rate</sub></b></td>
@@ -82,7 +104,35 @@ For the full FLIP Fluids addon attribute feature set, an installation of FLIP Fl
     <td align="right" width="200"><b><sub>Mix Radius</sub></b></td>
     <td align="left"  width="600px"><sub>Radius in which a particle can absorb color from nearby particles. Increasing this value can result in smoother mixing transitions at the cost of simulation performance. This value is the search radius of nearby particles in number of voxels.</sub></td>
   </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Mixing Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>The method that color attributes are mixed/blended.<br>
+<b>RGB</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;The RGB mode blends colors using RGB additive blending, which is not physically accurate. Due to this, colors may not mix accurately compared to real-life color mixing such as paints. For example, mixing blue and yellow paint results in a green tone, but with RGB additive mixing this results in a shade of grey. RGB mixing can still produce acceptable results if the selected colors are closer or next to each other on the color wheel, such as Red/Orange/Yellow or Blue/Light-Blue. Colors that are on opposite sides will not mix well and will average to the center of the wheel to result in a shade of grey.<br>
+<b>Mixbox (recommended)</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;The Mixbox mode blends colors by simulating the physically accurate mixing of colors to help you create vibrant multi-color simulations. This mode requires the FLIP Fluids Mixbox plugin to be installed.</sub></td>
+  </tr>
 <table>
+
+### Other Attributes
+
+![image](https://user-images.githubusercontent.com/4285191/189221973-e96da061-55dc-4bee-870e-ac2d00d0cae7.png)
+
+<table>
+ <tr>
+    <td align="right" width="200"><b><sub>Age Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid age attributes for the fluid surface. After baking, the age values (in seconds) can be accessed in Blender using the name <b><i>flip_age</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. Fluid is spawned with an initial age of 0.0 and increases according to time within the simulation.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Age Attribute Smoothing</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of smoothing when transferring the age attribute to the surface mesh. Higher values result in smoother attribute transitions at the cost of simulation performance. The smoothing value represents the search radius for nearby particles in number of voxels.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Generate Source ID Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid source identifiers for the fluid surface. Each Inflow/Fluid object can be set to assign a source ID value to the generated fluid. After baking, the ID values (integers) can be accessed in Blender using the name <b><i>flip_source_id</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.<br>
+    This feature is currently deprecated and will be eventually removed and replaced with a similar feature that expands its functionality and use cases.</sub></td>
+  </tr>
+  </table>
 
 ### Surface Attribute Limitations
 
@@ -93,18 +143,22 @@ For the full FLIP Fluids addon attribute feature set, an installation of FLIP Fl
 
 ## Whitewater Attributes
 
+Whitewater attributes are generated on the vertices of the whitewater meshes. The options to generate whitewater attributes are located in the [[Domain > FLIP Fluid Whitewater > Geometry Attributes|Domain-Whitewater-Settings#whitewater-geometry-attributes]] panel.
+
+![image](https://user-images.githubusercontent.com/4285191/189222192-f5b4bcf3-3b4b-4013-b405-4f1967553142.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Generate Velocity Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate 3D vector velocity attributes for the whitewater particles. After baking, the velocity vectors (in m/s) can be accessed in Blender using the name <b><i>flip_velocity</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output. Export this attribute if motion blur rendering is required. Not supported on instanced particles, only supported on point clouds.</sub></td>
+    <td align="left"  width="600px"><sub>Generate 3D vector velocity attributes for the whitewater particles. After baking, the velocity vectors (in m/s) can be accessed in Blender using the name <b><i>flip_velocity</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output. Export this attribute if motion blur rendering is required. Not supported on instanced particles, only supported on point clouds.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Generate ID Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate stable ID attributes for the whitewater particles. After baking, the ID values can be accessed in Blender using the name <b><i>flip_id</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. Use where consistent particle attributes are needed between frames, such as for varying particle size or varying color. Not supported on instanced particles, only supported on point clouds.</sub></td>
+    <td align="left"  width="600px"><sub>Generate stable ID attributes for the whitewater particles. After baking, the ID values can be accessed in Blender using the name <b><i>flip_id</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. Use where consistent particle attributes are needed between frames, such as for varying particle size or varying color. Not supported on instanced particles, only supported on point clouds.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Generate Lifetime Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate lifetime attributes for the whitewater particles. After baking, the lifetime values can be accessed in Blender using the name <b><i>flip_lifetime</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. The lifetime of a particle starts with a value determined by the whitewater simulator and counts down to 0.0. When the lifetime of a particle reaches 0.0, it will be removed from the simulation. Not supported on instanced particles, only supported on point clouds.</sub></td>
+    <td align="left"  width="600px"><sub>Generate lifetime attributes for the whitewater particles. After baking, the lifetime values can be accessed in Blender using the name <b><i>flip_lifetime</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. The lifetime of a particle starts with a value determined by the whitewater simulator and counts down to 0.0. When the lifetime of a particle reaches 0.0, it will be removed from the simulation. Not supported on instanced particles, only supported on point clouds.</sub></td>
   </tr>
 </table>
 
