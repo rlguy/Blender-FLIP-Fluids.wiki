@@ -1,9 +1,10 @@
-This page documents the domain settings for the 'FLIP Fluid Whitewater' panel.
+This page documents the domain settings for the **FLIP Fluid Whitewater** panel. All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
 
-Parameters
----
+Video Guides: **[Part A: Mastering Foam](https://youtu.be/RLPPS_w8Bjo) | [Part B: Mastering Bubbles/Spray/Dust](https://youtu.be/ni5vUSQXmHI)**
 
-All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
+# Parameters
+
+![image](https://user-images.githubusercontent.com/4285191/189227710-93a56055-47f0-43e1-87d6-2c6bcc504c5a.png)
 
 <table>
   <tr>
@@ -26,6 +27,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 ## Whitewater Particles
 
+![image](https://user-images.githubusercontent.com/4285191/189227909-46f02539-8905-421b-8847-d9541327a338.png)
+
 <table>
   <tr>
     <td align="right" width="200px"><b><sub>Foam</sub></b></td>
@@ -46,6 +49,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 </table>
 
 ## Whitewater Emission Settings
+
+![image](https://user-images.githubusercontent.com/4285191/189227957-c563328a-0591-4d16-ab7b-43a2994b00f8.png)
 
 <table>
   <tr>
@@ -110,6 +115,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 ### Foam
 
+![image](https://user-images.githubusercontent.com/4285191/189228040-d1a4d85f-d393-4265-9083-5753c87512cc.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Advection Strength</sub></b></td>
@@ -127,6 +134,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 ### Bubble
 
+![image](https://user-images.githubusercontent.com/4285191/189228074-2402ed6e-4f07-4dd2-9ef5-42c96c887052.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Drag Coefficient</sub></b></td>
@@ -141,6 +150,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 ### Spray
 
+![image](https://user-images.githubusercontent.com/4285191/189228100-b179fe1b-24af-4712-aed2-242181d1303c.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Drag Coefficient</sub></b></td>
@@ -149,6 +160,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 </table>
 
 ### Dust
+
+![image](https://user-images.githubusercontent.com/4285191/189228131-030bc1ec-2159-4642-ac3e-e735404dca77.png)
 
 <table>
   <tr>
@@ -163,6 +176,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 </table>
 
 ### Particle Lifespan Settings
+
+![image](https://user-images.githubusercontent.com/4285191/189228160-d4fbfe5e-17c1-41c4-b55e-4c3aeb0676cc.png)
 
 <table>
   <tr>
@@ -195,7 +210,9 @@ All parameters in this panel must be set **before** baking for changes in the si
   </tr>
 </table>
 
-### Particle Behaviour at Domain Boundary
+### Particle Behavior at Domain Boundary
+
+![image](https://user-images.githubusercontent.com/4285191/189228241-14b08fe7-347d-41e8-9880-1a87de7a4138.png)
 
 <table>
   <tr>
@@ -246,13 +263,23 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 This UI section lists the [[FLIP Fluid Obstacle|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings]] objects present in the scene with their corresponding [[Whitewater Influence and Dust Emission Strength|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings#parameters]] parameters.
 
+![image](https://user-images.githubusercontent.com/4285191/189228316-1e5ef90b-6ab1-40d8-9b7e-5d989100e5f9.png)
+
+## Particle Display Settings
+
+This section is a simplified copy of the whitewater particle display settings in the [[Domain > FLIP Fluid Display Settings panel|Domain-Display-Settings]].
+
+Note: If you have converted the whitewater meshes to the Point Cloud object type, the geometry node settings will override these display settings. See this topic for more information: [[Domain Attributes > Whitewater Point Clouds|Domain-Attributes-and-Data-Settings#whitewater-point-clouds]].
+
+![image](https://user-images.githubusercontent.com/4285191/189228915-8697f797-6377-476c-bd01-97a4e5f05c4a.png)
+
 ## Whitewater Geometry Attributes
 
-This submenu contains options to enable exporting simulation attributes for the whitewater particles. After baking, these attributes can then be accessed in a shader, in a geometry node network, or in other areas of Blender. 
+This submenu contains options to enable exporting simulation attributes for the whitewater particles. After baking, these attributes can then be accessed in a shader, in a geometry node network, or in other areas of Blender. Refer to the [[Attributes and Data|Domain-Attributes-and-Data-Settings]] documentation for more information.
 
-_**Warning:**_ These features are currently considered _unstable_ due to a bug in Blender which can cause frequent render crashes when using these features ([T88811](https://developer.blender.org/T88811)). [[Rendering from the command line|Rendering-from-the-Command-Line]] is necessary to fully prevent render crashes. To unhide these features from the UI, enable the [[Developer Tools option in the FLIP Fluids addon preferences menu|Preferences-Menu-Settings#experimental-and-debug-tools]].
+These features are currently affected by a bug in Blender and are hidden by default. Unhide this feature by enabling the _Developer Tools_ option in the addon preferences. See the [[Preferences > Developer Tools documentation|Preferences-Menu-Settings#developer-tools]] for more information on how to enable this feature, the features affected by this bug, and how to work around this issue.
 
-Refer to the [[Attributes and Data|Domain-Attributes-and-Data-Settings]] documentation for more information.
+![image](https://user-images.githubusercontent.com/4285191/189228981-9b91adb4-d545-4144-991d-9086750cd066.png)
 
 ## Whitewater Rendering Tips
 
@@ -263,7 +290,7 @@ Whitewater in the FLIP Fluids addon, Blender's fluid simulators, and many other 
     - We also suggest increasing the Wavecrest/Turbulence emission rates if your simulation is not generating enough whitewater. It is often good to set these both as the same value.
     - Tip: If you end up simulating too much whitewater, you can always reduce the amount of particles rendered by adjusting the display percentages in the [[FLIP Fluid Display Settings > Whitewater Diplay menu|Domain-Display-Settings#particle-display-settings]]
     - Tip: you can see how many whitewater particles are contained in each frame by viewing the [[FLIP Fluid Stats > Frame Info panel|Domain-Stats-Settings#frame-info]].
-    - Pointclouds: Blender 3.1's new pointcloud object type make rendering many points much more efficient in both render speed and memory usage compared to default particle instancing. Pointclouds will allow you to render more particles than you ever could before. Pointclouds also add support motion blur and attribute rendering, allowing for interesting effects. Refer to the [[pointcloud, attributes, and motion blur example scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] for examples on how to use pointclouds.
+    - Point Clouds: Blender 3.1's new point cloud object type make rendering many points much more efficient in both render speed and memory usage compared to default particle instancing. Point clouds will allow you to render more particles than you ever could before. Point clouds also add support motion blur and attribute rendering, allowing for interesting effects. Refer to the [[point cloud, attributes, and motion blur example scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] for examples on how to use point clouds.
 - For rendering, you will want to set the size of the particles so that they are quite small. Often small enough so that individual particle floating by themselves are barely visible in the render. This helps the particles blend into each other during rendering and helps hide the fact that they are just a large amount of separate spheres. This option can be found in the [[FLIP Fluid Display Settings > Particle Scale menu|Domain-Display-Settings#whitewater-object-settings]].
 - The camera angle and distance can also play a very large role in rendering your effect. Whitewater is often best rendered at a distance, which makes the individual spheres less noticeable. 
 - A very popular trick is to use post-processing software to quickly add motion blur to the rendered animation. Post-processed motion blur helps smooth the particle motion which has the effect of blending the particles into each other. Post-processed motion blur also helps with video compression as a bonus! Common software for post-processing motion blur are [Adobe After Effects](https://www.adobe.com/ca/products/aftereffects.html), [DaVinci Resolve](https://www.blackmagicdesign.com/ca/products/davinciresolve/), and [ReelSmart Motion Blur](https://revisionfx.com/products/rsmb/).
