@@ -1,16 +1,19 @@
-This page documents the domain settings for the 'FLIP Fluid Surface' panel.
+This page documents the domain settings for the **FLIP Fluid Surface** panel.
 
-Parameters
----
+# Parameters
 
 All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
 
-## Mesh Generation Quality
+## Surface Mesh
+
+This section contains settings to control the mesh generation quality.
+
+![image](https://user-images.githubusercontent.com/4285191/189224972-056cad2d-7530-40d0-9081-dae266a7043a.png)
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Subdivisions</sub></b></td>
-    <td align="left"  width="600px"><sub>The level of detail of the generated surface mesh. This value is the number of times that the simulation voxels are split. For example, a subdivision of 1 splits each voxel into 2x2x2 blocks, and a subdivision of 2 splits each voxel into 3x3x3 blocks. Higher subdivision levels result in a higher resolution mesh.</sub></td>
+    <td align="left"  width="600px"><sub>The level of detail of the generated surface mesh. This value is the number of times that the simulation voxels are split. For example, a subdivision of 1 splits each voxel into 2x2x2 blocks, and a subdivision of 2 splits each voxel into 3x3x3 blocks. Higher subdivision levels result in a higher resolution mesh. In general our advice is:<br>- A value of 0 is good for speeding up the simulation while testing or for situations where high detail is not needed such as effects viewed from a distance <br>- A value of 1 is good for a final simulation result and is the default value<br>- A value of 2 is good in situations where very high detail is needed such as in slow motion simulations or high viscosity simulations where flickering artifacts can be noticeable<br>- Higher values can help with further reducing flickering issues but at a large added cost of simulation performance and diminishing returns in quality</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Particle Scale</sub></b></td>
@@ -19,6 +22,10 @@ All parameters in this panel must be set **before** baking for changes in the si
 <table>
 
 ## Meshing Volume
+
+This section contains settings to control what areas of the domain or which portions of fluid are converted to a surface mesh.
+
+![image](https://user-images.githubusercontent.com/4285191/189225953-eb020be9-28c6-4c67-b7ef-a4b7be0be56b.png)
 
 <table>
 <tr>
@@ -43,6 +50,10 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 ## Meshing Against Boundary
 
+Settings to control weather or not the surface that touches the domain boundary walls will be meshed.
+
+![image](https://user-images.githubusercontent.com/4285191/189226464-8c38d79b-f1fa-4cbf-a336-cbefd2665594.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Remove Mesh Near Boundary</sub></b></td>
@@ -56,9 +67,9 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 ## Meshing Against Obstacles
 
-The mesh generator creates a smooth interface between the fluid and obstacles, a nice improvement over the voxelization of the built-in Elbeem fluid simulator. For most cases, the default settings will generate the desired mesh result.
+These options control how the surface mesh is generated against solid obstacle boundaries and can sometimes have consequences on the render result. The mesh generator creates a smooth interface between the fluid and obstacles, a nice improvement over the voxelization artifacts that often appear when using the built-in Blender Mantaflow fluid simulator. For most cases, the default settings will generate the desired mesh result.
 
-See this image post for a comparison between meshing modes: [Twitter: FLIPFluids](https://twitter.com/FlipFluids/status/1113907615271145480).
+![image](https://user-images.githubusercontent.com/4285191/189226589-1cca1fda-75b9-4a42-8f96-15af40d9d5d3.png)
 
 <table>
 <tr>
@@ -87,12 +98,13 @@ The choice meshing offset mode will affect how the fluid-solid interface appears
 
 ## Surface Geometry Attributes
 
-This submenu contains options to enable exporting simulation attributes for the surface mesh vertices. After baking, these attributes can then be accessed in a shader, in a geometry node network, or in other areas of Blender. 
+This submenu contains options to enable exporting simulation attributes for the surface mesh vertices. After baking, these attributes can then be accessed in a shader, in a geometry node network, or in other areas of Blender. Refer to the [[Attributes and Data|Domain-Attributes-and-Data-Settings]] documentation for more information.
 
-_**Warning:**_ These features are currently considered _unstable_ due to a bug in Blender which can cause frequent render crashes when using these features ([T88811](https://developer.blender.org/T88811)). [[Rendering from the command line|Rendering-from-the-Command-Line]] is necessary to fully prevent render crashes. To unhide these features from the UI, enable the [[Developer Tools option in the FLIP Fluids addon preferences menu|Preferences-Menu-Settings#experimental-and-debug-tools]].
+These features are currently affected by a bug in Blender and are hidden by default. Unhide this feature by enabling the _Developer Tools_ option in the addon preferences. See the [[Preferences > Developer Tools documentation|Preferences-Menu-Settings#developer-tools]] for more information on how to enable this feature, the features affected by this bug, and how to work around this issue.
 
-Refer to the [[Attributes and Data|Domain-Attributes-and-Data-Settings]] documentation for more information.
+![image](https://user-images.githubusercontent.com/4285191/189226635-45544570-66a3-4ff4-b1f1-9658360f7ed5.png)
 
 ## Mesh Smoothing
-- To produce a smoother mesh surface, try adding a [Blender Smooth Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/smooth.html) to the fluid surface object.
+- To produce a smoother mesh surface, try increasing the [Blender Smooth Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/smooth.html) values on the fluid surface object.
 - When the meshing subdivision level is set higher than 0, you might start seeing bumps in the surface mesh. This is caused by individual fluid particles being defined due to higher mesh quality. To smooth out these bumps, increase the number of repetitions using a smooth modifier.
+- The values used on the smooth modifier will depend on the effect and desired results, but in general a larger repeat value will be needed for meshes that have denser polycounts such is in higher detailed simulations. Adjusting the modifier values do not require re-baking the simulation, so it is quick and easy to experiment with the values.
