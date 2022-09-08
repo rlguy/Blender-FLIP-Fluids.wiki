@@ -1,4 +1,10 @@
-This page documents the domain settings for the 'FLIP Fluid Display Settings' panel.
+This page documents the domain settings for the **FLIP Fluid Debug** panel.
+
+- [Parameters](#parameters)
+  * [Grid Display Settings](#grid-display-settings)
+  * [Fluid Particle Display Settings](#fluid-particle-display-settings)
+  * [Force Field Display Settings](#force-field-display-settings)
+  * [Misc. Debug Settings](#misc-debug-settings)
 
 Parameters
 ---
@@ -8,6 +14,12 @@ The **Enable Fluid Particle Debugging**, **Enable Force Field Debugging**, and *
 ### Grid Display Settings
 
 Visualize the domain grids using this helpful tool.
+
+**Related Topics:**
+- [[What is the simulation grid?|Domain-Simulation-Settings#what-is-the-domain-simulation-grid]]
+- [[How large should I make my domain object?|Domain-Object-Settings#how-large-should-i-make-my-domain-object]]
+
+![image](https://user-images.githubusercontent.com/4285191/189230058-05ceb927-2466-4c97-bee7-ed771e1dfc8c.png)
 
 <table>
   <tr>
@@ -55,6 +67,8 @@ Visualize the domain grids using this helpful tool.
 This tool helps visualize the underlying fluid particles of the simulation.
 
 **_TIP:_** If enabling fluid particle debugging, the fluid surface will block your view of the fluid particles. Hide the fluid surface object, or set the object draw type to _wireframe_ to get a better view of the particles.
+
+![image](https://user-images.githubusercontent.com/4285191/189230499-9ace948a-4829-448f-b0b2-44460ecc55e3.png)
 
 <table>
   <tr>
@@ -104,6 +118,12 @@ This tool helps visualize the underlying fluid particles of the simulation.
 
 This tool helps visualize the the vector field of [[Force Field Objects|Force-Field-Object-Settings]].
 
+**Related Topics**
+- [[Force Field Resolution|Domain-World-Settings#force-field-resolution]]
+- [Video Guide: Mastering Force Fields (timestamp: 7:03)](https://youtu.be/bXhMpzERHpk?t=423)
+
+![image](https://user-images.githubusercontent.com/4285191/189230782-4c27da84-e61a-43c7-bacc-da0e72618d60.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Force Field Debugging</sub></b></td>
@@ -150,6 +170,8 @@ This tool helps visualize the the vector field of [[Force Field Objects|Force-Fi
 
 ### Misc. Debug Settings
 
+![image](https://user-images.githubusercontent.com/4285191/189231257-25d938fc-7234-4fa7-b5be-9e7d2c6d32a2.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Obstacle Debugging</sub></b></td>
@@ -159,6 +181,6 @@ See the first tip in our <a href="https://blendermarket.com/posts/flip-fluids-10
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Display Console Output</sub></b></td>
-    <td align="left"  width="600px"><sub>Display simulation info and progress in the Blender system console.</sub></td>
+    <td align="left"  width="600px"><sub>Display simulation info and progress in the Blender System Console window. This window can be opened in the Windows OS with "Blender > Window > Toggle System Console" or by launching Blender from the terminal or command line on MacOS/Linux.</sub></td>
   </tr>
 </table>
