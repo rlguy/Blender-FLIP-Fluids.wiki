@@ -112,6 +112,8 @@ For the full FLIP Fluids addon attribute feature set, an installation of FLIP Fl
 
 Attributes for whitewater particles are only supported with Blender Point Cloud objects, which are available in Blender 3.1 or later. The FLIP Fluids addon whitewater meshes can be converted to a point cloud using the [Mesh to Points](https://docs.blender.org/manual/en/dev/modeling/geometry_nodes/mesh/mesh_to_points.html) geometry node. At the moment, only spherical points are supported when using point clouds.
 
+The Point Cloud object type will also make rendering many points much more efficient in terms of render speed and memory usage, and viewport performance compared to default whitewater particle instancing.
+
 **Related Documentation**
 - See the [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] for basic Blend file setups and how to use attributes on whitewater particles.
 - Whitewater Point Clouds can also be set up automatically with the [[Initialize Motion Blur operator|Helper-Menu-Settings#geometry-node-tools]] operator in the FLIP Fluids Helper sidebar menu. If you do not wish to render with motion blur, you may disable velocity attribute, disable motion blur rendering, or set the motion blur scale to 0.
