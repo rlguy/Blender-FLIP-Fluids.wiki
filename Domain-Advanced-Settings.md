@@ -1,4 +1,18 @@
-This page documents the domain settings for the 'FLIP Fluid Advanced' panel. Although it may be intimidating the adjust settings labelled as _Advanced_, we do recommend learning about some of these settings and understanding how they can affect the simulation. We recommend paying attention to the _Min/Max Substeps_, _Safety Factor (CFL Number)_, and _PIC/FLIP Ratio_ parameters especially.
+This page documents the domain settings for the **FLIP Fluid Advanced** panel. Although it may be intimidating the adjust settings labelled as _Advanced_, we do recommend learning about some of these settings and understanding how they can affect the simulation. We recommend paying attention to the _Min/Max Substeps_, _Safety Factor (CFL Number)_, and _PIC/FLIP Ratio_ parameters especially.
+
+- [Parameters](#parameters)
+  * [Frame Substeps](#frame-substeps)
+  * [Simulation Method](#simulation-method)
+  * [Simulation Stability](#simulation-stability)
+  * [Multithreading Settings](#multithreading-settings)
+  * [Warnings and Errors:](#warnings-and-errors-)
+- [What are substeps, and how do the min, max, and CFL parameters relate to each other?](#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other)
+- [FLIP vs APIC](#flip-vs-apic)
+  * [Fountain Comparison](#fountain-comparison)
+  * [Vortex Ring Comparison](#vortex-ring-comparison)
+  * [Stream Comparison](#stream-comparison)
+  * [Dam Break Comparison](#dam-break-comparison)
+  * [High Impact Comparison](#high-impact-comparison)
 
 Parameters
 ---
@@ -8,6 +22,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 ### Frame Substeps
 
 See the [[What are substeps?|Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other]] topic for a more detailed explanation on these settings.
+
+![image](https://user-images.githubusercontent.com/4285191/189232057-9b55af82-5c1b-4a36-a7f3-c17d969cbb25.png)
 
 <table>
   <tr>
@@ -39,6 +55,8 @@ See the [[What are substeps?|Domain-Advanced-Settings#what-are-substeps-and-how-
 
 See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more detailed explanation on the differences between the FLIP and APIC method.
 
+![image](https://user-images.githubusercontent.com/4285191/189232100-95733b08-6066-4175-88f1-f9e96efb5e6a.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Simulation Method</sub></b></td>
@@ -58,6 +76,8 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
 
 ### Simulation Stability
 
+![image](https://user-images.githubusercontent.com/4285191/189232149-996e29b8-d981-48d3-949d-c8f9ef500b34.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Particle Jitter</sub></b></td>
@@ -75,6 +95,8 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
 
 ### Multithreading Settings
 
+![image](https://user-images.githubusercontent.com/4285191/189232253-f50608cb-a977-41a5-a107-48b8e1100645.png)
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Threading Mode</sub></b></td>
@@ -86,11 +108,13 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
   </tr>
 </table>
 
-Related topics: 
+**Related Topics**  
 - [[My CPU is running under 100% usage while simulating. Is this normal?|Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]]
 - [[What CPU works best with the FLIP Fluids simulator?|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#what-cpu-works-best-with-the-flip-fluids-simulator]]
 
 ### Warnings and Errors:
+
+![image](https://user-images.githubusercontent.com/4285191/189232276-befb41b8-e51f-4809-bccb-f1a67983cf3c.png)
 
 <table>
   <tr>
