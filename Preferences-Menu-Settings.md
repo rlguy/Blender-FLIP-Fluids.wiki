@@ -96,7 +96,7 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
   <tr>
     <td align="right" width="200"><b><sub>Panel Category</sub></b></td>
     <td align="left"  width="600px"><sub>Set the name of the helper toolbox tab (FLIP Fluids by default).<br>
-        <b><i>Tips:</i></b> If you have many addons installed, the toolshelf menu can become cluttered with many tabs. If this is the case, you may want to shorten the name of our helper menu, to <i>FF</i> for example. You may also insert the helper menu into an existing tab by using the same name as that tab. For example, setting the name to <i>Tool</i> will place our helper menu within Blender's <i>Tool</i> tab.</sub></td>
+        <b><i>Tips:</i></b> If you have many addons installed, the sidebar menu can become cluttered with many tabs. If this is the case, you may want to shorten the name of our helper menu, to <i>FF</i> for example. You may also insert the helper menu into an existing tab by using the same name as that tab. For example, setting the name to <i>Tool</i> will place our helper menu within Blender's <i>Tool</i> tab.</sub></td>
   </tr>
 </table>
 
