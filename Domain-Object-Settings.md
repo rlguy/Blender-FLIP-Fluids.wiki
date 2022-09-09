@@ -3,7 +3,7 @@ This page documents settings for the **FLIP Fluid Domain** object. The simulatio
 Need help with how to create a FLIP Fluid Domain? Take a look at our getting started guide: [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]].
 
 - [Domain Object Requirements](#domain-object-requirements)
-- [Domain Panels](#domain-panels)
+- [Domain Settings Panels](#domain-settings-panels)
 - [Cache Meshes](#cache-meshes)
 - [Notes and Tips](#notes-and-tips)
   * [I am new to FLIP Fluids or fluid simulation, how do I start learning what all of these settings do?](#i-am-new-to-flip-fluids-or-fluid-simulation--how-do-i-start-learning-what-all-of-these-settings-do)
@@ -20,7 +20,7 @@ Need help with how to create a FLIP Fluid Domain? Take a look at our getting sta
 - The domain object should not contain any modifiers.
 - There can only be one domain object in a single Blend file.
 
-# Domain Panels
+# Domain Settings Panels
 
 The many domain settings are split into collapsible panels, each with their own documentation page.
 
