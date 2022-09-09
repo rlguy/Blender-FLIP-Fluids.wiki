@@ -2,6 +2,8 @@
 
 Need help with how to create simulation objects? Take a look at our getting started guide: [Creating Your First FLIP Fluids Simulation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Creating-Your-First-FLIP-Fluids-Simulation).
 
+Video Guide: [FLIP Fluids Guide Episode 2B: Inflow and Outflow objects](https://youtu.be/WOXoDjndOZc).
+
 Inflow object settings can be viewed in the Physics Properties by selecting the object.
 
 - [Inflow Object Requirements](#inflow-object-requirements)
