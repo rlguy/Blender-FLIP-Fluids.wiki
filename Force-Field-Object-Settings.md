@@ -1,10 +1,38 @@
 **Force Field** objects generate a force vector field around or near the object that can be used to direct fluid motion, typically attracting fluid towards or repelling fluid away from the object.
 
-Related documentation topic: [[FLIP Fluids World: Force Field Resolution|Domain-World-Settings#force-field-resolution]]
+**Related Topics** 
+- Force fields are generated on a grid and use a resolution that is separate from the domain resolution. See the [[Domain > FLIP Fluid World > Force Field Resolution|Domain-World-Settings#force-field-resolution]] documentation.
+    - [[What is the simulation grid?|Domain-Simulation-Settings#what-is-the-domain-simulation-grid]]
+- Video guide: [FLIP Fluids Complete Guide Episode 4: Mastering Force Fields](https://youtu.be/bXhMpzERHpk)
 
-**[FLIP Fluids Complete Guide Episode 4: Mastering Force Fields](https://youtu.be/bXhMpzERHpk)**
+---
 
-## Creating a Force Field
+- [Creating a Force Field](#creating-a-force-field)
+  * [Can the built-in Blender force fields be added as a FLIP Fluid Force Field?](#can-the-built-in-blender-force-fields-be-added-as-a-flip-fluid-force-field)
+- [Parameters](#parameters)
+  * [Force Field Modes](#force-field-modes)
+  * [Common Force Field Settings](#common-force-field-settings)
+    + [Terminology: What does distance mean for each force field mode?](#terminology-what-does-distance-mean-for-each-force-field-mode)
+  * [Point Force](#point-force)
+    + [Point Force Object Requirements](#point-force-object-requirements)
+    + [Point Force Parameters](#point-force-parameters)
+  * [Surface Force](#surface-force)
+    + [Surface Force Object Requirements](#surface-force-object-requirements)
+    + [Surface Force Parameters](#surface-force-parameters)
+      - [Enabled Sides](#enabled-sides)
+      - [Anti Gravity](#anti-gravity)
+    + [Tips for fluid adhesion](#tips-for-fluid-adhesion)
+  * [Volume Force](#volume-force)
+    + [Volume Force Object Requirements](#volume-force-object-requirements)
+    + [Volume Force Parameters](#volume-force-parameters)
+    + [Fluid Control Objects](#fluid-control-objects)
+  * [Curve Guide Force](#curve-guide-force)
+    + [Curve Guide Force Object Requirements](#curve-guide-force-object-requirements)
+    + [Curve Force Parameters](#curve-force-parameters)
+    + [Notes on Flow and Spin Strength](#notes-on-flow-and-spin-strength)
+    + [Creating a Vortex Using a Curve Guide Force Field](#creating-a-vortex-using-a-curve-guide-force-field)
+
+# Creating a Force Field
 
 Creating a force field object is similar to creating other object types in the simulator (Fluid/Inflow/Outflow/Obstacle): 
 1. Add a Blender object to your scene.
@@ -12,16 +40,19 @@ Creating a force field object is similar to creating other object types in the s
 3. Set the _Type_ of this object to _Force Field_.
 4. Set the Force Field _Mode_ for this object.
 
-### Can the built-in Blender force fields be added as a FLIP Fluid Force Field?
+![image](https://user-images.githubusercontent.com/4285191/189426602-acb0ff19-02d6-4737-af2f-284ac8b48922.png)
+
+## Can the built-in Blender force fields be added as a FLIP Fluid Force Field?
 
 No, the built-in Blender force fields are not compatible with the FLIP Fluids addon. Our addon has limited access to Blender's force field system and due to this, we are not able to use these force fields within the simulator. Our force field system is a separate and custom built physics system that is implemented directly within our simulation engine.
 
 In addition to the limitations of Blender's force field system, many of the force field modes we have implemented are for creating popular effects that are not possible using Blender's internal force fields. Our force field modes differ from Blender's in that they are specifically designed towards use in liquid physics and creating popular liquid effects.
 
 # Parameters
----
 
 ## Force Field Modes
+
+![image](https://user-images.githubusercontent.com/4285191/189426707-f35c7394-b23d-4a25-b13f-f42721b3132c.png)
 
 <table>
   <tr>
@@ -41,6 +72,10 @@ In addition to the limitations of Blender's force field system, many of the forc
 ## Common Force Field Settings
 
 Most force field modes will contain the same set of settings, even though each mode can act very differently. This section will detail the common force field settings you will find. For settings specific to an individual force field mode, see the sections below detailing each type of mode.
+
+![image](https://user-images.githubusercontent.com/4285191/189426826-4cf2166f-d122-4f97-b1de-b69451326f39.png)
+
+![image](https://user-images.githubusercontent.com/4285191/189427259-709afbd2-7fe2-46e9-bf49-1768676b886b.png)
 
 <table>
   <tr>
@@ -113,6 +148,18 @@ A **Point Force** directs fluid towards or away from a single point. Point force
 
 A **Point Force** object can be created from a Blender Empty object or a Blender Mesh object. If a mesh object is used, the origin point of the force field will use the centroid of the object's vertices. The point force mesh object may contain [[non-manifold geometry|Manifold-Meshes]]. We recommend using an Empty object for point forces as there are slight performance gains for these objects.
 
+### Point Force Object Requirements
+
+- Point force objects can be either Blender Empty type or Mesh type objects. If a mesh object is used, the origin point of the force field will use the centroid of the object's vertices.
+- Unlike other simulation objects, the mesh object may contain [[non-manifold geometry|Manifold-Meshes]] or dynamic topology. 
+- We recommend using an Empty type object for point forces as there are slight performance gains for these objects.
+
+### Point Force Parameters
+
+Parameters that are specific to the Point Force Field mode. For settings that are common to all force fields, refer to the [[Common Force Field Settings|Force-Field-Object-Settings#common-force-field-settings]] section.
+
+![image](https://user-images.githubusercontent.com/4285191/189427370-cd6c36a9-f5f7-4aab-abee-0ddb46184ca0.png)
+
 <table>
 
 <!--
@@ -142,9 +189,18 @@ A **Point Force** object can be created from a Blender Empty object or a Blender
 
 ## Surface Force
 
-A **Surface Force** directs fluid towards or away from the surface of an object in the direction perpendicular to the surface. Surface forces are one of the most expensive types of force fields to compute.
+A **Surface Force** directs fluid towards or away from the surface of an object in the direction perpendicular to the surface. Surface forces are one of the more expensive types of force fields to compute.
 
-A **Surface Force** object must be created from a Blender Mesh object. The surface force mesh object may contain [[non-manifold geometry|Manifold-Meshes]], such as a planar mesh. The surface force mesh is allowed to contain changing topology between frames.
+### Surface Force Object Requirements
+
+- Surface force objects are required to be Blender mesh type objects.
+- Unlike other simulation objects, the mesh object may contain [[non-manifold geometry|Manifold-Meshes]] or dynamic topology. This includes planar meshes.
+
+### Surface Force Parameters
+
+Parameters that are specific to the Surface Force Field mode. For settings that are common to all force fields, refer to the [[Common Force Field Settings|Force-Field-Object-Settings#common-force-field-settings]] section.
+
+![image](https://user-images.githubusercontent.com/4285191/189428513-1c6a32f5-1fdc-485c-bb40-efd7d24b1e2b.png)
 
 #### Enabled Sides
 
@@ -186,9 +242,20 @@ See our [[Fluid Adhesion Example Scene|Example-Scene-Descriptions#surface_force_
 
 ## Volume Force
 
-A **Volume Force** directs fluid towards the interior of the object's volume in the direction perpendicular to the object's surface. Volume forces are one of the most expensive types of force fields to compute.
+A **Volume Force** directs fluid towards the interior of the object's volume in the direction perpendicular to the object's surface. Volume forces are one of the more expensive types of force fields to compute.
 
-A **Volume Force** object must be created from a Blender Mesh object. The volume force mesh object must have [[manifold geometry|Manifold-Meshes]], in order to be computed accurately within the simulator. The volume force mesh is allowed to contain changing topology between frames.
+### Volume Force Object Requirements
+
+- Volume Force objects are required to be Blender mesh type objects.
+- Object geometry is required to be [[Manifold/Closed/Watertight|Manifold-Meshes]] in order to work correctly and predictably within the FLIP Fluids simulator. The objects are required to have volume and planar surfaces cannot be used.
+- The object should be sufficiently large/thick in order to be resolved on the simulation grid. The smallest/thinnest geometry features of the object should cover at least one voxel on the simulation grid ([What is the simulation grid?](Domain-Simulation-Settings#what-is-the-domain-simulation-grid)).
+- Unlike other simulation objects, this mesh object is allowed to contain changing topology between frames.
+
+### Volume Force Parameters
+
+Parameters that are specific to the Volume Force Field mode. For settings that are common to all force fields, refer to the [[Common Force Field Settings|Force-Field-Object-Settings#common-force-field-settings]] section.
+
+![image](https://user-images.githubusercontent.com/4285191/189429103-fcd0cf8f-f76d-464f-9436-6acaaab106fb.png)
 
 <table>
   <tr>
@@ -218,9 +285,18 @@ See our [[Fluid Control Object Example Scene|Example-Scene-Descriptions#volume_f
 
 A **Curve Guide Force** directs fluid along a curve. Curve forces can require a significant amount of computation, but are less intensive compared to _Surface Forces_ and _Volume Forces_.
 
-- A **Curve Guide Force** object must be created using a Blender Curve object. 
+### Curve Guide Force Object Requirements
+
+- Curve Guide Force objects are required to be Blender Curve type objects.
 - The curve object may be either open-ended or a closed-loop.
 - The curve object should only consist of a single continuous curve. If the object is made up of multiple separate curves, only the first curve will be used in the simulation. Multiple curves should be separated into multiple objects.
+- Unlike other simulation objects, the curve object may change topology between frames.
+
+### Curve Force Parameters
+
+Parameters that are specific to the Curve Force Field mode. For settings that are common to all force fields, refer to the [[Common Force Field Settings|Force-Field-Object-Settings#common-force-field-settings]] section.
+
+![image](https://user-images.githubusercontent.com/4285191/189430159-9f0114ff-f43f-4908-8038-37b8cc2d022a.png)
 
 <table>
   <tr>
