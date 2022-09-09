@@ -80,12 +80,22 @@ Blender's Monkey object might look like a regular manifold mesh, but if you look
 
 Non-manifold parts of a mesh (vertices or edges) can be highlighted in Blender object edit mode with **Select > Select All by Trait > Non Manifold**.
 
+![image](https://user-images.githubusercontent.com/4285191/189245788-0cd9784a-ad06-40d7-ba0b-e540d01ea0d1.png)
+
 ### Addon: 3D-Print Toolbox
 
-Blender's built-in **3D-Print Toolbox** addon can also be used to check for non-manifold geometry, and also checks for other mesh issues such as intersecting faces (of which can cause problems within the simulator). This addon also can be enabled in **Blender > Edit > Preferences > Addons** by searching for _3D-Print Toolbox_. The addon operators can be found in the toolshelf menu.
+Blender's built-in **3D-Print Toolbox** addon can also be used to check for non-manifold geometry, and also checks for other mesh issues such as intersecting faces (of which can cause problems within the simulator). This addon also can be enabled in **Blender > Edit > Preferences > Addons** by searching for _3D-Print Toolbox_. The addon operators can be found in the sidebar menu.
 
 The _3D-Print Toolbox_ can also automatically repair non-manifold geometry using the _Make Manifold_ operator. The _Make Manifold_ operator needs to make a guess on how to repair your geometry and may not produce desirable or correct results if the geometry of your mesh is complex.
 
+![image](https://user-images.githubusercontent.com/4285191/189245841-449d51db-e668-4529-9d6d-f6691306ce0e.png)
+
+![image](https://user-images.githubusercontent.com/4285191/189245898-7f3b33af-d241-49c6-8899-843050d5c558.png)
+
+![image](https://user-images.githubusercontent.com/4285191/189245703-48e2c099-b3be-499b-a732-ea395d5006ac.png)
+
 ## Debugging issues with obstacles
 
-The FLIP Fluids addon contains an obstacle debug visualizer (in FLIP Fluid Debug panel) to display how the simulator is converting your obstacle objects into solid volumes within the simulator. See the first tip in our [10 Tips to Improve Your FLIP Fluids Workflow in Blender article/video](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow) for a guide on how to debug issues with obstacle objects.
+The FLIP Fluids addon contains an obstacle debug visualizer (see [[FLIP Fluid Debug panel|Domain-Debug-Settings#misc-debug-settings]]) to display how the simulator is converting your obstacle objects into solid volumes within the simulator. See the first tip in our [10 Tips to Improve Your FLIP Fluids Workflow in Blender article/video](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow) for a guide on how to debug issues with obstacle objects.
+
+![image](https://user-images.githubusercontent.com/4285191/189245945-776b07b8-1ca6-48bd-9a1a-e6a71c6e085e.png)
