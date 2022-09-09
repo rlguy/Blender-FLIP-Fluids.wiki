@@ -1,7 +1,23 @@
-**Outflow** objects remove fluid from the domain. Outflow objects must be Blender mesh objects and must be [[Manifold|Manifold-Meshes]] in order to work correctly and predictably within the FLIP Fluids simulator. If the mesh object is animated, the mesh must not change topology between frames. This means that the mesh vertices are always connected to the same neighbouring vertices.
+**Outflow** objects remove fluid from the domain. Any fluid that enters this object will be immediately removed.
 
-Parameters
----
+Need help with how to create simulation objects? Take a look at our getting started guide: [Creating Your First FLIP Fluids Simulation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Creating-Your-First-FLIP-Fluids-Simulation).
+
+Outflow object settings can be viewed in the _Physics Properties_ by selecting the object.
+
+- [Outflow Object Requirements](#outflow-object-requirements)
+- [Parameters](#parameters)
+  * [Mesh Data Export](#mesh-data-export)
+
+# Outflow Object Requirements
+
+- Outflow objects are required to be Blender mesh type objects.
+- Object geometry is required to be [[Manifold/Closed/Watertight|Manifold-Meshes]] in order to work correctly and predictably within the FLIP Fluids simulator. The objects are required to have volume and planar surfaces cannot be used.
+- The object should be sufficiently large/thick in order to be resolved on the simulation grid. The smallest/thinnest geometry features of the object should cover at least one voxel on the simulation grid ([What is the simulation grid?](Domain-Simulation-Settings#what-is-the-domain-simulation-grid)).
+- If the object is animated, the mesh geometry must not change topology between frames. This means that each frame of the animation must have the same number of vertices and triangles and that the vertices are always connected to the same neighboring vertices.
+
+# Parameters
+
+![image](https://user-images.githubusercontent.com/4285191/189425276-122076ca-ba80-4139-9a9b-3157ded2c482.png)
 
 <table>
   <tr>
@@ -22,9 +38,11 @@ Parameters
   </tr>
 </table>
 
-### Mesh Data Export
+## Mesh Data Export
 
 In the first stage of simulation baking, the addon will begin by exporting all object geometry for the animation. These settings allow for control on how and if the geometry should be exported. These settings are only applicable to the object's mesh geometry and do not apply to the object's options and parameters. 
+
+![image](https://user-images.githubusercontent.com/4285191/189425317-a207726f-bf8d-4a1b-96e6-3faad02b80d2.png)
 
 <table>
   <tr>
