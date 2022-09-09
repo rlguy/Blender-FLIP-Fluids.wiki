@@ -1,7 +1,30 @@
-**Obstacle** objects are solid objects for the fluid to interact with. Obstacle objects must be Blender mesh objects and must be [[Manifold|Manifold-Meshes]] in order to work correctly and predictably within the FLIP Fluids simulator. If the mesh object is animated, the mesh must not change topology between frames. This means that the mesh vertices are always connected to the same neighbouring vertices.
+**Obstacle** objects are solids for the fluid to interact with in the simulation.
 
-Parameters
----
+Need help with how to create simulation objects? Take a look at our getting started guide: [Creating Your First FLIP Fluids Simulation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Creating-Your-First-FLIP-Fluids-Simulation).
+
+Obstacle object settings can be viewed in the _Physics Properties_ by selecting the object.
+
+- [Obstacle Object Requirements](#obstacle-object-requirements)
+- [Parameters](#parameters)
+  * [Obstacle Properties](#obstacle-properties)
+  * [Mesh Data Export](#mesh-data-export)
+  * [Does my obstacle object need to be completely contained by the domain?](#does-my-obstacle-object-need-to-be-completely-contained-by-the-domain)
+  * [Debugging problems with obstacles](#debugging-problems-with-obstacles)
+
+# Obstacle Object Requirements
+
+- Obstacle objects are required to be Blender mesh type objects.
+- Object geometry is required to be [[Manifold/Closed/Watertight|Manifold-Meshes]] in order to work correctly and predictably within the FLIP Fluids simulator. The objects are required to have volume and planar surfaces cannot be used.
+- The object should be sufficiently large/thick in order to be resolved on the simulation grid. The smallest/thinnest geometry features of the object should cover at least one voxel on the simulation grid ([What is the simulation grid?](Domain-Simulation-Settings#what-is-the-domain-simulation-grid)).
+    - If the object contains thin walls that cannot be fully resolved on the grid, this can result in leakage. See this topic for more information and how to resolve these types of issues: [[Scene Troubleshooting: Thin Obstacles, Leaking Fluid|Scene-Troubleshooting#thin-obstacles-leaking-fluid]].
+- If the object is animated, the mesh geometry must not change topology between frames. This means that each frame of the animation must have the same number of vertices and triangles and that the vertices are always connected to the same neighboring vertices.
+
+**Related Topics**
+- Simulations with large amounts of rapid obstacle motion or liquids inside of moving contains can suffer from volume loss. See this topic for more information and how to resolve these types of issues: [[Limitations: Volume and Mass Preservation|Limitations-of-the-FLIP-Fluids-addon#volume-and-mass-preservation]].
+
+# Parameters
+
+![image](https://user-images.githubusercontent.com/4285191/189423007-49fdf48c-f3bc-4d2f-a670-14425dcd9308.png)
 
 <table>
   <tr>
@@ -10,11 +33,13 @@ Parameters
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Inverse</sub></b></td>
-    <td align="left"  width="600px"><sub>Turn the object 'inside-out' within the simulation. The inside of the object will become hollow while the outside will become solid. This option can be used to contain fluid inside of a shape. See the <b><a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Inverse-Workflow">Inverse Obstacle Workflow</a></b> documentation topic for how to use this option in your projects.</sub></td>
+    <td align="left"  width="600px"><sub>Turn the obstacle 'inside-out'. Enabling this option will make the inside of this object empty while everything outside of the obstacle will become solid. This option is useful for creating perfect containers that hold liquid without leakage. See the <b><a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Inverse-Workflow">Inverse Obstacle Workflow</a></b> documentation topic for how to use this option in your projects.</sub></td>
   </tr>
 </table>
 
-### Obstacle Properties
+## Obstacle Properties
+
+![image](https://user-images.githubusercontent.com/4285191/189423547-5f6ce562-7c13-43e0-8426-db7d66f409b2.png)
 
 <table>
   <tr>
@@ -36,13 +61,15 @@ Parameters
   <tr>
     <td align="right" width="200"><b><sub>Expand</sub></b></td>
     <td align="left"  width="600px"><sub>Expand the obstacle mesh by this value. If the obstacle mesh is composed of multiple mesh pieces, each piece will be expanded separately.<br>
-<b><i>TIP:</i></b> This setting can be used to prevent fluid from slipping through small cracks between obstacles, such as in fractured objects. Only a small value should be needed (e.g. <i>0.05</i>).</sub></td>
+<b><i>TIP:</i></b> This setting can be used to prevent fluid from slipping through small cracks between obstacles, such as in fractured objects. Only a small value should be used (e.g. max <i>0.05</i>). This option is not applicable to situations where fluid is leaking through thin walls (<a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Scene-Troubleshooting#thin-obstacles-leaking-fluid">See this topic for leakage solutions</a>).</sub></td>
   </tr>
 </table>
 
-### Mesh Data Export
+## Mesh Data Export
 
 In the first stage of simulation baking, the addon will begin by exporting all object geometry for the animation. These settings allow for control on how and if the geometry should be exported. These settings are only applicable to the object's mesh geometry and do not apply to the object's options and parameters. 
+
+![image](https://user-images.githubusercontent.com/4285191/189424019-61f29466-85e0-46b6-8835-c2d6f311127e.png)
 
 <table>
   <tr>
