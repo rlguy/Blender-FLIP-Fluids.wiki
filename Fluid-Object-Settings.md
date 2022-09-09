@@ -1,8 +1,8 @@
-**Fluid** objects emit fluid into the domain only once, either at the start of the simulation or on a specific frame.
+**Fluid** objects emit fluid into the domain only once, either at the start of the simulation or on a specific frame. For objects that emit fluid continuously, use an [[Inflow Object|Inflow-Object-Settings]].
 
 Need help with how to create simulation objects? Take a look at our getting started guide: [Creating Your First FLIP Fluids Simulation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Creating-Your-First-FLIP-Fluids-Simulation).
 
-Fluid object settings can be viewed in the _Physics Properties_ by selecting the object. For objects that emit fluid continuously, use an [[Inflow Object|Inflow-Object-Settings]].
+Fluid object settings can be viewed in the _Physics Properties_ by selecting the object.
 
 - [Fluid Object Requirements](#fluid-object-requirements)
 - [Parameters](#parameters)
