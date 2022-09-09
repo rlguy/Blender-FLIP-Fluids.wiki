@@ -49,7 +49,7 @@ The many domain settings are split into collapsible panels, each with their own 
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Attributes-and-Data-Settings">Attributes</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Generate simulation attributes for the fluid surface and whitewater particles for use in rendering and in Geometry Nodes.</sub></td>
+    <td align="left"  width="600px"><sub>Generate simulation attributes for the fluid surface and whitewater particles for use in rendering and in Geometry Nodes. The attribute options are not contained in their own panel and are instead located across multiple panels: Surface Settings, Whitewater Settings, and World (Viscosity) Settings.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-World-Settings">World Settings</a></sub></b></td>
