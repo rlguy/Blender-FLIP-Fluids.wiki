@@ -1,20 +1,49 @@
-**Inflow** objects are emit fluid into the domain continuously. Inflow objects must be Blender mesh objects and must be [[Manifold|Manifold-Meshes]] in order to work correctly and predictably within the FLIP Fluids simulator. If the mesh object is animated, the mesh must not change topology between frames. This means that the mesh vertices are always connected to the same neighbouring vertices.
+**Inflow** objects emit fluid into the domain continuously. The emission can be set to start or stop by keyframing the Inflow _**Enabled**_ option. For objects that emit fluid just once, use a [[Fluid Object|Fluid-Object-Settings]].
 
-Parameters
----
+Need help with how to create simulation objects? Take a look at our getting started guide: [Creating Your First FLIP Fluids Simulation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Creating-Your-First-FLIP-Fluids-Simulation).
+
+Inflow object settings can be viewed in the Physics Properties by selecting the object.
+
+- [Inflow Object Requirements](#inflow-object-requirements)
+- [Parameters](#parameters)
+  * [Emission Settings](#emission-settings)
+  * [Inflow Velocity](#inflow-velocity)
+  * [Geometry Attributes](#geometry-attributes)
+  * [Mesh Data Export](#mesh-data-export)
+
+# Inflow Object Requirements
+
+- Inflow objects are required to be Blender mesh type objects.
+- Object geometry is required to be [[Manifold/Closed/Watertight|Manifold-Meshes]] in order to work correctly and predictably within the FLIP Fluids simulator. The objects are required to have volume and planar surfaces cannot be used.
+- The object should be sufficiently large/thick in order to be resolved on the simulation grid. The smallest/thinnest geometry features of the object should cover at least one voxel on the simulation grid ([What is the simulation grid?](Domain-Simulation-Settings#what-is-the-domain-simulation-grid)).
+- If the object is animated, the mesh geometry must not change topology between frames. This means that each frame of the animation must have the same number of vertices and triangles and that the vertices are always connected to the same neighboring vertices.
+
+# Parameters
+
+![image](https://user-images.githubusercontent.com/4285191/189418352-45cd0d75-b2cc-4a9e-88f9-53479d44ea37.png)
+
+## Emission Settings
+
+![image](https://user-images.githubusercontent.com/4285191/189420521-fe47c67c-da33-4695-a4fd-15de1b9a9f82.png)
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enabled</sub></b></td>
-    <td align="left"  width="600px"><sub>Whether the object is active and emitting fluid into the simulation domain.</sub></td>
+    <td align="left"  width="600px"><sub>Whether the object is active and emitting fluid into the simulation domain. Tip: keyframe this option on/off to start and stop inflow emission.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Substep Emissions</sub></b></td>
-    <td align="left"  width="600px"><sub>Number of times fluid is emitted from the inflow per simulation substep. Increase to reduce stuttering fluid artifacts with fast moving keyframed/animated inflow objects.</sub></td>
+    <td align="left"  width="600px"><sub>Number of times fluid is emitted from the inflow per simulation substep. Increase to reduce stuttering fluid artifacts with fast moving keyframed/animated inflow objects. Larger values can increase simulation time and values in the range of 1 to 8 are usually sufficient. If set to 0, the inflow will only emit on the first substep of a frame (<a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other">What are substeps?</a>).<br>Notes: This option will only have an effect on keyframe/animated inflow objects (except in cases where the value is set to 0). to reduce stuttering for static inflows, increase the simulation minimum substeps value instead. Alternatively, a different choice of inflow shape may be able to prevent stuttering in some cases (<a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Creating-Your-First-FLIP-Fluids-Simulation#step-3-increasing-resolution-to-prevent-mesh-flickering">See topic in getting started guide</a>).</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Priority Level</sub></b></td>
+    <td align="left"  width="600px"><sub>Priority that this fluid object is added to the simulation during a frame. If multiple fluid/inflow objects are adding fluid to the simulation during a frame, the object with the higher priority value will be added first. Use to control which velocity or fluid attributes are prioritized and set first such as with intersecting objects or nested objects.</sub></td>
   </tr>
 <table>
 
-### Inflow Velocity
+## Inflow Velocity
+
+![image](https://user-images.githubusercontent.com/4285191/189420482-e891f051-5012-46de-aa2e-d05a92e08e7c.png)
 
 <table>
   <tr>
@@ -68,7 +97,37 @@ Parameters
   </tr>
 </table>
 
-### Mesh Data Export
+## Geometry Attributes
+
+Assign attribute values to the fluid generated by this object.
+
+These features are currently affected by a bug in Blender and are hidden by default. Unhide these features by enabling the Developer Tools option in the addon preferences. See the [Preferences > Developer Tools documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Preferences-Menu-Settings#developer-tools) for more information on how to enable this feature, the features affected by this bug, and how to work around this issue.
+
+**Related Topics**
+- [[Domain Attributes Documentation|Domain-Attributes-and-Data-Settings]]
+- [[Variable Viscosity Documentation|Domain-World-Settings#viscosity]]
+- [[FLIP Fluids Mixbox Color Blending Plugin|Mixbox-Installation-and-Uninstallation]]
+
+![image](https://user-images.githubusercontent.com/4285191/189420947-396be36f-391b-4da4-b5a1-6470578ea2d6.png)
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Color Attribute</sub></b></td>
+    <td align="left"  width="600px"><sub>Assign this color to the fluid generated by this object. After baking, the color attribute values can be accessed in an Attribute Node with the name <b>flip_color</b> from the <b>Color</b> output. This can be used to create multi-color liquid effects. This attribute can be enabled in the <b>Domain > FLIP Fluid Surface panel</b> or if a domain already exists, by using the operator to the right of this setting.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Viscosity Attribute</sub></b></td>
+    <td align="left"  width="600px"><sub>Assign this viscosity to the fluid generated by this object. After baking, the viscosity attribute values can be accessed in an Attribute Node with the name <b>flip_viscosity</b> from the <b>Fac</b> output. This can be used to create variable viscosity liquid effects. The variable viscosity feature can be enabled in the <b>Domain > FLIP Fluid World > Viscosity panel</b> or if a domain already exists, by using the operator to the right of this setting.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Source ID</sub></b></td>
+    <td align="left"  width="600px"><sub>Assign this ID value to the fluid generated by this object. After baking, the source ID attribute values can be accessed in an Attribute Node with the name <b>flip_source_id</b> from the <b>Fac</b> output. This can be used to create basic multi-material liquid effects. This attribute can be enabled in the <b>Domain > FLIP Fluid Surface panel</b> or if a domain already exists, by using the operator to the right of this setting.<br>Note: This feature is deprecated and will be eventually removed and replaced to expand its functionality and use cases.</sub></td>
+  </tr>
+</table>
+
+## Mesh Data Export
+
+![image](https://user-images.githubusercontent.com/4285191/189420575-5c8834fd-babf-4a08-afdc-51e5f23f419c.png)
 
 In the first stage of simulation baking, the addon will begin by exporting all object geometry for the animation. These settings allow for control on how and if the geometry should be exported. These settings are only applicable to the object's mesh geometry and do not apply to the object's options and parameters. 
 
