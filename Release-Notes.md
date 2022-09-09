@@ -164,9 +164,12 @@
 - UI: removed redundant _Render Tools_ menu from sidebar.
 - UI: Added a warning and info box that is displayed if there are features enabled that could trigger an attribute crash bug ([T88811](https://developer.blender.org/T88811)).
 - UI: Added a warning and info box that is displayed if the _Cycles Persistent Data_ is enabled. This option currently contains issues and is not compatible with the FLIP Fluids addon.
+- Documentation: Large updates to the [FLIP Fluids Addon Documentation and Wiki](https://github.com/rlguy/Blender-FLIP-Fluids/wiki). Most pages have been edited and all settings documentation now include a table of contents and UI screenshots for ease of use.
 - Documentation: [New and updated addon installation instructions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-and-Uninstallation).
 - Documentation: [Added FLIP Fluids Mixbox plugin installation and usage instructions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Mixbox-Installation-and-Uninstallation).
 - Documentation: [New and updated written tutorial "Creating Your First FLIP Fluids Simulation"](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Creating-Your-First-FLIP-Fluids-Simulation).
+- Documentation: [World > Variable Viscosity](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#viscosity).
+- Documentation: [Stats: Solver stats and notes](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Stats-Settings#cache-solver-stats).
 - New Video: [FLIP Fluids Mixbox plugin guide](https://youtu.be/uuPNqYvjc9g).
 - New Video: [FLIP Fluids Development Update 2021-2022](https://youtu.be/B_FgV9eKQXw).
 
