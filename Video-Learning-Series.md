@@ -68,7 +68,7 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 <td width="45%"><a href="https://youtu.be/010Ahs9lTEA"><b>Episode 10: Using Text As A Fluid Object (Blender 3.0)</b></a></td><td>In this episode, we will show how to use text objects in a simulation and how to avoid common pitfalls when converting text to mesh objects.</td>
 </tr>
 <tr>
-<td width="45%"><a href="https://youtu.be/5YrrAl07xDg"><b>Episode 11: Liquid Transformations Using Force Fields (Blender 3.3)</b></a></td><td>In this episode, we will show you a method of how to attract fluid into the shape of a mesh and transform between different shapes! The Blend file of this tutorial is available in the FLIP Fluids addon downloads within the Preset Scenes package.</td>
+<td width="45%"><a href="https://youtu.be/5YrrAl07xDg"><b>Episode 11: Liquid Transformations Using Force Fields (Blender 3.3)</b></a></td><td>In this episode, we will show you a method of how to attract fluid into the shape of a mesh using force fields and transform between different shapes! The Blend file of this tutorial is available in the FLIP Fluids addon downloads within the Preset Scenes package.</td>
 </tr>
 </table>
 
