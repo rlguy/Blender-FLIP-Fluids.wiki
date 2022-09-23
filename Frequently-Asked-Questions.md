@@ -105,7 +105,7 @@ Paraphrased from this [Twitter thread](https://twitter.com/MasonBlender/status/1
 
 #### What are the differences in how the FLIP Fluids addon and Mantaflow projects are developed?
 
-Mantaflow is funded and developed by the Blender Foundation. The FLIP Fluids addon is developed by a small team independent of Blender and funded by sales though [official marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon) where the FLIP Fluids addon is sold. Thanks to the generous amount of support from the Blender community, we have been able to continue development and improve our product on a full-time basis for over two years!
+Mantaflow is funded and developed by the Blender Foundation. The FLIP Fluids addon is developed by a small team independent of Blender and funded by sales though [official marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon) where the FLIP Fluids addon is sold. Thanks to the generous amount of support from the Blender community, we have been able to continue development and improve our product on a full-time basis since the initial release in May 2018!
 
 For more information on how the FLIP Fluids addon is developed, [see this comment](https://devtalk.blender.org/t/flip-fluids-as-the-next-official-fx-solver-in-blender-2-82/9984/2).
 
