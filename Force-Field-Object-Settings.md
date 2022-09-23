@@ -279,6 +279,8 @@ Here are some tips on how to set up a volume force to behave similarly to a flui
 
 See our [[Fluid Control Object Example Scene|Example-Scene-Descriptions#volume_force_control_objectblend]] for an example simulation setup.
 
+See the BlenderPhysics video for a tutorial on how to use volume forces to transform liquid between different shapes: [Liquid Transformations Tutorial using FLIP Fluids Addon](https://youtu.be/5YrrAl07xDg).
+
 ---
 
 ## Curve Guide Force
