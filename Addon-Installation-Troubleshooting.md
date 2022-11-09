@@ -4,6 +4,7 @@ This topic will detail how to troubleshoot addon installation issues and show ho
 - [[Verify your FLIP Fluids Blender installation|Addon-Installation-Troubleshooting#verifying-your-flip-fluids-blender-installation]]
 - [[Cleanup your Blender addons directory|Addon-Installation-Troubleshooting#cleaning-up-your-blender-addons-directory]]
 - [[Manually install the FLIP Fluids addon|Addon-Installation-Troubleshooting#manually-installing-the-flip-fluids-addon]]
+- [[Create a Clean Installation of Blender|Addon-Installation-Troubleshooting#create-a-clean-installation-of-blender]]
 
 Related topic: [[Addon Installation and Uninstallation instructions|Addon-Installation-and-Uninstallation]].
 
@@ -115,3 +116,11 @@ Blender's addon installer works by simply extracting the installation .zip file 
 After copying this directory, you can enable the addon by restarting Blender, and searching for _FLIP Fluids_ in the Blender addon preferences menu.
 
 To ensure that your manual installation is correct, you can [[verify your FLIP Fluids Blender installation|Addon-Installation-Troubleshooting#verifying-your-flip-fluids-blender-installation]].
+
+# Create a Clean Installation of Blender
+
+In some cases, persistent issues can be related to the existing user preferences and configuration of Blender. If an issue persists, you may want to test the FLIP Fluids addon within a clean installation of Blender in order to isolate problems and remove external factors which can affect testing.
+
+Simply reinstalling Blender will not provide you with a clean installation. Blender stores your user preferences such as settings, startup file, scripts, and addons in a location on your computer and these user preferences are not cleared when reinstalling Blender. Sometimes the Blender user preferences can become corrupted or put into a state that can affect how the FLIP Fluids addon runs, and can also affect regular Blender features and stability.
+
+[[See this guide for how to test the FLIP Fluids addon within a clean installation of Blender|Baking-Crash-Troubleshooting#testing-the-flip-fluids-addon-in-a-clean-installation-of-blender]].
