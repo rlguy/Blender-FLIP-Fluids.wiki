@@ -15,6 +15,7 @@ If you want to try out the addon to see if it's right for you, install our [[Fre
 - [UV Mapping Support](Limitations-of-the-FLIP-Fluids-addon#uv-mapping-support)
 - [Fluid and Rigid Body Interaction](Limitations-of-the-FLIP-Fluids-addon#fluid-and-rigid-body-interaction)
 - [Distributed Computing](Limitations-of-the-FLIP-Fluids-addon#distributed-computing)
+- [Google Colab Support](Limitations-of-the-FLIP-Fluids-addon#google-colab-support)
 
 ## Scale and Time Limitations
 
@@ -102,3 +103,9 @@ Distributing computation over multiple systems and CPUs is not supported in the 
 Relevant Documentation:
 - [[CPU Usage|Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]]
 - [[Simulation baking is taking too long to compute!|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]]
+
+## Google Colab Support
+
+Running the FLIP Fluids addon on [Google Colab](https://colab.research.google.com/) is not supported. Both running a simulation and directly rendering a simulation is not supported. A workaround can be to export a FLIP Fluids addon simulation to Alembic so that the simulation results can be rendered without the use of the addon. [[See Alembic Export Support|Alembic-Export-Support]].
+
+_Warning:_ Not all Blender features or addons may be supported on Google Colab and the render results may differ from your home system. Google Colab is targeted towards researchers and students to run AI/ML tasks, data analysis and education, not rendering 3D scenes. You may be timed out or restricted from using Google Colab when misusing the service.
