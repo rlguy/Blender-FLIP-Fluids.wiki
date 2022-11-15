@@ -17,6 +17,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Difficulty achieving small scale fluid effects with small World Size|Scene-Troubleshooting#difficulty-achieving-small-scale-fluid-effects-with-small-world-size]]
 * [[Simulation meshes are not appearing in the viewport and/or render|Scene-Troubleshooting#simulation-meshes-are-not-appearing-in-the-viewport-andor-render]]
 * [[Blender often crashes suddenly or does not apply transforms while rendering|Scene-Troubleshooting#blender-often-crashes-suddenly-or-does-not-apply-transforms-while-rendering]]
+* [[Blender crashes frequently while baking a simulation|Scene-Troubleshooting#blender-crashes-frequently-while-baking-a-simulation]]
 * [[Export to Alembic cache is not exporting animated meshes|Scene-Troubleshooting#export-to-alembic-cache-is-not-exporting-animated-meshes]]
 
 ---
@@ -213,6 +214,22 @@ Stable and crash-free rendering is not possible due to a severe bug in Blender 2
 #### Rendering from the command line
 
 The most stable way to render large simulations is to render from the command line. The FLIP Fluids sidebar menu contains command line tool operators to help you automatically set up a command line render. See this document for instructions: **[[Rendering from the Command Line|Rendering-from-the-Command-Line]]**.
+
+---
+
+### Blender crashes frequently while baking a simulation
+
+#### Symptoms
+
+- Frequent baking crashes closing Blender, typically within a few frames of beginning or resuming a simulation.
+- Issue began appearing in October 2022 or early November 2022.
+- System containing a NVIDIA GeForce RTX series video card.
+- Issue occurs on all versions of Blender and the FLIP Fluids addon.
+- Issue occurs in all Blend files: older files, newly created files, example files.
+
+This issue may be caused by a NVIDIA GeForce RTX "Game Ready Driver" compatibility issue that can cause frequent Blender crashes. The fix for this issue is to update your NVIDIA GeForce RTX drivers to the "Studio Driver" version: https://www.nvidia.com/en-us/geforce/drivers/
+
+See [issue #599](https://github.com/rlguy/Blender-FLIP-Fluids/issues/599) for more information.
 
 ---
 
