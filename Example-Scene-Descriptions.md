@@ -8,7 +8,6 @@ On this page you will find details about the example scenes included with the **
   - [flip_text_sheeting_splash.blend](#flip_text_sheeting_splashblend)
   - [strawberry_splash.blend](#strawberry_splashblend)
   - [surface_tension_zero_gravity_splash.blend](#surface_tension_zero_gravity_splashblend)
-  - [surface_tension_pour.blend](#surface_tension_pourblend)
   - [zero_gravity_blobs.blend](#zero_gravity_blobsblend)
 - [Force Field Examples](#force-field-examples)
   - [point_force_rhino.blend](#point_force_rhinoblend)
@@ -128,6 +127,7 @@ Estimated cache size: 1.5 GB.
 </sub></td>
 </table>
 
+<!--
 ## surface_tension_pour.blend
 
 <table>
@@ -145,6 +145,7 @@ Estimated cache size: 4.5 GB.<br>
 <p align="center"><a href="https://gfycat.com/ScaredMediumHydra">Example Render</a></p>
 </sub></td>
 </table>
+-->
 
 <!--
 Comment: file needs to be reworked to be compatible with latest surface tension changes
