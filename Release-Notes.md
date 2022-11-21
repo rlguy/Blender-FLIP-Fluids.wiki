@@ -322,7 +322,7 @@
 - Added: Preset Scenes to the FLIP Fluids addon downloads. These are work-in-progress preset scenes for popular liquid types. More in development!
     - See available presets on the [YouTube FLIP Fluids Preset Playlist](https://www.youtube.com/playlist?list=PL62tDrdcQTmc9C4TO7lkz-8QJmhIalNB6).
 - Example Scenes: Example scenes for Blender 2.8+ have had the UI reset for consistency in newer versions of Blender.
-- Example Scenes: [surface_tension_pour.blend](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions#surface_tension_pourblend) has been updated to use the new _Smooth_ surface tension solver mode and to correct settings to more closely match the rendered example.    
+- Example Scenes: ~~[surface_tension_pour.blend](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions#surface_tension_pourblend)~~ has been updated to use the new _Smooth_ surface tension solver mode and to correct settings to more closely match the rendered example.    
 - Bug Fix: Issue where attribute error would be generated on addon initialization if Cycles addon was not enabled ([issue #552](https://github.com/rlguy/Blender-FLIP-Fluids/issues/552)).
 - Bug Fix: Issue where IndexError would be generated if surface attributes were enabled, but not yet baked.
 - Bug Fix: Issue where unsupported object types could be set as a FLIP Fluid object ([issue #556](https://github.com/rlguy/Blender-FLIP-Fluids/issues/556)).
