@@ -3,6 +3,7 @@ The FLIP Fluids simulator can be used to create ship simulations and ship wake e
 These types of effects can be more on the advanced side of simulation and this documentation will provide a basic overview, tips, and resource for how to get started. This is not a step by step guide and an intermediate to advanced knowledge of Blender's procedural tools or compositing techniques may be required. _**Warning:** Blender's procedural tools for combining simulation meshes into a larger ocean can be more difficult to use for these types of effects compared to other professional liquid simulation software._
 
 See these animation examples created using Blender and the FLIP Fluids addon:
+* [**Ship Wake: Blender & FLIP Fluids** by ArchiCraig CAD](https://youtu.be/RLDFO4x5iHU)
 * [**Liquid Methane Bunkering** by Timx AS](https://youtu.be/-BbkE9QESuc)
 * [**Bunkering Vessel Norway** by Timx AS](https://youtu.be/TXt35EbJ9x0)
 * [**Riverboat** by Tom Allen](https://youtu.be/8imUXafSx-w)
@@ -35,6 +36,7 @@ Outside of the simulated wake pattern, the simulation surface may look flat and 
 * To add extra detail to the fluid surface it is common to add [**Blender's Ocean Modifier**](https://docs.blender.org/manual/en/latest/modeling/modifiers/simulate/ocean.html) as a displacement to the fluid surface geometry. By setting wave alignment and direction on the ocean modifier, this can create the illusion that the ship is moving more quickly through the ocean than it actually is. 
     * See these animation examples by Tom Allen: **[Without Displacement](https://youtu.be/Nhxkkfijbcg) | [With Displacement](https://youtu.be/5fmOFCWCOUY)**.
     * See this Twitter thread on how to perfectly blend a simulation with the Ocean modifier without any compositing, displacement baking, weight painting or others complicated wizardry by Francis Jasmin (**[Original Tweet](https://twitter.com/FrancisJasmin2/status/1443476078752944138) | [Twitter Thread Reader](https://threadreaderapp.com/thread/1443476078752944138.html)**).
+    * See this [Blender Artists comment from ArchiCraig](https://blenderartists.org/t/flip-fluids-addon-a-liquid-fluid-simulation-tool-for-blender/702503/1273) with notes and example node groups for their [ship wake animation](https://youtu.be/RLDFO4x5iHU).
     * See this animation breakdown for how this can be set up on your fluid surface and whitewater: [**Dolphin: Blender + Flip Fluid** by Artell Blender](https://youtu.be/4ePy4AGf6cY) (Additional notes can be found in the pinned YouTube comment). 
 * Another method of adding detail, such as a larger wake pattern can be to use [**Blender's Dynamic Paint**](https://docs.blender.org/manual/en/latest/physics/dynamic_paint/index.html) features.
     * See this tutorial on how to use dynamic paint for water effects: [**creating realistic ripples in water with dynamic painting in blender 2.8** by 
