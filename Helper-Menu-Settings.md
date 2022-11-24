@@ -76,7 +76,7 @@ The bake simulation operators (Start, resume, and reset simulation) are a copy o
 
 This set of operators will help you create a domain object or add all selected objects as a FLIP Fluid simulation type. If you have many objects that you want to set as a FLIP Fluid object type, use these operators so that you will not have to set each object one by one.
 
-![add_objects](https://user-images.githubusercontent.com/4285191/188993226-f6841444-2691-4429-a8a8-4ca3e806b9b1.jpg)
+![image](https://user-images.githubusercontent.com/4285191/203870642-5b61fd17-1864-4a8b-8696-fad21c8bfb52.png)
 
 <table>
   <tr>
@@ -106,6 +106,10 @@ This set of operators will help you create a domain object or add all selected o
   <tr>
     <td align="right" width="200"><b><sub>Remove</sub></b></td>
     <td align="left"  width="600px"><sub>Remove all selected objects from the FLIP Fluids simulation.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Delete Domain</sub></b></td>
+    <td align="left"  width="600px"><sub>Delete selected domain objects and remove simulation meshes. This operator will not delete the cache directory. This operator is recommended for deleting domains as deleting within the viewport may leave behind stray child objects such as simulation meshes.</sub></td>
   </tr>
  </table>
 
