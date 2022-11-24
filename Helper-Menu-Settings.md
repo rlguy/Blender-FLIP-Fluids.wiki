@@ -3,7 +3,7 @@
 - [Helper Menu Operators and Settings](#helper-menu-operators-and-settings)
   * [Bake Simulation](#bake-simulation)
     + [Render Output Operators](#render-output-operators)
-  * [Add/Remove Objects](#add-remove-objects)
+  * [Add/Remove Objects](#addremove-objects)
     + [Create Domain Operator (Additional Notes)](#create-domain-operator-additional-notes)
     + [Object Display](#object-display)
   * [Select Objects](#select-objects)
