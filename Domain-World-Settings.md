@@ -198,15 +198,6 @@ Surface Tension in this simulator is a property of the liquid and simulates the 
     <td align="left"  width="600px"><sub>Amount of accuracy when calculating surface tension. Increasing accuracy will produce more accurate simulation results and can help eliminating surface 'oscillation' artifacts but will require more simulation substeps which will lead to longer baking times.<br>
     <b><i>TIP:</i></b> The amount of accuracy required for a smooth surface tends to increase as the amount of surface tension increases. For high surface tension effects, you may need to increase this value to 100% in order to reduce surface artifacts.</sub></td>
   </tr>
-    <tr>
-    <td align="right" width="200"><b><sub>Surface Tension Solver</sub></b></td>
-    <td align="left"  width="600px"><sub>Surface tension solving method to use.<br>
-<b>Regular</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Choose for general purpose surface tension effects.<br>
-<b>Smooth</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Choose for improved stability, smoother results, and improved cohesion in small-scale effects. Good for thin streams/strands of liquid and for high surface tension effects. Not recommended for highly chaotic fluid motion or large volumes of liquid as this can result in volume increase issues.</sub></td>
- </tr>
-<tr>
     <td align="right" width="200"><b><sub>Estimated Substeps (Info)</sub></b></td>
     <td align="left"  width="600px"><sub>Displays the estimated number of substeps per frame that the simulator will run in order to keep simulation stable during surface tension computation. This number will depend on domain resolution and size, framerate, amount of surface tension, and surface tension accuracy.<br>
 <b><i>NOTE:</i></b> The number of estimated substeps may exceed the <i>Max Substeps</i> value in the [[Advanced Settings panel|Domain-Advanced-Settings#frame-substeps]]. In this case, the <i>Max Substep</i> value should be increased to at least the number of estimated substeps.<br>
