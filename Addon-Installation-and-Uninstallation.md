@@ -33,6 +33,7 @@ _**Important:**_ Only one version of the addon should be installed at a time. If
 4. Enable the addon by activating the checkbox.
 5. Expand the FLIP Fluids preferences and click the _**Complete Installation**_ operator.
 6. (Optional) Install the FLIP Fluids Mixbox color blending plugin. See [[Mixbox Installation Instructions|Mixbox-Installation-and-Uninstallation]] for more information.
+6. (Optional) Install the FLIP Fluids Preset Scenes Library package. See [[Preset Library Installation Instructions|Preset-Library-Installation-and-Uninstallation]] for more information.
 
 The FLIP Fluids addon has now been installed.
 
@@ -85,11 +86,19 @@ _**Important:**_ Only one version of the addon should be installed at a time. If
 
 13. (Optional) Install the FLIP Fluids Mixbox color blending plugin. See [[Mixbox Installation Instructions|Mixbox-Installation-and-Uninstallation]] for more information.
 
+14. (Optional) Install the FLIP Fluids Preset Scenes Library package. See [[Preset Library Installation Instructions|Preset-Library-Installation-and-Uninstallation]] for more information.
+
 ## Installing the FLIP Fluids Mixbox color blending plugin
 
 The FLIP Fluids Mixbox plugin is an optional feature set that simulates the physically based mixing of colors to help you create vibrant multi-color simulations. The Mixbox pigment mixing technology is developed by Secret Weapons. Learn more about Mixbox here: https://scrtwpns.com/mixbox/
 
 Refer to the [[Mixbox Installation and Uninstallation|Mixbox-Installation-and-Uninstallation]] documentation or watch our [installation and usage guide](https://youtu.be/uuPNqYvjc9g) for more details.
+
+## Installing the FLIP Fluids Preset Library
+
+The FLIP Fluids Addon Preset Library is a package of supplementary Blend files containing full simulation setups that showcase popular features of the FLIP Fluids Addon. The FLIP Fluids Addon preset scenes library package can now be installed into the [Blender Asset Browser](https://docs.blender.org/manual/en/latest/editors/asset_browser.html). This addon feature is currently in an initial test phase.
+
+Refer to the [[Preset Library Installation Instructions|Preset-Library-Installation-and-Uninstallation]] documentation for more details.
 
 ## Installation Troubleshooting
 
