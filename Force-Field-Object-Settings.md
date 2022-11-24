@@ -131,6 +131,14 @@ Most force field modes will contain the same set of settings, even though each m
   </tr>
 </table>
 
+### Copy Settings to Selected
+
+This operator will copy the Force Field settings from the active object to all other selected Force Field type objects. 
+
+Notes: 
+- Keyframed settings will not be copied - these will need to be copied manually, such as through the Blender graph editor. 
+- Settings cannot be copied to an object that has not already been set as a Fluid type object. You will first need to set non-FLIP objects to a FLIP type. Tip: to set multiple objects to a FLIP object quickly, use the [[FLIP Fluids sidebar > Add Objects|Helper-Menu-Settings#addremove-objects]] operators.
+
 ### Terminology: What does distance mean for each force field mode?
 
 Depending on the selected force field mode, the _Distance_ term in the above settings will have different meanings. Here is what we mean by _Distance_ for the applicable force field modes:
