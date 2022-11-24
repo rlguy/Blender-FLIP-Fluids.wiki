@@ -15,6 +15,7 @@ This documentation topic will detail the settings, info, and links in the FLIP F
     + [Save Blender Installation and Simulation Info to Blend File](#save-blender-installation-and-simulation-info-to-blend-file)
     + [Technical Support Tools](#technical-support-tools)
   * [Mixbox Color Blending Plugin](#mixbox-color-blending-plugin)
+  * [FLIP Fluids Preset Library](#flip-fluids-preset-library)
   * [Help and Support](#help-and-support)
   * [Info and Links](#info-and-links)
   * [Warnings and Errors](#warnings-and-errors)
@@ -208,6 +209,12 @@ This option enables features used by the developers to assist in technical suppo
 The FLIP Fluids Mixbox plugin is an optional feature set that simulates the physically based mixing of colors to help you create vibrant multi-color simulations. Refer to the [[FLIP Fluids Mixbox Installation Instructions|Mixbox-Installation-and-Uninstallation]].
 
 ![mixbox_color_blending_plugin](https://user-images.githubusercontent.com/4285191/188985383-660de3c1-3531-4c5e-9e97-be8cae5fe421.jpg)
+
+## FLIP Fluids Preset Library
+
+The FLIP Fluids Addon preset scenes library package can now be installed into the [Blender Asset Browser](https://docs.blender.org/manual/en/latest/editors/asset_browser.html). This addon feature is currently in an initial test phase. Refer to the [[Preset Library Installation and Uninstallation Instructions|Preset-Library-Installation-and-Uninstallation]] for more information.
+
+![image](https://user-images.githubusercontent.com/4285191/203870138-81d69123-f90c-4dbc-8241-c7c04e7da449.png)
 
 ## Help and Support
 
