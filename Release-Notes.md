@@ -1,4 +1,5 @@
 - **[Stable Releases](#stable-releases)**
+  * [version 1.6.0 (Nov 24 2022)](#version-160-nov-24-2022)
   * [version 1.5.0 (Sep 07 2022)](#version-150-sep-07-2022)
   * [version 1.4.0 (Jun 07 2022)](#version-140-jun-07-2022)
   * [version 1.3.1 (Mar 30 2022)](#version-131-mar-30-2022)
@@ -78,6 +79,9 @@
 
 
 ## Stable Releases
+
+### version 1.6.0 (Nov 24 2022)
+- Release notes coming soon.
 
 ### version 1.5.0 (Sep 07 2022)
 - FLIP Fluids version 1.5.0 adds compatibility support for Blender 3.3, a new physically-based Mixbox color mixing mode, a variable viscosity feature, bug fixes, improvements, and more!
