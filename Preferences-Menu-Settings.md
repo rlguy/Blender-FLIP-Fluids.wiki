@@ -198,7 +198,7 @@ Our FLIP Fluids simulation engine is incredibly stable and simulation crashes un
 
 ### Save Blender Installation and Simulation Info to Blend File
 
-If enabled, save information about your system hardware, Blender installation, and simulation setup into the Blend file. Saving this info into the Blend file helps improve turnaround time when requesting technical support and improves accuracy when diagnosing issues. To view the type of info that is saved, use the **Help > FLIP Fluids > Copy System & Blend Info** operator. If disabled, this info will be cleared upon the next save or your Blend file, but it may be required to provide additional items and info when requesting support.
+If enabled, save information about your system hardware, Blender installation, and simulation setup into the Blend file. Saving this info into the Blend file helps improve turnaround time when requesting technical support and improves accuracy when diagnosing issues. To view the type of info that is saved, use the **Help > FLIP Fluids > Copy System & Blend Info** operator. If disabled, this info will be cleared upon the next save of your Blend file, but it may be required to provide additional items and info when requesting support.
 
 ### Technical Support Tools
 
