@@ -2,22 +2,26 @@
   * [How can I find the Blender Sidebar?](#how-can-i-find-the-blender-sidebar)
 - [Helper Menu Operators and Settings](#helper-menu-operators-and-settings)
   * [Bake Simulation](#bake-simulation)
-  * [Add/Remove Objects](#addremove-objects)
-    + [Create Domain Operator](#create-domain-operator-additional-notes)
+    + [Render Output Operators](#render-output-operators)
+  * [Add/Remove Objects](#add-remove-objects)
+    + [Create Domain Operator (Additional Notes)](#create-domain-operator-additional-notes)
     + [Object Display](#object-display)
   * [Select Objects](#select-objects)
   * [Organize Outliner](#organize-outliner)
-  * [Command Line Tools](#command-line-tools) <- _(Highly Recommended!)_
+  * [Command Line Tools](#command-line-tools)
     + [Command Line Bake](#command-line-bake)
     + [Command Line Animation Render](#command-line-animation-render)
     + [Command Line Frame Render](#command-line-frame-render)
   * [Geometry Node Tools](#geometry-node-tools)
   * [Beginner Tools and Tips:](#beginner-tools-and-tips)
   * [Viewport Display Operators](#viewport-display-operators)
+    + [Simulation Visibility](#simulation-visibility)
+    + [Load Frame](#load-frame)
   * [Simulation Playback](#simulation-playback)
     + [Override Frame Settings](#override-frame-settings)
     + [Hold Frame Settings](#hold-frame-settings)
     + [Playback Offset Settings](#playback-offset-settings)
+  * [Technical Support Tools](#technical-support-tools)
 
 ---
 
@@ -443,5 +447,59 @@ Controls how the simulation animation is played back in the viewport or render.
   <tr>
     <td align="right" width="200"><b><sub>Current Simulation Frame (info)</sub></b></td>
     <td align="left"  width="600px"><sub>Displays the current simulation frame with the <i>Playback Mode</i> and <i>Frame Offset</i> applied.</sub></td>
+  </tr>
+</table>
+
+## Technical Support Tools
+
+These are features used by the developers to assist in technical support requests but may also be useful to you during issue troubleshooting. Requires the [[Preferences > Enable Technical Support Tools|Preferences-Menu-Settings#technical-support-tools]] option to be enabled.
+
+Notes:
+ 
+- These features may not be as robust as other operators in the sidebar menu and may fail if in an incorrect context. It is recommended to use these operators in the viewport Object Mode.
+- Some operators will print to the Blender System Console Window. This window can be opened on Windows in Blender with **Window > Toggle System Console** or on MacOS/Linux but running Blender from a terminal.
+
+![image](https://user-images.githubusercontent.com/4285191/203869463-48db4dc8-3c12-4f00-ba66-ae83f89d9140.png)
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Print System & Blend Info</sub></b></td>
+    <td align="left"  width="600px"><sub>Print information embedded in the Blend file about the artist's system hardware, Blender installation setup, and simulation setup to the Blender System Console.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Standardize Blend File</sub></b></td>
+    <td align="left"  width="600px"><sub>Standardizes settings within a Blend file for improved compatibility and consistency when sharing Blend files. Sets the cache/render output to a relative path location based on the Blend file name, Enable simulation visibility within the viewport, and sets the surface/whitewater visibility to final.</sub></td>
+</tr>
+<tr>
+    <td align="right" width="200"><b><sub>Display Overlay Stats</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable viewport overlays and display the stats overlay (number of objects, geometry counts). Used to get a rough idea for how much geometry there is in a scene.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Select All Simulation Objects</sub></b></td>
+    <td align="left"  width="600px"><sub>Selects all objects related to the simulation. These are FLIP objects, fluid/inflow targets, domain meshing volume object, and simulation meshes.<br> <b>Notes:</b> This may not select all objects related to the simulation as some objects may have dependencies that cannot be easily detected such as parented relations or objects that affect modifiers. This will also not select objects hidden from the viewport as these are unselectable.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Print Hidden Simulation Objects</sub></b></td>
+    <td align="left"  width="600px"><sub>Prints a list of simulation objects hidden in the viewport to the system console.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Show and Select Hidden Simulation Objects</sub></b></td>
+    <td align="left"  width="600px"><sub>Enables all simulation objects to display in the viewport and select these objects. A common mistake is setting a FLIP object as hidden and forgetting about this object that would still affect the simulation.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Print Inverse Obstacles</sub></b></td>
+    <td align="left"  width="600px"><sub>Print a list of <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Inverse-Workflow">inverse obstacles</a> to the system console.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Select Inverse Obstacles</sub></b></td>
+    <td align="left"  width="600px"><sub>Select all inverse obstacles. Similar to other selection operators, this will not select hidden objects. A common mistake is setting an inverse obstacle when it is not needed and forgetting about this obstacle, which can cause unexpected results in the simulation.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Invert Selection</sub></b></td>
+    <td align="left"  width="600px"><sub>Select all objects that are not currently selected. Can be useful after using _Select Simulation Objects_ operator to get all objects that are not related to the simulation and begin deleting these objects to unclutter the scene for a minimal troubleshooting Blend file. Similar to other selection operators, this selection may not be accurate due to unevaluated dependencies.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Increment Version and Save Blend File</sub></b></td>
+    <td align="left"  width="600px"><sub>Quickly increase the file number version in the filename and saves without opening a window dialog. Useful to use often when removing objects when creating a minimal Blend file that reproduces an issue.</sub></td>
   </tr>
 </table>
