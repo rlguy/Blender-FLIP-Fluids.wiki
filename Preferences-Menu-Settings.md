@@ -12,6 +12,8 @@ This documentation topic will detail the settings, info, and links in the FLIP F
     + [Developer Tools](#developer-tools)
     + [Engine Mode](#engine-mode)
     + [Allow Addon Directory Renaming](#allow-addon-directory-renaming)
+    + [Save Blender Installation and Simulation Info to Blend File](#save-blender-installation-and-simulation-info-to-blend-file)
+    + [Technical Support Tools](#technical-support-tools)
   * [Mixbox Color Blending Plugin](#mixbox-color-blending-plugin)
   * [Help and Support](#help-and-support)
   * [Info and Links](#info-and-links)
@@ -140,7 +142,7 @@ You can replace the sound file with your own custom alarm sound:
 
 ## Experimental and Debug Tools
 
-![experimental_and_debug_options](https://user-images.githubusercontent.com/4285191/188983689-00af34f1-2f47-486b-a925-5505825e5b6f.jpg)
+![image](https://user-images.githubusercontent.com/4285191/203869407-42400289-5db1-4ab5-914f-d89c2d4474d8.png)
 
 ### Developer Tools
 
@@ -193,6 +195,14 @@ Our FLIP Fluids simulation engine is incredibly stable and simulation crashes un
   </tr>
 </table>
 
+### Save Blender Installation and Simulation Info to Blend File
+
+If enabled, save information about your system hardware, Blender installation, and simulation setup into the Blend file. Saving this info into the Blend file helps improve turnaround time when requesting technical support and improves accuracy when diagnosing issues. To view the type of info that is saved, use the **Help > FLIP Fluids > Copy System & Blend Info** operator. If disabled, this info will be cleared upon the next save or your Blend file, but it may be required to provide additional items and info when requesting support.
+
+### Technical Support Tools
+
+This option enables features used by the developers to assist in technical support request but may also be useful to you during issue troubleshooting. If enabled, some of these features will be included as operators under the **[[FLIP Fluids sidebar > Technical Support Tools|Helper-Menu-Settings#technical-support-tools]]** menu.
+
 ## Mixbox Color Blending Plugin
 
 The FLIP Fluids Mixbox plugin is an optional feature set that simulates the physically based mixing of colors to help you create vibrant multi-color simulations. Refer to the [[FLIP Fluids Mixbox Installation Instructions|Mixbox-Installation-and-Uninstallation]].
@@ -211,8 +221,8 @@ This section contains useful support links as well as operators to help [[report
     <td align="left"  width="600px"><sub>This operator will open the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/issues">FLIP Fluids GitHub issue tracker</a> and pre-fill the _New Issue_ form with your system and version information. Not all information may be found out depending on system and Blender version. A GitHub account is required to post on the issue tracker. This operator can also be found in the <i><b>Blender > Help > FLIP Fluids</b></i> menu.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Copy System Info</sub></b></td>
-    <td align="left"  width="600px"><sub>This operator will copy your system and version information to the clipboard. Paste this info when sending us a message through the marketplace messaging systems, support[at]flipfluids.com, or elsewhere. Not all information may be found out depending on system and Blender version. This operator can also be found in the <i><b>Blender > Help > FLIP Fluids</b></i> menu.</sub></td>
+    <td align="right" width="200"><b><sub>Copy System & Blend Info</sub></b></td>
+    <td align="left"  width="600px"><sub>This operator will copy information about your system hardware, Blender installation, Blend file, and simulation setup to the clipboard. Paste this info when sending us a message through the marketplace messaging systems, support[at]flipfluids.com, or elsewhere. Not all information may be found depending on system and Blender version. Some information is related to the current Blend file and is recommended to use within the Blend file that you are experiencing an issue. This operator can also be found in the <i><b>Blender > Help > FLIP Fluids</b></i> menu.</sub></td>
   </tr>
 </table>
 
@@ -241,5 +251,9 @@ Some features of the FLIP Fluids addon may be affected by current bugs in Blende
   <tr>
     <td align="right" width="200"><b><sub>Dismiss persistent data warnings</sub></b></td>
     <td align="left"  width="600px"><sub>Dismiss warning in the UI when the Cycles Persistent Data option is enabled. This render option is not compatible with the simulation meshes and can cause render crashes, incorrect renders, or static renders. The workaround to this issue is to render from the command line. See the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools">FLIP Fluids sidebar helper menu for tools to help automatically launch a cmd render.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Dismiss NVIDIA GeForce RTX Driver Warning</sub></b></td>
+    <td align="left"  width="600px"><sub>Dismiss warning in the FLIP Fluids preferences menu related to a recent NVIDIA GeForce RTX 'Game Ready Driver' update that may cause frequent Blender crashes while baking a simulation. If you are experiencing this issue, the current solution is to update to the NVIDIA 'Studio Driver' version. Studio drivers are typically more stable for content creation software. <a href="https://github.com/rlguy/Blender-FLIP-Fluids/issues/599">Read more about this issue</a>.</sub></td>
   </tr>
 </table>
