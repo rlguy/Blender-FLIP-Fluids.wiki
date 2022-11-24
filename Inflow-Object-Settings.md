@@ -150,3 +150,11 @@ In the first stage of simulation baking, the addon will begin by exporting all o
 <b><i>TIP:</i></b> Useful for if you have a complex animation or object with a lot of geometry with the <i>Skip Re-Export</i> option enabled to save time during export. Use this option if you make an change to your mesh geometry and want to easily mark the object to update the next time you bake/resume the simulation.</sub></td>
   </tr>
 </table>
+
+## Copy Settings to Selected
+
+This operator will copy the Inflow settings from the active object to all other selected Inflow type object. 
+
+Notes: 
+- Keyframed settings will not be copied - these will need to be copied manually, such as through the Blender graph editor. 
+- Settings cannot be copied to an object that has not already been set as a Fluid type object. You will first need to set non-FLIP objects to a FLIP type. Tip: to set multiple objects to a FLIP object quickly, use the [[FLIP Fluids sidebar > Add Objects|Helper-Menu-Settings#addremove-objects]] operators.
