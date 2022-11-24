@@ -117,9 +117,10 @@ Since the start of the FLIP Fluids addon project, we have taken data protection 
 
 As of FLIP Fluids version 1.0.9a, we have added an automatic filesystem protection feature into the addon to help detect bugs related to human and development error when accessing your filesystem, and to help prevent data loss. This filesystem protection layer acts as a _double check_ in our file operations to enforce that we are only interacting with your files according to a set of rules:
 - All file removal operations must pass through this layer which detects bugs related to human/development error.
-- Enforces that files can only be deleted within the current cache directory or the FLIP Fluids addon scripts directory.
+- Enforces that files can only be deleted within the current cache directory, the FLIP Fluids addon scripts directory, or installed FLIP Fluids Preset Library paths.
 - Enforces that directories cannot be deleted recursively (ex: files within subdirectories of a directory cannot be deleted). This helps prevents data loss in the case that you accidentally set the cache directory to an already existing location (such as the root of your filesystem).
 - Enforces that files can only be deleted if they contain an extension contained in a whitelist of extensions used by the FLIP Fluids addon.
-    - Extension whitelist: .backup, .bat, .bbox, .bin, .bobj, .cpp, .data, .ffd, .fpd, .h, .info, .md, .png, .preset, .sim, .sqlite3, .state, .txt, .wwi, .wwf, .wwp
+    - Extension whitelist: .backup, .bat, .bbox, .bin, .blend, .bobj, .cpp, .data, .ffd, .fpd, .h, .info, .md, .png, .preset, .sim, .sqlite3, .state, .txt, .wwi, .wwf, .wwp
+    - Note: .blend files are allowed to be deleted according to the whitelist, however this extension is blacklisted from mass deletion (or wildcards) so that your Blend files are safe from deletion. Blend files are only allowed to be deleted singularly if the filename is explicitly stated. The need for deleting Blend files is a part of uninstalling and removing Blend files in the preset library.
 
 With programming, we can never be 100% certain that our software is bug-free, but with this filesystem protection feature, we can be very certain that your filesystem and data will be safe when using our FLIP Fluids addon.
