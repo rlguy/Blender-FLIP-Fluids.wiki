@@ -60,7 +60,7 @@ The bake simulation operators (Start, resume, and reset simulation) are a copy o
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Set Relative to Blend</sub></b></td>
-    <td align="left"  width="600px"><sub>Set the render output directory relative to the Blend file to a location named <i><b>render</b></i>. This render output folder will be located in the same directory as your saved Blend file.</sub></td>
+    <td align="left"  width="600px"><sub>Set the render output directory relative to the Blend file to a location named <i><b>render_[blendfilename]</b></i>. This render output folder will be located in the same directory as your saved Blend file.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Set Prefix as Filename</sub></b></td>
