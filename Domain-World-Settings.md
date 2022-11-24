@@ -183,7 +183,7 @@ Viscosity in this simulator is a value that controls the liquid's resistance to 
 
 Surface Tension in this simulator is a property of the liquid and simulates the natural cohesion of surface molecules that cause fluids to form into beads, drip, and add an elastic look to splashes. Depending the the type of liquid, surface tension can be an important property of the liquid for realism and often works well in combination with low viscosity liquids.
 
-![image](https://user-images.githubusercontent.com/4285191/189214296-03191653-2fff-47c7-b568-9d6fdd719102.png)
+![image](https://user-images.githubusercontent.com/4285191/203870261-a73081a7-94fe-43f1-935a-ad6675d045fd.png)
 
 <table>
   <tr>
