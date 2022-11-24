@@ -1,7 +1,3 @@
-_This page will detail installation instructions for **FLIP Fluids version 1.5.0 (07-SEP-2022) or later**. For earlier versions, refer to [[this page|Addon-Installation-and-Uninstallation-(FLIP-Fluids-1.0.5-to-1.4.0)]]_
-
----
-
 - [Installation Instructions](#installation-instructions)
   * [Quick Installation Instructions](#quick-installation-instructions)
   * [Detailed Installation Instructions](#detailed-installation-instructions)
