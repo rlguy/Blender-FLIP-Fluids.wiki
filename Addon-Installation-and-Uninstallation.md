@@ -94,7 +94,7 @@ Refer to the [[Mixbox Installation and Uninstallation|Mixbox-Installation-and-Un
 
 The FLIP Fluids Addon Preset Library is a package of supplementary Blend files containing full simulation setups that showcase popular features of the FLIP Fluids Addon. The FLIP Fluids Addon preset scenes library package can now be installed into the [Blender Asset Browser](https://docs.blender.org/manual/en/latest/editors/asset_browser.html). This addon feature is currently in an initial test phase.
 
-Refer to the [[Preset Library Installation Instructions|Preset-Library-Installation-and-Uninstallation]] documentation for more details.
+Refer to the [[Preset Library Installation Instructions|Preset-Library-Installation-and-Uninstallation]] documentation or watch out [installation and usage guide (timestamp: 0:59)](https://youtu.be/Z5zJfY8jxPs?t=59) for more details.
 
 ## Installation Troubleshooting
 
