@@ -29,7 +29,7 @@ The Preset Library features require FLIP Fluids version 1.6.0 or later and Blend
 - [[How do I install the FLIP Fluids addon?|Addon-Installation-and-Uninstallation]]
 - [[How do I download the FLIP Fluids addon product files?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
 - [Example Simulation Renders](https://www.youtube.com/watch?v=7oSWpinc_-I&list=PL62tDrdcQTmc9C4TO7lkz-8QJmhIalNB6&ab_channel=FLIPFluids)
-- Video Guide: **_Coming Soon!_**
+- [Video Guide (Timestamp: 0:59)](https://youtu.be/Z5zJfY8jxPs?t=59)
 
 ## Quick Installation Instructions
 
@@ -123,7 +123,7 @@ Alternatively, the preset library can be updated by first uninstalling the curre
 
 This section will contain tips and notes on how to use the FLIP Fluids Addon Preset Library as well as detail known limitations and issues of the preset library and Blender Asset Browser.
 
-For an overview of how to use the preset library, watch our video guide: **_Coming Soon!_**
+For an overview of how to use the preset library, watch our video guide: [New Asset Library (Timestamp: 0:59)](https://youtu.be/Z5zJfY8jxPs?t=59)
 
 ## Known Limitations and Notes
 
