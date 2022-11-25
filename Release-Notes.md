@@ -121,7 +121,7 @@
 - Improvement: Added additional info to the _Help > FLIP Fluids > Copy System & Blend Info_ operator. Information about the Blender Installation and simulation setup is now included to assist in technical support requests.
 - Change: The _Set Render Output Relative to Blend_ operator will now output to a relative folder with a name in the form ```render_[blendfilename]```. This is to avoid multiple Blend files from sharing the same render output folder and potentially overwriting files.
 - Removed: '_Smooth_' surface tension solving method. This solving method did not work as expected and caused confusion. Useful cases for this option were rare.
-- UI: Removed redundant viewport text in grid visualization debug drawing. This information is already cotnained in the _Domain > Simulation > Grid_ Info section.
+- UI: Removed redundant viewport text in grid visualization debug drawing. This information is already contained in the _Domain > Simulation > Grid_ Info section.
 ### version 1.5.0 (Sep 07 2022)
 - FLIP Fluids version 1.5.0 adds compatibility support for Blender 3.3, a new physically-based Mixbox color mixing mode, a variable viscosity feature, bug fixes, improvements, and more!
 - Compatibility Notes:
