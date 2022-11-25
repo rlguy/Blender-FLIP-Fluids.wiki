@@ -96,6 +96,7 @@
     - This addon feature is currently in an initial test phase.
     - Blender's asset browser feature is a work-in-progress and the Blender developers are working on adding more features and improvements. There are some necessary features of the asset browser that will be required for improving the integration of our preset scenes in future development.
     - See installation instructions, notes, and known issues [here](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Preset-Library-Installation-and-Uninstallation).
+    - [Watch our video overview (timestamp: 0:59)](https://youtu.be/Z5zJfY8jxPs?t=59)
 - Added: Operator to copy the active FLIP object settings to all selected FLIP objects of the same type.
     - Supported on Fluid, Inflow, Outflow, Obstacle, and Force Field object types. Not supported on Domain objects.
     - Keyframed settings will not be copied - these will need to be copied manually, such as through the Blender graph editor.
