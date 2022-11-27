@@ -114,6 +114,7 @@ The following steps are brief instructions for how to uninstall the FLIP Fluids 
 2. Open the Blender addon preferences menu (_**Edit > Preferences > Add-ons**_) and search for _**FLIP Fluids**_
 3. Disable the addon by deactivating the checkbox.
 4. Expand the addon preferences and select the _**Remove**_ operator.
+5. Restart Blender.
 
 The FLIP Fluids addon has now been uninstalled.
 
@@ -140,7 +141,7 @@ The FLIP Fluids addon has now been uninstalled.
 
 ![expand_preferences_uninstall](https://user-images.githubusercontent.com/4285191/187794857-66f66cce-8ac0-49e6-93fa-a49b02eaef39.jpg)
 
-7. Click the _**Remove**_ operator to delete the addon from your system.
+7. Click the _**Remove**_ operator to delete the addon from your system and restart Blender.
 
 ![flip_fluids_remove](https://user-images.githubusercontent.com/4285191/187794980-17599b22-8e12-4503-8e16-edbccd937579.jpg)
 
@@ -153,8 +154,8 @@ Refer to the following instructions for how to update the FLIP Fluids addon to a
 1. Download the FLIP Fluids addon installation file from the product downloads.
     - [[How do I download the FLIP Fluids addon product files?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
 2. Open or restart Blender.
-3. Uninstall the currently installed version of the FLIP Fluids addon (See [Uninstallation Instructions](#uninstallation-instructions)).
-4. Install the new version of the FLIP Fluids addon (See [Installation Instructions](#uninstallation-instructions)).
+3. Uninstall the currently installed version of the FLIP Fluids addon and restart Blender (See [Uninstallation Instructions](#uninstallation-instructions)).
+5. Install the new version of the FLIP Fluids addon (See [Installation Instructions](#uninstallation-instructions)).
 
 The FLIP Fluids addon is in constant development and periodically receives updates to add new features, bug fixes, and compatibility support for newer versions of Blender. Newer versions of Blender often require changes in the FLIP Fluids addon for complete compatibility support. 
 
