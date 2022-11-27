@@ -117,7 +117,7 @@ This section will detail possible error messages and you may encounter during in
 
 3. Error when removing FLIP Fluids addon: ```PermissionError: [WinError 5] Access is denied: 'C:\\Users\\username\\AppData\\Roaming\\Blender Foundation\\Blender\\3.4\\scripts\\addons\\flip_fluids_addon\\pyfluid\\lib\\libblpyfluidrelease.dll'```
 
-    **Solution:** File is in use by the addon. Restart Blender and try removing the addon again.
+    **Solution:** File is currently in use by the addon. Restart Blender and try removing the addon again.
 
 ### Contact Us
 
