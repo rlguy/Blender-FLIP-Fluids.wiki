@@ -2,7 +2,10 @@
   * [Quick Installation Instructions](#quick-installation-instructions)
   * [Detailed Installation Instructions](#detailed-installation-instructions)
   * [Installing the FLIP Fluids Mixbox color blending plugin](#installing-the-flip-fluids-mixbox-color-blending-plugin)
+  * [Installing the FLIP Fluids Preset Library](#installing-the-flip-fluids-preset-library)
   * [Installation Troubleshooting](#installation-troubleshooting)
+    + [Installation Error Messages](#installation-error-messages)
+    + [Contact Us](#contact-us)
 - [Uninstallation Instructions](#uninstallation-instructions)
   * [Quick Uninstallation Instructions](#quick-uninstallation-instructions)
   * [Detailed Uninstallation Instructions](#detailed-uninstallation-instructions)
@@ -99,6 +102,24 @@ Refer to the [[Preset Library Installation Instructions|Preset-Library-Installat
 ## Installation Troubleshooting
 
 Issues and errors related to installing the FLIP Fluids addon are rare, but may occur due to incorrect installation, unexpected system configurations, or bugs within Blender. Refer to the [[Addon Installation Troubleshooting|Addon-Installation-Troubleshooting]] documentation for how to verify your FLIP Fluids addon installation file, verify your FLIP Fluids installation, and for how to manually install the FLIP Fluids addon.
+
+### Installation Error Messages
+
+This section will detail possible error messages and you may encounter during installation or uninstallation of the FLIP Fluids addon, and their solutions. The solution for most error messages during installation/uninstallation is to **Restart Blender and try again**.
+
+1. Error when activating the FLIP Fluids addon: ```ValueError: register_class(...): already registered as a subclass 'FlipFluidHelperSelectDomain'```
+
+    **Solution:** Restart Blender and try activating the addon again.
+
+2. Error when activating the FLIP Fluids addon: ```ValueError: register_class(...): already registered as a subclass 'FLIPFluidMeshBounds'```
+
+    **Solution:** Restart Blender and try activating the addon again.
+
+3. Error when removing FLIP Fluids addon: ```PermissionError: [WinError 5] Access is denied: 'C:\\Users\\username\\AppData\\Roaming\\Blender Foundation\\Blender\\3.4\\scripts\\addons\\flip_fluids_addon\\pyfluid\\lib\\libblpyfluidrelease.dll'```
+
+    **Solution:** File is in use by the addon. Restart Blender and try removing the addon again.
+
+### Contact Us
 
 Are you experiencing issues related to installing the FLIP Fluids addon? Do not hesitate to contact us on any of the [marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon) where you have purchased the FLIP Fluids addon or at support[at]flipfluids.com. Please check for and include any error message. You can retrieve full error message by opening the Blender System Console window. This window can be opened on Windows with _**Blender > Window > Toggle System Console**_ or on Linux/MacOS by [launching Blender from the command line](https://docs.blender.org/manual/en/latest/advanced/command_line/launch/index.html).
 
