@@ -4,6 +4,7 @@
 - Force fields are generated on a grid and use a resolution that is separate from the domain resolution. See the [[Domain > FLIP Fluid World > Force Field Resolution|Domain-World-Settings#force-field-resolution]] documentation.
     - [[What is the simulation grid?|Domain-Simulation-Settings#what-is-the-domain-simulation-grid]]
 - Video guide: [FLIP Fluids Complete Guide Episode 4: Mastering Force Fields](https://youtu.be/bXhMpzERHpk)
+- Video guide: [Pixel Planet Studios | Intro to FLIP Fluids - Part 3: Force Field Objects](https://youtu.be/dfhpNkuib3U)
 
 ---
 
