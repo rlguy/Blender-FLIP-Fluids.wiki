@@ -272,4 +272,6 @@ The savestates feature can really help speed up your workflow when you want to s
   </tr>
 </table>
 
+<!--
 For an example of how you can use our savestates feature in your workflow, see this blog post: [Weekly Development Notes #8 – Using Savestates In Your Workflow](https://flipfluids.com/weekly-development-notes-8-using-savestates-in-your-workflow-and-blender-2-82-mantaflow-release/)
+-->
