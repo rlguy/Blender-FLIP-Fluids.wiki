@@ -27,7 +27,7 @@ This section will detail our current support/business hours, and support status.
 | |  |
 | ------------- | ------------- |
 | **Support Status** | Normal |
-| **Response Time** | 1 Day|
+| **Response Time** | 1 Business Day|
 
 **Support Tip:** When requesting support related to a bug or scene troubleshooting issue, use the **Help > FLIP Fluids > Copy System & Blend Info** operator within the Blend file. This will help us understand more about your system and simulation setup and can speed up support turnaround time.
 
