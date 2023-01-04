@@ -76,7 +76,7 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
 
 ### Simulation Stability
 
-![image](https://user-images.githubusercontent.com/4285191/189232149-996e29b8-d981-48d3-949d-c8f9ef500b34.png)
+![image](https://user-images.githubusercontent.com/4285191/210644881-00660a56-787f-49c2-9a0a-634c7d109fda.png)
 
 <table>
   <tr>
@@ -90,6 +90,14 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
   <tr>
     <td align="right" width="200"><b><sub>Remove Particles With Extreme Velocities</sub></b></td>
     <td align="left"  width="600px"><sub>Attempt to remove particles with extreme velocities that would cause the simulator to exceed the maximum number of allowed frame substeps. Enabling this option may prevent simulation blow-up in extreme cases. Disable this option if fast moving fluid is disappearing from the simulation domain.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Pressure Solver Max Iterations</sub></b></td>
+    <td align="left"  width="600px"><sub>Set the maximum number of iterations that the pressure solver is allowed to run during a substep. The default value is often a good choice and does not need to be changed. This value may need to be increased if running very large simulations containing large volumes of liquid where the solver is reaching maximum stress. For more information about how the solvers work and how to monitor solver stress, refer to the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Stats-Settings#additional-solver-notes">Domain Stats > Additional Solver Notes</a> documentation.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Viscosity Solver Max Iterations</sub></b></td>
+    <td align="left"  width="600px"><sub>Set the maximum number of iterations that the viscosity solver is allowed to run during a substep. The default value is often a good choice and does not need to be changed. This value may need to be increased if running simulations containing large volumes of viscous liquid where the solver is reaching maximum stress, or in complex variable viscosity simulations. For more information about how the solvers work and how to monitor solver stress, refer to the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Stats-Settings#additional-solver-notes">Domain Stats > Additional Solver Notes</a> documentation.</sub></td>
   </tr>
 </table>
 
