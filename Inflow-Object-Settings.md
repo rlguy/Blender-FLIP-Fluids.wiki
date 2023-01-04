@@ -157,4 +157,4 @@ This operator will copy the Inflow settings from the active object to all other 
 
 Notes: 
 - Keyframed settings will not be copied - these will need to be copied manually, such as through the Blender graph editor. 
-- Settings cannot be copied to an object that has not already been set as a Fluid type object. You will first need to set non-FLIP objects to a FLIP type. Tip: to set multiple objects to a FLIP object quickly, use the [[FLIP Fluids sidebar > Add Objects|Helper-Menu-Settings#addremove-objects]] operators.
+- Settings cannot be copied to an object that has not already been set as an Inflow type object. You will first need to set non-FLIP objects to a FLIP type. Tip: to set multiple objects to a FLIP object quickly, use the [[FLIP Fluids sidebar > Add Objects|Helper-Menu-Settings#addremove-objects]] operators.
