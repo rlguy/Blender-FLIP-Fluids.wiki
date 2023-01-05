@@ -1,4 +1,5 @@
 - **[Stable Releases](#stable-releases)**
+  * [version 1.6.1 (Jan 06 2023)](#version-161-jan-06-2023)
   * [version 1.6.0 (Nov 24 2022)](#version-160-nov-24-2022)
   * [version 1.5.0 (Sep 07 2022)](#version-150-sep-07-2022)
   * [version 1.4.0 (Jun 07 2022)](#version-140-jun-07-2022)
@@ -81,6 +82,28 @@
 
 
 ## Stable Releases
+
+### version 1.6.1 (Jan 06 2023)
+- FLIP Fluids 1.6.1 is a small update that mainly adds bug fixes from recent reports and testing.
+- Compatibility Notes:
+    - FLIP Fluids 1.6.1 is officially supported in Blender 2.80 to Blender 3.4.
+    - Blender 3.5: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and Blender 3.5, but this may change as Blender 3.5 develops.
+- Added: Options to the _Domain > Advanced Settings > Simulation Stability_ menu to set the pressure and viscosity solver max iterations ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#simulation-stability)).
+- Bug Fix: Added workaround to issue that could result in render crashes if an object contained keyframes for the _Outliner > Display in Render (camera icon)_ option ([Issue #566](https://github.com/rlguy/Blender-FLIP-Fluids/issues/566)).
+- Bug Fix: Fixed issue where the addon could not be disabled and then re-enabled in the same Blender session.
+- Bug Fix: Added a workaround to an error message that could be triggered when updating from FLIP Fluids 1.6.0 to another version.
+- Bug Fix: Fixed issue where keyframing the _Domain > World > Enable Sheeting Effects_ option would not take effect within the simulator.
+- Bug Fix: Fixed error that could be triggered when using the _FLIP Fluids Sidebar > Delete Domain_ operator if multiple objects shared the same mesh data of the domain or child objects.
+- Bug Fix: Fixed issue where an "Unsupported Render Format" error popup and solution would not be displayed when using the _FLIP Fluids Sidebar > Generate Batch File or Render Single Frame_ operators.
+- Bug Fix: Fixed issue where vertex groups on the surface or whitewater meshes would not be preserved between frames in Blender 3.4 or later.
+- Bug Fix: Fixed issue where resolution, cache, and render output settings would not be displayed in the FLIP Fluids Sidebar menu if the Blend file was unsaved.
+- Bug Fix: Added workaround for _FLIP Fluids Sidebar > Command Line Tools_ issues where other addons could possibly interfere with the command line window launch due to scripting conflicts.
+- Bug Fix: Fixed issue where the _Domain > Stats > Cache Info > End Frame_ value may display an incorrect frame number.
+- Improvements: Tuned internal pressure solver values for improved stability in simulations containing large volumes of fluid.
+- UI: Fixed issue where the _Domain > World > Total Surface Tension_ value could display as an incorrect value or in an invalid number format. Note: the actual surface tension value would be correct within the simulator.
+- UI: Added missing _FLIP Object > Copy Settings to Selected_ operator tooltip ([documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings#copy-settings-to-selected)).
+- UI: Added popup messages and solutions to potential errors generated when using the _FLIP Fluids Sidebar > Select Domain_ operator if the domain was contained in a separate scene (unselectable) or if multiple domains (unsupported) were contained in the Blend file.
+- UI: Updated links to the FlippedNormals product page within the UI.
 
 ### version 1.6.0 (Nov 24 2022)
 - FLIP Fluids 1.6.0 mainly adds bug fixes and smaller features, as well as begins an initial test phase for the integration of the preset scenes library into the Blender asset browser.
