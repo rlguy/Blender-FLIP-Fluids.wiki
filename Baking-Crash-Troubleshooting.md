@@ -2,7 +2,7 @@
 
 ## Testing the FLIP Fluids addon in a clean installation of Blender
 
-Testing within a clean installation environment help isolate problems and will remove external factors which can affect testing. The process is relatively simple and involves renaming directories.
+Testing within a clean installation environment will help isolate problems and will remove external factors which can affect testing. The process is relatively simple and involves renaming directories.
 
 Simply reinstalling Blender will not provide you with a clean installation. Blender stores your user preferences such as settings, startup file, scripts, and addons in a location on your computer and these user preferences are not cleared when reinstalling Blender. Sometimes the Blender user preferences can become corrupted or put into a state that can affect how the FLIP Fluids addon runs, and can also affect regular Blender features and stability.
 
