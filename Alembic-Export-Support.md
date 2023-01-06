@@ -4,11 +4,13 @@ Exporting to the Alembic (.abc) cache can be useful for archiving simulation dat
 
 The FLIP Fluids simulation meshes can be exported through the Blender topbar with **_Blender > File > Export > Alembic (.abc)_**.
 
-### Alembic export in Blender 2.8x
+![image](https://user-images.githubusercontent.com/4285191/211090411-1eaeafc1-0f4b-41a8-a053-85544d9b0f77.png)
 
-Alembic export of a FLIP Fluids simulation is supported in versions of Blender 2.81 or later. Alembic export of a FLIP Fluids simulation is not possible in Blender 2.80 due to a [severe bug in the Blender 2.80 release](https://developer.blender.org/T60094).
+**Important Note:** To prevent crashes during Alembic export in Blender 2.81 or later, the Blender interface must be locked (**Blender > Render > Lock Interface**). This option is automatically set by default when creating a new FLIP Fluids simulation.
 
-_**Important Note:** To prevent crashes during Alembic export in Blender 2.81 or later, the Blender interface must be locked (**Blender > Render > Lock Interface**). This option is automatically set by default when creating a new FLIP Fluids simulation._
+**Tip:** Often you will only want the simulation surface or whitewater meshes exported and to ignore the other scene objects. This can be done by selecting the objects you want exported and enabling **Only Selected Objects** in the Alembic Export Settings.
+
+![image](https://user-images.githubusercontent.com/4285191/211090303-85ea9bd7-250d-44b2-8455-c5717d2dac28.png)
 
 ## Alembic export for use in other software
 
