@@ -45,10 +45,9 @@ You will need to send four items in your email:
 1. Upload your **animation ZIP file** to any online host and include the link ([[see Animation Guidelines|FLIP-Fluids-Customer-Reel-2022#animation-guidelines]])
 2. Include your **artist information** so that you can be credited ([[see Your Artist Information|FLIP-Fluids-Customer-Reel-2022#your-artist-information]])
 3. Include your **answers to a questionnaire** about your submission ([[See Submission Questionnaire|FLIP-Fluids-Customer-Reel-2022#submission questionnaire]])
-4. Copy and include the following line to your email ([[See FAQ|FLIP-Fluids-Customer-Reel-2022#do-i-own-the-rights-to-my-submitted-animations]]):
+4. Copy and include the following line to your email if you consent to your animation being used in advertisements for the FLIP Fluids addon ([[See FAQ|FLIP-Fluids-Customer-Reel-2022#do-i-own-the-rights-to-my-submitted-animations]]):
     - **_I consent to the full publication of my animation content as part of the FLIP Fluids 2022 Customer Reel project and consent that my animation content may be used in paid advertising of the FLIP Fluids addon._**
-
-By participating, you consent to the full publication of your animation content as part of this project and consent that your animation content may be used in paid advertising of the FLIP Fluids addon. Submission deadline ends November 30th, 2022.
+    - A declaration of consent is not mandatory to participate in the customer reel.
 
 ### Your Artist Information
 
@@ -108,7 +107,9 @@ Submission Questionnaire
 
 ### Do I own the rights to my submitted animations?
 
-Yes, you will still own the rights of your submitted animations. We are not requesting exclusive rights to your submitted content. By submitting your content, you consent to the full publication of your animation content as part of the FLIP Fluids 2022 Customer Reel project and consent that your animation content may be used in paid advertising of the FLIP Fluids addon.
+Yes, you will still own the rights of your submitted animations. We are not requesting exclusive rights to your submitted content. 
+
+When submitting your submission, please indicate whether you agree to our publication in advertisements or whether this is undesirable. A declaration of consent is not mandatory.
 
 ### Can I make multiple submissions?
 
