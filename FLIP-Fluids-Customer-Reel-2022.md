@@ -1,7 +1,7 @@
 [Customer Reel 2022 information on FLIPFluids.com](https://flipfluids.com/customer-reel-guidelines/)
 
 - **Submissions Open:** May 4th, 2022
-- **Submissions Deadline:** November 30th, 2022
+- **Submissions Deadline:** Deadline TBA
 
 [Watch the 2020 Customer Reel here](https://youtu.be/FARyt4s3T7E)  
 [Watch the 2021 Customer Reel here](https://youtu.be/KH1faiqE1d4)
@@ -10,7 +10,7 @@
 
 We're happy to announce that we are going to make a new reel this year - Customer Reel 2022!
 
-This year's video is going to be a little bit different than the past two reels. This year we are going to do something special and to have a theme - and that theme is **force fields**! We want you to show us what you can do with force fields and the FLIP Fluids addon. You can use any and all features of the add-on and Blender, but it will be required to use force fields in your submission this year.
+This year's video is going to be a little bit different than the past two reels. This year we are going to do something special and to have a theme - and that theme is **force fields**! We want you to show us what you can do with force fields and the FLIP Fluids addon. Usage of force fields is not required to participate, but simulations featuring the force fields feature may be prioritized in the video.
 
 - New to force fields and need some help getting started? Check out our [Mastering Force Fields video guide](https://youtu.be/bXhMpzERHpk).
 - We also have example scenes in the [FLIP Fluids addon downloads](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions#force-field-examples) including details notes to show examples of how our force field features can be used. [View the scene descriptions here](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions#force-field-examples).
@@ -26,7 +26,6 @@ This year's video is going to be a little bit different than the past two reels.
 ## Animation Guidelines
 
 - All simulations and animations must be your own and created using the **FLIP Fluids addon**
-    - As part of this year's force field theme, the simulations are also required to use the addon force field features.
 - **Video Resolution:** Full-HD (1920 x 1080) or 4K (3840 x 2160), landscape or portrait
 - **Video Frame Rate:** 30 FPS
     - no variational framerate, must be a constant 30fps
