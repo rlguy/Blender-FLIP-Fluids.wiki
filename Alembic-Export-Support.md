@@ -1,4 +1,9 @@
-Exporting to the Alembic (.abc) cache can be useful for archiving simulation data or for submitting jobs to render farms that do not support the FLIP Fluids addon. 
+Exporting to the Alembic (.abc) cache can be useful for archiving simulation data or for submitting jobs to render farms that do not support the FLIP Fluids addon.
+
+- [How to export to an Alembic (.abc) cache](#how-to-export-to-an-alembic-abc-cache)
+  * [Important Notes and Known Issues](#important-notes-and-known-issues)
+- [Alembic export for use in other software](#alembic-export-for-use-in-other-software)
+- [Rendering Alembic Whitewater](#rendering-alembic-whitewater)
 
 ## How to export to an Alembic (.abc) cache
 
@@ -6,11 +11,16 @@ The FLIP Fluids simulation meshes can be exported through the Blender topbar wit
 
 ![image](https://user-images.githubusercontent.com/4285191/211090411-1eaeafc1-0f4b-41a8-a053-85544d9b0f77.png)
 
-**Important Note:** To prevent crashes during Alembic export in Blender 2.81 or later, the Blender interface must be locked (**Blender > Render > Lock Interface**). This option is automatically set by default when creating a new FLIP Fluids simulation.
-
 **Tip:** Often you will only want the simulation surface or whitewater meshes exported and to ignore the other scene objects. This can be done by selecting the objects you want exported and enabling **Only Selected Objects** in the Alembic Export Settings.
 
 ![image](https://user-images.githubusercontent.com/4285191/211090303-85ea9bd7-250d-44b2-8455-c5717d2dac28.png)
+
+### Important Notes and Known Issues
+
+There are known issues in Blender that can affect Alembic export of simulation meshes. The FLIP Fluids addon will automatically initialize the Blend file and simulation meshes to work around these issues:
+
+- To prevent crashes during Alembic export in Blender 2.81 or later, the Blender interface must be locked (**Blender > Render > Lock Interface**). This option is automatically set by default when creating a new FLIP Fluids Domain object.
+- To have Blender correctly identify the simulation mesh objects as animated meshes for export, a modifier is required to be placed on the object (any modifier should work). The addon will automatically place a smooth modifier with zero smoothing on the fluid surface and whitewater objects upon initializing the meshes.
 
 ## Alembic export for use in other software
 
