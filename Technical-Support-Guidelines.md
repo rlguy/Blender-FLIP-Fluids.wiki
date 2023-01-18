@@ -10,24 +10,23 @@ The purpose of these guidelines is to streamline the process of reporting bugs/i
 
 ## Support and Development Hours
 
-This section will detail our current support/business hours, and support status. Our typical response time is within 1 business day, but this may be be extended briefly in periods of high support volume or during vacations. Times listed are in the [Pacific Time (PT)](https://time.is/PT) zone. If you send us a message before opening, you will typically receive a response on the same day.
+This section will detail our current support/business hours, and support status. Our typical response time is within 1 business day, but this may be extended briefly in periods of high support volume or during development breaks. Times listed are in the [Pacific Time (PT)](https://time.is/PT) zone. If you send us a message before opening, you will typically receive a response on the same day.
 
 |  |  |
 | ------------- | ------------- |
-| **Mon - Fri** | 09:30am - 17:30pm |
+| **Mon - Fri** | 09:30 - 17:30 |
 | **Sat** | Closed |
 | **Sun** | Closed |
 | **Holidays** | Closed |
 
 |  |  |
 | ------------- | ------------- |
-| **Holidays 2022:** | Nov 7, 11, Dec 26, 31 |
 | **Holidays 2023:** | Jan 1, 2, Feb 6, 20, Mar 6, Apr 3, 7, 10, May 1, 22, Jun 5, Jul 3, Aug 4, 7, Sep 4, Oct 2, 9, Nov 6, 12, Dec 4, 25, 26, 31 |
 
 | |  |
 | ------------- | ------------- |
 | **Support Status** | Normal |
-| **Response Time** | 1 Business Day|
+| **Response Time** | 1 Business Day |
 
 **Support Tip:** When requesting support related to a bug or scene troubleshooting issue, use the **Help > FLIP Fluids > Copy System & Blend Info** operator within the Blend file. This will help us understand more about your system and simulation setup and can speed up support turnaround time.
 
