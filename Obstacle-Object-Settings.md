@@ -22,7 +22,7 @@ Obstacle object settings can be viewed in the _Physics Properties_ by selecting 
 - If the object is animated, the mesh geometry must not change topology between frames. This means that each frame of the animation must have the same number of vertices and triangles and that the vertices are always connected to the same neighboring vertices.
 
 **Related Topics**
-- Simulations with large amounts of rapid obstacle motion or liquids inside of moving contains can suffer from volume loss. See this topic for more information and how to resolve these types of issues: [[Limitations: Volume and Mass Preservation|Limitations-of-the-FLIP-Fluids-addon#volume-and-mass-preservation]].
+- Simulations with large amounts of rapid obstacle motion or liquids inside of moving containers can suffer from volume loss. See this topic for more information and how to resolve these types of issues: [[Limitations: Volume and Mass Preservation|Limitations-of-the-FLIP-Fluids-addon#volume-and-mass-preservation]].
 
 # Parameters
 
