@@ -161,6 +161,7 @@ A **Point Force** object can be created from a Blender Empty object or a Blender
 
 - Point force objects can be either Blender Empty type or Mesh type objects. If a mesh object is used, the origin point of the force field will use the centroid of the object's vertices.
 - Unlike other simulation objects, the mesh object may contain [[non-manifold geometry|Manifold-Meshes]] or dynamic topology. 
+- If the object animation is more complex than keyframed location/rotation/scale, enabling the [[Export Animation Mesh|Force-Field-Object-Settings#common-force-field-settings]] option will be required.
 - We recommend using an Empty type object for point forces as there are slight performance gains for these objects.
 
 ### Point Force Parameters
@@ -204,6 +205,7 @@ A **Surface Force** directs fluid towards or away from the surface of an object 
 
 - Surface force objects are required to be Blender mesh type objects.
 - Unlike other simulation objects, the mesh object may contain [[non-manifold geometry|Manifold-Meshes]] or dynamic topology. This includes planar meshes.
+- If the object animation is more complex than keyframed location/rotation/scale, enabling the [[Export Animation Mesh|Force-Field-Object-Settings#common-force-field-settings]] option will be required.
 
 ### Surface Force Parameters
 
@@ -259,6 +261,7 @@ A **Volume Force** directs fluid towards the interior of the object's volume in 
 - Object geometry is required to be [[Manifold/Closed/Watertight|Manifold-Meshes]] in order to work correctly and predictably within the FLIP Fluids simulator. The objects are required to have volume and planar surfaces cannot be used.
 - The object should be sufficiently large/thick in order to be resolved on the simulation grid. The smallest/thinnest geometry features of the object should cover at least one voxel on the simulation grid ([What is the simulation grid?](Domain-Simulation-Settings#what-is-the-domain-simulation-grid)).
 - Unlike other simulation objects, this mesh object is allowed to contain changing topology between frames.
+- If the object animation is more complex than keyframed location/rotation/scale, enabling the [[Export Animation Mesh|Force-Field-Object-Settings#common-force-field-settings]] option will be required.
 
 ### Volume Force Parameters
 
@@ -302,6 +305,7 @@ A **Curve Guide Force** directs fluid along a curve. Curve forces can require a 
 - The curve object may be either open-ended or a closed-loop.
 - The curve object should only consist of a single continuous curve. If the object is made up of multiple separate curves, only the first curve will be used in the simulation. Multiple curves should be separated into multiple objects.
 - Unlike other simulation objects, the curve object may change topology between frames.
+- If the object animation is more complex than keyframed location/rotation/scale, enabling the [[Export Animation Mesh|Force-Field-Object-Settings#common-force-field-settings]] option will be required.
 
 ### Curve Force Parameters
 
