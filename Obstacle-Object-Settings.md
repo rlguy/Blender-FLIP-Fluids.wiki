@@ -20,6 +20,7 @@ Obstacle object settings can be viewed in the _Physics Properties_ by selecting 
 - The object should be sufficiently large/thick in order to be resolved on the simulation grid. The smallest/thinnest geometry features of the object should cover at least one voxel on the simulation grid ([What is the simulation grid?](Domain-Simulation-Settings#what-is-the-domain-simulation-grid)).
     - If the object contains thin walls that cannot be fully resolved on the grid, this can result in leakage. See this topic for more information and how to resolve these types of issues: [[Scene Troubleshooting: Thin Obstacles, Leaking Fluid|Scene-Troubleshooting#thin-obstacles-leaking-fluid]].
 - If the object is animated, the mesh geometry must not change topology between frames. This means that each frame of the animation must have the same number of vertices and triangles and that the vertices are always connected to the same neighboring vertices.
+- If the object animation is more complex than keyframed location/rotation/scale, enabling the [[Export Animation Mesh|Obstacle-Object-Settings#mesh-data-export]] option will be required.
 
 **Related Topics**
 - Simulations with large amounts of rapid obstacle motion or liquids inside of moving containers can suffer from volume loss. See this topic for more information and how to resolve these types of issues: [[Limitations: Volume and Mass Preservation|Limitations-of-the-FLIP-Fluids-addon#volume-and-mass-preservation]].
