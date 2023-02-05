@@ -48,7 +48,7 @@ Basic instancing setup:
 
 ### Rendering Using Point Clouds
 
-In Blender 3.1 or later, vertex meshes can be converted to a new Point Cloud object type as an alternative to instancing. Rending point clouds greatly improves render efficiency in both render time and resource requirements compared to instancing, and also improves render stability. This will allow you to render a much larger amount of whitewater particles that requires less time to render and less memory requirements compared to instancing. Another benefit of Point Clouds is that the viewport can remain responsive when there are large amounts particles.
+In Blender 3.1 or later, vertex meshes can be converted to a new Point Cloud object type as an alternative to instancing. Rending point clouds greatly improves render efficiency in both render time and resource requirements compared to instancing, and also improves render stability. This will allow you to render a much larger amount of whitewater particles that requires less time to render and less memory requirements compared to instancing. Another benefit of Point Clouds is that the viewport can remain responsive when there are a large number of particles.
 
 See the [[Domain Attributes > Whitewater Point Clouds|Domain-Attributes-and-Data-Settings#whitewater-point-clouds]] topic for more information.
 
