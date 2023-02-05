@@ -32,8 +32,20 @@ If you would like to test Alembic export using the FLIP Fluids addon in your wor
 
 ## Rendering Alembic Whitewater
 
-When rendering a FLIP Fluids simulation, the addon will automatically set up whitewater rendering by instancing icosphere particles (or another object) over the mesh vertices. An important note for rendering the Alembic whitewater cache is that you will need to set up the particle instancing manually since the addon does not have control over these objects. The whitewater Alembic meshes are vertex-only meshes where each vertex represents the location of a particle. 
+The whitewater Alembic meshes are vertex-only meshes where each vertex represents the location of a particle. When rendering a FLIP Fluids simulation, the addon will automatically set up whitewater rendering. An important note for rendering the Alembic whitewater meshes is that you will need to set up particle rendering manually since the addon does not have control over these objects.
+
+### Rendering Using Instancing
+
+This particle rendering method uses instancing to place icospheres (or another object) over the mesh vertices.
 
 Blender Documentation for how to instance particles over an object vertices can be found here: https://docs.blender.org/manual/en/latest/scene_layout/object/properties/instancing/verts.html
 
-In Blender 3.1, vertex meshes can be converted to a new Point Cloud object type which greatly improves render efficiency in both render time and resource requirements. See the [[Domain Attributes > Whitewater Point Clouds|Domain-Attributes-and-Data-Settings#whitewater-point-clouds]] topic for more information.
+![image](https://user-images.githubusercontent.com/4285191/216836808-f6d30b4c-eb4e-4540-a222-3a6bd1630a1b.png)
+
+### Rendering Using Point Clouds
+
+In Blender 3.1 or later, vertex meshes can be converted to a new Point Cloud object type as an alternative to instancing. Rending point clouds greatly improves render efficiency in both render time and resource requirements compared to instancing, and also improves render stability. This will allow you to render a much larger amount of whitewater particles that requires less time to render and less memory requirements compared to instancing. Another benefit of Point Clouds is that the viewport can remain responsive when there are large amounts particles.
+
+See the [[Domain Attributes > Whitewater Point Clouds|Domain-Attributes-and-Data-Settings#whitewater-point-clouds]] topic for more information.
+
+![image](https://user-images.githubusercontent.com/4285191/216837147-28d15b59-217b-44c2-9737-89420b87e27d.png)
