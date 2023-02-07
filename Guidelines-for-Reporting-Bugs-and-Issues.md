@@ -1,6 +1,6 @@
 This document will detail guidelines on how to report bugs and issues found within the **FLIP Fluids** addon. We only support versions of the addon that have been distributed on [Official Marketplaces of the FLIP Fluids Addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon).
 
-To get support for a bug or issue, a bug report must be filed to us either through the [marketplace where you have purchased the FLIP Fluids addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon), through the [GitHub Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues), or or by email at **support[at]flipfluids.com**.
+To get support for a bug or issue, a bug report must be filed to us either through the [marketplace where you have purchased the FLIP Fluids addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon), through the [GitHub Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues), through the [support form](https://flipfluids.com/support/), or by email at **support[at]flipfluids.com**.
 
 ## Guidelines
 
