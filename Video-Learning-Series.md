@@ -113,4 +113,6 @@ Visit the <a href="https://www.youtube.com/channel/BlenderPhysicsVideos">Blender
 <tr>
 <td width="45%"><a href="https://youtu.be/TK94_SvbvnQ"><b>10 tips and tricks to improve your FLIP Fluids workflow in Blender</b></a></td><td>Our favourite tips and tricks! Also available as a <a href="https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow">written article</a>.</td>
 </tr>
+<td width="45%"><a href="https://youtu.be/tZegjrdYJts"><b>Tips for Effective FLIP Fluids Support in Blender</b></a></td><td>Learn how to effectively submit support requests for the FLIP Fluid Addon and how to use the <a href="https://flipfluids.com/support/">support form</a>.</td>
+</tr>
 </table>
