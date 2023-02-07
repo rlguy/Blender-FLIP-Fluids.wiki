@@ -1,6 +1,6 @@
 This document will detail guidelines on how to request help with troubleshooting simulation and scene issues in the **FLIP Fluids** addon. We can only support versions of the addon that have been distributed on [Official Marketplaces of the FLIP Fluids Addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon). Contact us for support with scene troubleshooting if you are having trouble with a simulation setup, need guidance on simulation settings, or require advice on how to execute an idea. 
 
-To get support for scene troubleshooting issues, you must contact us through the marketplace messaging system. If you think that your scene issue is actually a bug, please [[submit a bug report|Guidelines-for-Reporting-Bugs-and-Issues]].
+To get support for scene troubleshooting issues, you may contact us through the marketplace messaging system, through the [support form](https://flipfluids.com/support/), or by email at **support[at]flipfluids.com**. If you think that your scene issue is actually a bug, please [[submit a bug report|Guidelines-for-Reporting-Bugs-and-Issues]].
 
 ## Guidelines
 
