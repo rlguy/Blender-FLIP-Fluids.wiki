@@ -248,6 +248,19 @@ However, if you are not familiar with the command line, this can be intimidating
 - [[Baking from the command line|Baking-from-the-Command-Line]]
 - [[Rendering from the command line|Rendering-from-the-Command-Line]]
 
+### Why render from the command line?
+
+There can be render instabilities in Blender that may cause crashes when rendering FLIP Fluids addon simulations. This is caused by a design issue in Blender where the viewport and render threads do not sync correctly and can cause a crash ([Issue T60094](https://developer.blender.org/T60094)). This becomes more troublesome as amount of geometry increases. This issue is the reason why the viewport needs to be locked during render to improve stability. Rendering from the command line will bypass this design issue since the viewport is no longer needed.
+
+Unfortunately this issue is outside of our control and will need to be fixed by the Blender developers. There is a [comment here](https://projects.blender.org/blender/blender-addons/issues/60094#issuecomment-39925) in the issue thread where a Blender developer mentions the design issues will need to be handled in regular development:
+
+> **From Sergey:** _Currently it's as stable as we can make it. It is indeed true that interface is better be locked, otherwise render thread might cause conflicts with the viewport (due to python handlers possibly modifying data while it's being drawn by the viewport)._  
+> _There are ways around it, but needs some design changes. Will be handled outside of the bug tracker as a regular development._
+
+This issue can be highly dependent on the system. Some artists will experience this issue frequently while others may never experience this issue. Due to this issue, we highly recommend becoming familiar with the command line rendering tools.
+
+---
+
 ![command_line_tools](https://user-images.githubusercontent.com/4285191/188994344-eea3f4f6-7b93-47fa-8155-32d84965fda5.jpg)
 
 ### Command Line Bake
