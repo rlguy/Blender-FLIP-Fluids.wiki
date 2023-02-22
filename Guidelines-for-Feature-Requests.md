@@ -1,6 +1,6 @@
 This document will detail guidelines on how to make a feature request for the **FLIP Fluids** addon. If you have an idea for a useful feature, or would like something changed within the addon, please let us know! 
 
-To make a feature request, you may contact us through the marketplace messaging systems, through the [support form](https://flipfluids.com/support/), through email at support[at]flipfluids.com, on our [Blender Artists thread](https://blenderartists.org/t/flip-fluids-addon-a-liquid-fluid-simulation-tool-for-blender/702503), or through our [Facebook](https://www.facebook.com/FLIPFluids) and [Twitter](https://twitter.com/FlipFluids).
+To make a feature request, you may contact us through the marketplace messaging systems, through the [support form](https://flipfluids.com/support/), through the [FLIP Fluids forum](http://flipfluids.com/forum/), through email at support[at]flipfluids.com, on our [Blender Artists thread](https://blenderartists.org/t/flip-fluids-addon-a-liquid-fluid-simulation-tool-for-blender/702503), or through our [Facebook](https://www.facebook.com/FLIPFluids) and [Twitter](https://twitter.com/FlipFluids).
 
 Feature requests will currently not be accepted on our [GitHub issue tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues). Please use the issue tracker only for bugs and issues.
 
