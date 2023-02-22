@@ -388,7 +388,7 @@ For the surface and whitewater display settings, refer to the FLIP Fluid Display
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Auto-Load Baked Frames</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable this option to automatically load newly baked frames as they finish simulating. I like enabling this option to see how the simulation is running while I'm sitting on my couch away from the computer.</sub></td>
+    <td align="left"  width="600px"><sub>Enable this option to automatically load newly baked frames as they finish simulating. We like enabling this option to see how the simulation is running while we're away from the computer.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Sync With CMD Bake</sub></b></td>
