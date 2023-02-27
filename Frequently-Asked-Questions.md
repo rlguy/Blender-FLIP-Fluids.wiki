@@ -46,7 +46,8 @@ Before updating to a new version, you must first uninstall the previous version.
 4. Install new version
 5. Restart Blender
 
-For detailed instructions on how to install or uninstall the addon, see: [[Addon Installation and Uninstallation|Addon-Installation-and-Uninstallation]].
+- For detailed instructions on how to install or uninstall the addon, see: [[Addon Installation and Uninstallation|Addon-Installation-and-Uninstallation]].
+- For how to download new versions of the FLIP Fluids addon, see the [Official Marketplaces FAQ: How do I download the FLIP Fluids addon product files?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files)
 
 ***
 
