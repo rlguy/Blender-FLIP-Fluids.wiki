@@ -1,4 +1,4 @@
-The purpose of this page is to provide responses to questions that we are frequently asked.
+The purpose of this page is to provide responses to questions that we are frequently asked. Information on issues related to scene trouble shooting may also be found in this documentation page: [[Scene Troubleshooting|Scene-Troubleshooting]].
 
 - [Where can I buy the FLIP Fluids addon?](Frequently-Asked-Questions#where-can-i-buy-the-flip-fluids-addon)
 - [How do I download the FLIP Fluids addon?](Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-product-files)
