@@ -1,4 +1,4 @@
-This document will detail common scene and simulation problems and how they can be resolved.
+This document will detail common scene and simulation problems and how they can be resolved. Related information may also be found in this documentation page: [[Frequently Asked Questions|Frequently-Asked-Questions]].
 
 * [[Simulation baking is taking too long to compute!|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]]
 * [[Thin obstacles, leaking fluid|Scene-Troubleshooting#thin-obstacles-leaking-fluid]]
