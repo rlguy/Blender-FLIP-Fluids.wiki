@@ -155,6 +155,17 @@ It is a good workflow to mix in a few medium resolution tests to make sure your 
 
 Related topic: Working with fluid simulations can require some iteration and testing. Check out these [[tips on how to optimize your simulation setup|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]] so you can iterate on your effects quickly.
 
+#### Side effects of changing simulation accuracy
+
+Changes in simulation accuracy or changes in the frequency of simulation calculations can cause side effects in other simulation settings:
+
+- Increasing  simulation accuracy: 
+    - Generally results in a higher amount of viscosity experienced. See: [[Side effects that affect viscosity|Domain-World-Settings#side-effects-that-affect-viscosity]].
+    - Generally results in a higher amount of friction experienced: See: [[Side effects that affect friction|Domain-World-Settings#side-effects-that-affect-friction]].
+- Increasing calculation frequency:
+    - Generally results in a higher amount of sheeting strength experienced. See: [[Side effects that affect sheeting|Domain-World-Settings#side-effects-that-affect-sheeting]].
+    - Can result in less whitewater generation. See: [[Side effects that affect whitewater emission|Domain-Whitewater-Settings#side-effects-that-affect-whitewater-emission]].
+
 ---
 
 ### Fast moving fluid disappears from simulation
