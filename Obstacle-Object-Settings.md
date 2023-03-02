@@ -48,7 +48,7 @@ Obstacle object settings can be viewed in the _Physics Properties_ by selecting 
   <tr>
     <td align="right" width="200"><b><sub>Friction</sub></b></td>
     <td align="left"  width="600px"><sub>The amount of friction between the fluid and the surface of the obstacle.<br>
-    <b>NOTE: Other simulation settings may have side effects that affect amount of friction on an obstacle. For more information, see <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#side-effects-that-affect-friction">Domain World > Friction > Side effects that affect friction</a>.</b></sub></td>
+    <b>NOTE:</b> Other simulation settings may have side effects that affect amount of friction on an obstacle. For more information, see <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#side-effects-that-affect-friction">Domain World > Friction > Side effects that affect friction</a>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Whitewater Influence</sub></b></td>
