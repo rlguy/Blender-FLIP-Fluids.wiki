@@ -11,6 +11,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Inflow will not fill up a tank when submerged|Scene-Troubleshooting#inflow-will-not-fill-up-a-tank-when-submerged]]
 * [[Small inflow not emitting fluid (low resolution simulation)|Scene-Troubleshooting#small-inflow-not-emitting-fluid-low-resolution-simulation]]
 * [[Mesh banding artifacts against curved obstacles|Scene-Troubleshooting#mesh-banding-artifacts-against-curved-obstacles]]
+* [[Fluid behaviour changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]]
 * [[Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]]
 * [[Fast moving fluid disappears from simulation|Scene-Troubleshooting#fast-moving-fluid-disappears-from-simulation]]
 * [[Simulator does not continue baking after increasing frame range|Scene-Troubleshooting#simulator-does-not-continue-baking-after-increasing-frame-range]]
@@ -130,17 +131,29 @@ The mesh generator uses a grid to convert particles to a triangle mesh. When thi
 
 ---
 
+### Fluid behaviour changes when changing Frame Rate, Speed, or Substeps
+
+The simulation **[[Frame Rate|Domain-Simulation-Settings#frame-rate-and-time-settings]]**, **[[Speed or Timescale|Domain-Simulation-Settings#frame-rate-and-time-settings]]**, and **[[Substeps|Domain-Advanced-Settings#frame-substeps]]** are values that affect how often the simulator performs physics calculations. Changes in these values will affect the accuracy of the simulation, which can result in different simulation results between values.
+
+The following changes will result in more frequent calculations, which will increase the accuracy of the simulation:
+
+- Increasing **Frame Rate**
+- Decreasing **Speed**
+- Increasing **Substeps**
+
+For more information, see the topic below, [[Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]].
+
 ### Fluid behaviour changes when increasing resolution
 
-Do your simulation results drastically change after increasing resolution? Unfortunately, this is caused by the nature of how fluid simulations (and many other types of simulations) are calculated. Increasing the accuracy of a simulation can affect the outcome, so this is something to keep in mind when working with simulations. Resolution is not the only factor that affects the accuracy of the simulation. The simulation frame rate and simulation substeps ([What are substeps?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other)) which are settings that change how often the simulation performs simulation calculations will also affect accuracy.
+Do your simulation results drastically change after increasing resolution? Unfortunately, this is caused by the nature of how fluid simulations (and many other types of simulations) are calculated. Increasing the accuracy of a simulation can affect the outcome, so this is something to keep in mind when working with simulations. 
+
+Resolution is not the only factor that affects the accuracy of the simulation. The simulation frame rate, speed, and substeps ([What are substeps?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other)) which are settings that change how often the simulation performs simulation calculations will also affect accuracy.
 
 Increasing resolution increases the level of physics detail and accuracy, and as accuracy is increased in the simulation, you may find that new splashes form, or that the improved physics detail alters the trajectory of a splash. How drastically a simulation changes can depend on what kind of effect your are simulating. In general, simulations with large thin splashes will change more drastically compared to simulations that involve the motion of large volumes of fluid.
 
 It is a good workflow to mix in a few medium resolution tests to make sure your simulation is behaving to your liking before simulating the final result. Keep in mind that just doubling the resolution of a simulation results in over 8x the amount of calculations, which increases simulation accuracy by quite a bit. Running a very low resolution simulation as a preview, then going straight to a final high resolution quality simulation can leave you wondering why the simulation has changed so much. 
 
-Increasing resolution isn't the only setting that affects simulation accuracy. You may also experience different results when increasing the number of substeps ([[What are substeps?|Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other]]) or when increasing framerate.
-
-Working with fluid simulations can require some iteration and testing. Check out these [[tips on how to optimize your simulation setup|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]] so you can iterate on your effects quickly.
+Related topic: Working with fluid simulations can require some iteration and testing. Check out these [[tips on how to optimize your simulation setup|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]] so you can iterate on your effects quickly.
 
 ---
 
