@@ -149,7 +149,7 @@ In general, more substeps during a frame increases simulation accuracy. The **Mi
 
 ### Substep Side Effects
 
-Changing the simulation substeps settings between simulations can cause side effects that affect the simulation result. Changes in these settings will affect the frequency of physics calculations which affect the accuracy of the simulation.
+Changing the simulation substep settings between simulations can cause side effects that affect the simulation result. Changes in these settings will affect the frequency of physics calculations which affect the accuracy of the simulation.
 
 The number of substeps run in order to keep the simulation stable is dynamic based on the simulation settings and set up. Due to this fact, other simulation settings can affect the number of substeps that are computed during a frame. Increased resolution, increased surface tension, and faster moving fluid (either through natural motion or emission velocity of fluid/inflow sources) can increase the number of substeps.
 
