@@ -49,7 +49,7 @@ When any FLIP Fluid objects have the _Export Animated Mesh_ option enabled, the 
 
 ### Low CPU usage
 
-Refer to this topic on CPU usage and performance information: [[FAQ: My CPU is running under 100% usage while simulating. Is this normal?|Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]].
+Refer to this topic on CPU usage and performance information: [[FAQ: My CPU is running under 100% usage while simulating. Is this normal?|Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]]
 
 ---
 
