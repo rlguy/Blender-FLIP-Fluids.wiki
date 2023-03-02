@@ -234,17 +234,19 @@ The most stable way to render large simulations is to render from the command li
 
 ### Blender crashes frequently while baking a simulation
 
+**_This issue has been fixed (~January 2023) and is no longer an issue when using the latest NVIDIA GeForce RTX Game Ready Driver._** If you are experiencing frequent baking crashes, this may be caused by a currently unknown issue. Please contacts us at support[at]flipfluids.com.
+
 #### Symptoms
 
-- Frequent baking crashes closing Blender, typically within a few frames of beginning or resuming a simulation.
-- Issue began appearing in October 2022 or early November 2022.
-- System containing a NVIDIA GeForce RTX series video card.
-- Issue occurs on all versions of Blender and the FLIP Fluids addon.
-- Issue occurs in all Blend files: older files, newly created files, example files.
+- ~Frequent baking crashes closing Blender, typically within a few frames of beginning or resuming a simulation.~
+- ~Issue began appearing in October 2022 or early November 2022.~
+- ~System containing a NVIDIA GeForce RTX series video card.~
+- ~Issue occurs on all versions of Blender and the FLIP Fluids addon.~
+- ~Issue occurs in all Blend files: older files, newly created files, example files.~
 
-This issue may be caused by a NVIDIA GeForce RTX "Game Ready Driver" compatibility issue that can cause frequent Blender crashes. The fix for this issue is to update your NVIDIA GeForce RTX drivers to the "Studio Driver" version: https://www.nvidia.com/en-us/geforce/drivers/
+~This issue may be caused by a NVIDIA GeForce RTX "Game Ready Driver" compatibility issue that can cause frequent Blender crashes. The fix for this issue is to update your NVIDIA GeForce RTX drivers to the "Studio Driver" version: https://www.nvidia.com/en-us/geforce/drivers/~
 
-See [issue #599](https://github.com/rlguy/Blender-FLIP-Fluids/issues/599) for more information.
+~See [issue #599](https://github.com/rlguy/Blender-FLIP-Fluids/issues/599) for more information.~
 
 ---
 
