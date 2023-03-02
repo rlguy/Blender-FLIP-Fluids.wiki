@@ -5,6 +5,7 @@ Video Guides: **[Part A: Mastering Foam](https://youtu.be/RLPPS_w8Bjo) | [Part B
 - [Parameters](#parameters)
   * [Whitewater Particles](#whitewater-particles)
   * [Whitewater Emission Settings](#whitewater-emission-settings)
+    + [Side effects that affect whitewater emission](#side-effects-that-affect-whitewater-emission)
   * [Whitewater Particle Settings](#whitewater-particle-settings)
     + [Foam](#foam)
     + [Bubble](#bubble)
@@ -125,6 +126,18 @@ Video Guides: **[Part A: Mastering Foam](https://youtu.be/RLPPS_w8Bjo) | [Part B
     <td align="left"  width="600px"><sub>Allow whitewater emitters to generate dust near the domain floor.</sub></td>
   </tr>
 </table>
+
+### Side effects that affect whitewater emission
+
+There are other simulation settings and set ups that can cause side effects and affect the amount of whitewater generated. Specifically, settings that affect the frequency of physics calculations such as simulation resolution, frame rate, and speed/timescale can affect whitewater generation. It is possible that changes in settings that increase the frequency of simulation calculation can result in less whitewater being generated.
+
+For more information on settings that affect simulation behaviour, see this topic: [[Scene Troubleshooting: Fluid behaviour changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
+
+**Explanation:** Whitewater generation works by scattering emitters throughout the fluid in areas where whitewater is likely to be generated, such as in areas of high turbulence or at wavecrests. Each emitter is calculated to emit particles at a certain rate in particles per second based on the emission rates, fluid speed, turbulence, and sharpness of wavecrests. The minimum number of particles that an emitter can generate during a single simulation substep is one particle. 
+
+It is possible that a change in settings that results more frequent substeps can cause emitters no longer generating particles ([[What are substeps?|Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other]]). For example, if an emitter regularly generates 1 particle/substep at the current settings, a change that doubles the number of substeps will now generate 0.5 particles/substep which rounds down to 0, or no particles emitted.
+
+**Solution:** If this is an issue, this may indicate that the current whitewater emission settings are not optimal for this set up. The solution is to increase the amount of whitewater generation either by increasing _Wavecrest/Turbulence Emission Rates_ or by Lowering the __Min/Max Energy Speed_ thresholds. For more information on these solutions, see this topic: [[Scene Troubleshooting: Simulation not generating enough whitewater|Scene-Troubleshooting#simulation-not-generating-enough-whitewater-foambubblespray]].
 
 ## Whitewater Particle Settings
 
