@@ -7,7 +7,7 @@ This page documents the domain settings for the **FLIP Fluid Advanced** panel. A
   * [Multithreading Settings](#multithreading-settings)
   * [Warnings and Errors](#warnings-and-errors)
 - [What are substeps, and how do the min, max, and CFL parameters relate to each other?](#what-are-substeps--and-how-do-the-min--max--and-cfl-parameters-relate-to-each-other)
-  * [Substeps Side Effects](#substeps-side-effects)
+  * [Substep Side Effects](#substep-side-effects)
 - [FLIP vs APIC](#flip-vs-apic)
   * [Fountain Comparison](#fountain-comparison)
   * [Vortex Ring Comparison](#vortex-ring-comparison)
@@ -147,7 +147,7 @@ In general, more substeps during a frame increases simulation accuracy. The **Mi
 - The **CFL Number** (which is short for Courant–Friedrichs–Lewy condition number and is a common parameter in simulation) is a constraint on how the simulator figures out how many substeps to take during a frame. This number is the maximum number of voxels that a particle can travel in a single substep. So if the CFL is set to two, the simulator will perform enough substeps so that the fastest moving particle travels no more than two voxels during a single substep. 
     - **Tip**: for large scale simulations, such as oceans, beaches, or other slow moving bodies of water, you can often get away with a higher CFL number such as 10 or 15 without affecting results. This can greatly improve simulation baking time, and even double or triple the speed in high resolution simulations. However, if you have thin obstacles or very quick moving obstacles, this may affect accuracy or [[result in leakage|Scene-Troubleshooting#thin-obstacles-leaking-fluid]]. A thick obstacle, such as a ship's hull moving through the water is a good situation for increasing the CFL number.
 
-### Substeps Side Effects
+### Substep Side Effects
 
 Changing the simulation substeps settings between simulations can cause side effects that affect the simulation result. Changes in these settings will affect the frequency of physics calculations which affect the accuracy of the simulation.
 
