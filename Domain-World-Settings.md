@@ -14,8 +14,10 @@ This page documents the domain settings for the **FLIP Fluid World** panel. The 
       - [Complex Force Fields](#complex-force-fields)
 - [Viscosity](#viscosity)
   * [Variable Viscosity Notes](#variable-viscosity-notes)
+  * [Side effects that affect viscosity](#side-effects-that-affect-viscosity)
 - [Surface Tension](#surface-tension)
 - [Sheeting Effects](#sheeting-effects)
+  * [Side effects that affect sheeting](#side-effects-that-affect-sheeting)
 - [Boundary Friction](#boundary-friction)
   * [Side effects that affect friction](#side-effects-that-affect-friction)
 
@@ -180,6 +182,10 @@ Viscosity in this simulator is a value that controls the liquid's resistance to 
 - See the [[Stats > Additional Solver Notes|Domain-Stats-Settings#additional-solver-notes]] topic for more information and how to diagnose and resolve issues related to solver stress and solver failures.
 - ![image](https://user-images.githubusercontent.com/4285191/189212430-77e6152c-33a2-4bc6-ade4-d46f0f6f6a6b.png)
 
+## Side effects that affect viscosity
+
+There are other simulation settings that can affect the amount of viscosity during a simulation. In general, settings that increase simulation accuracy such as resolution, frame rate, speed/timescale, and substeps will result in more viscosity experienced compared to lower accuracy simulations. For more information on settings that affect simulation accuracy, see this topic: [[Scene Troubleshooting: Fluid behaviour changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
+
 # Surface Tension
 
 Surface Tension in this simulator is a property of the liquid and simulates the natural cohesion of surface molecules that cause fluids to form into beads, drip, and add an elastic look to splashes. Depending the the type of liquid, surface tension can be an important property of the liquid for realism and often works well in combination with low viscosity liquids.
@@ -230,6 +236,10 @@ The Sheeting Effects feature fills in gaps between fluid particles to help prese
 <b><i>TIP:</i></b> Using a thickness that is too low may reduce how well the simulator is able to fill in gaps. Values less than <b>0.05</b> are not recommended.</sub></td>
   </tr>
 </table>
+
+## Side effects that affect sheeting
+
+There are other simulation settings that can affect the amount of sheeting during a simulation. In general, settings that can increase the frequency of simulation calculations such as resolution, frame rate, speed/timescale, and substeps will result in higher sheeting strength experienced compared to simulations running at a lower frequency of calculations. For more information on settings that affect the frequency of simulation calculations, see this topic: [[Scene Troubleshooting: Fluid behaviour changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
 
 # Boundary Friction
 
