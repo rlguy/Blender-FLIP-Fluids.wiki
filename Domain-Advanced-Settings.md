@@ -24,6 +24,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 See the [[What are substeps?|Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other]] topic for a more detailed explanation on these settings.
 
+**Tip:** The number of simulation substeps that the simulator ran during a frame can be viewed in the [[Domain Stats > Frame Info panel|Domain-Stats-Settings#frame-info]].
+
 ![image](https://user-images.githubusercontent.com/4285191/189232057-9b55af82-5c1b-4a36-a7f3-c17d969cbb25.png)
 
 <table>
@@ -135,7 +137,7 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
 
 ## What are substeps, and how do the min, max, and CFL parameters relate to each other?
 
-Substeps are the number of times that the fluid solver will perform calculations during a frame. Sometimes the fluid solver will only require one substep during a frame. Sometimes multiple substeps will be needed in order to keep the simulation accurate and stable.
+Substeps are the number of times that the fluid solver will perform calculations during a frame. Sometimes the fluid solver will only require one substep during a frame. Sometimes multiple substeps will be needed in order to keep the simulation accurate and stable. The number of simulation substeps that the simulator ran during a frame can be viewed in the [[Domain Stats > Frame Info panel|Domain-Stats-Settings#frame-info]].
 
 The number of substeps that the simulator runs is dynamic and the simulator will automatically determine how many substeps to calculate during a frame in order to keep the simulation stable. The number of substeps required is based on the velocity of the fluid, the density of the simulation grid, and the amount of surface tension. The faster the fluid particles, the more substeps the simulator will take. The more surface tension int he simulation, the more substeps the simulator will take in order to keep the fluid stable. 
 
