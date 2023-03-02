@@ -178,6 +178,10 @@ Setting a correct frame rate ensures that your rendered simulation will run at t
   </tr>
 </table>
 
+### Frame Rate and Time Settings Side Effects
+
+Changing the simulation frame rate and speed settings between simulations can cause side effects that affect the simulation result. Changes in these settings will affect the frequency of physics calculations which affect the accuracy of the simulation. For more information, see this topic: [[Scene Troubleshooting: Fluid behaviour changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
+
 ## More Bake Settings
 
 This section will describe the settings under the expandable **More Bake Settings** section.
