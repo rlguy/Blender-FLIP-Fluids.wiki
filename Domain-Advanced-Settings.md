@@ -5,8 +5,9 @@ This page documents the domain settings for the **FLIP Fluid Advanced** panel. A
   * [Simulation Method](#simulation-method)
   * [Simulation Stability](#simulation-stability)
   * [Multithreading Settings](#multithreading-settings)
-  * [Warnings and Errors:](#warnings-and-errors-)
-- [What are substeps, and how do the min, max, and CFL parameters relate to each other?](#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other)
+  * [Warnings and Errors](#warnings-and-errors)
+- [What are substeps, and how do the min, max, and CFL parameters relate to each other?](#what-are-substeps--and-how-do-the-min--max--and-cfl-parameters-relate-to-each-other)
+  * [Substeps Side Effects](#substeps-side-effects)
 - [FLIP vs APIC](#flip-vs-apic)
   * [Fountain Comparison](#fountain-comparison)
   * [Vortex Ring Comparison](#vortex-ring-comparison)
@@ -120,7 +121,7 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
 - [[My CPU is running under 100% usage while simulating. Is this normal?|Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]]
 - [[What CPU works best with the FLIP Fluids simulator?|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#what-cpu-works-best-with-the-flip-fluids-simulator]]
 
-### Warnings and Errors:
+### Warnings and Errors
 
 ![image](https://user-images.githubusercontent.com/4285191/189232276-befb41b8-e51f-4809-bccb-f1a67983cf3c.png)
 
@@ -136,13 +137,23 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
 
 Substeps are the number of times that the fluid solver will perform calculations during a frame. Sometimes the fluid solver will only require one substep during a frame. Sometimes multiple substeps will be needed in order to keep the simulation accurate and stable.
 
-The simulator automatically figures out how many substeps to calculate during a frame. The number of substeps required is based on the velocity of the fluid and the density of the simulation grid. The faster the fluid particles, the more substeps the simulator will take. The simulator calculates the fluid physics equations on a grid and if fluid particles are moving fast, they will be traveling over multiple voxels during a frame. The voxels that the particles travel over are 'skipped' in calculations and this is what leads to decreased accuracy. The skipped voxels could have important data that would  have altered the trajectory of the particle, such as velocity data telling the particle to move away from an obstacle instead of passing through it. Taking more substeps leads to particles skipping less voxels and also leads to more consistent physics.
+The number of substeps that the simulator runs is dynamic and the simulator will automatically determine how many substeps to calculate during a frame in order to keep the simulation stable. The number of substeps required is based on the velocity of the fluid, the density of the simulation grid, and the amount of surface tension. The faster the fluid particles, the more substeps the simulator will take. The more surface tension int he simulation, the more substeps the simulator will take in order to keep the fluid stable. 
+
+The simulator calculates the fluid physics equations on a grid and if fluid particles are moving fast, they will be traveling over multiple voxels during a frame. The voxels that the particles travel over are 'skipped' in calculations and this is what leads to decreased accuracy. The skipped voxels could have important data that would have altered the trajectory of the particle, such as velocity data telling the particle to move away from an obstacle instead of passing through it. Taking more substeps leads to particles skipping less voxels and also leads to more consistent physics.
 
 In general, more substeps during a frame increases simulation accuracy. The **Min Substeps** and **Max Substeps** parameters are guidelines for the simulator on the range of substeps it should take during a frame. 
 - The **Min Substeps** parameter is like a minimum threshold of accuracy that will force the simulator to take at least this many substeps during a frame.
 - The **Max Substeps** parameter sets the limit for how many substeps the simulator is allowed to take during a frame. If some fluid particles are moving fast enough so that the required number of substeps exceeds this parameter, the simulator will remove these particles from the simulation. The reason for having this parameter is to prevent simulation 'blow ups' in extreme cases. There is a chance that a particle may become unstable and take on an extremely high velocity. This could cause the simulator to require a very large number of substeps during a frame, blowing up the baking time. There is also a chance this particle could affect the data of other particles leading to a chain reaction. Having a limit for the number of substeps will eliminate this unstable particle before it can cause any trouble.
 - The **CFL Number** (which is short for Courant–Friedrichs–Lewy condition number and is a common parameter in simulation) is a constraint on how the simulator figures out how many substeps to take during a frame. This number is the maximum number of voxels that a particle can travel in a single substep. So if the CFL is set to two, the simulator will perform enough substeps so that the fastest moving particle travels no more than two voxels during a single substep. 
     - **Tip**: for large scale simulations, such as oceans, beaches, or other slow moving bodies of water, you can often get away with a higher CFL number such as 10 or 15 without affecting results. This can greatly improve simulation baking time, and even double or triple the speed in high resolution simulations. However, if you have thin obstacles or very quick moving obstacles, this may affect accuracy or [[result in leakage|Scene-Troubleshooting#thin-obstacles-leaking-fluid]]. A thick obstacle, such as a ship's hull moving through the water is a good situation for increasing the CFL number.
+
+### Substeps Side Effects
+
+Changing the simulation substeps settings between simulations can cause side effects that affect the simulation result. Changes in these settings will affect the frequency of physics calculations which affect the accuracy of the simulation.
+
+The number of substeps run in order to keep the simulation stable is dynamic based on the simulation settings and set up. Due to this fact, other simulation settings can affect the number of substeps that are computed during a frame. Increased resolution, increased surface tension, and faster moving fluid (either through natural motion or emission velocity of fluid/inflow sources) can increase the number of substeps.
+
+For more information, see this topic: [Scene Troubleshooting: Fluid behaviour changes when changing Frame Rate, Speed, or Substeps](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps).
 
 ## FLIP vs APIC
 
