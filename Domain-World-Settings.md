@@ -17,6 +17,7 @@ This page documents the domain settings for the **FLIP Fluid World** panel. The 
 - [Surface Tension](#surface-tension)
 - [Sheeting Effects](#sheeting-effects)
 - [Boundary Friction](#boundary-friction)
+  * [Side effects that affect friction](#side-effects-that-affect-friction)
 
 # World Size
 
@@ -242,3 +243,7 @@ This parameter controls the amount of friction on the boundary walls. Friction v
     <td align="left"  width="600px"><sub>Amount of friction on the domain boundary walls.</sub></td>
   </tr>
 </table>
+
+## Side effects that affect friction
+
+There are other simulation settings that can affect the amount of friction during a simulation. In general, settings that increase simulation accuracy such as resolution, frame rate, speed/timescale, and substeps will result in more friction experienced compared to lower accuracy simulations. For more information on settings that affect simulation accuracy, see this topic: [[Scene Troubleshooting: Fluid behaviour changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
