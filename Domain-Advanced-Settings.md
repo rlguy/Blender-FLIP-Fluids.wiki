@@ -6,7 +6,7 @@ This page documents the domain settings for the **FLIP Fluid Advanced** panel. A
   * [Simulation Stability](#simulation-stability)
   * [Multithreading Settings](#multithreading-settings)
   * [Warnings and Errors](#warnings-and-errors)
-- [What are substeps, and how do the min, max, and CFL parameters relate to each other?](#what-are-substeps--and-how-do-the-min--max--and-cfl-parameters-relate-to-each-other)
+- [What are substeps, and how do the min, max, and CFL parameters relate to each other?](#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other)
   * [Substep Side Effects](#substep-side-effects)
 - [FLIP vs APIC](#flip-vs-apic)
   * [Fountain Comparison](#fountain-comparison)
