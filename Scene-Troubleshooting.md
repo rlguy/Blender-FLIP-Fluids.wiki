@@ -1,6 +1,7 @@
 This document will detail common scene and simulation problems and how they can be resolved. Related information may also be found in this documentation page: [[Frequently Asked Questions|Frequently-Asked-Questions]].
 
 * [[Simulation baking is taking too long to compute!|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]]
+* [[Low CPU usage|Scene-Troubleshooting#low-cpu-usage]]
 * [[Thin obstacles, leaking fluid|Scene-Troubleshooting#thin-obstacles-leaking-fluid]]
 * [[Thick obstacles, leaking fluid, unexpected behaviour|Scene-Troubleshooting#thick-obstacles-leaking-fluid-unexpected-behaviour]]
 * [[Large domain with a high resolution takes a long time to bake|Scene-Troubleshooting#large-domain-with-a-high-resolution-takes-a-long-time-to-bake]]
@@ -43,6 +44,12 @@ When any FLIP Fluid objects have the _Export Animated Mesh_ option enabled, the 
 - Do your animated objects contain a lot of geometry? Excessive geometry can take more time to export. If your exported mesh sizes are a few megabytes each frame, this can really add up and take a long time to export! **Tip:** you can view detailed info on the export size and progress by enabling the [[Display Console Output (Debug panel)|Domain-Debug-Settings#misc-debug-settings]] option and opening the Blender System Console. This window can be opened on Windows with **Blender > Window > Toggle System Console** or on MacOS/Linux by launching Blender from the command line.
 - Don't want to take the time to re-export when starting a new bake? If your animated object has already been exported and the motion hasn't changed, you can skip re-exporting this object by enabling the [[Skip animated mesh re-export|Domain-Simulation-Settings#settings-and-mesh-export]] option for the object.
 - Is playback slow in your scene? To export animated meshes, Blender needs to evaluate and playback each frame using the rendered quality in order to fully evaluate the object meshes. If you have other baked data or objects in your scene that take a long time to evaluate, disabling these objects from loading (such as by disabling modifiers) will speed up playback, and thus will speed up animated mesh export.
+
+---
+
+### Low CPU usage
+
+Refer to this topic on CPU usage and performance information: [[FAQ: My CPU is running under 100% usage while simulating. Is this normal?|Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]].
 
 ---
 
