@@ -99,7 +99,7 @@ The resolution settings define how the domain grid is divided into voxels. These
 
 ### Resolution Side Effects
 
-Changing the simulation resolution can cause side effects that affect the simulation result. Changes in resolution will affect the level detail and accuracy of the physics calculations which can affect the result of the simulation. Changes in resolution can also affect the number of simulation substeps required which also affects calculation frequency and accuracy. For more information, see this topic: [[Scene Troubleshooting: Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]].
+Changing the simulation resolution can cause side effects that affect the simulation result. Changes in resolution will affect the level detail and accuracy of the physics calculations which can affect the result of the simulation. Changes in resolution can also affect the number of [[simulation substeps|Domain-Advanced-Settings#frame-substeps]] required which also affects calculation frequency and accuracy. For more information, see this topic: [[Scene Troubleshooting: Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]].
 
 ### Upscaling a simulation to a higher resolution
 
