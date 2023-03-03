@@ -581,9 +581,10 @@ The following four example scenes were used during the beta to test performance 
 A basic fluid simulation scene. Water cascades over a series of obstacles before flooding the base of the water feature.<br><br>
 <table>
 <tr><th><sub>Resolution</sub></th><th><sub>100</sub></th><th><sub>200</sub></th><th><sub>300</sub></th><th><sub>400</sub></th></tr>
-<tr><th><sub>Bake Time</sub></th><td><sub>8m</sub></td><td><sub>52m</sub></td><td><sub>3h59m</sub></td><td><sub>10h24m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>8m</sub></td><td><sub>52m</sub></td><td><sub>3h59m</sub></td><td><sub>10h24m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>5m</sub></td><td><sub>20m</sub></td><td><sub>1h10m</sub></td><td><sub>4h01m</sub></td></tr>
 <tr><th><sub>Mesh Size</sub></th><td><sub>2.0 GB</sub></td><td><sub>6.3 GB</sub></td><td><sub>15.8 GB</sub></td><td><sub>26.6 GB</sub></td></tr>
-<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 @ 3.60GHz CPU<br> GTX 1070 8GB GPU</i></sub></sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
 </table>
 
 </sub></td>
@@ -602,9 +603,10 @@ An invisible box tumbles over pillar supports while an inflow fills it with wate
 
 <table>
 <tr><th><sub>Resolution</sub></th><th><sub>100</sub></th><th><sub>200</sub></th><th><sub>300</sub></th><th><sub>400</sub></th></tr>
-<tr><th><sub>Bake Time</sub></th><td><sub>9m</sub></td><td><sub>47m</sub></td><td><sub>3h02m</sub></td><td><sub>7h32m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>9m</sub></td><td><sub>47m</sub></td><td><sub>3h02m</sub></td><td><sub>7h32m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>5m</sub></td><td><sub>13m</sub></td><td><sub>44m</sub></td><td><sub>1h38m</sub></td></tr>
 <tr><th><sub>Mesh Size</sub></th><td><sub>1.2 GB</sub></td><td><sub>5.5 GB</sub></td><td><sub>14.5 GB</sub></td><td><sub>31.4 GB</sub></td></tr>
-<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 @ 3.60GHz CPU<br> GTX 1070 8GB GPU</i></sub></sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
 </table>
 
 </sub></td>
@@ -623,9 +625,10 @@ A sticky grid drapes over a set of floating orbs. The orbs drop to the ground an
 
 <table>
 <tr><th><sub>Resolution</sub></th><th><sub>65</sub></th><th><sub>100</sub></th><th><sub>150</sub></th><th><sub>200</sub></th></tr>
-<tr><th><sub>Bake Time</sub></th><td><sub>18m</sub></td><td><sub>48m</sub></td><td><sub>2h31m</sub></td><td><sub>5h44m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>18m</sub></td><td><sub>48m</sub></td><td><sub>2h31m</sub></td><td><sub>5h44m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>13m</sub></td><td><sub>27m</sub></td><td><sub>1h01m</sub></td><td><sub>2h32m</sub></td></tr>
 <tr><th><sub>Mesh Size</sub></th><td><sub>5.4 GB</sub></td><td><sub>11.6 GB</sub></td><td><sub>25.2 GB</sub></td><td><sub>45.0 GB</sub></td></tr>
-<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 @ 3.60GHz CPU<br>  GTX 1070 8GB GPU</i></sub></sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
 </table>
 
 </sub></td>
@@ -645,9 +648,10 @@ A massive wave splashes against a lighthouse. This scene will stress test the si
 
 <table>
 <tr><th><sub>Resolution</sub></th><th><sub>125</sub></th><th><sub>250</sub></th><th><sub>375</sub></th><th><sub>500</sub></th></tr>
-<tr><th><sub>Bake Time</sub></th><td><sub>21m</sub></td><td><sub>2h29m</sub></td><td><sub>9h05m</sub></td><td><sub>27h02m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>21m</sub></td><td><sub>2h29m</sub></td><td><sub>9h05m</sub></td><td><sub>27h02m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>7m</sub></td><td><sub>42m</sub></td><td><sub>2h24m</sub></td><td><sub>7h31m</sub></td></tr>
 <tr><th><sub>Mesh Size</sub></th><td><sub>9.4 GB</sub></td><td><sub>42.3 GB</sub></td><td><sub>68.8 GB</sub></td><td><sub>104.3 GB</sub></td></tr>
-<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 @ 3.60GHz CPU<br>GTX 1070 8GB GPU</i></sub></sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
 </table>
 
 </sub></td>
