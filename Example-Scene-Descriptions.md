@@ -181,8 +181,13 @@ All force field example scenes contain detailed notes about the simulation setup
 
 In this example scene, a repelling point force is used to agitate the shape of a rhino. A volume force is used to mold fluid into the shape of the rhino.<br>
 
-Estimated bake time: 41m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 150.<br><br>
-Estimated cache size: 1.00 GB.<br>
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>160</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222817857-bac9488f-8258-471a-b341-58001f780297.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>41m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>15m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>1.8GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -199,7 +204,13 @@ Estimated cache size: 1.00 GB.<br>
 
 In this example scene, a surface force is used to attract fluid to flow along the side of a Möbius Strip, a one sided object with non-manifold geometry.<br>
 
-Estimated bake time: 28m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 120.<br><br>
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>120</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222818490-0b65e629-db79-476c-9113-fd7d6e7d8434.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>28m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>7m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>1.0GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -216,8 +227,14 @@ Estimated bake time: 28m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution
 
 Getting fluid to effectively stick to a moving object can be difficult in fluid simulation. In this example scene, an attractive surface force is used to aid in fluid adhesion against animated obstacle.<br>
 
-Estimated bake time: 23m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 140.<br><br>
-Estimated cache size: 622 MB.<br>
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>140</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222820639-b835757d-e596-4f41-b037-65b8cb9875f6.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>23m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>8m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>0.65GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
+
 
 </sub></td>
 <td width="60%" valign="top">
@@ -234,8 +251,13 @@ Estimated cache size: 622 MB.<br>
 
 In this example scene, a surface force is used to align the direction of gravity to a curved triangle surface to create a warped section of an ocean.<br>
 
-Estimated bake time: 4h02m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 400.<br><br>
-Estimated cache size: 28.3 GB.<br>
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>400</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222819361-5ff2b465-4a64-48fe-ab27-9cbe02cdf303.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>4h02m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>1h10m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>28.3GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -252,7 +274,13 @@ Estimated cache size: 28.3 GB.<br>
 
 [Fluid Control Objects](https://docs.blender.org/manual/en/2.79/physics/fluid/types/control.html) were a feature in the older Blender Elbeem simulator that could be used to create 3D fluid shapes. Since Blender 2.82+, this feature has been removed. Our FLIP Fluids volume force can be used to mimic and improve on the older control object feature. In this example scene, an animated volume force is used to mold the fluid into the shape of Blender's Suzanne Monkey model rising out of a pool of liquid.<br>
 
-Estimated bake time: 28m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 100.<br><br>
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>100</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222819851-3c91b831-12b5-4fe2-ab32-072dc4597b6b.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>28m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>8m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>1.8GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -269,8 +297,13 @@ Estimated bake time: 28m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution
 
 In this example scene, an animated character is used as a volume force to create a powerful fluid monster. This scene uses EEVEE for a quick render.<br>
 
-Estimated bake time: 10h20m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 450.<br><br>
-Estimated cache size: 50.8 GB.<br>
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>450</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222820359-0f4ba93d-315c-4420-9a04-313997bf808e.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>10h20m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>3h20m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>50.8GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -287,8 +320,13 @@ Estimated cache size: 50.8 GB.<br>
 
 In this example scene, a curve guided force field is used to direct fluid to flow along and spin around a Bézier Curve object.<br>
 
-Estimated bake time: 17m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 250.<br><br>
-Estimated cache size: 875 MB.<br>
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>250</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222820773-32ce108a-b04a-424b-8ff1-626bb8d0a9b6.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>17m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>3m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>0.80GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -309,8 +347,13 @@ In this example scene, a pool of splashy fluid grows into the shape of a cornere
 
 As a whole, this simulation setup is more complex than our other example scenes, containing many keyframes, moving parts, and multiple force fields, but when broken down into parts it is actually not all the complicated and just use the fundamentals displayed in our other force field scenes.<br>
 
-Estimated bake time: 10h10m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 418.<br><br>
-Estimated cache size: 96.20 GB.<br>
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>418</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222820893-331812df-4fc4-4728-8a45-10315e6462c1.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>10h10m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>3h09m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>96.2GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -331,8 +374,13 @@ In this example scene, a surface force is used to attract fluid and align to the
 
 Due to the high final resolution of 800, 32 GB of RAM is recommended to run this simulation.<br>
 
-Estimated bake time: 11h21m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 800.<br><br>
-Estimated cache size: 28.70 GB.<br>
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>800</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222820977-54938949-70d9-44ed-b34d-ebcfc91a5493.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>11h21m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>5h23m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>29.4GBGB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -580,11 +628,11 @@ The following four example scenes were used during the beta to test performance 
 <td width="60%" valign="top">
 A basic fluid simulation scene. Water cascades over a series of obstacles before flooding the base of the water feature.<br><br>
 <table>
-<tr><th><sub>Resolution</sub></th><th><sub>100</sub></th><th><sub>200</sub></th><th><sub>300</sub></th><th><sub>400</sub></th></tr>
+<tr><th><sub>Resolution</sub></th><th><sub>100</sub></th><th><sub>200</sub></th><th><sub>300</sub></th><th><sub>400</sub></th><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222821615-c2f8c4fe-f2e8-4562-a548-c9457d14ff47.png"></td></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>8m</sub></td><td><sub>52m</sub></td><td><sub>3h59m</sub></td><td><sub>10h24m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>5m</sub></td><td><sub>20m</sub></td><td><sub>1h10m</sub></td><td><sub>4h01m</sub></td></tr>
-<tr><th><sub>Mesh Size</sub></th><td><sub>2.0 GB</sub></td><td><sub>6.3 GB</sub></td><td><sub>15.8 GB</sub></td><td><sub>26.6 GB</sub></td></tr>
-<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>2.0 GB</sub></td><td><sub>6.3 GB</sub></td><td><sub>15.8 GB</sub></td><td><sub>26.6 GB</sub></td></tr>
+<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
 </table>
 
 </sub></td>
@@ -602,11 +650,11 @@ A basic fluid simulation scene. Water cascades over a series of obstacles before
 An invisible box tumbles over pillar supports while an inflow fills it with water. This simulation features fluid interaction with an animated rigid body obstacle and showcases the whitewater feature.<br><br>
 
 <table>
-<tr><th><sub>Resolution</sub></th><th><sub>100</sub></th><th><sub>200</sub></th><th><sub>300</sub></th><th><sub>400</sub></th></tr>
+<tr><th><sub>Resolution</sub></th><th><sub>100</sub></th><th><sub>200</sub></th><th><sub>300</sub></th><th><sub>400</sub></th><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222822290-eee7febd-0191-4ac2-a86a-2a7a55815d6d.png"></td></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>9m</sub></td><td><sub>47m</sub></td><td><sub>3h02m</sub></td><td><sub>7h32m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>5m</sub></td><td><sub>13m</sub></td><td><sub>44m</sub></td><td><sub>1h38m</sub></td></tr>
-<tr><th><sub>Mesh Size</sub></th><td><sub>1.2 GB</sub></td><td><sub>5.5 GB</sub></td><td><sub>14.5 GB</sub></td><td><sub>31.4 GB</sub></td></tr>
-<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>1.2 GB</sub></td><td><sub>5.5 GB</sub></td><td><sub>14.5 GB</sub></td><td><sub>31.4 GB</sub></td></tr>
+<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
 </table>
 
 </sub></td>
@@ -624,11 +672,11 @@ An invisible box tumbles over pillar supports while an inflow fills it with wate
 A sticky grid drapes over a set of floating orbs. The orbs drop to the ground and the viscous net suddenly turns inviscid. This simulation features high quality mesh generation and showcases high viscosity buckling effects.<br><br>
 
 <table>
-<tr><th><sub>Resolution</sub></th><th><sub>65</sub></th><th><sub>100</sub></th><th><sub>150</sub></th><th><sub>200</sub></th></tr>
+<tr><th><sub>Resolution</sub></th><th><sub>65</sub></th><th><sub>100</sub></th><th><sub>150</sub></th><th><sub>200</sub></th><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222822408-482fe38c-8813-426a-b9b8-7ab061772459.png"></td></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>18m</sub></td><td><sub>48m</sub></td><td><sub>2h31m</sub></td><td><sub>5h44m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>13m</sub></td><td><sub>27m</sub></td><td><sub>1h01m</sub></td><td><sub>2h32m</sub></td></tr>
-<tr><th><sub>Mesh Size</sub></th><td><sub>5.4 GB</sub></td><td><sub>11.6 GB</sub></td><td><sub>25.2 GB</sub></td><td><sub>45.0 GB</sub></td></tr>
-<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>5.4 GB</sub></td><td><sub>11.6 GB</sub></td><td><sub>25.2 GB</sub></td><td><sub>45.0 GB</sub></td></tr>
+<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
 </table>
 
 </sub></td>
@@ -647,11 +695,11 @@ A sticky grid drapes over a set of floating orbs. The orbs drop to the ground an
 A massive wave splashes against a lighthouse. This scene will stress test the simulator. At the highest resolution, over 48 million fluid particles and 12 million whitewater particles will be simulated.<br>
 
 <table>
-<tr><th><sub>Resolution</sub></th><th><sub>125</sub></th><th><sub>250</sub></th><th><sub>375</sub></th><th><sub>500</sub></th></tr>
+<tr><th><sub>Resolution</sub></th><th><sub>125</sub></th><th><sub>250</sub></th><th><sub>375</sub></th><th><sub>500</sub></th><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222822552-bc6a4f86-46f6-4f71-90b0-df83a0698d98.png"></td></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>21m</sub></td><td><sub>2h29m</sub></td><td><sub>9h05m</sub></td><td><sub>27h02m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>7m</sub></td><td><sub>42m</sub></td><td><sub>2h24m</sub></td><td><sub>7h31m</sub></td></tr>
-<tr><th><sub>Mesh Size</sub></th><td><sub>9.4 GB</sub></td><td><sub>42.3 GB</sub></td><td><sub>68.8 GB</sub></td><td><sub>104.3 GB</sub></td></tr>
-<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>9.4 GB</sub></td><td><sub>42.3 GB</sub></td><td><sub>68.8 GB</sub></td><td><sub>104.3 GB</sub></td></tr>
+<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
 </table>
 
 </sub></td>
