@@ -8,7 +8,6 @@ On this page you will find details about the example scenes included with the **
   - [flip_text_sheeting_splash.blend](#flip_text_sheeting_splashblend)
   - [strawberry_splash.blend](#strawberry_splashblend)
   - [surface_tension_zero_gravity_splash.blend](#surface_tension_zero_gravity_splashblend)
-  - [zero_gravity_blobs.blend](#zero_gravity_blobsblend)
 - [Force Field Examples](#force-field-examples)
   - [point_force_rhino.blend](#point_force_rhinoblend)
   - [surface_force_mobius_strip.blend](#surface_force_mobius_stripblend)
