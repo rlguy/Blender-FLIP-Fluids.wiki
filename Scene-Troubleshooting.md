@@ -17,7 +17,6 @@ This document will detail common scene and simulation problems and how they can 
 * [[Fast moving fluid disappears from simulation|Scene-Troubleshooting#fast-moving-fluid-disappears-from-simulation]]
 * [[Volume Loss - Fluid amount shrinking|Scene-Troubleshooting#volume-loss---fluid-amount-shrinking]]
 * [[Volume Loss - Fluid amount shrinking while liquid is settling|Scene-Troubleshooting#volume-loss---fluid-amount-shrinking-while-liquid-is-settling]]
-* [[Simulator does not continue baking after increasing frame range|Scene-Troubleshooting#simulator-does-not-continue-baking-after-increasing-frame-range]]
 * [[Difficulty achieving small scale fluid effects with small World Size|Scene-Troubleshooting#difficulty-achieving-small-scale-fluid-effects-with-small-world-size]]
 * [[Simulation meshes are not appearing in the viewport and/or render|Scene-Troubleshooting#simulation-meshes-are-not-appearing-in-the-viewport-andor-render]]
 * [[Blender often crashes suddenly or does not apply transforms while rendering|Scene-Troubleshooting#blender-often-crashes-suddenly-or-does-not-apply-transforms-while-rendering]]
@@ -213,12 +212,6 @@ https://user-images.githubusercontent.com/4285191/222864417-f2962cc3-3916-4a5d-b
 ![image](https://user-images.githubusercontent.com/4285191/222865826-a5e71856-0f12-4df3-aa4d-6b4c970094df.png)
 
 For more information on volume loss, refer to this topic: [[Limitations of the FLIP Fluids Addon: Volume and Mass Preservation|Limitations-of-the-FLIP-Fluids-addon#volume-and-mass-preservation]].
-
----
-
-### Simulator does not continue baking after increasing frame range
-
-To update the simulation settings, such as frame range, you will need to tell the addon to re-export the settings. This can be done by enabling the _Update Settings on Resume_ checkbox (**[[Simulation Panel|Domain-Simulation-Settings#settings-and-mesh-export]]**).
 
 ---
 
