@@ -15,6 +15,8 @@ This document will detail common scene and simulation problems and how they can 
 * [[Fluid behaviour changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]]
 * [[Fluid behaviour changes when increasing resolution|Scene-Troubleshooting#fluid-behaviour-changes-when-increasing-resolution]]
 * [[Fast moving fluid disappears from simulation|Scene-Troubleshooting#fast-moving-fluid-disappears-from-simulation]]
+* [[Volume Loss - Fluid amount shrinking|Scene-Troubleshooting#volume-loss---fluid-amount-shrinking]]
+* [[Volume Loss - Fluid amount shrinking while liquid is settling|Scene-Troubleshooting#volume-loss---fluid-amount-shrinking-while-liquid-is-settling]]
 * [[Simulator does not continue baking after increasing frame range|Scene-Troubleshooting#simulator-does-not-continue-baking-after-increasing-frame-range]]
 * [[Difficulty achieving small scale fluid effects with small World Size|Scene-Troubleshooting#difficulty-achieving-small-scale-fluid-effects-with-small-world-size]]
 * [[Simulation meshes are not appearing in the viewport and/or render|Scene-Troubleshooting#simulation-meshes-are-not-appearing-in-the-viewport-andor-render]]
@@ -185,6 +187,32 @@ The fix for this issue is to allow the simulator to take more frame substeps in 
 *Explanation:** In order to keep the fluid simulation stable, the simulator limits the maximum distance a fluid particle can travel in a single substep. A particle is limited to only travelling a certain number of voxels ([CFL Condition Number](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#simulation-stability)) in a substep. If a particle is moving quickly, the simulator will take additional substeps in a frame to make sure a particle does not exceed the voxel distance limit. The _Max Frame Substeps_ value limits the total number of substeps the simulator is allowed to take per frame. If particles are moving at a speed that cannot be resolved within the maximum number of substeps, the particles will be removed. Since this 'speed limit' is related to the number of voxels, the speed will be related to the grid resolution and this issue will become more prevalent in higher resolution simulations. Note that if using a a small domain or world size will also make this issue more prevalent since in general, fluid will move faster across a small domain than a large domain. 
 
 Related topic: [[What are substeps, and how do the min, max, and CFL parameters relate to each other?|Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other]]
+
+---
+
+### Volume Loss - Fluid amount shrinking
+
+Volume loss is a common issue in FLIP-based simulation systems. See this topic for more information and tips to prevent this type of issue: [[Limitations of the FLIP Fluids Addon: Volume and Mass Preservation|Limitations-of-the-FLIP-Fluids-addon#volume-and-mass-preservation]].
+
+---
+
+### Volume Loss - Fluid amount shrinking while liquid is settling
+
+Does your liquid appear to lose volume when the liquid motion is calm or settling? For example, is the water level in a container lowering after an inflow stops adding liquid?
+
+This type of issue may be caused by a side effect of how the simulator computes how many substeps to run per frame (Related topic: [[What are substeps?|Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other]]). By default, the simulator will tend to run a lower number of substeps when there is a low amount of motion in the liquid, such as when the liquid is calm or settling. This can lower the level of accuracy of the physics calculations, which can result in volume loss.
+
+The fix for this type of issue is to increase the **[[Domain > Advanced > Min Substeps|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#frame-substeps]]** value. This will force the simulator to run more substeps and produce a more accurate simulation. **Tip:** Running more substeps will require longer simulation times, so you may want to keyframe the _Min Substeps_ value higher at the point where the liquid begins settling.
+
+https://user-images.githubusercontent.com/4285191/222864417-f2962cc3-3916-4a5d-b01d-c6299ce9169b.mp4
+
+<br>
+
+**How many _Min Substeps_ should I use?** This will depend on the situation, but a general guideline is to take a look at the **[[Domain > Stats > Frame Info panel|Domain-Stats-Settings#frame-info]]** and check how many substeps the simulator is typically running during a frame with high motion. The _Min Substeps_ value should be set to this number or higher.
+
+![image](https://user-images.githubusercontent.com/4285191/222865826-a5e71856-0f12-4df3-aa4d-6b4c970094df.png)
+
+For more information on volume loss, refer to this topic: [[Limitations of the FLIP Fluids Addon: Volume and Mass Preservation|Limitations-of-the-FLIP-Fluids-addon#volume-and-mass-preservation]].
 
 ---
 
