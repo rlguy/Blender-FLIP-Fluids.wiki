@@ -1,3 +1,9 @@
+- [Examples of Manifold Meshes](#examples-of-manifold-meshes)
+- [Examples of Non-Manifold Meshes](#examples-of-non-manifold-meshes)
+- [Detecting Non-manifold geometry](#detecting-non-manifold-geometry)
+  * [Addon: 3D-Print Toolbox](#addon-3d-print-toolbox)
+- [Debugging issues with obstacles](#debugging-issues-with-obstacles)
+
 A mesh is manifold if it has a clearly defined inside and outside. A manifold mesh is watertight and contains no holes or missing faces that would cause leaks into the interior of the shape's volume. For a mesh to be manifold, every edge must have exactly two adjacent faces.
 
 A non-manifold mesh is a mesh that cannot exist in real life. All real life objects have a volume that can be considered the inside of that object.
