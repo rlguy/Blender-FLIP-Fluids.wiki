@@ -58,9 +58,14 @@ The following scenes showcase the FLIP Fluids surface tension solver, first intr
 
 This example .blend file will recreate a similar effect as seen in the first shot of the <a href="https://youtu.be/KFYFh8w4758">Daredevil television show intro</a>.<br>
 
-Estimated bake time: 1h40m run on an Intel i7-7700 @ 3.60GHz CPU at a resolution of 220.<br>
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>220</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223807775-98f14f9b-3611-416c-8abc-f4de8e413110.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>1h40m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>28m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>6.3GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
-Estimated cache size: 7.7 GB.
 
 </sub></td>
 <td width="60%" valign="top">
@@ -77,9 +82,13 @@ Estimated cache size: 7.7 GB.
 
 This example .blend file will recreate a similar text-splash effect as seen in our sheeting effects announcement video.<br>
 
-Estimated bake time: 10m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 350.<br>
-
-Estimated cache size: 1.2 GB.
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>350</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223808184-d4ae79d1-c805-47b9-8c38-9c328bd4a2f3.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>10m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>2m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>0.9GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -94,11 +103,15 @@ Estimated cache size: 1.2 GB.
 <tr>
 <td width="60%" valign="top">
 
-This example .blend file will recreate the strawberry splash effect in the forground of the example render.<br>
+This example .blend file will recreate the strawberry splash effect in the foreground of the example render.<br>
 
-Estimated bake time: 1h00m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 320.<br>
-
-Estimated cache size: 3.3 GB.
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>320</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223808595-fe0ac611-8997-4dca-a28c-fb9e61ef86ae.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>1h00m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>27m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>4.1GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -113,11 +126,15 @@ Estimated cache size: 3.3 GB.
 <tr>
 <td width="60%" valign="top">
 
-This example .blend file will recreate the surface tension splash effect in the forground of the example render.<br>
+This example .blend file will recreate the surface tension splash effect in the foreground of the example render.<br>
 
-Estimated bake time: 57m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 300.<br>
-
-Estimated cache size: 1.5 GB.
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>300</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223809169-fc754c4e-57a5-4bb9-a850-9d050b87ea1e.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>57m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>15m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>2.6GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -402,8 +419,13 @@ Added by popular request!<br>
 
 In this example scene, a staircase is modeled to scale to match camera tracked footage of a real life staircase. A fluid simulation is then run and composited over the camera tracked footage. In the animation, fluid spreads along the surface of the stairwell and up walls before a strange force pulls and pushes around the fluid.<br>
 
-Estimated bake time: 10h45m on an Intel i7-7700 @ 3.60GHz CPU at a final resolution of 420.<br><br>
-Estimated cache size: 17.70 GB.<br>
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>420</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223811463-9fae4eb2-a93b-474e-a21c-aa6f1469cc9a.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>10h45m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>2h45m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>18.9GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
 
 </sub></td>
 <td width="60%" valign="top">
@@ -533,6 +555,15 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 <p>Example using the Surface Age attribute.</p>
 
 <p>The age attribute measures how long the fluid has existed in the simulation. Age values are measured in seconds and start at a value of 0.0s when the fluid is spawned from a Fluid or Inflow object.</p>
+
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>250</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223813293-ccc0609d-c76c-40f0-ae3e-e37defa3468b.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>2h31m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>1h13m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>2.9GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
+
 </td>
 <td width="60%" valign="top">
 <img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/surface_age_attribute_thumbnail.jpg">
@@ -548,7 +579,17 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 <p>Example using the Surface Color attribute including color blending and mixing.</p>
 
 <p>Color attributes allow for you to set a color for each Fluid or Inflow object. Enabling the color mixing feature allows for colors to blend together!</p>
+
+<table>
+<tr><th><sub>Resolution</sub></th><th><sub>64</sub></th><th><sub>100</sub></th><th><sub>200</sub></th><th><sub>300</sub></th><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223819740-8cb290ba-a222-471a-9ecb-b9e7508b232d.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>8m</sub></td><td><sub>25m</sub></td><td><sub>4h42m</sub></td><td><sub>23h08</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>4m</sub></td><td><sub>8m</sub></td><td><sub>1h16m</sub></td><td><sub>6h18m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>0.7GB</sub></td><td><sub>1.7GB</sub></td><td><sub>7.3GB</sub></td><td><sub>16.9GB</sub></td></tr>
+<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
+
 </td>
+
 <td width="60%" valign="top">
 <img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/surface_color_attribute_thumbnail.jpg">
 <p align="center"><a href="https://youtu.be/icoPAy2BEYE?t=545">Timestamp at 9:05</a></p>
@@ -563,7 +604,17 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 <p>Example using the Surface Velocity attribute.</p>
 
 <p>In this shader, fast moving fluid glows a bright green.</p>
+
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>300</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223814500-2d7f08de-d074-4025-87fd-0ab12994555a.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>6h56m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>1h46m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>17.0GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
+
 </td>
+
 <td width="60%" valign="top">
 <img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/surface_velocity_attribute_thumbnail.jpg">
 <p align="center"><a href="https://youtu.be/icoPAy2BEYE?t=606">Timestamp at 10:06</a></p>
@@ -578,7 +629,17 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 <p>Example using the Surface Vorticity attribute.</p>
 
 <p>Fluid vorticity can be thought of as a measure of rotation - or how swirly or turbulent the liquid is in an area. In this shader, the glowing red color shows where the liquid is most turbulent.</p>
+
+<table>
+<tr><th><sub>Resolution</sub></th><th><sub>150</sub></th><th><sub>250</sub></th><th><sub>350</sub></th><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223822861-69ed3626-9368-4d78-bf40-ea2a361ceec1.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>22m</sub></td><td><sub>3h01m</sub></td><td><sub>11h39m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>6m</sub></td><td><sub>50m</sub></td><td><sub>3h11m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>0.5GB</sub></td><td><sub>2.2GB</sub></td><td><sub>4.5GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
+
 </td>
+
 <td width="60%" valign="top">
 <img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/surface_vorticity_attribute_thumbnail.jpg">
 <p align="center"><a href="https://youtu.be/icoPAy2BEYE?t=623">Timestamp at 10:23</a></p>
@@ -594,7 +655,17 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 
 <p>The lifetime attribute values are the time remaining before a particle is removed from the simulation. When the lifetime value reaches 0.0, 
 the particle is removed. In this shader, whitewater particles transition from blue to green as their lifetimes decrease.</p>
+
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>100</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223815940-09517ce1-8aab-4375-9adf-120a04dbaf73.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>43m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>13m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>45.9GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
+
 </td>
+
 <td width="60%" valign="top">
 <img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/whitewater_lifetime_attribute_thumbnail.jpg">
 <p align="center"><a href="https://youtu.be/icoPAy2BEYE?t=644">Timestamp at 10:44</a></p>
@@ -609,7 +680,17 @@ the particle is removed. In this shader, whitewater particles transition from bl
 <p>Example using the Whitewater Velocity attribute.</p>
 
 <p>Similar to the velocity attribute on the fluid surface, whitewater particles can also be shaded based on their motion.</p>
+
+<table>
+<tr><th><sub>Resolution</sub></th><td><sub>100</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223818287-3a3c3185-c16d-483c-b1c0-41c687b97be8.png"></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>34m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>10m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>5.0GB</sub></td></tr>
+<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+</table>
+
 </td>
+
 <td width="60%" valign="top">
 <img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/whitewater_velocity_attribute_thumbnail.jpg">
 <p align="center"><a href="https://youtu.be/icoPAy2BEYE?t=717">Timestamp at 11:57</a></p>
