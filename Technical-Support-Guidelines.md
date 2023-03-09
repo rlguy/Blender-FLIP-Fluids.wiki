@@ -23,7 +23,7 @@ This section will detail our current support/business hours, and support status.
 
 |  |  |
 | ------------- | ------------- |
-| **Holidays 2023:** | Jan 1, 2, 20, Feb 6, 20, Mar 6, Apr 3, 7, 10, May 1, 22, Jun 5, Jul 3, Aug 4, 7, Sep 4, Oct 2, 9, Nov 6, 12, Dec 4, 25, 26, 31 |
+| **Holidays 2023:** | Jan 1, 2, 20, Feb 6, 20, Mar 10, Apr 3, 7, 10, May 1, 22, Jun 5, Jul 3, Aug 4, 7, Sep 4, Oct 2, 9, Nov 6, 12, Dec 4, 25, 26, 31 |
 
 | |  |
 | ------------- | ------------- |
