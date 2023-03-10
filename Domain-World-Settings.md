@@ -202,7 +202,7 @@ Surface Tension in this simulator is a property of the liquid and simulates the 
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Accuracy</sub></b></td>
-    <td align="left"  width="600px"><sub>Amount of accuracy when calculating surface tension. Increasing accuracy will produce more accurate simulation results and can help eliminating surface 'oscillation' artifacts but will require more simulation substeps which will lead to longer baking times.<br>
+    <td align="left"  width="600px"><sub>Amount of accuracy when calculating surface tension. Increasing accuracy will produce more accurate simulation results and can help eliminate surface 'oscillation' artifacts and improve the smoothness of the flow but will require more simulation substeps which will lead to longer baking times.<br>
     <b><i>TIP:</i></b> The amount of accuracy required for a smooth surface tends to increase as the amount of surface tension increases. For high surface tension effects, you may need to increase this value to 100% in order to reduce surface artifacts.</sub></td>
   </tr>
     <td align="right" width="200"><b><sub>Estimated Substeps (Info)</sub></b></td>
