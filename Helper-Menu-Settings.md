@@ -250,7 +250,7 @@ However, if you are not familiar with the command line, this can be intimidating
 
 ### Why render from the command line?
 
-There can be render instabilities in Blender that may cause crashes when rendering FLIP Fluids addon simulations. This is caused by a design issue in Blender where the viewport and render threads do not sync correctly and can cause a crash ([Issue T60094](https://developer.blender.org/T60094)). This becomes more troublesome as amount of geometry increases. This issue is the reason why the viewport needs to be locked during render to improve stability. Rendering from the command line will bypass this design issue since the viewport is no longer needed.
+There can be render instabilities in Blender that may cause crashes when rendering FLIP Fluids addon simulations. This is caused by a design issue in Blender where the viewport and render threads do not sync correctly and can cause a crash ([Issue T60094](https://developer.blender.org/T60094) and [Issue T88811](https://projects.blender.org/blender/blender/issues/88811)). This becomes more troublesome as amount of geometry increases. This issue is the reason why the viewport needs to be locked during render to improve stability. Rendering from the command line will bypass this design issue since the viewport is no longer needed.
 
 Unfortunately this issue is outside of our control and will need to be fixed by the Blender developers. There is a [comment here](https://projects.blender.org/blender/blender-addons/issues/60094#issuecomment-39925) in the issue thread where a Blender developer mentions the design issues will need to be handled in regular development:
 
