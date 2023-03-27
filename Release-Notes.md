@@ -1,4 +1,5 @@
 - **[Stable Releases](#stable-releases)**
+  * [version 1.6.2 (Mar 29 2023)](#version-162-mar-29-2023)
   * [version 1.6.1 (Jan 06 2023)](#version-161-jan-06-2023)
   * [version 1.6.0 (Nov 24 2022)](#version-160-nov-24-2022)
   * [version 1.5.0 (Sep 07 2022)](#version-150-sep-07-2022)
@@ -83,6 +84,8 @@
 
 ## Stable Releases
 
+### version 1.6.2 (Mar 29 2023)
+- Blender 3.5 support, fixes, and improvements. Release notes coming soon.
 ### version 1.6.1 (Jan 06 2023)
 - FLIP Fluids 1.6.1 is a small update that mainly adds bug fixes from recent reports and testing.
 - Compatibility Notes:
