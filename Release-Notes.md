@@ -85,7 +85,49 @@
 ## Stable Releases
 
 ### version 1.6.2 (Mar 29 2023)
-- Blender 3.5 support, fixes, and improvements. Release notes coming soon.
+- FLIP Fluids 1.6.2 adds support for Blender 3.5, as well as bug fixes and improvements.
+- Compatibility Notes:
+    - FLIP Fluids 1.6.2 is officially supported in Blender 2.80 to Blender 3.5.
+    - Blender 3.6: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and Blender 3.6, but this may change as Blender 3.6 develops.
+- **Blend File Compatibility Notes:**
+    - Blend files created in earlier versions of the FLIP Fluids addon are compatible with FLIP Fluids 1.6.2, but a small change may be needed.
+    - Changes are required if you had used non-defaults for the **_Domain > Whitewater > Particle Behavior At Boundary (Collide/Kill/Ballistic)_** feature. A new domain boundary collisions system has replaced this feature ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Whitewater-Settings#domain-boundary-collisions)), which could possibly require changes to these simulation settings.
+- Added: Feature to set open or closed Domain boundary collisions in the _Domain > Simulation_ panel ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Simulation-Settings#domain-boundary-collisions)). 
+- Added: Support for launching a command line animation/frame render using the [Turbo Tools Addon by 3d illusions](https://blendermarket.com/products/turbo-tools-v3---turbo-render-turbo-comp-temporal-stabilizer) if an installation of this addon is detected. [Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#turbo-tools-addon-support).
+- Bug Fix: Fixed issue where removing the FLIP status from an object that is also a Rigid Body object would remove the object from the view layer, making this object difficult to find.
+- Bug Fix: Fixed issue in Blender 3.4 and later where vertex groups, uv maps, and color attribute geometry layers would not be preserved when resetting and then starting a new bake.
+- Bug Fix: Fixed issue where unicode characters in filepaths would cause command line operators not to launch.
+- Bug Fix: Fixed errors in Blender 3.5 related to use of deprecated custom drawing operations that will be removed in Blender 3.7. All custom drawing operations are now functional using the supported drawing module. 
+- Bug Fix: Fixed installation error messages related to the Asset Browser in versions of Blender before the Asset Browser was added as a feature.
+- Bug Fix: Fixed issue where domains imported from the Asset Browser could result in simulations running an incorrect number of threads.
+    - Note: The UI may still display an incorrect number of threads, but the simulator will use the correct amount. The UI value will be corrected upon beginning a simulation or re-loading the Blend file. This issue is caused by a current limitation of the Blender Asset Browser.
+- Bug Fix: Fixed issue where FLIP objects imported from the asset browser that were created in earlier versions of the addon may not contain new features of future addon versions.
+- Bug Fix: Fixed _'Unknown Error' See Console For Details_ error that could be triggered when running a simulation within a domain that had been imported from the Blender Asset Browser.
+- Improvement: General simulation stability improvements and optimizations that can result in less substeps being computed.
+- Improvement: General render stability improvements.
+- Changed: Substep timesteps will now be quantized for a more consistent simulation accuracy during a frame. 
+    - This means that the simulator will attempt to run substeps in a way that the time interval between each step is split evenly. 
+    - For example, in some sitations, substeps could be computed in a way so that substep 1 computes 80% of the frame, and substep 2 computes the remaining 20%. With this change, each substep will compute 50%.
+    - Related topic: [What are substeps?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other)
+- Changed: Command line operators on Linux will now default to running in the Bash Unix Shell instead of Xterm. Bash a popular default shell among Linux distributions. [More notes on Linux Command Line Support](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#linux-support).
+- Changed: Updated _Set Relative to Blend_ render output operator to name the folder in the form ```[blend_file]_render```.
+- Removed: _Domain > Surface > Attributes > Generate Against Obstacles_ option has been removed. This option is no longer needed and was found that it should always be enabled, which it now is internally within the simulator.
+- Removed: Removed NVIDIA RTX Driver Warning ([Issue #599](https://github.com/rlguy/Blender-FLIP-Fluids/issues/599)) from the preferences menu. This issue has been fixed by NVIDIA in a driver update and is no longer relevant. If you are still experiencing this issue, the solution is to update NVIDIA drivers.
+- UI: Changed _FLIP Object > Copy Settings to Selected_ operator name and tooltip to improve clarity of what this operator does ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Inflow-Object-Settings#copy-active-object-settings-to-selected-objects)).
+- UI: Updated links to reflect changes in Blender's move to the new Gitea issue tracker.
+- Documentation: Added topics and improved interconnectivity of topics related to side effects of settings.
+    - Added [Scene Troubleshooting: Fluid behavior changes when changing Frame Rate, Speed, or Substeps](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps).
+    - Added [Domain > Simulation > Resolution Side Effects](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Simulation-Settings#resolution-side-effects) topic to simulation settings documentation.
+    - Added [Domain > Simulation > Frame Rate and Time Settings Side Effects](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Simulation-Settings#frame-rate-and-time-settings-side-effects) topic to simulation settings documentation.
+    - Added [Domain > Whitewater > Side effects that affect whitewater emission](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Whitewater-Settings#side-effects-that-affect-whitewater-emission) topic where increases in simulation substeps can result in less whitewater being generated.
+    - Added [Domain > World > Viscosity > Side effects that affect viscosity](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#side-effects-that-affect-viscosity) topic where increase in simulation accuracy can result in more viscosity experience.
+    - Added [Domain > World > Sheeting Effects > Side effects that affect sheeting](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#side-effects-that-affect-sheeting) topic where an increase in simulation substeps can result in a higher sheeting strength experienced.
+    - Added [Domain > World > Boundary Friction > Side effects that affect friction](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#side-effects-that-affect-sheeting) topic where an increase in simulation substeps can result in a higher friction experienced.
+    - Added note to [Domain > World > Surface Tension settings documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#surface-tension) where changes in surface tension can result in a change in required substeps which in turn can affect simulation results.
+- Documentation: Added addition simulation baking time data to [example scenes documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions) to compare between two CPUs:
+    - Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads
+    - Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads
+
 ### version 1.6.1 (Jan 06 2023)
 - FLIP Fluids 1.6.1 is a small update that mainly adds bug fixes from recent reports and testing.
 - Compatibility Notes:
