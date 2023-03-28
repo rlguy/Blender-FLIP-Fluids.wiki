@@ -12,7 +12,7 @@ Video Guides: **[Part A: Mastering Foam](https://youtu.be/RLPPS_w8Bjo) | [Part B
     + [Spray](#spray)
     + [Dust](#dust)
     + [Particle Lifespan Settings](#particle-lifespan-settings)
-    + [Particle Behavior at Domain Boundary](#particle-behavior-at-domain-boundary)
+    + [Domain Boundary Collisions](#domain-boundary-collisions)
   * [Obstacle Settings](#obstacle-settings)
   * [Particle Display Settings](#particle-display-settings)
   * [Whitewater Geometry Attributes](#whitewater-geometry-attributes)
@@ -238,52 +238,20 @@ It is possible that a change in settings that results more frequent substeps can
   </tr>
 </table>
 
-### Particle Behavior at Domain Boundary
+### Domain Boundary Collisions
 
-![image](https://user-images.githubusercontent.com/4285191/189228241-14b08fe7-347d-41e8-9880-1a87de7a4138.png)
+Settings used to set open or closed boundaries for each side of the domain for whitewater particles. For more information on boundary collision settings, refer to the [[Domain Simulation > Boundary Collisions|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Simulation-Settings#domain-boundary-collisions]] topic.
+
+![image](https://user-images.githubusercontent.com/4285191/228341444-9b0b72ef-bab8-4131-aa46-90413c45a111.png)
 
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Foam Boundary Behaviour<sup> (A)</sup></sub></b></td>
-    <td align="left"  width="600px"><sub>Specifies foam particle behaviour when hitting the domain boundary.<br>
-<b>Collide</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Collide with boundary limits.<br>
-<b>Ballistic</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Make foam particle follow ballistic trajectory when outside of boundary limits.<br>
-<b>Kill</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Kill foam particles when outside of boundary limits.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Bubble Boundary Behaviour<sup> (A)</sup></sub></b></td>
-    <td align="left"  width="600px"><sub>Specifies bubble particle behaviour when hitting the domain boundary.<br>
-<b>Collide</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Collide with boundary limits.<br>
-<b>Ballistic</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Make bubble particle follow ballistic trajectory when outside of boundary limits.<br>
-<b>Kill</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Kill bubble particles when outside of boundary limits.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Spray Boundary Behaviour<sup> (A)</sup></sub></b></td>
-    <td align="left"  width="600px"><sub>Specifies spray particle behaviour when hitting the domain boundary.<br>
-<b>Collide</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Collide with boundary limits.<br>
-<b>Ballistic</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Make spray particle follow ballistic trajectory when outside of boundary limits.<br>
-<b>Kill</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Kill spray particles when outside of boundary limits.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Active Foam Behaviour Sides<sup> (A)</sup></sub></b></td>
-    <td align="left"  width="600px"><sub>Specify the sides of the domain where the <b>Foam Boundary Behaviour</b> is active. When a side is not active, <b>Collide</b> behaviour will be used. This setting only applies to <b>Ballistic</b> and <b>Kill</b> behaviours.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Active Bubble Behaviour Sides<sup> (A)</sup></sub></b></td>
-    <td align="left"  width="600px"><sub>Specify the sides of the domain where the <b>Bubble Boundary Behaviour</b> is active. When a side is not active, <b>Collide</b> behaviour will be used. This setting only applies to <b>Ballistic</b> and <b>Kill</b> behaviours.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Active Spray Behaviour Sides<sup> (A)</sup></sub></b></td>
-    <td align="left"  width="600px"><sub>Specify the sides of the domain where the <b>Spray Boundary Behaviour</b> is active. When a side is not active, <b>Collide</b> behaviour will be used. This setting only applies to <b>Ballistic</b> and <b>Kill</b> behaviours.</sub></td>
+    <td align="right" width="200"><b><sub>Boundary Collisions Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>Select how to set the domain boundary collisions.<br>
+<b>Inherit</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use the same boundary collisions as set in the <i>FLIP Fluid Simulation</i> panel.<br>
+<b>Custom</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Set custom boundary collisions for each Foam/Bubble/Spray/Dust particle type. For example, you may want to use the default boundary collisions for all particle types except add a special case for Spray to allow for these particles to be removed when colliding with the domain sides and ceiling.</sub></td>
   </tr>
 </table>
 
