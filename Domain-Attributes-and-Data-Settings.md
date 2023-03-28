@@ -68,10 +68,6 @@ This set of attributes are based on and derived from the fluid velocity data wit
     <td align="right" width="200"><b><sub>Generate Vorticity Attributes</sub></b></td>
     <td align="left"  width="600px"><sub>Generate fluid 3D vorticity vector attributes for the fluid surface. After baking, the vorticity vectors can be accessed in Blender using the name <b><i>flip_vorticity</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output.<br> Fluid vorticity can be thought of as a measure of rotation, where the length of the vector is local rotation speed and the direction is the axis of rotation. The magnitude of vorticity (vector math length node) can be helpful for determining areas where the liquid is in turbulent motion.</sub></td>
   </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Generate Against Obstacles</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate velocity-based attribute data against obstacles. If enabled, correct attributes will be generated where the liquid and obstacles meet, but at the cost of simulation performance. If disabled, attributes where liquid and obstacles meet may be incorrect. This option is only needed if rendering with velocity-based shaders and/or motion blur where the liquid-obstacle interface will be visible such as when there are transparent fluids or transparent/invisible obstacles in the render.</sub></td>
-  </tr>
 </table>
 
 ### Surface Color Attributes and Color Attribute Mixing
