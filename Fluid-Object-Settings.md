@@ -145,9 +145,9 @@ In the first stage of simulation baking, the addon will begin by exporting all o
   </tr>
 </table>
 
-## Copy Settings to Selected
+## Copy Active Object Settings to Selected Objects
 
-This operator will copy the Fluid settings from the active object to all other selected Fluid type object. 
+This operator will copy the Fluid settings of the active object (highlighted object) to all other selected FLIP objects of the same type. Hint: The settings displayed in this UI panel will be the settings of the active FLIP object.
 
 Notes: 
 - Keyframed settings will not be copied - these will need to be copied manually, such as through the Blender graph editor. 
