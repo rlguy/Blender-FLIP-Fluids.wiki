@@ -3,15 +3,19 @@
 - [Helper Menu Operators and Settings](#helper-menu-operators-and-settings)
   * [Bake Simulation](#bake-simulation)
     + [Render Output Operators](#render-output-operators)
-  * [Add/Remove Objects](#addremove-objects)
-    + [Create Domain Operator (Additional Notes)](#create-domain-operator-additional-notes)
+  * [Add/Remove Objects](#add-remove-objects)
+    + [Create Domain Operator (Additional Notes)](#create-domain-operator--additional-notes)
     + [Object Display](#object-display)
   * [Select Objects](#select-objects)
   * [Organize Outliner](#organize-outliner)
   * [Command Line Tools](#command-line-tools)
+    + [Why render from the command line?](#why-render-from-the-command-line)
     + [Command Line Bake](#command-line-bake)
     + [Command Line Animation Render](#command-line-animation-render)
     + [Command Line Frame Render](#command-line-frame-render)
+    + [Command Line Tools Additional Notes](#command-line-tools-additional-notes)
+      - [Linux Support](#linux-support)
+      - [Turbo Tools Addon Support](#turbo-tools-addon-support)
   * [Geometry Node Tools](#geometry-node-tools)
   * [Beginner Tools and Tips:](#beginner-tools-and-tips)
   * [Viewport Display Operators](#viewport-display-operators)
@@ -338,6 +342,20 @@ This issue can be highly dependent on the system. Some artists will experience t
     <td align="left"  width="600px"><sub>If enabled, the command line window will be automatically closed after the render is completed.</sub></td>
   </tr>
  </table>
+
+### Command Line Tools Additional Notes
+
+#### Linux Support
+
+On Linux, command line operators will launch a new terminal window and will start executing commands in the [Bash Unix Shell](https://www.gnu.org/software/bash/), which is a popular default shell among many Linux distributions. The [```gnome-terminal```](https://help.gnome.org/users/gnome-terminal/index.html.en_GB) command is required to launch the Bash shell. If either Bash or gnome-terminal is not available on the system path, command line operators will fallback to launching the [xterm](https://en.wikipedia.org/wiki/Xterm) terminal emulator. If there are no available tools to launch a new terminal window, you should use the _Copy Command to Clipboard_ operators and paste the commands manually in the terminal program of your choice.
+
+The _Render Frame_ operator requires the [```xdg-open```](https://linux.die.net/man/1/xdg-open) command to open frame renders in the default image program. This command may not always function correctly depending on distribution or system configuration. If this operation fails, the frame will still be available to be opened manually.
+
+#### Turbo Tools Addon Support
+
+If an installation of the [Turbo Tools Addon by 3d illusions](https://blendermarket.com/products/turbo-tools-v3---turbo-render-turbo-comp-temporal-stabilizer) is detected, an additional menu for launching a command line animation or frame render will be displayed. These operators will launch a render using the Turbo Tools render operators rather than the default Blender render operators. For more information on Turbo Tools command line rendering and for more options, refer to their [documentation](https://blendermarket.com/products/turbo-tools-v3---turbo-render-turbo-comp-temporal-stabilizer/docs).
+
+![image](https://user-images.githubusercontent.com/4285191/228331447-6b2a14b3-8719-474d-86b7-3dfe3058b6ac.png)
 
 ## Geometry Node Tools
 
