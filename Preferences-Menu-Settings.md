@@ -259,8 +259,4 @@ Some features of the FLIP Fluids addon may be affected by current bugs in Blende
     <td align="right" width="200"><b><sub>Dismiss persistent data warnings</sub></b></td>
     <td align="left"  width="600px"><sub>Dismiss warning in the UI when the Cycles Persistent Data option is enabled. This render option is not compatible with the simulation meshes and can cause render crashes, incorrect renders, or static renders. The workaround to this issue is to render from the command line. See the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools">FLIP Fluids sidebar helper menu for tools to help automatically launch a cmd render.</sub></td>
   </tr>
-<tr>
-    <td align="right" width="200"><b><sub>Dismiss NVIDIA GeForce RTX Driver Warning</sub></b></td>
-    <td align="left"  width="600px"><sub>Dismiss warning in the FLIP Fluids preferences menu related to a recent NVIDIA GeForce RTX 'Game Ready Driver' update that may cause frequent Blender crashes while baking a simulation. If you are experiencing this issue, the current solution is to update to the NVIDIA 'Studio Driver' version. Studio drivers are typically more stable for content creation software. <a href="https://github.com/rlguy/Blender-FLIP-Fluids/issues/599">Read more about this issue</a>.</sub></td>
-  </tr>
 </table>
