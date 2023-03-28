@@ -1,24 +1,25 @@
 This page documents the domain settings for the **FLIP Fluid Simulation** panel. This is one of the panels you will find yourself visiting frequently as it contains important settings for setting up your simulation!
 
 - [Parameters](#parameters)
-  * [Bake Operators](#bake-operators)
-    + [Is your simulation bake running slowly?](#is-your-simulation-bake-running-slowly)
-    + [Baking from the Command Line](#baking-from-the-command-line)
-  * [Domain Simulation Grid](#domain-simulation-grid)
-    + [Resolution](#resolution)
-      - [Resolution Side Effects](#resolution-side-effects)
-      - [Upscaling a simulation to a higher resolution](#upscaling-a-simulation-to-a-higher-resolution)
-    + [Simulation Method](#simulation-method)
-    + [World Scale](#world-scale)
-    + [Grid Info](#grid-info)
-      - [What is the domain simulation grid?](#what-is-the-domain-simulation-grid)
-  * [Frame Rate and Time Settings](#frame-rate-and-time-settings)
-    + [Frame Rate and Time Settings Side Effects](#frame-rate-and-time-settings-side-effects)
-  * [More Bake Settings](#more-bake-settings)
-    + [Frame Range](#frame-range)
-    + [Settings and Mesh Export](#settings-and-mesh-export)
-      - [Skip Mesh Re-Export](#skip-mesh-re-export)
-    + [Savestates](#savestates)
+- [Bake Operators](#bake-operators)
+  * [Is your simulation bake running slowly?](#is-your-simulation-bake-running-slowly)
+  * [Baking from the Command Line](#baking-from-the-command-line)
+- [Domain Simulation Grid](#domain-simulation-grid)
+  * [Resolution](#resolution)
+    + [Resolution Side Effects](#resolution-side-effects)
+    + [Upscaling a simulation to a higher resolution](#upscaling-a-simulation-to-a-higher-resolution)
+  * [Simulation Method](#simulation-method)
+  * [World Scale](#world-scale)
+  * [Domain Boundary Collisions](#domain-boundary-collisions)
+  * [Grid Info](#grid-info)
+    + [What is the domain simulation grid?](#what-is-the-domain-simulation-grid)
+- [Frame Rate and Time Settings](#frame-rate-and-time-settings)
+  * [Frame Rate and Time Settings Side Effects](#frame-rate-and-time-settings-side-effects)
+- [More Bake Settings](#more-bake-settings)
+  * [Frame Range](#frame-range)
+  * [Settings and Mesh Export](#settings-and-mesh-export)
+    + [Skip Mesh Re-Export](#skip-mesh-re-export)
+  * [Savestates](#savestates)
 
 # Parameters
 
@@ -125,6 +126,23 @@ Refer to the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] documentatio
 The world scale settings define the physical size of the domain grid, which is an important factor for realistic and predictable results in your simulation. These settings help make sure that your liquids flow at realistic speeds. Refer to the [[World Size|Domain-World-Settings#world-size]] documentation for a detailed explanation for how these settings work.
 
 ![image](https://user-images.githubusercontent.com/4285191/189233318-c80f1021-7251-4bf3-9a1e-db54bbb4e1f5.png)
+
+## Domain Boundary Collisions
+
+Settings used to set open or closed boundaries for each side of the domain.
+
+![image](https://user-images.githubusercontent.com/4285191/228337473-1fc1ac3b-8bf0-4584-a4a5-772193b408b0.png)
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enabled Collisions</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable or disable collisions for each side of the domain. For example, <b>X-</b> represents the side of the domain that is in the negative X direction and <b>X+</b>, the side of that is in the positive X direction. If enabled, this side of the domain will be closed and fluid will collide with this boundary. If disabled, this side of the domain will be open and fluid will flow out of this boundary similar to an outflow object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Open Boundary Width</sub></b></td>
+    <td align="left"  width="600px"><sub>The distance (in number of voxels) from the domain boundary that fluid will be removed for open boundary sides (disabled collisions). Note: This setting is currently for testing purposes and may be removed in a future update if not needed.</sub></td>
+  </tr>
+</table>
 
 ## Grid Info
 
