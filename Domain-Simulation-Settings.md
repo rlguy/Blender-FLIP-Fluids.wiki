@@ -129,7 +129,7 @@ The world scale settings define the physical size of the domain grid, which is a
 
 ## Domain Boundary Collisions
 
-Settings used to set open or closed boundaries for each side of the domain.
+Settings used to set open or closed boundaries for each side of the domain. By default, whitewater particles will use the same boundary collisions, but custom collisions can be set for each whitewater particle type (See [[Whitewater Boundary Collisions|Domain-Whitewater-Settings#domain-boundary-collisions]]).
 
 ![image](https://user-images.githubusercontent.com/4285191/228337473-1fc1ac3b-8bf0-4584-a4a5-772193b408b0.png)
 
