@@ -92,7 +92,7 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Remove Particles With Extreme Velocities</sub></b></td>
-    <td align="left"  width="600px"><sub>Attempt to remove particles with extreme velocities that would cause the simulator to exceed the maximum number of allowed frame substeps. Enabling this option may prevent simulation blow-up in extreme cases. Disable this option if fast moving fluid is disappearing from the simulation domain.</sub></td>
+    <td align="left"  width="600px"><sub>Attempt to remove particles with extreme velocities that would cause the simulator to exceed the maximum number of allowed frame substeps. Enabling this option may prevent simulation blow-up in extreme cases. It is not recommended to disable this option outside of experimentation and testing. Disabling this option can result in unstable simulations. Disabling this option can prevent fast moving fluid from being removed from the simulation, however a better solution is to increase the <i>Max Frame Substeps</i> value instead to allow for faster moving fluid.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Pressure Solver Max Iterations</sub></b></td>
