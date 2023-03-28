@@ -178,6 +178,10 @@ For highly threaded CPUs (such as Xeon/Threadripper), these perform best for lar
 
 Highly threaded CPUs are extremely fast for the multithreaded calculations, but for the single threaded calculations, they don’t perform much quicker than any other CPU with the same clock speed. They also perform very well for running multiple simulations simultaneously when splitting up the threads between simulations.
 
+Related topic: See the [[Example Scene Descriptions|Example-Scene-Descriptions]] for simulation time comparisons between two CPUs:
+    - Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads
+    - Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads
+
 #### Does caching on a hard disk drive versus a solid state drive affect performance?
 
 Whether you are caching your simulations on a hard drive (HDD) or a solid state drive (SSD) can affect how quickly your simulation runs. The simulator saves simulation files to your HDD or SSD at the end of each frame, and the CPU cannot continue calculations until the files are finished writing. Generally, file write speed on a HDD is much slower than on a SSD and for this reason it is recommended to cache to a SSD if possible. 
