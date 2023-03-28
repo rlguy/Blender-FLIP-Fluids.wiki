@@ -132,9 +132,9 @@ Most force field modes will contain the same set of settings, even though each m
   </tr>
 </table>
 
-### Copy Settings to Selected
+## Copy Active Object Settings to Selected Objects
 
-This operator will copy the Force Field settings from the active object to all other selected Force Field type objects. 
+This operator will copy the Force Field settings of the active object (highlighted object) to all other selected FLIP objects of the same type. Hint: The settings displayed in this UI panel will be the settings of the active FLIP object.
 
 Notes: 
 - Keyframed settings will not be copied - these will need to be copied manually, such as through the Blender graph editor. 
