@@ -42,10 +42,6 @@ Tips:
 - It is also possible that the volume of fluid can increase over time. Our [[Particle Sheeting Feature|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#sheeting-effects]] is an artificial simulation technique that helps create large thin splashes by adding more fluid to the simulation.
 - If you require volume to be preserved over time, a particle-based simulation method such as SPH (Smoothed Particle Hydrodynamics) may be more suitable. The [Blender particle system fluids](https://docs.blender.org/manual/en/latest/physics/particles/emitter/physics/fluid.html) are based on the SPH method and is able to preserve volume.
 
-### Potential fix
-
-This research paper describes a modification to the FLIP simulation method that can conserve liquid volume: [Implicit Density Projection for Volume Conserving Liquids](https://animation.rwth-aachen.de/publication/0566/). Please note that these research papers can be complex to implement and require significant development time to integrate into a simulation engine, so this may not be something that will be added in the near-future.
-
 ## Usage in Scientific or Engineering simulations
 
 In general, the FLIP Fluids simulator and Blender simulation systems should not be used for scientific/engineering purposes where accuracy and validation is important. The simulator and simulation method is designed for use in computer graphics applications where complete accuracy is not needed and the fluid just needs to look plausible. Many shortcuts are taken during simulation in order to reduce processing time which also reduces simulation accuracy. 
