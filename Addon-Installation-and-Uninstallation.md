@@ -180,6 +180,4 @@ Refer to the following instructions for how to update the FLIP Fluids addon to a
 
 The FLIP Fluids addon is in constant development and periodically receives updates to add new features, bug fixes, and compatibility support for newer versions of Blender. Newer versions of Blender often require changes in the FLIP Fluids addon for complete compatibility support. 
 
-New versions of the FLIP Fluids addon that add support for a new version of Blender are typically released within a few days of the Blender release. Often, the alpha and beta releases of the next version of Blender as well as new addon features and bug fixes can be tested months in advance in [[experimental builds of the FLIP Fluids addon|Experimental-Builds]].
-
-To see if a newer version of the FLIP Fluids addon is available, check the list of currently available [[product downloads|FLIP-Fluids-Downloads]].
+New versions of the FLIP Fluids addon that add support for a new version of Blender are typically released within a few days of the Blender release. To see if a newer version of the FLIP Fluids addon is available, check the list of currently available [[product downloads|FLIP-Fluids-Downloads]].
