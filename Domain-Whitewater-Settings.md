@@ -115,7 +115,7 @@ Video Guides: **[Part A: Mastering Foam](https://youtu.be/RLPPS_w8Bjo) | [Part B
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Max Particles</sub></b></td>
-    <td align="left"  width="600px"><sub>Maximum number of particles (in millions) that the whitewater solver is allowed to simulate. The solver will stop generating new whitewater particles to prevent exceeding this limit.</sub></td>
+    <td align="left"  width="600px"><sub>Maximum number of particles (in millions) that the whitewater solver is allowed to simulate. The solver will stop generating new whitewater particles to prevent exceeding this limit. If set to 0, the simulator will not limit the particles. However, We still recommend setting some reasonable limit to prevent generating too many particles which can slow down simulation and require large amounts of cache storage.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Enable Emission Near Domain Boundary<sup> (A)</sup></sub></b></td>
