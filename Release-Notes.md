@@ -86,7 +86,21 @@
 ## Stable Releases
 
 ### version 1.6.3 (Apr 20 2023)
-- Placeholder for upcoming FLIP Fluids 1.6.3 release notes
+- FLIP Fluids 1.6.3 is a minor update that adds small bug fixes reported since the last release.
+- Compatibility Notes:
+    - FLIP Fluids 1.6.3 is officially supported in Blender 2.80 to Blender 3.5.
+    - Blender 3.6: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and Blender 3.6, but this may change as Blender 3.6 develops.
+- Bug Fix: Fixed issue on Linux systems where command line tool operators may not launch if the Blend filepath contained whitespace characters.
+- Bug Fix: Fixed issue that would result in the simulator crashing if a surface mesh or whitewater mesh file size for a frame exceeded 2.15GB (2^31 - 1 bytes).
+    - The mesh filesizes will still be limited to some maximum, specifically 4.29GB (2^32 - 1 bytes).
+    - Even if you can generate a mesh file this large, you may not be able to load this amount of mesh data into Blender before running out of resources or time.
+- Bug Fix: Fixed issue where linking Fluid/Inflow/Outflow/Obstacle/ForceField type FLIP objects would result in a baking error. Note: Linking a FLIP Domain type object is not supported.
+- Bug Fix: Fixed error preventing baking that can be triggered when loading a cache created in FLIP Fluids versions 1.0.8a (Mar 2020) or earlier.
+- Bug Fix: Fixed issue where resuming from an earlier frame savestate would have the addon remove the frame savestate from the cache, preventing ability to resume from this frame in future use.
+- Bug Fix: Fixed issue where baking from an earlier savestate may not be possible due to a file permission error.
+- Bug Fix: Fixed warning in Blender 3.5+ about importing deprecated blg module features (Custom OpenGL drawing).
+- Change: If the [Domain > Whitewater > Max Particles](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Whitewater-Settings#whitewater-emission-settings) setting is set to 0, the simulator will no longer limit the number of generated whitewater particles. We would still recommend setting some reasonable limit to prevent generating too many particles which can slow down simulation and require large amounts of cache storage.
+- UI: Corrected tooltip for the [Domain > Advanced > Remove Particles With Extreme Velocities](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#simulation-stability) option. It is not recommended to disable this option outside of experimentation and testing.
 
 ### version 1.6.2 (Mar 29 2023)
 - FLIP Fluids 1.6.2 adds support for Blender 3.5, as well as bug fixes and improvements.
