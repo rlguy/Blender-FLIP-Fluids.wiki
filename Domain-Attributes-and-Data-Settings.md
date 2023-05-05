@@ -161,7 +161,7 @@ Whitewater attributes are generated on the vertices of the whitewater meshes. Th
 
 ### Whitewater Point Clouds
 
-Attributes for whitewater particles are only supported with Blender Point Cloud objects, which are available in Blender 3.1 or later. The FLIP Fluids addon whitewater meshes can be converted to a point cloud using the [Mesh to Points](https://docs.blender.org/manual/en/dev/modeling/geometry_nodes/mesh/mesh_to_points.html) geometry node. At the moment, only spherical points are supported when using point clouds.
+Attributes for whitewater particles are only supported with Blender Point Cloud objects, which are available in Blender 3.1 or later. The FLIP Fluids addon whitewater meshes can be converted to a point cloud using the [Mesh to Points](https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/mesh/mesh_to_points.html) geometry node. At the moment, only spherical points are supported when using point clouds.
 
 The Point Cloud object type will also make rendering many points much more efficient in terms of render speed and memory usage, and viewport performance compared to default whitewater particle instancing.
 
