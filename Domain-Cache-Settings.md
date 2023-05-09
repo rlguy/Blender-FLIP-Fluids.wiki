@@ -22,7 +22,7 @@ The baked simulation results are stored in an external directory called the _**c
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Cache Directory</sub></b></td>
-    <td align="left"  width="600px"><sub>The directory that will be used for reading/writing simulation meshes and data. This directory should contain only files that are created by the simulator. Each .blend file should have its own separate cache directory. If multiple .blend files share the same cache directory, cache files will be overwritten if one .blend file resets or re-bakes the simulation.<br><b><i>WARNING: The cache directory should not be set to a location inside of a network storage or cloud storage folder (ex: Dropbox or Google Drive). You may get 'Access Denied' errors when the addon attempts to access cache files that the cloud storage application is also accessing.</i></b></sub></td>
+    <td align="left"  width="600px"><sub>The directory that will be used for reading/writing simulation meshes and data. This directory should contain only files that are created by the simulator. Each .blend file should have its own separate cache directory. If multiple .blend files share the same cache directory, cache files will be overwritten if one .blend file resets or re-bakes the simulation.<br><b><i>WARNING: The cache directory should not be set to a location inside of a network storage or cloud storage folder (ex: Dropbox, Google Drive, OneDrive, iCloud Drive). You may experience 'Access Denied' errors or incorrect playback/rendering when the addon attempts to access cache files that the cloud storage application is also accessing or actively backing up.</i></b></sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Make Relative</sub></b></td>
