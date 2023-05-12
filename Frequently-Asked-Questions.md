@@ -178,9 +178,7 @@ For highly threaded CPUs (such as Xeon/Threadripper), these perform best for lar
 
 Highly threaded CPUs are extremely fast for the multithreaded calculations, but for the single threaded calculations, they don’t perform much quicker than any other CPU with the same clock speed. They also perform very well for running multiple simulations simultaneously when splitting up the threads between simulations.
 
-Related topic: See the [[Example Scene Descriptions|Example-Scene-Descriptions]] for simulation time comparisons between two CPUs:
-    - Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads
-    - Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads
+Related topic: See the [[Example Scene Descriptions|Example-Scene-Descriptions]] for simulation time comparisons between different CPUs.
 
 #### Does caching on a hard disk drive versus a solid state drive affect performance?
 
