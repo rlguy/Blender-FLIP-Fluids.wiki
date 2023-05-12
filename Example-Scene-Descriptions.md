@@ -710,9 +710,10 @@ A basic fluid simulation scene. Water cascades over a series of obstacles before
 <table>
 <tr><th><sub>Resolution</sub></th><th><sub>100</sub></th><th><sub>200</sub></th><th><sub>300</sub></th><th><sub>400</sub></th><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222821615-c2f8c4fe-f2e8-4562-a548-c9457d14ff47.png"></td></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>8m</sub></td><td><sub>52m</sub></td><td><sub>3h59m</sub></td><td><sub>10h24m</sub></td></tr>
+<tr><th><sub>Bake Time (Apple M2 8-core)</sub></th><td><sub>4m</sub></td><td><sub>38m</sub></td><td><sub>2h15m</sub></td><td><sub>8h39m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>5m</sub></td><td><sub>20m</sub></td><td><sub>1h10m</sub></td><td><sub>4h01m</sub></td></tr>
 <tr><th><sub>Estimated Cache Size</sub></th><td><sub>2.0 GB</sub></td><td><sub>6.3 GB</sub></td><td><sub>15.8 GB</sub></td><td><sub>26.6 GB</sub></td></tr>
-<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads<br>Macbook Air M2 CPU: Base Freq 3.49GHz, 8-core, 8 threads</i></sub></sub></td></tr>
 </table>
 
 </sub></td>
@@ -732,9 +733,10 @@ An invisible box tumbles over pillar supports while an inflow fills it with wate
 <table>
 <tr><th><sub>Resolution</sub></th><th><sub>100</sub></th><th><sub>200</sub></th><th><sub>300</sub></th><th><sub>400</sub></th><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222822290-eee7febd-0191-4ac2-a86a-2a7a55815d6d.png"></td></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>9m</sub></td><td><sub>47m</sub></td><td><sub>3h02m</sub></td><td><sub>7h32m</sub></td></tr>
+<tr><th><sub>Bake Time (Apple M2 8-core)</sub></th><td><sub>3m</sub></td><td><sub>17m</sub></td><td><sub>1h01m</sub></td><td><sub>2h48m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>5m</sub></td><td><sub>13m</sub></td><td><sub>44m</sub></td><td><sub>1h38m</sub></td></tr>
 <tr><th><sub>Estimated Cache Size</sub></th><td><sub>1.2 GB</sub></td><td><sub>5.5 GB</sub></td><td><sub>14.5 GB</sub></td><td><sub>31.4 GB</sub></td></tr>
-<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads<br>Macbook Air M2 CPU: Base Freq 3.49GHz, 8-core, 8 threads</i></sub></sub></td></tr>
 </table>
 
 </sub></td>
@@ -754,9 +756,10 @@ A sticky grid drapes over a set of floating orbs. The orbs drop to the ground an
 <table>
 <tr><th><sub>Resolution</sub></th><th><sub>65</sub></th><th><sub>100</sub></th><th><sub>150</sub></th><th><sub>200</sub></th><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222822408-482fe38c-8813-426a-b9b8-7ab061772459.png"></td></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>18m</sub></td><td><sub>48m</sub></td><td><sub>2h31m</sub></td><td><sub>5h44m</sub></td></tr>
+<tr><th><sub>Bake Time (Apple M2 8-core)</sub></th><td><sub>8m</sub></td><td><sub>26m</sub></td><td><sub>1h37m</sub></td><td><sub>4h26m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>13m</sub></td><td><sub>27m</sub></td><td><sub>1h01m</sub></td><td><sub>2h32m</sub></td></tr>
 <tr><th><sub>Estimated Cache Size</sub></th><td><sub>5.4 GB</sub></td><td><sub>11.6 GB</sub></td><td><sub>25.2 GB</sub></td><td><sub>45.0 GB</sub></td></tr>
-<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads<br>Macbook Air M2 CPU: Base Freq 3.49GHz, 8-core, 8 threads</i></sub></sub></td></tr>
 </table>
 
 </sub></td>
@@ -777,9 +780,10 @@ A massive wave splashes against a lighthouse. This scene will stress test the si
 <table>
 <tr><th><sub>Resolution</sub></th><th><sub>125</sub></th><th><sub>250</sub></th><th><sub>375</sub></th><th><sub>500</sub></th><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/222822552-bc6a4f86-46f6-4f71-90b0-df83a0698d98.png"></td></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>21m</sub></td><td><sub>2h29m</sub></td><td><sub>9h05m</sub></td><td><sub>27h02m</sub></td></tr>
+<tr><th><sub>Bake Time (Apple M2 8-core)</sub></th><td><sub>11m</sub></td><td><sub>1h20m</sub></td><td><sub>4h47m</sub></td><td><sub>15h16m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>7m</sub></td><td><sub>42m</sub></td><td><sub>2h24m</sub></td><td><sub>7h31m</sub></td></tr>
 <tr><th><sub>Estimated Cache Size</sub></th><td><sub>9.4 GB</sub></td><td><sub>42.3 GB</sub></td><td><sub>68.8 GB</sub></td><td><sub>104.3 GB</sub></td></tr>
-<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
+<tr><td colspan="6" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads<br>Macbook Air M2 CPU: Base Freq 3.49GHz, 8-core, 8 threads</i></sub></sub></td></tr>
 </table>
 
 </sub></td>
