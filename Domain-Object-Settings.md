@@ -16,7 +16,7 @@ Need help with how to create a FLIP Fluid Domain? Take a look at our getting sta
 
 - The domain object should be created from a cuboid shaped object.
 - The domain object must be aligned to the Blender X/Y/Z axis' and cannot be rotated.
-- The location of the domain object cannot be keyframed or animated.
+- The location and scale of the domain object cannot be keyframed or animated.
 - The domain object should not contain any modifiers.
 - There can only be one domain object in a single Blend file.
 
