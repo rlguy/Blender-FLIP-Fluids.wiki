@@ -3,6 +3,7 @@
 - [Helper Menu Operators and Settings](#helper-menu-operators-and-settings)
   * [Bake Simulation](#bake-simulation)
     + [Render Output Operators](#render-output-operators)
+  * [Prepare Geometry Tools](#prepare-geometry-tools)
   * [Add/Remove Objects](#add-remove-objects)
     + [Create Domain Operator (Additional Notes)](#create-domain-operator--additional-notes)
     + [Object Display](#object-display)
@@ -75,6 +76,10 @@ The bake simulation operators (Start, resume, and reset simulation) are a copy o
     <td align="left"  width="600px"><sub>Set the prefix name of the image sequence files match the Blend filename with a trailing underscore. For example, if your Blend file is named <i><b>my_first_simulation.blend</b></i> and is set to render PNG images, the sequence will be output as <i>my_first_simulation_0001.png</i>, <i>my_first_simulation_0002.png</i>, <i>my_first_simulation_0003.png</i>, <i>...</i></sub></td>
   </tr>
 <table>
+
+## Prepare Geometry Tools
+
+[Placeholder documentation for FLIP Fluids 1.6.4 (Release TBA)]
 
 ## Add/Remove Objects
 
