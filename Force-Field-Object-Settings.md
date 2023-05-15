@@ -348,4 +348,7 @@ Due to the nature of how the physics of force fields work, fluid under the influ
 
 The curve guide force can also be used to create a vortex-like force field. This can be done by using a curve that is a straight line while using a spin strength to have the fluid flow in a vortex pattern. Our [[Stairstep Ocean example scene file|Example-Scene-Descriptions#stairstep_oceanblend]] contains a portion showing how this works in the scene notes and setup.
 
-For a video guide on creating a swirling vortex simulation, see this tutorial by Pixel Planet Studios: [Intro to FLIP Fluids - Part 1: Getting Started (timestamp: 7:40)](https://youtu.be/Iu_YxibkUn8?t=460).
+For video guides on creating vortex simulations see these community tutorials: 
+
+- Pixel Planet Studios: [Intro to FLIP Fluids - Part 1: Getting Started (timestamp: 7:40)](https://youtu.be/Iu_YxibkUn8?t=460).
+- Olav3D Tutorials: [[3.5] Blender Tutorial: Water Vortex Spiral Simulation Using FLIP Fluids](https://youtu.be/_az0iv_rAA4)
