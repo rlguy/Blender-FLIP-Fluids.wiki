@@ -19,7 +19,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Volume Loss - Fluid amount shrinking while liquid is settling|Scene-Troubleshooting#volume-loss---fluid-amount-shrinking-while-liquid-is-settling]]
 * [[Difficulty achieving small scale fluid effects with small World Size|Scene-Troubleshooting#difficulty-achieving-small-scale-fluid-effects-with-small-world-size]]
 * [[Simulation meshes are not appearing in the viewport and/or render|Scene-Troubleshooting#simulation-meshes-are-not-appearing-in-the-viewport-andor-render]]
-* [[Blender often crashes suddenly or does not apply transforms while rendering|Scene-Troubleshooting#blender-often-crashes-suddenly-or-does-not-apply-transforms-while-rendering]]
+* [[Render crashes or incorrect frame renders|Scene-Troubleshooting#render-crashes-or-incorrect-frame-renders]]
 * [[Blender crashes frequently while baking a simulation|Scene-Troubleshooting#blender-crashes-frequently-while-baking-a-simulation]]
 * [[Export to Alembic cache is not exporting animated meshes|Scene-Troubleshooting#export-to-alembic-cache-is-not-exporting-animated-meshes]]
 
@@ -245,7 +245,7 @@ If there is no geometry generated when there should be, there may be issues unre
 
 ---
 
-### Blender often crashes suddenly or does not apply transforms while rendering
+### Render crashes or incorrect frame renders
 
 #### Symptoms
 
@@ -254,21 +254,11 @@ If there is no geometry generated when there should be, there may be issues unre
 - Very large whitewater particles (icospheres)
 - Rendering artifacts, animation flickering, incorrect shading
 
-These issues can be caused by instability handling large meshes in the 3D viewport. At the moment the cause is understood to be a [design problem in Blender](https://developer.blender.org/T60094#723914).
+These issues can be caused by instability handling large meshes in the 3D viewport. At the moment the cause is understood to be a deep design issue in Blender. For complete render stability, rendering from the command line may be necessary as command line rendering is the most stable method of rendering in Blender. See this topic for more information: [[Why render from the command line?|Helper-Menu-Settings#why-render-from-the-command-line]]
 
-See the following workarounds for your Blender version. These workarounds can be automatically set by activating the **[[Enable Stable Rendering|Domain-Display-Settings#render-tools]]** operator in the FLIP Fluid Display panel.
+The FLIP Fluids sidebar menu contains helpful tools to [[automatically launch a command line render|Helper-Menu-Settings#command-line-tools]] with the press of a button:
 
-#### Blender 2.81 or later
-
-The Blender interface **must be locked** during render to prevent render crashes (**Blender > Render > Lock Interface**). This is a requirement according to the Blender developers.
-
-#### Blender 2.80
-
-Stable and crash-free rendering is not possible due to a severe bug in Blender 2.80. Blender version 2.81 or higher is recommended. A workaround that can help improve stability is to lock the Blender interface during render (**Blender > Render > Lock Interface**).
-
-#### Rendering from the command line
-
-The most stable way to render large simulations is to render from the command line. The FLIP Fluids sidebar menu contains command line tool operators to help you automatically set up a command line render. See this document for instructions: **[[Rendering from the Command Line|Rendering-from-the-Command-Line]]**.
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/2aeb8c45-9022-4414-ae44-7eea206a0b03)
 
 ---
 
