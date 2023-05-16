@@ -12,13 +12,14 @@ This page documents the current simulation attributes that can be generated for 
     + [Surface Attribute Limitations](#surface-attribute-limitations)
   * [Whitewater Attributes](#whitewater-attributes)
     + [Whitewater Point Clouds](#whitewater-point-clouds)
-  * [How to Use Attributes](#how-to-use-attributes)
-    + [Motion Blur Rendering](#motion-blur-rendering)
-    + [Vortex Fluid Enhancements Shader](#vortex-fluid-enhancements-shader)
+- [How to Use Attributes](#how-to-use-attributes)
+  * [Motion Blur Rendering: Automatic Setup](#motion-blur-rendering-automatic-setup)
+  * [Motion Blur Rendering: Manual Setup](#motion-blur-rendering-manual-setup)
+  * [Vortex Fluid Enhancements Shader](#vortex-fluid-enhancements-shader)
 
 # Introduction
 
-An attribute in the FLIP Fluids addon can be thought of an extra layer of data values that are attached to the vertices of the surface mesh, or attached to the whitewater particles. These attributes can then be accessed in Blender within a shader using the [Attribute Node](https://docs.blender.org/manual/en/latest/render/shader_nodes/input/attribute.html), or within Geometry nodes, or in other areas of Blender where attributes are supported.
+An attribute in the FLIP Fluids addon can be thought of as an extra layer of data values that are attached to the vertices of the surface mesh, or attached to the whitewater particles. These attributes can then be accessed in Blender within a shader using the [Attribute Node](https://docs.blender.org/manual/en/latest/render/shader_nodes/input/attribute.html), or within Geometry nodes, or in other areas of Blender where attributes are supported.
 
 Attributes allow for the creation of interesting effects. For example, you can shade the liquid based on fluid speed, use the velocity attribute for motion blur rendering, use the ID attribute to randomize whitewater particle size, use the lifetime attribute to fade out whitewater particles as they despawn, and much more.
 
@@ -173,7 +174,7 @@ The Point Cloud object type will also make rendering many points much more effic
 
 ![whitewater_particle_scale](https://user-images.githubusercontent.com/4285191/188954302-cf74ec2e-3d5f-40fb-af98-d4e0f6de322f.jpg)
 
-## How to Use Attributes
+# How to Use Attributes
 
 Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] provide simple and quick demonstrations for how to use Blender's attribute features in applications such as motion blur rendering, attribute based shading, and for use in geometry nodes. The basic setups example scenes contains detailed notes.
 
@@ -190,15 +191,38 @@ Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attrib
     - [Color Ramp Node](https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/color/color_ramp.html) - Useful for converting a range of [0.0 - 1.0] to a color gradient.
 - [Blender's Spreadsheet Editor](https://docs.blender.org/manual/en/latest/editors/spreadsheet.html) window can be useful for verifying that attributes are being correctly added to your object. When viewing attributes on the fluid surface make sure you are viewing the Mesh Vertex data. When viewing attributes on whitewater make sure you are viewing the Point Cloud data.
 
-### Motion Blur Rendering
+## Motion Blur Rendering: Automatic Setup
 
-By generating velocity attributes, the simulation can be rendered with motion blur. Refer to the [[Basic Surface and Whitewater Motion Blur example scene|Example-Scene-Descriptions#1_surface_and_whitewater-basic_motion_blurblend]] for details on how to set up your simulation for motion blur rendering.
+This guide will provide instructions for how to quickly set up your simulation for motion blur rendering.
 
-Motion blur rendering can also be set up with the [[Initialize Motion Blur operator|Helper-Menu-Settings#geometry-node-tools]] operator in the FLIP Fluids Helper sidebar menu.
+Setting up motion blur rendering is a bit more involved than just enabling motion blur in the render settings. Motion blur rendering requires a geometry node setup on the fluid surface and whitewater particles, and will require a workaround for stable rendering due to an open bug in Blender ([T88811 03-jun-2021](https://developer.blender.org/T88811)). The FLIP Fluids addon contains tools to help you automatically set up motion blur rendering and for starting a stable render. 
 
-![initialize_motion_blur](https://user-images.githubusercontent.com/4285191/188956249-13002dbc-27bc-41d7-a59a-a0ef40128715.jpg)
+1. Open the FLIP Fluids addon preferences with **Help > FLIP Fluids > FLIP Fluids Preferences** and activate the **[[Enable Developer Tools option|Preferences-Menu-Settings#developer-tools]]**. This option unhides hidden features that are affected by bugs that are outside of our control.
 
-### Vortex Fluid Enhancements Shader
+    ![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/66df84b4-a34c-47ac-a1d9-68ba941c6f38)
+2. In the FLIP Fluids sidebar menu, activate the [[Initialize Motion Blur operator|Helper-Menu-Settings#geometry-node-tools]]. This operator enables all options necessary for motion blur rendering and generates the geometry node groups on the fluid surface mesh and whitewater meshes if the whitewater feature is enabled.
+    
+    ![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/cc91f0dc-a445-4c64-b610-c4c37d6586b3)
+3. Bake or Re-bake the simulation. Baking the simulation is necessary in order to generate the motion blur data.
+4. To render without crashes, rendering from the command line is necessary. The FLIP Fluids sidebar menu contains [[command line tools|Helper-Menu-Settings#command-line-tools]] to automatically launch a cmd render processes. Note: saving the Blend file will be necessary before using these operators for render setting changes to take effect.
+
+    ![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/a2096946-9106-446f-8437-92fc34e6250a)
+
+## Motion Blur Rendering: Manual Setup
+
+Manually setting up the simulation for motion blur rendering involves: 
+
+- Enabling motion blur in the Cycles render settings.
+- Enabling motion blur in the surface/whitewater mesh object settings.
+- Enabling the domain surface and whitewater velocity attributes before baking.
+- Adding a geometry node group to the fluid surface to transfer the FLIP Fluids velocity attribute to Blender's velocity attribute.
+- Adding a geometry node group to the whitewater mesh objects to convert the meshes to Point Clouds and to transfer the FLIP Fluids velocity attribute to Blender's velocity attribute.
+
+Refer to the [[Basic Surface and Whitewater Motion Blur example scene|Example-Scene-Descriptions#1_surface_and_whitewater-basic_motion_blurblend]] in the product downloads for details on how to set up your simulation for motion blur rendering.
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/4f0a764e-79ec-422d-a0a2-5e7f95b4d92a)
+
+## Vortex Fluid Enhancements Shader
 
 The [Vortex Fluid Enhancements](https://blendermarket.com/products/vortex) shader procedurally adds animated detail to the liquid, using the velocity attribute data of the fluid surface. The waves and ripples added by this shader move along with the flow of the liquid, forming realistic shapes and patterns that you would normally only get if the fluid resolution was much, much higher.
 
