@@ -21,6 +21,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Simulation meshes are not appearing in the viewport and/or render|Scene-Troubleshooting#simulation-meshes-are-not-appearing-in-the-viewport-andor-render]]
 * [[Render crashes or incorrect frame renders|Scene-Troubleshooting#render-crashes-or-incorrect-frame-renders]]
 * [[Blender crashes frequently while baking a simulation|Scene-Troubleshooting#blender-crashes-frequently-while-baking-a-simulation]]
+* [[Simulation does not render with motion blur|Scene-Troubleshooting#simulation-does-not-render-with-motion-blur]]
 * [[Export to Alembic cache is not exporting animated meshes|Scene-Troubleshooting#export-to-alembic-cache-is-not-exporting-animated-meshes]]
 
 ---
@@ -259,6 +260,14 @@ These issues can be caused by instability handling large meshes in the 3D viewpo
 The FLIP Fluids sidebar menu contains helpful tools to [[automatically launch a command line render|Helper-Menu-Settings#command-line-tools]] with the press of a button:
 
 ![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/2aeb8c45-9022-4414-ae44-7eea206a0b03)
+
+---
+
+### Simulation does not render with motion blur
+
+Setting up motion blur rendering is a bit more involved than just enabling motion blur in the render settings. The FLIP Fluids addon contains tools to help you automatically set up motion blur rendering and for starting a stable motion blur render. 
+
+See this topic for how to quickly set up your simulation for motion blur rendering: [[Domain Attribute and Data Settings > Motion Blur Rendering: Automatic Setup|Domain-Attributes-and-Data-Settings#motion-blur-rendering-automatic-setup]].
 
 ---
 
