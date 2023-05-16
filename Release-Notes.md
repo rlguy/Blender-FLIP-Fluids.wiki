@@ -23,7 +23,7 @@
   * [version 1.0.3 (Jun 01 2018)](#version-103-jun-01-2018)
   * [version 1.0.2 (May 16 2018)](#version-102-may-16-2018)
   * [version 1.0.1 (May 04 2018)](#version-101-may-04-2018)
-- **[Experimental Releases](#experimental-releases)**
+- **[Experimental Releases (deprecated)](#experimental-releases)**
   * [Experimental Versions 9.6.x](#experimental-versions-96x)
     + [version 9.6.1 (Nov 24 2022)](#version-961-nov-24-2022)
   * [Experimental Versions 9.5.x](#experimental-versions-95x)
@@ -849,6 +849,8 @@
 - Improved fluid particle stability
 
 ## Experimental Releases
+
+**Update: _As of November 2022, a separate experimental builds package has no longer been needed. Experimental features are now distributed within the stable and demo versions of the addon and are disabled/hidden by default under the [[FLIP Fluids Preferences > Enable Developer Tools option|Preferences-Menu-Settings#developer-tools]]_**.
 
 Experimental releases will give you access to the latest updates and features, but these builds may contain bugs and lack documentation. Please let us know what you think of the experimental builds or notice any problems, we love to hear your feedback! 
 
