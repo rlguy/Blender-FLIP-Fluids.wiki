@@ -1,3 +1,7 @@
+**Update: _As of November 2022, a separate experimental builds package has no longer been needed. Experimental features are now distributed within the stable and demo versions of the addon and are disabled/hidden by default under the [[FLIP Fluids Preferences > Enable Developer Tools option|Preferences-Menu-Settings#developer-tools]]_**.
+
+---
+
 This documentation page will provide up-to-date and important information about using our experimental builds which contain the latest features, fixes, and improvements. We recommend reading this page before installing the experimental versions.
 
 ## Requirements
