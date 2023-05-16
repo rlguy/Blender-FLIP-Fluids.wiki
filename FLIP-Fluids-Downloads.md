@@ -39,14 +39,3 @@ This document will detail the current FLIP Fluids product downloads available on
     <td><sub>Older releases of the FLIP Fluids addon including experimental versions (unzip this file).</sub></td>
   </tr>
 <table>
-
-### Experimental Builds (package contents)
-
-This section will display the main package contents of the [[Experimental Builds|Experimental-Builds]] package. This package will be updated with new builds periodically when significant changes are merged into our experimental branch.
-
-- Experimental_Builds_(unzip)_(date_updated).zip
-    - example_scenes
-        - No example scenes specific to this experimental build.
-    - installation_files
-        - FLIP_Fluids_addon_9.6.1_experimental_(24_nov_2022).zip
-        - Older experimental versions can be found in the **Older_Versions_(unzip)_(date).zip** file
