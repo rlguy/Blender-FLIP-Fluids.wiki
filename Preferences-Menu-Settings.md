@@ -147,7 +147,7 @@ You can replace the sound file with your own custom alarm sound:
 
 ### Developer Tools
 
-Current bugs in Blender or stability issues in Blender can affect some features of the FLIP Fluids addon. Since these features are affected by an issue that is outside of our control, these features will be hidden by default. Enable the developer tools option to unhide these features.
+Current bugs in Blender or stability issues in Blender can affect some features of the FLIP Fluids addon. Since these features are affected by an issue that is outside of our control, these features will be hidden by default. Some experimental addon features or newer features that are currently in a test-phase will also be hidden by default. Enable the developer tools option to unhide these features.
 
 **Current Issues:** An open bug in Blender ([T88811 (03-jun-2021)](https://developer.blender.org/T88811)) that can cause frequent render crashes or incorrect renders will affect the following features of the FLIP Fluids addon and are hidden by default: 
 - Rendering of surface or whitewater attributes including color blending simulations and motion blur rendering.
@@ -161,7 +161,7 @@ Current bugs in Blender or stability issues in Blender can affect some features 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Enable Developer Tools</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable to unlock features that may be affected by issues related to known bugs in Blender or issues related to Blender stability.</sub></td>
+    <td align="left"  width="600px"><sub>Enable to unlock features that may be affected by issues related to known bugs in Blender, issues related to Blender stability, or addon features that are experimental or in a test phase.</sub></td>
   </tr>
 </table>
 
