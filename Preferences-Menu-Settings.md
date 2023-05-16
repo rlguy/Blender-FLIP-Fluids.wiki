@@ -2,23 +2,22 @@ This documentation topic will detail the settings, info, and links in the FLIP F
 
 - [How do I find the FLIP Fluids Preferences Menu?](#how-do-i-find-the-flip-fluids-preferences-menu)
 - [Addon Info](#addon-info)
-- [Preferences Settings](#preferences-settings)
-  * [UI Options](#ui-options)
-    + [FLIP Fluids Helper Menu](#flip-fluids-helper-menu)
-  * [Command Line Tools](#command-line-tools)
-  * [Sounds](#sounds)
-    + [Customize your own alarm sound](#customize-your-own-alarm-sound)
-  * [Experimental and Debug Tools](#experimental-and-debug-tools)
-    + [Developer Tools](#developer-tools)
-    + [Engine Mode](#engine-mode)
-    + [Allow Addon Directory Renaming](#allow-addon-directory-renaming)
-    + [Save Blender Installation and Simulation Info to Blend File](#save-blender-installation-and-simulation-info-to-blend-file)
-    + [Technical Support Tools](#technical-support-tools)
-  * [Mixbox Color Blending Plugin](#mixbox-color-blending-plugin)
-  * [FLIP Fluids Preset Library](#flip-fluids-preset-library)
-  * [Help and Support](#help-and-support)
-  * [Info and Links](#info-and-links)
-  * [Warnings and Errors](#warnings-and-errors)
+- [UI Options](#ui-options)
+  * [FLIP Fluids Helper Menu](#flip-fluids-helper-menu)
+- [Command Line Tools](#command-line-tools)
+- [Sounds](#sounds)
+  * [Customize your own alarm sound](#customize-your-own-alarm-sound)
+- [Experimental and Debug Tools](#experimental-and-debug-tools)
+  * [Developer Tools](#developer-tools)
+  * [Engine Mode](#engine-mode)
+  * [Allow Addon Directory Renaming](#allow-addon-directory-renaming)
+  * [Save Blender Installation and Simulation Info to Blend File](#save-blender-installation-and-simulation-info-to-blend-file)
+  * [Technical Support Tools](#technical-support-tools)
+- [Mixbox Color Blending Plugin](#mixbox-color-blending-plugin)
+- [FLIP Fluids Preset Library](#flip-fluids-preset-library)
+- [Help and Support](#help-and-support)
+- [Info and Links](#info-and-links)
+- [Warnings and Errors](#warnings-and-errors)
 
 # How do I find the FLIP Fluids Preferences Menu?
 
@@ -61,11 +60,7 @@ This section is common to all addons and displays information about the installe
   </tr>
  </table>
 
-# Preferences Settings
-
-The FLIP Fluids addon contains a few preferences for configuration.
-
-## UI Options
+# UI Options
 
 If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend trying out these settings.
 
@@ -84,7 +79,7 @@ If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend 
 
 These settings can also be activated through the [[FLIP Fluids Helper Menu|Helper-Menu-Settings]].
 
-### FLIP Fluids Helper Menu
+## FLIP Fluids Helper Menu
 
 The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the FLIP Fluids tab within Blender's sidebar area in the 3d viewport (expand with the hotkey '**N**').
 
@@ -103,7 +98,7 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
   </tr>
 </table>
 
-## Command Line Tools
+# Command Line Tools
 
 Preferences related to the FLIP Fluids sidebar [[Command Line Tools|Helper-Menu-Settings#command-line-tools]].
 
@@ -116,7 +111,7 @@ Preferences related to the FLIP Fluids sidebar [[Command Line Tools|Helper-Menu-
   </tr>
 </table>
 
-## Sounds
+# Sounds
 
 ![sounds_preferences](https://user-images.githubusercontent.com/4285191/188981370-2aab2280-7c6a-42e3-9dbf-475757f98c3c.jpg)
 
@@ -131,7 +126,7 @@ Preferences related to the FLIP Fluids sidebar [[Command Line Tools|Helper-Menu-
   </tr>
 </table>
 
-### Customize your own alarm sound
+## Customize your own alarm sound
 
 You can replace the sound file with your own custom alarm sound:
 - Navigate to your Blender addons folder. The location of the addon files can be found in the _Addon Info > File_ section above.
@@ -141,11 +136,11 @@ You can replace the sound file with your own custom alarm sound:
 
 ![customize_alarm_sound](https://user-images.githubusercontent.com/4285191/188982819-513d814d-4ab1-4e7e-8483-889b4616ca3e.jpg)
 
-## Experimental and Debug Tools
+# Experimental and Debug Tools
 
 ![image](https://user-images.githubusercontent.com/4285191/203869407-42400289-5db1-4ab5-914f-d89c2d4474d8.png)
 
-### Developer Tools
+## Developer Tools
 
 Current bugs in Blender or stability issues in Blender can affect some features of the FLIP Fluids addon. Since these features are affected by an issue that is outside of our control, these features will be hidden by default. Some experimental addon features or newer features that are currently in a test-phase will also be hidden by default. Enable the developer tools option to unhide these features.
 
@@ -165,7 +160,7 @@ Current bugs in Blender or stability issues in Blender can affect some features 
   </tr>
 </table>
 
-### Engine Mode
+## Engine Mode
 
 The FLIP Fluids addon contains two versions of the simulation engine:
 1. **The Debug Engine**: This engine is slightly slower, but is able to generate errors that may be helpful to us if you are experiencing a sudden crash during simulation.
@@ -180,7 +175,7 @@ Our FLIP Fluids simulation engine is incredibly stable and simulation crashes un
   </tr>
 </table>
 
-### Allow Addon Directory Renaming
+## Allow Addon Directory Renaming
 
 - Enables functionality to rename the addon folder from the default ```flip_fluids_addon``` name in the Blender addons directory.
 - For advanced installation only. Can result in errors or incorrect behavior if misused.
@@ -196,27 +191,27 @@ Our FLIP Fluids simulation engine is incredibly stable and simulation crashes un
   </tr>
 </table>
 
-### Save Blender Installation and Simulation Info to Blend File
+## Save Blender Installation and Simulation Info to Blend File
 
 If enabled, save information about your system hardware, Blender installation, and simulation setup into the Blend file. Saving this info into the Blend file helps improve turnaround time when requesting technical support and improves accuracy when diagnosing issues. To view the type of info that is saved, use the **Help > FLIP Fluids > Copy System & Blend Info** operator. If disabled, this info will be cleared upon the next save of your Blend file, but it may be required to provide additional items and info when requesting support.
 
-### Technical Support Tools
+## Technical Support Tools
 
 This option enables features used by the developers to assist in technical support request but may also be useful to you during issue troubleshooting. If enabled, some of these features will be included as operators under the **[[FLIP Fluids sidebar > Technical Support Tools|Helper-Menu-Settings#technical-support-tools]]** menu.
 
-## Mixbox Color Blending Plugin
+# Mixbox Color Blending Plugin
 
 The FLIP Fluids Mixbox plugin is an optional feature set that simulates the physically based mixing of colors to help you create vibrant multi-color simulations. Refer to the [[FLIP Fluids Mixbox Installation Instructions|Mixbox-Installation-and-Uninstallation]].
 
 ![mixbox_color_blending_plugin](https://user-images.githubusercontent.com/4285191/188985383-660de3c1-3531-4c5e-9e97-be8cae5fe421.jpg)
 
-## FLIP Fluids Preset Library
+# FLIP Fluids Preset Library
 
 The FLIP Fluids Addon preset scenes library package can now be installed into the [Blender Asset Browser](https://docs.blender.org/manual/en/latest/editors/asset_browser.html). This addon feature is currently in an initial test phase. Refer to the [[Preset Library Installation and Uninstallation Instructions|Preset-Library-Installation-and-Uninstallation]] for more information.
 
 ![image](https://user-images.githubusercontent.com/4285191/203870138-81d69123-f90c-4dbc-8241-c7c04e7da449.png)
 
-## Help and Support
+# Help and Support
 
 This section contains useful support links as well as operators to help [[report a bug|Guidelines-for-Reporting-Bugs-and-Issues]] to GitHub and for retrieving your system information. Reports can also be sent through the marketplace messaging systems or to support[at]flipfluids.com.
 
@@ -233,7 +228,7 @@ This section contains useful support links as well as operators to help [[report
   </tr>
 </table>
 
-## Info and Links
+# Info and Links
 
 Info and links about the FLIP Fluids addon and our social media pages.
 
@@ -244,7 +239,7 @@ Info and links about the FLIP Fluids addon and our social media pages.
 - [FLIP Fluids Homepage](https://flipfluids.com/)
 - [Facebook](https://www.facebook.com/FLIPFluids/) | [Twitter](https://twitter.com/FLIPFluids) | [Instagram](https://www.instagram.com/flip.fluids) | [YouTube](https://www.youtube.com/FLIPFluids)
 
-## Warnings and Errors
+# Warnings and Errors
 
 Some features of the FLIP Fluids addon may be affected by current bugs in Blender. If these features are detected as being used, an info box containing information, workarounds, and links will be displayed in the addon UI. These options can be enabled to dismiss these warning or errors and prevent them from being displayed.
 
