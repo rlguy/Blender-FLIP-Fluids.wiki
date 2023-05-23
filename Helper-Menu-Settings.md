@@ -79,7 +79,7 @@ The bake simulation operators (Start, resume, and reset simulation) are a copy o
 
 ## Prepare Geometry Tools
 
-[Placeholder documentation for FLIP Fluids 1.6.4 (Release TBA)]
+[Placeholder, available in FLIP Fluids 1.6.4 (23-MAY-2023), documentation and video tutorial coming soon]
 
 ## Add/Remove Objects
 
