@@ -1,4 +1,5 @@
 - **[Stable Releases](#stable-releases)**
+  * [version 1.6.4 (May 23 2023)](#version-164-may-23-2023)
   * [version 1.6.3 (Apr 20 2023)](#version-163-apr-20-2023)
   * [version 1.6.2 (Mar 29 2023)](#version-162-mar-29-2023)
   * [version 1.6.1 (Jan 06 2023)](#version-161-jan-06-2023)
@@ -85,6 +86,8 @@
 
 ## Stable Releases
 
+### version 1.6.4 (May 23 2023)
+- Release notes coming soon!
 ### version 1.6.3 (Apr 20 2023)
 - FLIP Fluids 1.6.3 is a minor update that adds small bug fixes reported since the last release.
 - Compatibility Notes:
