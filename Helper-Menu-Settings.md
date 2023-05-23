@@ -60,11 +60,11 @@ This section will detail the operators and settings of the FLIP Fluids Helper Me
 
 ## Bake Simulation
 
-The bake simulation operators (Start, resume, and reset simulation) are a copy of the bake operators and resolution setting found in the [[Domain Simulation panel|Domain-Simulation-Settings]], cache directory location and operators found in the [[Domain Cache panel|Domain-Cache-Settings#current-cache-directory]], and the render output location. This section of the Helper Menu is handy if you want to control your simulation baking without having the domain object selected!
+The bake simulation operators (Start, resume, and reset simulation) are a copy of the bake operators and resolution setting found in the [[Domain Simulation panel|Domain-Simulation-Settings]], multithreading settings found in the [[Domain Advanced Settings panel|Domain-Advanced-Settings#multithreading-settings]], cache directory location and operators found in the [[Domain Cache panel|Domain-Cache-Settings#current-cache-directory]], and the render output location. This section of the Helper Menu is handy if you want to control your simulation baking without having the domain object selected!
 
-![bake_simulation](https://user-images.githubusercontent.com/4285191/188992271-cde708cf-1b96-4205-a153-4fcb635bce72.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/5aa52080-a16e-4a6c-ace7-20081cdaccd8)
 
-### Render Output Operators
+### Cache and Render Output Operators
 
 <table>
   <tr>
@@ -74,6 +74,10 @@ The bake simulation operators (Start, resume, and reset simulation) are a copy o
   <tr>
     <td align="right" width="200"><b><sub>Set Prefix as Filename</sub></b></td>
     <td align="left"  width="600px"><sub>Set the prefix name of the image sequence files match the Blend filename with a trailing underscore. For example, if your Blend file is named <i><b>my_first_simulation.blend</b></i> and is set to render PNG images, the sequence will be output as <i>my_first_simulation_0001.png</i>, <i>my_first_simulation_0002.png</i>, <i>my_first_simulation_0003.png</i>, <i>...</i></sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Cache and Render Output Decrease/Increase version</sub></b></td>
+    <td align="left"  width="600px"><sub>Increase or decrease the version suffix to both the cache directory and render output directory. These operators are equivalent to using the -/+ operators on both of the cache and render output directories. Note: these operators will not rename an existing cache or render output directory.</sub></td>
   </tr>
 <table>
 
