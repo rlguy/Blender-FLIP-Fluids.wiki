@@ -108,14 +108,18 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
 
 ![image](https://user-images.githubusercontent.com/4285191/189232253-f50608cb-a977-41a5-a107-48b8e1100645.png)
 
+These multithreading settings are also available in the [[FLIP Fluids Sidebar > Bake Simulation menu|Helper-Menu-Settings#bake-simulation]] to allow for quick adjustment of these settings.
+
+Tip: When changing the number of threads, check the Performance Score stat in the _Domain > Stats > Cache/Frame Info_ as the simulation is running to view if the change is increasing or decreasing the simulation performance.
+
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Threading Mode</sub></b></td>
     <td align="left"  width="600px"><sub>Specify how to choose the number of simulation threads.<br>
 <b>Auto-detect</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Automatically determine the number of threads to use based on CPU.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use the maximum number of threads available on the CPU for simulation. Tip: Running smaller low resolution simulation with too many threads may actually harm performance due to overhead of thread management - this mode may be more performant for running medium to high resolution simulations.<br>
 <b>Fixed</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Manually set the number of simulation threads to use.</sub></td>
+&nbsp;&nbsp;&nbsp;&nbsp;Use a specified number of threads for the simulation. Tip: Running smaller low resolution simulations with less threads may boost baking speed due to reducing overhead from thread management - try values around 4 thread for default lower resolution simulations.</sub></td>
   </tr>
 </table>
 
