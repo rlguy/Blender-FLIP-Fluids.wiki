@@ -110,7 +110,7 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
 
 These multithreading settings are also available in the [[FLIP Fluids Sidebar > Bake Simulation menu|Helper-Menu-Settings#bake-simulation]] to allow for quick adjustment of these settings.
 
-Tip: When changing the number of threads, check the Performance Score stat in the _Domain > Stats > Cache/Frame Info_ as the simulation is running to view if the change is increasing or decreasing the simulation performance.
+Tip: When changing the number of threads, check the Performance Score stat in the _Domain > Stats > Cache/Frame Info_ as the simulation is running to view if the change is increasing or decreasing the simulation performance. See [[Performance Notes and Tips > Performance Score|Performance-Notes-and-Tips#performance-score-and-measuring-performance]].
 
 <table>
   <tr>
