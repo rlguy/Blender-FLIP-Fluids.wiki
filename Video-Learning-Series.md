@@ -31,7 +31,7 @@ If you are new to FLIP Fluids or Blender 2.8+, start with this series! Further v
 </tr>
 <td width="45%"><a href="https://youtu.be/Z5zJfY8jxPs?t=59"><b>Guide: FLIP Fluids Addon Preset Library</a></b></td><td>Learn how to install and use the new FLIP Fluids Preset Library! The preset scenes library feature has now begun an initial test phase for the integration into the Blender Asset Browser.
 <tr>
-<td width="45%"><a href="https://youtu.be/6o4UI7Km-rg"><b>Episode 5: Mastering Geometry Import</a></b></td><td>Learn all about using imported geometry in the FLIP Fluids addon! This episode will cover common geometry issues and how to use imported geometry in your simulations such as animated FBX files, objects with thin walls, landscapes, and how to use a new feature to automate remeshing a complex collection of objects.</td>
+<td width="45%"><a href="https://youtu.be/6o4UI7Km-rg"><b>Episode 5: Mastering Imported Geometry</a></b></td><td>Learn all about using imported geometry in the FLIP Fluids addon! This episode will cover common geometry issues and how to use imported geometry in your simulations such as animated FBX files, objects with thin walls, landscapes, and how to use a new feature to automate remeshing a complex collection of objects.</td>
 </tr>
 </td>
 </tr>
