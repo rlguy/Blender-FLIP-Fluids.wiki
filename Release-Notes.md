@@ -93,7 +93,7 @@
     - Blender 3.6: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and Blender 3.6, but this may change as Blender 3.6 develops.
     - Blender 4.0: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and Blender 4.0, but this may change as Blender 4.0 develops.
 - Added: An experimental _FLIP Fluids Sidebar > Prepare Geometry > FLIP Fluids Remesh_ operator has been added to automate the process of converting a collection of objects to a mesh, applying operators, and remeshing the object into correct and manifold geometry for the simulator. More information and a video tutorial can be found in the documentation topic [here](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#prepare-geometry-tools).
-- Added: The _Domain > Stats_ section will now display a _Performance Score_ value for the frame or an average over the entire cache.
+- Added: The _Domain > Stats_ section will now display a _Performance Score_ value for the frame or an average over the entire cache ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Performance-Notes-and-Tips#performance-score-and-measuring-performance)).
     - The Performance Score value is a simple measure for how much fluid is being processed per second on your system under the current simulation setup and settings.
     - The score may range from small single or double-digit values to higher values in the thousands.
     - This value can be used to get an idea for how the current simulation setup is performing on your CPU and how different changes to the setup or settings affect performance.
@@ -128,6 +128,7 @@
 - Change: _Force Field Antigravity_ feature will no longer falloff linearly over the entire _Antigravity Width_ and will instead only begin falloff after a 90% threshold distance at the end of the width. This will result in a stronger Antigravity effect near or outside of the force field when using larger width values. This change may affect older simulation setups if the _Antigravity Width_ value is large.
 - Change: _Command Line Bake > Render After Bake_ operator will now reload the Blend file before the render starts so that any changes to the Blend file after starting the bake command will take effect before the render starts.
 - Change: _Domain > Simulation > More Bake Settings > Skip Mesh Re-export_ menu will now display a column overview for adjusting which FLIP objects have the _Export Animated Mesh_ option enabled when the filter is set to _All_.
+- Documentation: Combined performance related topics into a new [Performance Notes and Tips](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Performance-Notes-and-Tips#performance-score-and-measuring-performance) page.
 ### version 1.6.3 (Apr 20 2023)
 - FLIP Fluids 1.6.3 is a minor update that adds small bug fixes reported since the last release.
 - Compatibility Notes:
