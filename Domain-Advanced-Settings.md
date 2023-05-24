@@ -124,8 +124,8 @@ Tip: When changing the number of threads, check the Performance Score stat in th
 </table>
 
 **Related Topics**  
-- [[My CPU is running under 100% usage while simulating. Is this normal?|Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]]
-- [[What CPU works best with the FLIP Fluids simulator?|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#what-cpu-works-best-with-the-flip-fluids-simulator]]
+- [[My CPU is running under 100% usage while simulating. Is this normal?|Performance-Notes-and-Tips#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]]
+- [[What CPU works best with the FLIP Fluids simulator?|Performance-Notes-and-Tips#what-cpu-works-best-with-the-flip-fluids-simulator]]
 
 ### Warnings and Errors
 
