@@ -27,25 +27,7 @@ This document will detail common scene and simulation problems and how they can 
 
 ### Simulation baking is taking too long to compute!
 
-High quality fluid simulations are known to take a long time to compute, but there are ways to optimize your simulation setup to maximize performance:
-- Does your domain have a lot of empty space? Try resizing your domain to fit tightly around your fluid effect to maximize simulation detail and performance. This is the most common problem we see in simulation setups that are running slowly. See this documentation topic: [How large should I make my domain object?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Object-Settings#how-large-should-i-make-my-domain-object)
-- Does your simulation contain a large volume of fluid? More fluid will lead to longer baking times. Reducing the volume of fluid in your domain will help speed up simulation times. Is simulating a deep pool of liquid necessary? Simulating a more shallow body of liquid is a common way to speed up your fluid simulation.
-- Do your keyframe/animated objects contain a lot of geometry? Moving objects need to be re-computed every frame and substep of the simulation. If your moving objects contain a lot of geometry, this can greatly slow down simulation. Often we see animated objects that contain way more geometry detail than is necessary. A common workflow in simulation is to use simpler low detail objects for simulation and high detail objects for rendering.
-- Are all of the enabled features necessary? Enabling the following features can add a lot to the simulation time
-  - **Mesh Generation Subdivisions** - We usually recommend increasing the mesh subdivision level to 1 for a final simulation. This will take longer to generate but will result in a higher detail mesh. If you are just testing your simulation setup, set the subdivisions to 0 to speed up testing and iteration.
-  - **Whitewater Solver** - Enabling whitewater simulation can often double the base simulation time.
-  - **Viscosity solver** - There is a trick to simulate low viscosity fluids at no extra cost using the [[PIC/FLIP Ratio setting|Domain-Advanced-Settings#simulation-stability]].
-  - **Surface tension and sheeting solver** - These features are usually only applicable to small scale fluid effects. Enabling these features in large scale fluid effects will add a lot of simulation time and the effect on the simulation will often not be very noticeable.
-- Are you able to lower your domain resolution? Not all simulation effects need to be incredibly detailed. If you can get away with simulating at a lower resolution, this will help speed up baking.
-- **Related topic on CPU usage and performance:** [[My CPU is running under 100% usage while simulating. Is this normal?|Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]]
-
-#### Exporting animated objects are taking a long time!
-
-When any FLIP Fluid objects have the _Export Animated Mesh_ option enabled, the addon will need to export this animation frame by frame. Here are some reasons why this process could be taking a long time:
-- Does your object need to be exported as an animated mesh? The _Export Animated Mesh_ option is only needed for objects that have animation more complex than than keyframed location/rotation/scale or f-curve animation, such as armatures or parented objects. The addon will be able export simple keyframed animation very quickly.
-- Do your animated objects contain a lot of geometry? Excessive geometry can take more time to export. If your exported mesh sizes are a few megabytes each frame, this can really add up and take a long time to export! **Tip:** you can view detailed info on the export size and progress by enabling the [[Display Console Output (Debug panel)|Domain-Debug-Settings#misc-debug-settings]] option and opening the Blender System Console. This window can be opened on Windows with **Blender > Window > Toggle System Console** or on MacOS/Linux by launching Blender from the command line.
-- Don't want to take the time to re-export when starting a new bake? If your animated object has already been exported and the motion hasn't changed, you can skip re-exporting this object by enabling the [[Skip animated mesh re-export|Domain-Simulation-Settings#settings-and-mesh-export]] option for the object.
-- Is playback slow in your scene? To export animated meshes, Blender needs to evaluate and playback each frame using the rendered quality in order to fully evaluate the object meshes. If you have other baked data or objects in your scene that take a long time to evaluate, disabling these objects from loading (such as by disabling modifiers) will speed up playback, and thus will speed up animated mesh export.
+See: [[Performance Notes and Tips > Simulation Optimization Tips|Performance-Notes-and-Tips#simulation-optimization-tips]].
 
 ---
 
