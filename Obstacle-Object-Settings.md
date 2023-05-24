@@ -2,7 +2,10 @@
 
 Need help with how to create simulation objects? Take a look at our getting started guide: [Creating Your First FLIP Fluids Simulation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Creating-Your-First-FLIP-Fluids-Simulation).
 
-Video Guide: [FLIP Fluids Guide Episode 2A: Domain, Fluid, Obstacles objects](https://youtu.be/qEZR5xNmRCo).
+Video Guides:
+ 
+- [FLIP Fluids Guide Episode 2A: Domain, Fluid, Obstacles objects](https://youtu.be/qEZR5xNmRCo).
+- [FLIP Fluids Guide Episode 5: Mastering Imported Geometry](https://youtu.be/6o4UI7Km-rg)
 
 Obstacle object settings can be viewed in the _Physics Properties_ by selecting the object.
 
