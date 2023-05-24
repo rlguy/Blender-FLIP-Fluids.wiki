@@ -83,7 +83,51 @@ The bake simulation operators (Start, resume, and reset simulation) are a copy o
 
 ## Prepare Geometry Tools
 
-[Placeholder, available in FLIP Fluids 1.6.4 (23-MAY-2023), documentation and video tutorial coming soon]
+This section contains an operator to help automate the process of preparing a collection of complex geometry for use in simulation, such as collections from [Blender Kit](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa0FueFpUZkowLWhreEpLSUtUSmFsUlZiZ3YwZ3xBQ3Jtc0ttWmxLVWJ1ZFpkNWpzRjVOMHZ1bnJaYTJlOEtFSUlGZjFhUHNaV1JodlpaVjVpTU16X2ZfN19LcTdUblBiSS1mWVdhclNEUnA4NXRXZi0tcFdQWFBOOHh6aldULVNKZVhmeVJGSVlXV1Zab0JoQ203bw&q=https%3A%2F%2Fwww.blenderkit.com%2Fr%2Fblenderphysics&v=6o4UI7Km-rg) for example. The **FLIP Fluids Remesh Collection** operator optionally converts all objects in a collection to the Blender Mesh type object, applies object modifiers, joins the objects into a single mesh, and finally adds a [Remesh Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/remesh.html) to generate a single manifold mesh.
+
+Learn how to effectively use this feature in our [Mastering Geometry Import episode (Timestamp 10:36)](https://youtu.be/6o4UI7Km-rg?t=636).
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/50c20026-294c-4ef3-b76c-662955817126)
+
+**FLIP Fluids Remesh Collection operator options:**
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Convert Objects to Mesh</sub></b></td>
+    <td align="left"  width="600px"><sub>Automatically convert non-mesh type objects in the active collection to a mesh type if applicable. If an object cannot be convert to a mesh (empties, armatures, etc.), the object will be skipped from the remeshing process. If disabled, non-mesh type objects will need to be manually converted to a mesh or excluded from the viewport (disable outliner monitor icon) before proceeding with the remesh process.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Apply Object Modifiers</sub></b></td>
+    <td align="left"  width="600px"><sub>Automatically apply modifiers to objects in the active collection. If disabled, objects with modifiers will need to have their modifiers applied manually or excluded from the viewport (disable outliner monitor icon) before proceeding with the remesh process. Important Note: Modifiers may not be applied in the intended order and objects with complex modifier dependencies may need to be applied manually for accuracy.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Skip Hidden Render Objects</sub></b></td>
+    <td align="left"  width="600px"><sub>Skip remeshing objects in the active collection that are hidden from the render (outliner camera icon).</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Active collection (info)</sub></b></td>
+    <td align="left"  width="600px"><sub>This UI section will display the name of the actively selected collection in the outliner.</sub></td>
+  </tr>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>FLIP Fluids Remesh Collection (operator)</sub></b></td>
+    <td align="left"  width="600px"><sub>Running this operator will combine object geometry within a collection and remesh into a single manifold object for use in the simulator. Optionally convert non-mesh objects to mesh, apply modifier, and skip object hidden from the render. Saving is recommended before using this operator - this process may take some time to compute depending on the complexity or amount of the input geometry.</sub></td>
+  </tr>
+</table>
+
+**FLIP Fluids Remesh Collection note and tips:**
+
+- Saving is recommended before using this operator. Depending on the complexity of the input geometry and amount of geometry, converting the meshes, applying modifier, and remeshing may take some time and cause Blender to hang.
+- To refine the detail of the remeshed object, the _Voxel Size_ on the object [Remesh Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/remesh.html) can be lowered to increase the detail and polycount. Note that lowering the voxel size by too small of a number may result in long processing times.\
+   ![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/7778454f-858c-4fcf-a857-b5ec28b9dc34)
+- Not all types of geometry inputs may be suitable for using in this remeshing operator. Depending on the situation, the only solution may be to remodel the object manually.
+    - Modifiers will be applied to each object before joining which creates a single mesh. If modifiers are required for the animation of the object, this operator will not capture this type of animation.
+    - If the collection contains objects that have deformable animation, such as a character animation with an armature, this operator may not capture this type of animation accurately.
+    - If the collection contains a large amount of planar geometry, such as a tree with many leaves, the Remesh Modifier may not be able to process the geometry in a reasonable amount of time or may run out of system resources.
+- Related topics:
+    - [[Obstacle Object Requirements|Obstacle-Object-Settings]]
+    - [[Manifold Meshes|Manifold-Meshes]] - Information about correct manifold geometry, how to analyze and detect geometry issues, and how to debug and visualize issues with objects.
+    - [Complete Guide Episode 5: Mastering Imported Geometry](https://youtu.be/6o4UI7Km-rg) - All about working with geometry in the FLIP Fluids addon.
 
 ## Add/Remove Objects
 
