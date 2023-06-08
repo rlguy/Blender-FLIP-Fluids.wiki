@@ -28,13 +28,13 @@ It is not necessary for the FLIP Fluids addon to have this exact naming format, 
   <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/unpack_installation_file1.jpg" width="800px">
 </p>
 
-2. If you open the ```flip_fluids_addon``` directory, you should see multiple files and directories within. These files may differ between FLIP Fluids addon versions, but the most important file that this directory must contain is the ```__init__.py``` file. This file is what contains the important addon info that Blender needs and is the file necessary to show up in Blender's addon list.
+2. If you open the ```flip_fluids_addon``` directory, you should see multiple files and directories within. The number of files and names of the file contents may differ between FLIP Fluids addon versions, but the most important file that this directory must contain is the ```__init__.py``` file. This file is what contains the important addon info that Blender needs and is the file necessary to show up in Blender's addon list.
 
 <p align="center">
   <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/unpack_installation_file2.jpg" width="800px">
 </p>
 
-If any of these installation file contents differ, please re-download the FLIP Fluids addon installation file.
+If the installation file contents do not contain the ```flip_fluids_addon``` directory or the ```__init__.py``` file, please re-download the FLIP Fluids addon installation file.
 
 # Verifying Your FLIP Fluids Blender Installation
 
