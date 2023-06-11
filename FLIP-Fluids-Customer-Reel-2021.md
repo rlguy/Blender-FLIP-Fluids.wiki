@@ -2,7 +2,7 @@
 
 View the 2021 Customer Reel here: **[FLIP Fluids Customer Reel 2021](https://youtu.be/KH1faiqE1d4)**
 
-We're already looking forward to the 2022 reel! **[[View the Guidelines Here: FLIP Fluids Customer Reel 2022|FLIP-Fluids-Customer-Reel-2022]]**
+We're already looking forward to the 2022/2023 reel! **[[View the Information and Guidelines Here: FLIP Fluids Customer Reel 2022/23|https://flipfluids.com/customer-reel-2022-23/]]**
 
 ---
 
