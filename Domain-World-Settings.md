@@ -118,6 +118,8 @@ The _Force Field Resolution_ option provides four level of detail presets for th
   </tr>
 </table>
 
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/dd642f37-4d2e-454a-aa02-f68f47bba78a)
+
 ## Which force field resolution should I choose?
 
 Choosing the right force field resolution will optimize your simulation to maximize performance while keeping a sufficient level of physics detail. This section will provide general guidelines for which resolution mode to choose.
