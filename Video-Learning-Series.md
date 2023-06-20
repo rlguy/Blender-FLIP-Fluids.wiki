@@ -1,8 +1,8 @@
 ## FLIP Fluids addon: The Complete Guide
 
-As Blender 2.8 updated with a new GUI we will be updating the info in our older videos with a new series **FLIP Fluids addon: The Complete Guide** that focuses on settings, features, and how to use them! In addition to this new series, the Creative Learning Series will also continue using Blender 2.8+.
+As Blender 2.8 updated with a new GUI we will be updating the info in our older videos with a new series **FLIP Fluids addon: The Complete Guide** that focuses on settings, features, and how to use them! In addition to this new series, the Creative Learning Series lower on this page will also continue using the latest versions of Blender.
 
-If you are new to FLIP Fluids or Blender 2.8+, start with this series! Further videos about all functions in detail are already in production.
+If you are new to FLIP Fluids or Blender 2.8+, start with this series!
 
 <table>
 <tr>
@@ -41,7 +41,7 @@ Please subscribe to our [FLIP Fluids YouTube Channel](https://www.youtube.com/c/
 
 ## BlenderPhysics: Creative Learning Series
 
-In this video learning series, Dennis Fassbaender will teach you how to use the **FLIP Fluids** addon for Blender to help you create beautiful and creative simulations!
+In this video learning series, Dennis Fassbaender will teach you how to use the **FLIP Fluids** addon for Blender to help you create beautiful and creative simulations! This series focusses on creative effects - for videos on the fundamentals and settings of the FLIP Fluids addon, see the **FLIP Fluids addon: The Complete Guide** series above.
 
 <table>
 <tr>
@@ -75,6 +75,9 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 </tr>
 <tr>
 <td width="45%"><a href="https://youtu.be/5YrrAl07xDg"><b>Episode 11: Liquid Transformations Using Force Fields (Blender 3.3)</b></a></td><td>In this episode, we will show you a method of how to attract fluid into the shape of a mesh using force fields and transform between different shapes! The Blend file of this tutorial is available in the FLIP Fluids addon downloads within the Preset Scenes package.</td>
+</tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/00SZYRFlC2g"><b>Episode 12: Updated Slow Motion Sphere Tutorial! (Blender 3.5)</b></a></td><td>A remake of the Episode 3 Slowmotion sphere tutorial! There have been a lot of changes in both the FLIP Fluids addon and Blender since the original tutorial was created 5 years ago. This tutorial will show you a new and interesting method of creating this effect using the latest features.</td>
 </tr>
 </table>
 
