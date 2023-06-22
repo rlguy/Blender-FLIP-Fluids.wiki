@@ -94,7 +94,7 @@ Moving, renaming, or copying your cache directory is simple! Use your operating 
 
 #### A note on moving or copying cache on Apple systems
 
-If moving a cache directory from an Apple Filesystem formatted device (APFS) to a non-APFS formatted drive such as exFAT, you may encounter errors where the cache cannot be deleted or reset within the addon. This is due to hidden files with a "**._**" prefix that are created when moving files between a APFS device and non-APFS device. The addon is unable to access and delete these files. In this case, you may be required to manually delete the cache directory through the filesystem on the non-APFS formatted device.
+If moving a cache directory from an Apple Filesystem formatted device (APFS) to a non-APFS formatted drive such as exFAT, you may encounter errors where the cache cannot be deleted or reset within the addon. This is due to hidden files with a ```._``` prefix that are created when moving files between a APFS device and non-APFS device. The addon is unable to access and delete these files. In this case, you may be required to manually delete the cache directory through the filesystem on the non-APFS formatted device.
 
 ---
 
