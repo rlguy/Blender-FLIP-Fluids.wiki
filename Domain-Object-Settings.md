@@ -104,8 +104,8 @@ The fluid surface and whitewater meshes are loaded into Blender from the simulat
 
 **Simulation Mesh Notes**
 * The _whitewater_foam_, _whitewater_bubble_, _whitewater_spray_, and _whitewater_dust_ objects will only be present if the whitewater simulation feature is enabled. See [[Domain Whitewater Settings|Domain-Whitewater-Settings]].
-* To keep a persistent copy of a loaded frame mesh in your .blend file, you may simply copy and paste (CTRL+C, CTRL+V) the loaded mesh to create a separate Blender object. This can be useful for still rendering and for editing a single mesh that won't be reloaded from the simulation cache.
-* To export an animated simulation for archiving simulations, for exporting to other software, or for sending to a render farm, used Blender's Alembic exporter. See [[Alembic Export Support|Alembic-Export-Support]].
+* To keep a persistent copy of a loaded frame mesh in your .blend file, you may simply duplicate the loaded mesh (SHIFT+D) to create a separate Blender object. This can be useful for still rendering and for editing a single mesh that won't be reloaded from the simulation cache. Alternatively, you may also export the frame mesh to one of [Blender's supported export formats](https://docs.blender.org/manual/en/latest/files/import_export.html) and import back into a Blend file.
+* To export an animated simulation for archiving simulations, for exporting to other software, or for sending to a render farm, use Blender's Alembic exporter. See [[Alembic Export Support|Alembic-Export-Support]].
 
 # Notes and Tips
 
