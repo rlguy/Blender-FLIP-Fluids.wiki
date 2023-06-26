@@ -87,6 +87,9 @@
 
 ## Stable Releases
 
+### version 1.7.0 (Jun 27 2023, coming soon)
+- Adds official support for Blender 3.6 LTS.
+- Full release notes coming soon!
 ### version 1.6.5 (Jun 07 2023)
 - FLIP Fluids 1.6.5 is a small update that adds a hotfix to a bug related to compatibility between the sheeting effects feature and surface attributes.
 - Compatibility Notes:
