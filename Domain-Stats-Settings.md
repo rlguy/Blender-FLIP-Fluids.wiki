@@ -18,7 +18,7 @@ This page documents the statistics info for the Domain **FLIP Fluid Stats** pane
 
 # Statistics Info
 
-![image](https://user-images.githubusercontent.com/4285191/189191222-05599338-0365-4672-9e75-41e4233a99f5.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/ef6dd849-90fd-471f-a0ba-1464fa23d4e7)
 
 <table>
   <tr>
@@ -49,7 +49,7 @@ Statistics for when the _**Inflow Display Mode**_ is set to _**Cache Info**_.  T
 
 ## Cache Simulation Stats
 
-![image](https://user-images.githubusercontent.com/4285191/189194101-1f1a154e-740f-400d-befa-d87f093155e3.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/6f49ade3-fa11-49ce-9c8d-3c64e142dc52)
 
 <table>
   <tr>
@@ -63,6 +63,10 @@ Statistics for when the _**Inflow Display Mode**_ is set to _**Cache Info**_.  T
   <tr>
     <td align="right" width="200"><b><sub>End Frame</sub></b></td>
     <td align="left"  width="600px"><sub>The ending timeline frame of the simulation cache. This is the last frame on the timeline that the simulation results will be available.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Average Performance Score</sub></b></td>
+    <td align="left"  width="600px"><sub>Displays the average performance score across all frames of the cache. For more information on performance score, see <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Performance-Notes-and-Tips#performance-score-and-measuring-performance">Performance Notes > Performance Score and Measuring Performance</a>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Estimated Time Remaining</sub></b></td>
@@ -155,7 +159,7 @@ Statistics for when the _**Inflow Display Mode**_ is set to _**Frame Info**_. Th
 
 ## Frame Simulation Stats
 
-![image](https://user-images.githubusercontent.com/4285191/189195264-16c3b400-0b79-4010-ba80-99a8f2b1a0e7.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/f092de2b-1b85-4bb8-9af3-447443cbf8d6)
 
 <table>
   <tr>
@@ -177,6 +181,10 @@ Statistics for when the _**Inflow Display Mode**_ is set to _**Frame Info**_. Th
   <tr>
     <td align="right" width="200"><b><sub>Whitewater Particles</sub></b></td>
     <td align="left"  width="600px"><sub>The total number of whitewater particles and number of each foam/bubble/spray/dust particle type at the end of the frame computation.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Performance Score</sub></b></td>
+    <td align="left"  width="600px"><sub>Displays the performance score for the current frame. For more information on performance score, see <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Performance-Notes-and-Tips#performance-score-and-measuring-performance">Performance Notes > Performance Score and Measuring Performance</a>.</sub></td>
   </tr>
 </table>
 
