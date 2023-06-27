@@ -13,6 +13,8 @@ This page documents the domain settings for the **FLIP Fluid Surface** panel.
 
 All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
 
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/758cc2ad-1bc2-4b09-a6de-2bb49595db35)
+
 ## Surface Mesh
 
 This section contains settings to control the mesh generation quality.
