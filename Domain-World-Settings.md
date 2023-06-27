@@ -21,6 +21,8 @@ This page documents the domain settings for the **FLIP Fluid World** panel. The 
 - [Boundary Friction](#boundary-friction)
   * [Side effects that affect friction](#side-effects-that-affect-friction)
 
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/efc2cb32-53f7-42ad-b1af-21e19c255f89)
+
 # World Size
 
 These parameters control the physical size of the domain that the liquid is simulated in. This is an important factor for accurate fluid motion and speed as liquid will be animated differently if simulated in a small glass versus a large swimming pool.
