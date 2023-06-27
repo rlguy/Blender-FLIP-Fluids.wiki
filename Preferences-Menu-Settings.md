@@ -4,6 +4,7 @@ This documentation topic will detail the settings, info, and links in the FLIP F
 - [Addon Info](#addon-info)
 - [UI Options](#ui-options)
   * [FLIP Fluids Helper Menu](#flip-fluids-helper-menu)
+  * [Tabbed Domain Settings](#tabbed-domain-settings)
 - [Command Line Tools](#command-line-tools)
 - [Sounds](#sounds)
   * [Customize your own alarm sound](#customize-your-own-alarm-sound)
@@ -64,7 +65,7 @@ This section is common to all addons and displays information about the installe
 
 If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend trying out these settings.
 
-![ui_options](https://user-images.githubusercontent.com/4285191/188979285-177f2f43-8d8e-4401-bdff-8d8644d62282.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/61a07c09-6271-4ff8-9641-401418b13773)
 
 <table>
   <tr>
@@ -95,6 +96,21 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
     <td align="right" width="200"><b><sub>Panel Category</sub></b></td>
     <td align="left"  width="600px"><sub>Set the name of the helper toolbox tab (FLIP Fluids by default).<br>
         <b><i>Tips:</i></b> If you have many addons installed, the sidebar menu can become cluttered with many tabs. If this is the case, you may want to shorten the name of our helper menu, to <i>FF</i> for example. You may also insert the helper menu into an existing tab by using the same name as that tab. For example, setting the name to <i>Tool</i> will place our helper menu within Blender's <i>Tool</i> tab.</sub></td>
+  </tr>
+</table>
+
+## Tabbed Domain Settings
+
+The simulation _Domain_ object contains many settings to customize and control the simulation. Two domain settings view modes are offered in the preferences. The default view lists all of the settings in a vertical stack of panel categories. The tabbed view displays a single panel category at a time and the panel to display can be selected in the tab selection.
+
+If you are new to the FLIP Fluids addon, we recommend the default view as this will match the UI more closely in many of the tutorials you may view. The tabbed view is a good choice if you are familiar with the FLIP Fluids addon domain settings and can be quicker to navigate to different settings categories. The tabbed mode can help reduce the amount of scrolling when searching for a setting.
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/05de392c-0cf2-4e60-994b-0449bcc68471)
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Tabbed Domain Settings</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable the tabbed domain settings view. If enabled, domain panel categories will be displayed using a tab header selector. If disabled, the classic default view will display all domain panel categories in a vertical stack.</sub></td>
   </tr>
 </table>
 
