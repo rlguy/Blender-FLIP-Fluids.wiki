@@ -44,7 +44,7 @@ These parameters control the physical size of the domain that the liquid is simu
 
 The simulation world size is an important factor for realistic and predictable results in simulation. The world size tells the simulator how large the physical domain space should be. Setting an appropriate scale will ensure that your fluid moves at realistic speeds and can make the difference between simulating a small mug of coffee and a large section of a beach.
 
-Another important factor is to ensure that animated objects that interact with the fluid are also moving at realistic speeds. Be aware that changing the world size will also affect the calculated speeds of your objects.
+Another important factor is to ensure that animated objects that interact with the fluid are also moving at realistic speeds. Be aware that changing the world size will also affect the calculated speeds of your objects. Use the [[FLIP Fluids Sidebar > Measure Object Speed Tool|Helper-Menu-Settings#measure-object-speed-tool]] to measure the speed of your moving objects within the simulation.
 
 ### How to use Relative and Absolute world scaling in your workflow
 
