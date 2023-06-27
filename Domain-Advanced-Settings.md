@@ -20,13 +20,15 @@ Parameters
 
 All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
 
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/d30f87ac-4587-44d0-b3e7-c1b8d7e21cff)
+
 ### Frame Substeps
 
 See the [[What are substeps?|Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other]] topic for a more detailed explanation on these settings.
 
 **Tip:** The number of simulation substeps that the simulator ran during a frame can be viewed in the [[Domain Stats > Frame Info panel|Domain-Stats-Settings#frame-info]].
 
-![image](https://user-images.githubusercontent.com/4285191/189232057-9b55af82-5c1b-4a36-a7f3-c17d969cbb25.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/6edbf9f4-76e2-476a-bcab-2f7f366e1e6f)
 
 <table>
   <tr>
@@ -58,7 +60,7 @@ See the [[What are substeps?|Domain-Advanced-Settings#what-are-substeps-and-how-
 
 See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more detailed explanation on the differences between the FLIP and APIC method.
 
-![image](https://user-images.githubusercontent.com/4285191/189232100-95733b08-6066-4175-88f1-f9e96efb5e6a.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/db46868a-c126-435b-9210-d3ebdbf4d587)
 
 <table>
   <tr>
@@ -79,7 +81,7 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
 
 ### Simulation Stability
 
-![image](https://user-images.githubusercontent.com/4285191/210644881-00660a56-787f-49c2-9a0a-634c7d109fda.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/363aa2fb-dee0-4da5-93d0-0e423430ec6f)
 
 <table>
   <tr>
@@ -106,7 +108,7 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
 
 ### Multithreading Settings
 
-![image](https://user-images.githubusercontent.com/4285191/189232253-f50608cb-a977-41a5-a107-48b8e1100645.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/5530a999-8bd8-4a0f-9a6d-296183d09c56)
 
 These multithreading settings are also available in the [[FLIP Fluids Sidebar > Bake Simulation menu|Helper-Menu-Settings#bake-simulation]] to allow for quick adjustment of these settings.
 
@@ -129,7 +131,7 @@ Tip: When changing the number of threads, check the Performance Score stat in th
 
 ### Warnings and Errors
 
-![image](https://user-images.githubusercontent.com/4285191/189232276-befb41b8-e51f-4809-bccb-f1a67983cf3c.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/5737d963-eacd-417b-aa18-a6e0b243bd0a)
 
 <table>
   <tr>
