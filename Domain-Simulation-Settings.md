@@ -8,11 +8,11 @@ This page documents the domain settings for the **FLIP Fluid Simulation** panel.
   * [Resolution](#resolution)
     + [Resolution Side Effects](#resolution-side-effects)
     + [Upscaling a simulation to a higher resolution](#upscaling-a-simulation-to-a-higher-resolution)
-  * [Simulation Method](#simulation-method)
-  * [World Scale](#world-scale)
-  * [Domain Boundary Collisions](#domain-boundary-collisions)
-  * [Grid Info](#grid-info)
-    + [What is the domain simulation grid?](#what-is-the-domain-simulation-grid)
+- [Grid Info](#grid-info)
+  * [What is the domain simulation grid?](#what-is-the-domain-simulation-grid)
+- [Simulation Method](#simulation-method)
+- [World Scale](#world-scale)
+- [Domain Boundary Collisions](#domain-boundary-collisions)
 - [Frame Rate and Time Settings](#frame-rate-and-time-settings)
   * [Frame Rate and Time Settings Side Effects](#frame-rate-and-time-settings-side-effects)
 - [More Bake Settings](#more-bake-settings)
@@ -24,6 +24,8 @@ This page documents the domain settings for the **FLIP Fluid Simulation** panel.
 # Parameters
 
 All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/a5e1a5f9-d898-40da-8035-b31708d3ee63)
 
 # Bake Operators
 
@@ -72,7 +74,7 @@ It is possible to bake a simulation from the command line. See the [[Baking from
 
 The FLIP Fluids simulator is a grid based simulator where physics calculations are run and stored on a 3D grid of voxels. This group of settings defines the resolution and physical size of the simulation grid, and may be some of the most important settings in your simulation. See the [[Grid Info|Domain-Simulation-Settings#grid-info]] topic below for a more detailed explanation of the grid.
 
-![image](https://user-images.githubusercontent.com/4285191/189233174-f2efc4fe-8fb3-49f5-ba2b-db8902c0b0bd.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/1887fa44-1c79-45c5-ba67-17a53d8b0358)
 
 ## Resolution
 
@@ -110,43 +112,9 @@ When resuming a bake from a paused state, the simulation can be upscaled to a hi
 
 This is a helpful workflow feature to save time for certain simulation effects. Useful for if you have a simulation that takes some time to generate motion before you want to render the animation. For example, the initial motion and fill of a river could be simulated at a low resolution quickly, and then upscaled and continued at a higher final resolution ([See animation example](https://gfycat.com/affectionatespectacularindigobunting)).
 
-## Simulation Method
+# Grid Info
 
-Select which simulation method to use, FLIP or APIC.
-
-- Choose FLIP for high energy, noisy, and chaotic simulations. Generally better for large scale simulations where noisy splashes are desirable.
-- Choose APIC for high vorticity, swirly, and stable simulations. Generally better for small scale simulations where reduced surface noise is desirable or for viscous simulations.
-
-Refer to the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] documentation for examples and comparisons.
-
-![image](https://user-images.githubusercontent.com/4285191/189233297-caf42de3-c353-439b-8d3d-1f15340a5e1e.png)
-
-## World Scale
-
-The world scale settings define the physical size of the domain grid, which is an important factor for realistic and predictable results in your simulation. These settings help make sure that your liquids flow at realistic speeds. Refer to the [[World Size|Domain-World-Settings#world-size]] documentation for a detailed explanation for how these settings work.
-
-![image](https://user-images.githubusercontent.com/4285191/189233318-c80f1021-7251-4bf3-9a1e-db54bbb4e1f5.png)
-
-## Domain Boundary Collisions
-
-Settings used to set open or closed boundaries for each side of the domain. By default, whitewater particles will use the same boundary collisions, but custom collisions can be set for each whitewater particle type (See [[Whitewater Boundary Collisions|Domain-Whitewater-Settings#domain-boundary-collisions]]).
-
-![image](https://user-images.githubusercontent.com/4285191/228337473-1fc1ac3b-8bf0-4584-a4a5-772193b408b0.png)
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Enabled Collisions</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable or disable collisions for each side of the domain. For example, <b>X-</b> represents the side of the domain that is in the negative X direction and <b>X+</b>, the side of that is in the positive X direction. If enabled, this side of the domain will be closed and fluid will collide with this boundary. If disabled, this side of the domain will be open and fluid will flow out of this boundary similar to an outflow object.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Open Boundary Width</sub></b></td>
-    <td align="left"  width="600px"><sub>The distance (in number of voxels) from the domain boundary that fluid will be removed for open boundary sides (disabled collisions). Note: This setting is currently for testing purposes and may be removed in a future update if not needed.</sub></td>
-  </tr>
-</table>
-
-## Grid Info
-
-### What is the domain simulation grid?
+## What is the domain simulation grid?
 
 This section displays information about your simulation grid and contains tooltips to help explain the important aspects of the grid.
 
@@ -177,11 +145,45 @@ This section displays information about your simulation grid and contains toolti
 
 Related topic: [[How large should I make my domain object?|Domain-Object-Settings#how-large-should-i-make-my-domain-object]]. Setting a domain grid that fits tightly around your fluid effect maximizes performance and detail.
 
+# Simulation Method
+
+Select which simulation method to use, FLIP or APIC.
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/1545e15d-ff49-427e-993e-14eecd8a88fb)
+
+- Choose FLIP for high energy, noisy, and chaotic simulations. Generally better for large scale simulations where noisy splashes are desirable.
+- Choose APIC for high vorticity, swirly, and stable simulations. Generally better for small scale simulations where reduced surface noise is desirable or for viscous simulations.
+
+Refer to the [[Domain > Advanced > Simulation Method|Domain-Advanced-Settings#simulation-method]] and [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] documentation topics for more info on these settings and for examples and comparisons.
+
+# World Scale
+
+The world scale settings define the physical size of the domain grid, which is an important factor for realistic and predictable results in your simulation. These settings help make sure that your liquids flow at realistic speeds. Refer to the [[World Size|Domain-World-Settings#world-size]] documentation for a detailed explanation for how these settings work.
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/e392feaa-da2c-4b00-afa1-a0416167ccc7)
+
+# Domain Boundary Collisions
+
+Settings used to set open or closed boundaries for each side of the domain. By default, whitewater particles will use the same boundary collisions, but custom collisions can be set for each whitewater particle type (See [[Whitewater Boundary Collisions|Domain-Whitewater-Settings#domain-boundary-collisions]]).
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/e8e28b7f-a052-4e6b-abb2-7bc9c1775517)
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enabled Collisions</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable or disable collisions for each side of the domain. For example, <b>X-</b> represents the side of the domain that is in the negative X direction and <b>X+</b>, the side of that is in the positive X direction. If enabled, this side of the domain will be closed and fluid will collide with this boundary. If disabled, this side of the domain will be open and fluid will flow out of this boundary similar to an outflow object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Open Boundary Width</sub></b></td>
+    <td align="left"  width="600px"><sub>The distance (in number of voxels) from the domain boundary that fluid will be removed for open boundary sides (disabled collisions). If fluid is flowing out of the domain too slowly, try increasing this value up to 5. Note: This setting is currently for testing purposes and may be removed in a future update if not needed.</sub></td>
+  </tr>
+</table>
+
 # Frame Rate and Time Settings
 
-Setting a correct frame rate ensures that your rendered simulation will run at the desired speed. Adjusting the _speed_, or _time scale_, of the simulation can help with creating nice slow motion effects.
+Setting a correct frame rate ensures that your rendered simulation will run at the desired speed. Adjusting _time scale_ controls the simulation speed and can help with creating nice slow motion effects.
 
-![image](https://user-images.githubusercontent.com/4285191/189233415-5ea1926e-d631-4d31-8aa2-d48ef03e7cd6.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/24a96b82-1870-4a04-b381-22277d5f9416)
 
 <table>
   <tr>
@@ -197,14 +199,24 @@ Setting a correct frame rate ensures that your rendered simulation will run at t
     <td align="left"  width="600px"><sub>Frame rate value to use if <b>Frame Rate Mode</b> is set to <b>Custom</b>. The frame rate is in frames per second</sub></td>
   </tr>
 <tr>
-    <td align="right" width="200"><b><sub>Speed</sub></b></td>
-    <td align="left"  width="600px"><sub>Scale the frame timestep by this value. If set to less than 1.0, the simulation will appear in slow motion. If set to greater than 1.0, the simulation will appear sped up.</sub></td>
+    <td align="right" width="200"><b><sub>Time Scale Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>Scale the frame timestep by this value. If set to less than 1.0, the simulation will appear in slow motion. If set to greater than 1.0, the simulation will appear sped up. A custom time scale value may be used or the simulation can match the time scale of another simulation type.<br>
+<b>Custom</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use a custom defined time scale.<br>
+<b>Rigid</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Match the rigid body simulation time scale in the Rigid Body World.<br>
+<b>Soft</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Match the soft body simulation time scale of a soft body object.<br>
+<b>Cloth</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Match the cloth simulation time scale of a cloth object.<br>
+<b>Fluid</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Match the Blender Mantaflow fluid simulation time scale of a Mantaflow Domain.</sub></td>
   </tr>
 </table>
 
 ## Frame Rate and Time Settings Side Effects
 
-Changing the simulation frame rate and speed settings between simulations can cause side effects that affect the simulation result. Changes in these settings will affect the frequency of physics calculations which affect the accuracy of the simulation. For more information, see this topic: [[Scene Troubleshooting: Fluid behaviour changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
+Changing the simulation frame rate and time scale settings between simulations can cause side effects that affect the simulation result. Changes in these settings will affect the frequency of physics calculations which affect the accuracy of the simulation. For more information, see this topic: [[Scene Troubleshooting: Fluid behavior changes when changing Frame Rate, Time Scale, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
 
 # More Bake Settings
 
