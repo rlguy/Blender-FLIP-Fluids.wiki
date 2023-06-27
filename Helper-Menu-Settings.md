@@ -17,6 +17,7 @@
     + [Command Line Tools Additional Notes](#command-line-tools-additional-notes)
       - [Linux Support](#linux-support)
   * [Geometry Node Tools](#geometry-node-tools)
+  * [Measure Object Speed Tool](#measure-object-speed-tool)
   * [Beginner Tools and Tips:](#beginner-tools-and-tips)
   * [Viewport Display Operators](#viewport-display-operators)
     + [Simulation Visibility](#simulation-visibility)
@@ -421,6 +422,32 @@ This section contains operations related to geometry nodes. These features requi
     This operator is best used before baking a simulation, as the attribute data may need to be baked.</sub></td>
   </tr>
 </table>
+
+## Measure Object Speed Tool
+
+The _Measure Object Speed_ tool can be used to measure the speed of the active selected object within the simulation at the current frame. Ensuring a realistic movement speed for an object can be important for realism and predictable results for your effect. The measured speed of an object depends on the object animation, simulation world scale, simulation time scale, and the simulation frame rate.
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/27f181d3-48bc-4ef7-a07d-b2c0e4cc25bf)
+
+**Notes and Info**
+
+- The _Measure Object Speed_ operator will measure the actively selected object at the current frame. Using this operator on an object with complex geometry or a high polycount may cause Blender to pause momentarily during computation. If you are unsure how long this process will take, save your Blend file just in case.
+- This operator is limited to Mesh, Empty, or Curve type Blender objects.
+- Speed measurements:
+    - Center speed: The speed that the center of the object is moving.
+    - Min Vertex speed: The lowest measured speed of all object vertices.
+    - Max Vertex speed: The highest measured speed of all object vertices.
+- Speed measurements can be displayed in metric units (meters per second, kilometers per hour) or in imperial units (feet per second, miles per hour).
+- An information header will display the last measured object name, frame, number of vertices processed, and time to compute the measurement in milliseconds.
+- An information footer will display the current simulation values that are used when calculating speed: world scale, time scale, and frame rate. When changing these settings, the displayed speed measurements will be automatically updated.
+- Enabling the _Update on frame change_ option will automatically re-measure the actively selected object speed after changing the timeline frame. Not recommended to leave this option enabled when not in use as this could slow down blender when measuring complex or high polycount geometry.
+- FLIP objects are not required to have their _Export Animated Mesh_ option enabled for accurate speed measurement.
+- This tool does not require a FLIP Fluids Domain object to be present in the scene and can be used as a general purpose speed measurement tool. If there is no domain, the world/time scale will be set to 1.0 and the frame rate will match the scene frame rate.
+
+**Related Topics**
+
+- [[The importance of scale|Domain-World-Settings#the-importance-of-scale]]
+- [[Domain > Simulation > Frame Rate and Time Settings|Domain-Simulation-Settings#frame-rate-and-time-settings]]
 
 ## Beginner Tools and Tips:
 
