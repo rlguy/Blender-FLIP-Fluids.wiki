@@ -218,6 +218,8 @@ Setting a correct frame rate ensures that your rendered simulation will run at t
 
 Changing the simulation frame rate and time scale settings between simulations can cause side effects that affect the simulation result. Changes in these settings will affect the frequency of physics calculations which affect the accuracy of the simulation. For more information, see this topic: [[Scene Troubleshooting: Fluid behavior changes when changing Frame Rate, Time Scale, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
 
+The frame rate and time scale will also affect the speed at which objects are moving within the simulation. For example if an objects animation remains the same while the frame rate is increased, this will result in a higher movement speed within the simulation. If lowering the time scale, this will result in a higher speed within the simulation. When adjusting framerate or time scale, you may want to also adjust the animation speed of moving objects for consistent speeds. Use the [[FLIP Fluids Sidebar > Measure Object Speed Tool|Helper-Menu-Settings#measure-object-speed-tool]] to measure the speed of your moving objects within the simulation.
+
 # More Bake Settings
 
 This section will describe the settings under the expandable **More Bake Settings** section.
