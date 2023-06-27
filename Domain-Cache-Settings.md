@@ -1,6 +1,6 @@
 This page documents the domain settings for the **FLIP Fluid Cache** panel.
 
-![image](https://user-images.githubusercontent.com/4285191/189235152-bf3a7a9b-5d38-47da-a4be-807dabe34070.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/b86a2829-86df-4051-8d60-3739088fd0b8)
 
 - [Parameters](#parameters)
   * [Current Cache Directory](#current-cache-directory)
