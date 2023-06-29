@@ -6,7 +6,7 @@ If you are new to FLIP Fluids or Blender 2.8+, start with this series!
 
 <table>
 <tr>
-<td width="45%"><a href="https://youtu.be/eaU9vb63lGw"><b>Episode 1: How to Get Started</b></a></td><td>Learn the basics! How to install the FLIP Fluids addon or <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Demo-Addon">Free Trial</a>, as well as how to run and render a simulation.</td>
+<td width="45%"><a href="https://youtu.be/Hf2hviJhveU"><b>Episode 1: How to Get Started (New and updated for 2023!)</b></a></td><td>Learn the basics! How to install the FLIP Fluids addon or <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Demo-Addon">Free Trial</a>, as well as how to run and render a simulation.</td>
 </tr>
 <tr>
 <td width="45%"><a href="https://youtu.be/qEZR5xNmRCo"><b>Episode 2a: Object Types</b></a></td><td>In the first part of this two part episode, learn about the Domain, Fluid, and Obstacle object types, as well as some handy workflow tips!</td>
