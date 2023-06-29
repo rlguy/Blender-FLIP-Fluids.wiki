@@ -16,7 +16,7 @@
 Installing the FLIP Fluids addon is similar to installing other addons in Blender. You will need the FLIP Fluids addon installation file to proceed with the installation. This file can be found in the product downloads and is a zip file. Blender addon zip files are installed directly should not be extracted before installation.
 
 **Related Topics**:
-- [Video Tutorial: Installing the FLIP Fluids addon in Blender](https://youtu.be/eaU9vb63lGw?t=95)
+- [Video Tutorial: Installing the FLIP Fluids addon in Blender (Timestamp 1:40)](https://youtu.be/Hf2hviJhveU?t=100)
 - [[How do I download the FLIP Fluids addon?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
 - [[What is available in the FLIP Fluids product downloads?|FLIP-Fluids-Downloads]]
 
