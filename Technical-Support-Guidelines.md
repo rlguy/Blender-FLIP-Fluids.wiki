@@ -12,7 +12,7 @@ Check out our video on [Tips for Effective FLIP Fluids Support in Blender](https
 
 ## Support and Development Hours
 
-This section will detail our current support/business hours, and support status. Our typical response time is within 1 business day, but this may be extended briefly in periods of high support volume or during development breaks. Times listed are in the [Pacific Time (PT)](https://time.is/PT) zone. If you send us a message before opening, you will typically receive a response on the same day.
+This section will detail our current support/business hours, and support status. Our typical response time is within 1 business day, but this may be extended briefly in periods of high support volume, during development breaks, or during vacations. Times listed are in the [Pacific Time (PT)](https://time.is/PT) zone. If you send us a message before opening, you will typically receive a response on the same day.
 
 |  |  |
 | ------------- | ------------- |
@@ -28,7 +28,7 @@ This section will detail our current support/business hours, and support status.
 | |  |
 | ------------- | ------------- |
 | **Support Status** | On Vacation |
-| **Response Time** | Within 5 Business Days |
+| **Response Time** | Within 3 Business Days |
 
 **Support Tip:** When requesting support related to a bug or scene troubleshooting issue, use the **Help > FLIP Fluids > Copy System & Blend Info** operator within the Blend file. This will help us understand more about your system and simulation setup and can speed up support turnaround time.
 
