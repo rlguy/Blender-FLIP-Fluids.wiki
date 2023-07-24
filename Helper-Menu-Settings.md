@@ -14,11 +14,14 @@
     + [Command Line Bake](#command-line-bake)
     + [Command Line Animation Render](#command-line-animation-render)
     + [Command Line Frame Render](#command-line-frame-render)
+    + [Command Line Alembic Export](#command-line-alembic-export)
+      - [Command Line Alembic Export Additional Notes](#command-line-alembic-export-additional-notes)
     + [Command Line Tools Additional Notes](#command-line-tools-additional-notes)
       - [Linux Support](#linux-support)
-  * [Geometry Node Tools](#geometry-node-tools)
+  * [Geometry Node Tools (Initialize Motion Blur)](#geometry-node-tools)
   * [Measure Object Speed Tool](#measure-object-speed-tool)
-  * [Beginner Tools and Tips:](#beginner-tools-and-tips)
+  * [Beginner Tools and Tips](#beginner-tools-and-tips)
+  * [Disable Addon](#disable-addon)
   * [Viewport Display Operators](#viewport-display-operators)
     + [Simulation Visibility](#simulation-visibility)
     + [Load Frame](#load-frame)
@@ -46,17 +49,20 @@ The Blender Sidebar area is part of the 3D viewport. Expand the sidebar area wit
 
 This section will detail the operators and settings of the FLIP Fluids Helper Menu.
 
-![helper_categories](https://user-images.githubusercontent.com/4285191/188991724-a3854c6b-4ffb-4321-9d81-8a25b473722c.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/ca8e0287-5131-4af8-8680-51ef03a04ab3)
 
 - [Bake Simulation](#bake-simulation)
 - [Add/Remove Objects](#addremove-objects)
 - [Select Objects](#select-objects)
 - [Organize Outliner](#organize-outliner)
 - [Command Line Tools](#command-line-tools) <- _(Highly Recommended!)_
-- [Geometry Node Tools](#geometry-node-tools)
-- [Beginner Tools and Tips:](#beginner-tools-and-tips)
+- [Measure Object Speed Tool](#measure-object-speed-tool)
+- [Geometry Node Tools (Initialize Motion Blur)](#geometry-node-tools)
+- [Beginner Tools and Tips](#beginner-tools-and-tips)
+- [Disable Addon](#disable-addon)
 - [Viewport Display Operators](#viewport-display-operators)
 - [Simulation Playback](#simulation-playback)
+- [Technical Support Tools](#technical-support-tools)
 
 ## Bake Simulation
 
@@ -318,7 +324,7 @@ This issue can be highly dependent on the system. Some artists will experience t
 
 ---
 
-![command_line_tools](https://user-images.githubusercontent.com/4285191/188994344-eea3f4f6-7b93-47fa-8155-32d84965fda5.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/88bd7db7-c73d-4f66-82ce-0cb616ebdc47)
 
 ### Command Line Bake
 
@@ -396,6 +402,54 @@ This issue can be highly dependent on the system. Some artists will experience t
   </tr>
  </table>
 
+### Command Line Alembic Export
+
+The Alembic (.abc) format is designed for storing animated simulation data and is the best format to export a FLIP Fluids addon simulation. Exporting to Alembic can be useful for archiving simulation data or for submitting jobs to render farms that do not support the FLIP Fluids addon.
+
+The Blender Alembic Exporter can suffer from instability and incorrect mesh export due to the same issue described in the above [Why render from the command line](#why-render-from-the-command-line) topic. Use the command line Alembic export tool to ensure a stable and correct export. This tool automatically sets up the simulation meshes for export and can also export the [[surface velocity|Domain-Attributes-and-Data-Settings#velocity-based-attributes]] and [[whitewater velocity|Domain-Attributes-and-Data-Settings#whitewater-attributes]] attributes for motion blur rendering. This tool also adds optimizations that can speed up the export process compared to using the default Blender Alembic exporter.
+
+Related topic: [[Alembic Export Support|Alembic-Export-Support]]
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/0d09e9fa-483d-4570-8c8c-79fb2d645b5e)
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Launch Alembic Export</sub></b></td>
+    <td align="left"  width="600px"><sub>Automatically launch a new command line window and start the Alembic export. You will need to save your .blend file before running this operator. Any unsaved changes will not take effect in the command line export. After launching the export task, you may close Blender and the exporter will keep running. The command line window will display info about the export and the progress of the export.<br>
+<b><i>Notes:</i></b> Depending on system security settings, this automatic command line export feature may be considered a security risk and may not start. If this is the case, see the documentation below on copying the export command and starting the command line export manually.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Copy Alembic Export Command</sub></b></td>
+    <td align="left"  width="600px"><sub>Click to copy the command line Alembic export command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the export task. You will need to save your .blend file before running this command.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Mesh Export</sub></b></td>
+    <td align="left"  width="600px"><sub>Select the fluid surface and whitewater foam/bubble/spray/dust meshes that will be exported. If the whitewater simulation feature is disabled, any enabled meshes in this section will be ignored.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Export Velocity</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable to include velocity data in the Alembic export. This data will be available under the <i>velocity</i> attribute of the Alembic export and can be used for motion blur rendering. Velocity attributes for the surface and/or whitewater are required to be baked before export. Tip: to verify that the Alembic export contains a velocity attribute, this data can be viewed in the Blender Spreadsheet Editor after importing the Alembic file.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Frame Range Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>Frame range to use for Alembic export.<br>
+<b>Timeline</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use the start and end frame range from the timeline.<br>
+<b>Custom</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use a custom start and end frame range.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Alembic Output</sub></b></td>
+    <td align="left"  width="600px"><sub>Set the output path for the Alembic file. Remember to save the Blend file before running the export operator for any changes to take effect.</sub></td>
+  </tr>
+</table>
+
+#### Command Line Alembic Export Additional Notes
+
+Exporting the simulation with velocity data requires the addon to be able to remove any geometry node motion blur setups and to be able to add its own Alembic velocity export geometry node setups. This tool will work best if you use the [[Initialize Motion Blur|Helper-Menu-Settings#geometry-node-tools]] tool to set up motion blur. If the motion blur set up is created manually or uses a custom node group, this tool is not guaranteed to work correctly and you may be required to manually remove the geometry node groups.
+
+Blender's Alembic exporter can only export _Mesh_ type data for simulation meshes. If you have any custom geometry node groups that convert the meshes to another data type, such as Point Clouds or Volumes, you will be required to remove these node groups manually before using the export tool.
+
 ### Command Line Tools Additional Notes
 
 #### Linux Support
@@ -412,7 +466,7 @@ This section contains operations related to geometry nodes. These features requi
 - [[Domain Attributes Documentation|Domain-Attributes-and-Data-Settings]].
 - For details on what this operator does and how to set up motion blur rendering manually, refer to the [[Basic Motion Blur example scene|Example-Scene-Descriptions#1_basic_motion_blurblend]].
 
-![image](https://user-images.githubusercontent.com/4285191/188995021-57f3fb2a-685d-41a2-8f6a-e8c9e8284892.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/a6584120-260a-47d3-b7ee-6d4777439d38)
 
 <table>
   <tr>
@@ -420,6 +474,10 @@ This section contains operations related to geometry nodes. These features requi
     <td align="left"  width="600px"><sub>This operator will automatically set up everything necessary for motion blur rendering. This operator checks that the render engine is set to Cycles, that Cycles  motion blur rendering is enabled, that necessary FLIP Fluids attributes are enabled, will initialize basic geometry node set ups on the fluid surface and whitewater, and will check that the simulation mesh objects have motion blur rendering enabled.<br>
     The operator will also display what changes were made to the .blend file in the Blender System Console window. On Windows, this window can be opened with <i>Window > Toggle System Console</i> or by running Blender from the terminal on MacOS/Linux.<br>
     This operator is best used before baking a simulation, as the attribute data may need to be baked.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Remove Motion Blur</sub></b></td>
+    <td align="left"  width="600px"><sub>Remove the motion blur setup from the fluid surface and whitewater particles (if enabled). This will remove the motion blur Geometry Node groups and display object motion blur for the surface/whitewater. Notes: This operator will not disable the Domain surface/whitewater velocity attribute settings. This operator will only remove motion blur geometry node groups that were generated using the <i>Initialize Motion Blur</i> operator. Custom motion blur node groups will need to be removed manually.</sub></td>
   </tr>
 </table>
 
@@ -449,7 +507,7 @@ The _Measure Object Speed_ tool can be used to measure the speed of the active s
 - [[The importance of scale|Domain-World-Settings#the-importance-of-scale]]
 - [[Domain > Simulation > Frame Rate and Time Settings|Domain-Simulation-Settings#frame-rate-and-time-settings]]
 
-## Beginner Tools and Tips:
+## Beginner Tools and Tips
 
 This section contains options links that are helpful to beginners (and experienced users too!). Refer to the [[Preferences: UI Options|Preferences-Menu-Settings#ui-options]] topic for documentation on these options.
 
@@ -460,6 +518,14 @@ This section contains options links that are helpful to beginners (and experienc
 - [[Recommended Topics|home#the-most-important-documentation-topics]]
 - [[Frequently Asked Questions|Frequently-Asked-Questions]]
 - [[Scene Troubleshooting|Scene-Troubleshooting]]
+
+## Disable Addon
+
+The FLIP Fluids addon is continuously running scripts in order to manage all of the functionality of the addon. These scripts can add overhead and can slow down the Blend file, especially if there are many objects contained in the file. Use the _Disable FLIP Fluids in Blend File_ operator to temporarily disable the addon to speed up the Blend file when you are not actively using the addon.
+
+While the addon is disabled, all functionality will be disabled. To continue using the addon, simply re-enable the addon using _Enable FLIP Fluids in Blend File_ operator displayed in the FLIP Fluids sidebar or the Physics Properties panel.
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/d4c861d2-0530-476c-8bab-3334375abb25)
 
 ## Viewport Display Operators
 
