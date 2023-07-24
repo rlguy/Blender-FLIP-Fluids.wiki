@@ -31,7 +31,7 @@ Obstacle object settings can be viewed in the _Physics Properties_ by selecting 
 
 # Parameters
 
-![image](https://user-images.githubusercontent.com/4285191/189423007-49fdf48c-f3bc-4d2f-a670-14425dcd9308.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/3ec7827e-cb08-4725-b963-26d8c35a689a)
 
 <table>
   <tr>
@@ -46,13 +46,17 @@ Obstacle object settings can be viewed in the _Physics Properties_ by selecting 
 
 ## Obstacle Properties
 
-![image](https://user-images.githubusercontent.com/4285191/189423547-5f6ce562-7c13-43e0-8426-db7d66f409b2.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/55985e7c-e8ec-4070-a8fa-9785caf3ce28)
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Friction</sub></b></td>
     <td align="left"  width="600px"><sub>The amount of friction between the fluid and the surface of the obstacle.<br>
     <b>NOTE:</b> Other simulation settings may have side effects that affect amount of friction on an obstacle. For more information, see <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#side-effects-that-affect-friction">Domain World > Friction > Side effects that affect friction</a>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Velocity Scale</sub></b></td>
+    <td align="left"  width="600px"><sub>Scale the moving obstacle velocity by this amount within the simulation. Values greater than 1.0 will exaggerate the velocity and the simulation will behave as if the object is moving faster than it actually is. Values between 0.0 and 1.0 will dampen the velocity, but may result in increased volume loss. Negative values will reverse the direction of velocity. This setting is for artistic control and any value other than 1.0 will not be physically accurate.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Whitewater Influence</sub></b></td>
