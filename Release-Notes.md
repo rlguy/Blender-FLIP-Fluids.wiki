@@ -1,4 +1,5 @@
 - **[Stable Releases](#stable-releases)**
+  * [version 1.7.1 (Jul 25 2023)](#version-171-jul-25-2023)
   * [version 1.7.0 (Jun 27 2023)](#version-170-jun-27-2023)
   * [version 1.6.5 (Jun 07 2023)](#version-165-jun-07-2023)
   * [version 1.6.4 (May 23 2023)](#version-164-may-23-2023)
@@ -88,6 +89,34 @@
 
 ## Stable Releases
 
+### version 1.7.1 (Jul 25 2023)
+- FLIP Fluids 1.7.1 fixes compatibility issues for MacOS/Linux, updates support for Blender 4.0 Alpha, and adds new features and bug fixes.
+- Compatibility Notes:
+    - FLIP Fluids 1.7.1 is officially supported in Blender 2.80 to Blender 3.6.
+    - Blender 4.0: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and the latest daily build of Blender 4.0, but this may change as Blender 4.0 develops.
+- Added: _[FLIP Fluids Sidebar > Command Line Tools > Alembic Export](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-alembic-export)_ tool to automatically launch a command line Alembic (.abc) export of the simulation.
+    - The Blender Alembic Exporter can suffer from instability and incorrect mesh export due to the same [Blender design issue that results in render instability](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#why-render-from-the-command-line). This tool can be used to ensure a stable and correct export.
+    - This tool automatically sets up the simulation meshes for export and can also export the surface velocity and whitewater velocity attributes for motion blur rendering.
+    - This tool also adds optimizations that can speed up the export process compared to using the default Blender Alembic exporter.
+- Added: Operator in the _[FLIP Fluids Sidebar > Disable Addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#disable-addon)_ submenu to temporarily disable the FLIP Fluids addon within the Blend file.
+    - The FLIP Fluids addon is continuously running scripts in order to manage all of the functionality of the addon. These scripts can add overhead and can slow down the Blend file, especially if there are many objects contained in the file. Use this operator to temporarily disable the addon to speed up the Blend file when you are not actively using the addon.
+    - While the addon is disabled, all functionality will be disabled. To continue using the addon, simply re-enable the addon using the operator displayed in the FLIP Fluids sidebar or the Physics Properties panel.
+- Added: Feature to set an _[Obstacle > Velocity Scale](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings#obstacle-properties)_ value to scale the moving obstacle velocity by this amount within the simulation.
+    - Values greater than 1.0 will exaggerate the velocity and the simulation will behave as if the object is moving faster than it actually is.
+    - Values between 0.0 and 1.0 will dampen the velocity, but may result in increased volume loss.
+    - Negative values will reverse the direction of velocity.
+    - This setting is for artistic control and any value other than 1.0 will not be physically accurate.
+- Added: Operator in the _[FLIP Fluids Sidebar > Geometry Node Tools](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#geometry-node-tools)_ submenu to remove the motion blur setup.
+- Bug Fix: Fixed issue where the mesh generator could create a non-manifold mesh with holes in certain situations ([issue #622](https://github.com/rlguy/Blender-FLIP-Fluids/issues/622)).
+- Bug Fix: Fixed issue where _FLIP Fluids Sidebar > Command Line Tool Operators_ would not launch correctly on Linux operating systems.
+- Bug Fix: Fixed error message where processor model may not be retrieved correctly on Linux operating systems when using the _Help > FLIP Fluids > Save System & Blend Info_ operator. Retrieving the processor model is now supported on a wider variety of Linux distributions, but is not guaranteed to work correctly on all distributions.
+- Bug Fix: Fixed issue where debug particle and debug force field drawing was not compatible with MacOS Apple Silicon (M1/M2) systems in Blender 3.5 and 3.6.
+- Bug Fix: Fixed compatibility issue in Blender 4.0 where debug particle and debug force field drawing would generate errors and not be displayed.
+- Bug Fix: Fixed issue where a bake could not be resumed if the cache stats file had become corrupted, such as in a power failure or Blend crash. The addon will now automatically regenerate the state file. Note: If the stats file had become corrupted, the _Domain > Stats_ menu will be missing frame data and may not display correct information.
+- Bug Fix: Fixed issue where the _[Obstacle > Expand Geometry](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings#obstacle-properties)_ would not take effect for negative values within the simulator.
+- Improvement: Grid visualization, debug particle, and debug force field drawing will now display with depth in Blender 3.5 or later and is no longer an overlay drawn in the viewport foreground.
+- Improvement: Updated default [Domain > Simulation > Boundary Collisions > Open Boundary Width](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Simulation-Settings#domain-boundary-collisions) value to 4 voxels. After testing, it was found that lower values may not remove liquid from the open boundaries fast enough in some situations.
+- UI: General cleanup and updates for consistency across menus.
 ### version 1.7.0 (Jun 27 2023)
 - FLIP Fluids 1.7.0 adds official compatibility support for Blender 3.6 LTS, bug fixes, and UI improvements.
 - Compatibility Notes:
