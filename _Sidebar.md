@@ -5,11 +5,11 @@
 
 * [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
     * [[How to Install the Mixbox Plugin|Mixbox-Installation-and-Uninstallation]]
-* [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]
+* **[[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]**
+* **[[Video Tutorial Series and Learning Resources|Video-Learning-Series]]**
 * [[Frequently Asked Questions|Frequently-Asked-Questions]]
 * [[Scene Troubleshooting|Scene-Troubleshooting]]
 * [[Example Scene Descriptions|Example-Scene-Descriptions]]
-* [[Video Tutorial Series and Learning Resources|Video-Learning-Series]]
 
 #### Settings Documentation
 
@@ -39,6 +39,7 @@
 
 #### Technical Support
 * [[Technical Support Guidelines|Technical-Support-Guidelines]]
+  * [[Support Status and Development Hours|Technical-Support-Guidelines#support-and-development-hours]]
   * [[Reporting Bugs/Issues|Guidelines-for-Reporting-Bugs-and-Issues]]
   * [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]]
   * [[Feature Requests|Guidelines-for-Feature-Requests]]
