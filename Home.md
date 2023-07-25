@@ -8,6 +8,8 @@ Fluid simulation software can be intimidating, complex, and difficult to work wi
 
 Our goal is to improve on many aspects of the built-in Blender fluid simulator such as usability, stability, customization, and to prevent common problems that we see artists encounter when working with simulation systems. We want to provide you with the tools, learning resources, and workflows to assist you in creating beautiful effects as quickly and as painlessly as possible.
 
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/53714857-6f04-45c8-8c97-694e37cfb6b9)
+
 ## User Documentation
 
 ### Guides and Info
@@ -15,10 +17,10 @@ Our goal is to improve on many aspects of the built-in Blender fluid simulator s
 * [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
     * [[How to Install the Mixbox Plugin|Mixbox-Installation-and-Uninstallation]]
 * **[[Getting Started Guide: Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]**
+* **[[Video Tutorial Series|Video-Learning-Series]]**
 * [[Frequently Asked Questions|Frequently-Asked-Questions]]
 * [[Scene Troubleshooting|Scene-Troubleshooting]]
 * [[Example Scene Descriptions|Example-Scene-Descriptions]]
-* **[[Video Tutorial Series|Video-Learning-Series]]**
 
 ### Settings Documentation
 
@@ -48,6 +50,7 @@ Our goal is to improve on many aspects of the built-in Blender fluid simulator s
 
 ### Technical Support
 * [[Technical Support Guidelines|Technical-Support-Guidelines]]
+  * [[Support Status and Development Hours|Technical-Support-Guidelines#support-and-development-hours]]
   * [[Reporting Bugs/Issues|Guidelines-for-Reporting-Bugs-and-Issues]]
   * [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]]
   * [[Feature Requests|Guidelines-for-Feature-Requests]]
