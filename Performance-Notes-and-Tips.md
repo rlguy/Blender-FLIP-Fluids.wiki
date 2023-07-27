@@ -48,8 +48,6 @@ At the moment we do not have plans to add GPU acceleration features to the FLIP 
 
 # Simulation Optimization Tips
 
-High quality fluid simulations are known to take a long time to compute, but there are ways to optimize your simulation setup to maximize performance.
-
 High quality fluid simulations are known to take a long time to compute, but there are ways to optimize your simulation setup to maximize performance:
 - Does your domain have a lot of empty space? Try resizing your domain to fit tightly around your fluid effect to maximize simulation detail and performance. This is the most common problem we see in simulation setups that are running slowly. See this documentation topic: [How large should I make my domain object?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Object-Settings#how-large-should-i-make-my-domain-object)
 - Does your simulation contain a large volume of fluid? More fluid will lead to longer baking times. Reducing the volume of fluid in your domain will help speed up simulation times. Is simulating a deep pool of liquid necessary? Simulating a more shallow body of liquid is a common way to speed up your fluid simulation.
