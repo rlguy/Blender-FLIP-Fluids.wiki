@@ -1,13 +1,24 @@
 Exporting to the Alembic (.abc) cache can be useful for archiving simulation data or for submitting jobs to render farms that do not support the FLIP Fluids addon.
 
-- [How to export to an Alembic (.abc) cache](#how-to-export-to-an-alembic--abc--cache)
-  * [Important Notes and Known Issues](#important-notes-and-known-issues)
+- [How to export to Alembic: Automatic Method](#how-to-export-to-alembic-automatic-method)
+- [How to export to Alembic: Manual Method](#how-to-export-to-alembic-manual-method)
+- [Important Notes and Known Issues](#important-notes-and-known-issues)
 - [Alembic export for use in other software](#alembic-export-for-use-in-other-software)
 - [Rendering Alembic Whitewater](#rendering-alembic-whitewater)
   * [Rendering Using Instancing](#rendering-using-instancing)
   * [Rendering Using Point Clouds](#rendering-using-point-clouds)
 
-## How to export to an Alembic (.abc) cache
+## How to export to Alembic: Automatic Method
+
+Use the [[FLIP Fluids Sidebar > Command Line Alembic Export tool|Helper-Menu-Settings#command-line-alembic-export]] to automatically set up the Alembic export and to ensure a stable and correct export of the simulation.
+
+This tool automatically sets up the simulation meshes for export and can also export the surface/whitewater velocity attributes for motion blur rendering. This tool also adds optimizations that can speed up the export process compared to using the default Blender Alembic exporter.
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/c86675ab-f9ea-420e-b1c5-e86bd078f467)
+
+## How to export to Alembic: Manual Method
+
+_**Warning:** The Blender Alembic Exporter can suffer from instability and incorrect mesh export due to the [[same issue that can result in incorrect or unstable renders|Helper-Menu-Settings#why-render-from-the-command-line]]. We recommend using the automatic method in the above topic to ensure a stable and correct export._
 
 The FLIP Fluids simulation meshes can be exported through the Blender topbar with **_Blender > File > Export > Alembic (.abc)_**.
 
@@ -17,7 +28,7 @@ The FLIP Fluids simulation meshes can be exported through the Blender topbar wit
 
 ![image](https://user-images.githubusercontent.com/4285191/211090303-85ea9bd7-250d-44b2-8455-c5717d2dac28.png)
 
-### Important Notes and Known Issues
+## Important Notes and Known Issues
 
 There are known issues in Blender that can affect Alembic export of simulation meshes. The FLIP Fluids addon will automatically initialize the Blend file and simulation meshes to work around these issues:
 
