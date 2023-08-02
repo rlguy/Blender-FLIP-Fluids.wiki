@@ -57,6 +57,7 @@ High quality fluid simulations are known to take a long time to compute, but the
   - **Whitewater Solver** - Enabling whitewater simulation can often double the base simulation time.
   - **Viscosity solver** - There is a trick to simulate low viscosity fluids at no extra cost using the [[PIC/FLIP Ratio setting|Domain-Advanced-Settings#simulation-stability]].
   - **Surface tension and sheeting solver** - These features are usually only applicable to small scale fluid effects. Enabling these features in large scale fluid effects will add a lot of simulation time and the effect on the simulation will often not be very noticeable.
+- For large scale simulations, such as oceans, beaches, or other slow moving bodies of water, you can often get away with a higher [[CFL Number in the FLIP Fluid Advanced Panel|Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other]] such as 10 or 15 without affecting results. This can greatly improve simulation baking time, and even double or triple the speed in high resolution simulations. However, if you have thin obstacles or very quick moving obstacles, this may affect accuracy or result in leakage. A thick obstacle, such as a ships hull moving through the water is a good situation for increasing the CFL number.
 - Are you able to lower your domain resolution? Not all simulation effects need to be incredibly detailed. If you can get away with simulating at a lower resolution, this will help speed up baking.
 
 ## Exporting animated objects is taking a long time
