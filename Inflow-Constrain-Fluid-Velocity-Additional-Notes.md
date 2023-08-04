@@ -1,5 +1,7 @@
 This document details additional notes and applications for the Inflow object [[Constrain Fluid Velocity|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Inflow-Object-Settings#parameters]] parameter.
 
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/60db17fe-fac4-4383-9792-90d7acf4d705)
+
 ## What does this setting do?
 
 By default (when this option is disabled), an inflow object works by filling empty space with fluid. After the fluid is spawned, the simulation immediately takes control of the fluid and drops the fluid according to the force of gravity.
