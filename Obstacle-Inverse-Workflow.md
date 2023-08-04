@@ -1,5 +1,7 @@
 This document will detail additional notes and applications of the **[[Obstacle Inverse option|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings#parameters]]**.
 
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/ac4bcaa7-da7a-4591-be66-e6292741d7e0)
+
 ## What does this option do?
 
 By default (when this option is disabled), everything inside of the obstacle object volume will be converted into solid material within the simulator. This will result in liquid flowing around your obstacle object, as you would expect.
