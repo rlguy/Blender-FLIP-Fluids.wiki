@@ -84,7 +84,9 @@ Blender's Monkey object might look like a regular manifold mesh, but if you look
 
 ## Detecting Non-manifold geometry
 
-Non-manifold parts of a mesh (vertices or edges) can be highlighted in Blender object edit mode with **Select > Select All by Trait > Non Manifold**.
+Non-manifold parts of a mesh (vertices or edges) can be highlighted in Blender object edit mode with **Select > Select All by Trait > Non Manifold**. 
+
+_**Important Note:** this operator will not select intersecting faces which are also considered non-manifold geometry. For detecting intersecting faces, use Blender's built-in 3D-Print Toolbox described in the next topic._
 
 ![image](https://user-images.githubusercontent.com/4285191/189245788-0cd9784a-ad06-40d7-ba0b-e540d01ea0d1.png)
 
