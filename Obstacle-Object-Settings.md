@@ -27,8 +27,8 @@ Obstacle object settings can be viewed in the _Physics Properties_ by selecting 
 - [Complete Guide Episode 5: Mastering Imported Geometry](https://youtu.be/6o4UI7Km-rg) - All about using imported geometry in the FLIP Fluids addon and solutions to common issues.
 
 **Related Topics**
+- For easily containing liquids inside of closed objects, the [[Obstacle > Inverse option|Obstacle-Inverse-Workflow]] can be useful for this scenario.
 - Simulations with large amounts of rapid obstacle motion or liquids inside of moving containers can suffer from volume loss. See this topic for more information and how to resolve these types of issues: [[Limitations: Volume and Mass Preservation|Limitations-of-the-FLIP-Fluids-addon#volume-and-mass-preservation]].
-
 # Parameters
 
 ![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/3ec7827e-cb08-4725-b963-26d8c35a689a)
