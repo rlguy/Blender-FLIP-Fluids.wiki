@@ -4,6 +4,7 @@ This documentation page is a collection of information on topics related to simu
   * [My CPU is running under 100% usage while simulating. Is this normal?](#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal)
   * [What CPU works best with the FLIP Fluids simulator?](#what-cpu-works-best-with-the-flip-fluids-simulator)
   * [Does caching on a hard disk drive versus a solid state drive affect performance?](#does-caching-on-a-hard-disk-drive-versus-a-solid-state-drive-affect-performance)
+  * [Can operating system power management settings affect performance?](#can-operating-system-power-management-settings-affect-performance)
   * [Is the FLIP Fluids simulator GPU accelerated?](#is-the-flip-fluids-simulator-gpu-accelerated)
 - [Simulation Optimization Tips](#simulation-optimization-tips)
 - [Performance Score and Measuring Performance](#performance-score-and-measuring-performance)
@@ -17,6 +18,7 @@ Yes, it is normal for your CPU to run under 100% usage on average. CPU usage may
 - Fluid simulation is very memory heavy problem and memory access is slow compared to how fast your CPU is. In the simulator, there are many threads accessing large amounts of memory at the same time. The CPU threads must occasionally stop calculations and wait for data to be fetched from memory and this is what commonly causes decreased CPU usage in the simulator. 
 - Some calculations in the simulator are not able to be multithreaded efficiently and must be run on a single core. These sections of calculations create a bottleneck which lowers average CPU usage.
 - The simulator may be running with too many threads enabled. It is possible that simulations could slow down from the overhead of running more threads than the simulator can handle efficiently. Some users with certain hardware (e.g. Xeon/Threadripper CPUs) may benefit from simulating with less threads enabled. You may experiment by changing the number of enabled threads in the [[Domain > Advanced Settings > Multithreading Settings|Domain-Advanced-Settings#multithreading-settings]]. Try using a lower number of threads such as half the number of threads and test whether you experience a speed-up in baking times.
+- The operating system power management settings can reduce performance and result in lower CPU usage ([[more information in power management topic|Performance-Notes-and-Tips#can-operating-system-power-management-settings-affect-performance]]).
 
 Many simulations can be optimized for performance and detail by sizing the domain to tightly fit around your fluid effect. See this documentation topic: [[How large should I make my domain object?|Domain-Object-Settings#how-large-should-i-make-my-domain-object]]
 
@@ -37,6 +39,16 @@ Related topic: See the [[Example Scene Descriptions|Example-Scene-Descriptions]]
 Whether you are caching your simulations on a hard drive (HDD) or a solid state drive (SSD) can affect how quickly your simulation runs. The simulator saves simulation files to your HDD or SSD at the end of each frame, and the CPU cannot continue calculations until the files are finished writing. Generally, file write speed on an HDD are much slower than on an SSD and for this reason it is recommended to cache to an SSD if possible. 
 
 For large simulations there will be more data to save to your HDD or SSD. The amount of data can often exceed 300 MB per frame for very large simulation. To test write performance for large files on your HDD vs SSD, you can try copying a 300 MB file. If your HDD is taking 5 seconds to copy this file vs 0.5 seconds on an SSD, this time difference can really add up over a large number of frames. 5 seconds spent on each frame for 500 frames adds up to over 40 minutes spent on just writing files! 
+
+## Can operating system power management settings affect performance?
+
+Yes, it is possible that the power management settings of your operating system can affect simulation times and CPU usage. Settings that reduce CPU usage to save power or increase battery life on laptops can slow down the simulation. It is possible that an OS update can affect these settings, so this may be something to check if you begin to experience slower simulation times than normal.
+
+See these OS help topics for how to set the power management settings on your system:
+
+- **Windows 10/11** - [Change the power mode for your Windows PC](https://support.microsoft.com/en-us/windows/change-the-power-mode-for-your-windows-pc-c2aff038-22c9-f46d-5ca0-78696fdf2de8)
+- **macOS** - [Save energy on your Mac](https://support.apple.com/en-ke/guide/mac-help/mh35848/mac) | [Change Battery settings on a Mac laptop](https://support.apple.com/en-ke/guide/mac-help/mchlfc3b7879/13.0/mac/13.0)
+- **Ubuntu Linux** - [PowerManagement/ReducedPower](https://help.ubuntu.com/community/PowerManagement/ReducedPower)
 
 ## Is the FLIP Fluids simulator GPU accelerated?
 
