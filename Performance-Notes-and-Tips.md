@@ -41,7 +41,7 @@ For large simulations there will be more data to save to your HDD or SSD. The am
 
 ## Can operating system power management settings affect performance?
 
-Yes, it is possible that the power management settings of your operating system can affect simulation times and CPU usage. Settings that reduce CPU usage to save power or increase battery life on laptops can slow down the simulation. It is possible that an OS update can affect these settings, so this may be something to check if you begin to experience slower simulation times than normal.
+Yes, it is possible that the power management settings of your operating system can affect simulation times and CPU usage. Settings that reduce CPU usage to save power or increase battery life on laptops can slow down the simulation. It is possible that an OS update can affect these settings, so this may be something to check if you begin to experience slower simulation times than normal. Other software may also affect these settings - for example, [MSI Center may reset power settings upon a system restart](https://forum-en.msi.com/index.php?threads/msi-center-keeps-resetting-to-balanced-how-to-fix-it.374663/).
 
 See these OS help topics for how to set the power management settings on your system:
 
