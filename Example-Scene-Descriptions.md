@@ -60,9 +60,9 @@ This example .blend file will recreate a similar effect as seen in the first sho
 
 <table>
 <tr><th><sub>Resolution</sub></th><td><sub>220</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223807775-98f14f9b-3611-416c-8abc-f4de8e413110.png"></td></tr>
-<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>1h40m</sub></td></tr>
-<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>28m</sub></td></tr>
-<tr><th><sub>Estimated Cache Size</sub></th><td><sub>6.3GB</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>6h21m</sub></td></tr>
+<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>1h40m</sub></td></tr>
+<tr><th><sub>Estimated Cache Size</sub></th><td><sub>16.1GB</sub></td></tr>
 <tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
 </table>
 
