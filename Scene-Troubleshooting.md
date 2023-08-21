@@ -39,12 +39,10 @@ Refer to this topic on CPU usage and performance information: [[FAQ: My CPU is r
 
 ### Thin obstacles, leaking fluid
 
-Fluid leaking through thin obstacles is a common issue with FLIP simulations. The simulator uses particles to track where the fluid exists and if particles are moving quickly, they may clip through the walls of a thin obstacles and a collision won't be detected. The simulation works on a grid, and if the obstacle is too thin, it may not show up effectively on the simulation grid. This will cause fluid to slip through the obstacle. Some fixes for this include:
+Fluid leaking through thin obstacles is a common issue with FLIP simulations. The simulator uses particles to track where the fluid exists and if particles are moving quickly, they may clip through the walls of a thin obstacles and a collision won't be detected. The simulation works on a grid, and if the obstacle is too thin, it may not show up effectively on the simulation grid. This will cause fluid to slip through the obstacle. There are two solutions for this type issue:
 
-1. **Increase domain resolution ([[Simulation Panel|Domain-Simulation-Settings]])** - This will increase grid detail to help the object show up better on the simulation grid.
-2. **Increase obstacle thickness** - A thicker obstacle will show up better on the simulation grid.
-3. **Use a thick object for simulation and a thin object for rendering** - This will depend on what kind of animation you are trying to achieve.
-4. **Reduce the CFL Safety Factor number ([[Advanced Panel|Domain-Advanced-Settings]])** - This will limit how far fluid can move in a time step and may prevent fluid from passing through the obstacle.
+1. **Increase domain resolution ([[Simulation Panel|Domain-Simulation-Settings]])** - This will increase grid detail to help the object show up better on the simulation grid, but will require more time to simulate.
+2. **Increase obstacle thickness** - A thicker obstacle will show up better on the simulation grid at lower resolutions. Tip: Use a thick object for simulation and the original thin object for rendering.
 
 Related Resources:
 - For the obstacle to work correctly within the simulator, the object geometry must be **[[Manifold|Manifold-Meshes]]**.
