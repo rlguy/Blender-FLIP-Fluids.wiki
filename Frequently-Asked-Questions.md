@@ -116,7 +116,7 @@ For more information on how the FLIP Fluids addon is developed, [see this commen
 
 Current bugs in Blender or stability issues in Blender can affect some features of the FLIP Fluids addon. Since these features are affected by an issue that is outside of our control, these features will be hidden by default. Enable the developer tools option in the FLIP Fluids preferences menu to unhide these features. The preferences menu can be opened with _**Help > FLIP Fluids > FLIP Fluids Preferences**_.
 
-For the current issues, affected features, and workarounds, see the **[[Preferences > Developer Tools|Preferences-Menu-Settings#developer-tools]]** documentation.
+For the current issues, affected features, and workarounds, see the [[Preferences > Developer Tools|Preferences-Menu-Settings#developer-tools]] documentation.
 
 ***
 
@@ -124,7 +124,7 @@ For the current issues, affected features, and workarounds, see the **[[Preferen
 
 Is the **FLIP Fluids addon** right for your project? The FLIP Fluids addon is a liquid simulation tool based on the popular FLIP simulation method which is short for **FL**uid **I**mplicit **P**article. You should always choose the right tool for the job, and like a hammer, this addon might not always be the right tool to use. 
 
-There may be limitations in the FLIP Fluids development project, limitations in the FLIP simulation method, or limitations of Blender that may affect success in creating your desired fluid effect. See this documentation topic that details common limitations of the FLIP Fluids addon and Blender: **[Limitations of the FLIP Fluids addon](Limitations-of-the-FLIP-Fluids-addon)**.
+There may be limitations in the FLIP Fluids development project, limitations in the FLIP simulation method, or limitations of Blender that may affect success in creating your desired fluid effect. See this documentation topic that details common limitations of the FLIP Fluids addon and Blender: [Limitations of the FLIP Fluids addon](Limitations-of-the-FLIP-Fluids-addon).
 
 ***
 
@@ -142,13 +142,13 @@ See [[Limitations of the FLIP Fluids addon: Usage in Scientific or Engineering s
 
 ### Does the FLIP Fluids simulator support Blender forces and force fields?
 
-As of FLIP Fluids version 1.0.9, force fields are supported using our own force field physics system. However, there are some limitations to be aware about: [[Limitations of the FLIP Fluids addon: Force Field Support|Limitations-of-the-FLIP-Fluids-addon#force-field-support]]
+Force fields are supported using our own custom force field physics system. However, there are some limitations to be aware about: [[Limitations of the FLIP Fluids addon: Force Field Support|Limitations-of-the-FLIP-Fluids-addon#force-field-support]]
 
 ***
 
 ### Does the FLIP Fluids simulator support mixing multiple fluids and materials?
 
-See [[Limitations of the FLIP Fluids addon: Multiple Fluid Interaction and Mixing Fluid Materials|Limitations-of-the-FLIP-Fluids-addon##multiple-fluid-interaction-and-mixing-fluid-materials]]
+See [[Limitations of the FLIP Fluids addon: Multiple Fluid Interaction and Mixing Fluid Materials|Limitations-of-the-FLIP-Fluids-addon#multiple-fluid-interaction-and-mixing-fluid-materials]]
 
 ***
 
