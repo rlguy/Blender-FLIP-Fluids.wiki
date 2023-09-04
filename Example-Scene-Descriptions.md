@@ -556,7 +556,7 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 <p>The age attribute measures how long the fluid has existed in the simulation. Age values are measured in seconds and start at a value of 0.0s when the fluid is spawned from a Fluid or Inflow object.</p>
 
 <table>
-<tr><th><sub>Resolution</sub></th><td><sub>250</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223813293-ccc0609d-c76c-40f0-ae3e-e37defa3468b.png"></td></tr>
+<tr><th><sub>Resolution</sub></th><td><sub>250</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>2h31m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>1h13m</sub></td></tr>
 <tr><th><sub>Estimated Cache Size</sub></th><td><sub>2.9GB</sub></td></tr>
@@ -580,7 +580,7 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 <p>Color attributes allow for you to set a color for each Fluid or Inflow object. Enabling the color mixing feature allows for colors to blend together!</p>
 
 <table>
-<tr><th><sub>Resolution</sub></th><th><sub>64</sub></th><th><sub>100</sub></th><th><sub>200</sub></th><th><sub>300</sub></th><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223819740-8cb290ba-a222-471a-9ecb-b9e7508b232d.png"></td></tr>
+<tr><th><sub>Resolution</sub></th><th><sub>64</sub></th><th><sub>100</sub></th><th><sub>200</sub></th><th><sub>300</sub></th></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>8m</sub></td><td><sub>25m</sub></td><td><sub>4h42m</sub></td><td><sub>23h08</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>4m</sub></td><td><sub>8m</sub></td><td><sub>1h16m</sub></td><td><sub>6h18m</sub></td></tr>
 <tr><th><sub>Estimated Cache Size</sub></th><td><sub>0.7GB</sub></td><td><sub>1.7GB</sub></td><td><sub>7.3GB</sub></td><td><sub>16.9GB</sub></td></tr>
@@ -605,7 +605,7 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 <p>In this shader, fast moving fluid glows a bright green.</p>
 
 <table>
-<tr><th><sub>Resolution</sub></th><td><sub>300</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223814500-2d7f08de-d074-4025-87fd-0ab12994555a.png"></td></tr>
+<tr><th><sub>Resolution</sub></th><td><sub>300</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>6h56m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>1h46m</sub></td></tr>
 <tr><th><sub>Estimated Cache Size</sub></th><td><sub>17.0GB</sub></td></tr>
@@ -630,7 +630,7 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 <p>Fluid vorticity can be thought of as a measure of rotation - or how swirly or turbulent the liquid is in an area. In this shader, the glowing red color shows where the liquid is most turbulent.</p>
 
 <table>
-<tr><th><sub>Resolution</sub></th><th><sub>150</sub></th><th><sub>250</sub></th><th><sub>350</sub></th><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223822861-69ed3626-9368-4d78-bf40-ea2a361ceec1.png"></td></tr>
+<tr><th><sub>Resolution</sub></th><th><sub>150</sub></th><th><sub>250</sub></th><th><sub>350</sub></th></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>22m</sub></td><td><sub>3h01m</sub></td><td><sub>11h39m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>6m</sub></td><td><sub>50m</sub></td><td><sub>3h11m</sub></td></tr>
 <tr><th><sub>Estimated Cache Size</sub></th><td><sub>0.5GB</sub></td><td><sub>2.2GB</sub></td><td><sub>4.5GB</sub></td></tr>
@@ -656,7 +656,7 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 the particle is removed. In this shader, whitewater particles transition from blue to green as their lifetimes decrease.</p>
 
 <table>
-<tr><th><sub>Resolution</sub></th><td><sub>100</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223815940-09517ce1-8aab-4375-9adf-120a04dbaf73.png"></td></tr>
+<tr><th><sub>Resolution</sub></th><td><sub>100</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>43m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>13m</sub></td></tr>
 <tr><th><sub>Estimated Cache Size</sub></th><td><sub>45.9GB</sub></td></tr>
@@ -681,7 +681,7 @@ the particle is removed. In this shader, whitewater particles transition from bl
 <p>Similar to the velocity attribute on the fluid surface, whitewater particles can also be shaded based on their motion.</p>
 
 <table>
-<tr><th><sub>Resolution</sub></th><td><sub>100</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223818287-3a3c3185-c16d-483c-b1c0-41c687b97be8.png"></td></tr>
+<tr><th><sub>Resolution</sub></th><td><sub>100</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>34m</sub></td></tr>
 <tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>10m</sub></td></tr>
 <tr><th><sub>Estimated Cache Size</sub></th><td><sub>5.0GB</sub></td></tr>
