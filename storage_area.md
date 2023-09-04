@@ -52,15 +52,34 @@ https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/39aef5f2-cc82-47bb-b
 https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/1cedff8f-e407-44fa-9ea2-fb697d86c575
 
 <!-- stairstep_ocean.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/05fae36c-f900-4013-982a-b92e884e5592
 
+<!-- force_field_boat_race.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/c40683e5-d50f-4784-aac2-15d41f8b0f5d
 
-<!--  -->
+<!-- force_field_composite.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/02e50f07-de82-4438-a035-f9714e542788
 
+<!-- basic_motion_blur.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/030665a9-b29d-4f3f-a5f2-ac1724ade497
 
-<!--  -->
+<!-- particle_velocity_shader.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/521058fe-7376-4e20-93eb-a5a0223e82cc
 
+<!-- id_random_particle_size.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/7be86973-2128-45d4-8782-bc0e7fa0bb8d
 
-<!--  -->
+<!-- lifetime_based_particle_size.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/5f2eb201-7250-4a52-9b5c-7ce749aa1b69
+
+<!-- cascading_water_feature.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/71948f1a-9e5f-4cab-b54d-ea7ac55f81c0
+
+<!-- fluid_in_an_invisible_box_example.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/fc456a1f-cb43-4359-96fc-52328d3f42b2
+
+<!-- viscous_net.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/02547149-38b6-4c3d-ae17-aaed7063cef5
 
 </details>
 
