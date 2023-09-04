@@ -177,7 +177,7 @@ For a more technical overview of PIC vs FLIP vs APIC simulation, see this video 
 
 This comparison shows how APIC can generate smoother sheets of fluid compared to FLIP.
 
-[Animation (gfycat)](https://gfycat.com/illiteratesoupyjapanesebeetle)
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/2b5b52fb-be77-4c0a-9226-11f1f56ae3c1
 
 - **FLIP (left)**: FLIP is naturally chaotic and part of this causes fluid motion to ripple back and forth, resulting in dimples on the surface. This is what is preventing the smooth curved flow compared to APIC. These noisy sheets can make FLIP a good choice for large scale fountains where noisy behavior is more expected.
 - **APIC (right)**: APIC improves on motion stability, leading to smoother thin sheets, even at low resolutions (res = 150). These smooth sheets make APIC a good choice for a small scale fountain.
@@ -186,7 +186,7 @@ This comparison shows how APIC can generate smoother sheets of fluid compared to
 
 This comparison is a cross section visualization the underwater movement of a vortex ring.
 
-[Animation (gfycat)](https://gfycat.com/grippingtightearthworm)
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/f5ae2fef-5ecd-4066-85dc-edbe361767a5
 
 - **FLIP (top)**: Due to the noise of FLIP and the dissipation of PIC that is mixed in, the vortex ring become disorganized in its rolling motion and rotational energy dissipates over time.
 - **APIC (bottom)**: APIC is better at conserving the rotation in both direction and energy. Is able to maintain rolling vortex ring within the fluid for a longer amount of time compared to FLIP.
@@ -195,7 +195,7 @@ This comparison is a cross section visualization the underwater movement of a vo
 
 This comparison shows how the underwater motion of PIC, FLIP, and APIC affects motion of whitewater bubbles. 
 
-[Animation (gfycat)](https://gfycat.com/shylittlecommabutterfly)
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/b9104bce-928c-4cd5-aaca-21f011e0acde
 
 - **PIC (Left)**: Rotational energy dissipates quite quickly, leading to low amounts of swirling motion. Dissipation results in the fluid looking a bit viscous.
 - **FLIP (middle)**: FLIP is more energetic and able to capture more rotational detail compared to PIC. But due to FLIP being mixed with PIC, some energy ends up dissipating over time.
@@ -207,7 +207,7 @@ Note: APIC can be good for effects where underwater bubbles are the focus, but i
 
 This comparison displays the differences between PIC, FLIP, and APIC for a classic _Dam Break_ setup (A block of fluid dropping on one side of the domain). This shows how APIC can be energetic like FLIP, while also taking less time to compute. FLIP and APIC require very similar amounts of computation, but due to the increased stability and reduced noise in the velocities of APIC, this can result in quicker baking times due to requiring fewer substeps.
 
-[Animation (gfycat)](https://gfycat.com/homelysmarthawaiianmonkseal)
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/147351d1-6dee-45fe-be7d-20df8a2c495e
 
 - **PIC (Left)**:
     - Energy of PIC dissipates quickly and doesn't result in large splashes like FLIP and APIC.
@@ -225,7 +225,7 @@ This comparison displays the differences between PIC, FLIP, and APIC for a class
 
 This comparison shows how a high impact splash can differ between FLIP and APIC.
 
-[Animation (gfycat)](https://gfycat.com/sparseinferiorhoneyeater)
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/8830e4cd-235f-49c8-b3d8-21146fce094c
 
 - **FLIP (left)**: The chaotic and noisy nature of FLIP causes impacted fluid to spread out into a large number of droplets in a large area.
 - **APIC (right)**: The more stable nature of APIC causes impacted fluid to spread out into more uniform and cohesive splashes compared to FLIP.
