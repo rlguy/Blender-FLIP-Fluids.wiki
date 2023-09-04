@@ -70,7 +70,7 @@ This example .blend file will recreate a similar effect as seen in the first sho
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/surface_tension_example-daredevil.jpg">
-<p align="center"><a href="https://gfycat.com/teemingfrigidchihuahua">Example Render</a></p>
+<p align="center"><a href="https://user-images.githubusercontent.com/4285191/265226677-069b9211-10e9-4e0a-81d3-0ea8feb5c008.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
