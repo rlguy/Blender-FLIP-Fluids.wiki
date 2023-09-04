@@ -69,7 +69,6 @@ This example .blend file will recreate a similar effect as seen in the first sho
 
 </sub></td>
 <td width="60%" valign="top">
-<img src="http://rlguy.com/blender_flip_fluids/images/surface_tension_example-daredevil.jpg">
 <p align="center"><a href="https://user-images.githubusercontent.com/4285191/265226677-069b9211-10e9-4e0a-81d3-0ea8feb5c008.mp4">Example Render</a></p>
 </sub></td>
 </table>
@@ -93,7 +92,7 @@ This example .blend file will recreate a similar text-splash effect as seen in o
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/surface_tension_example-flip_sheet.jpg">
-<p align="center"><a href="https://twitter.com/FlipFluids/status/1089914805761331205">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265521919-2402de4f-9d17-4ea7-b926-798ae98d0146.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -116,7 +115,7 @@ This example .blend file will recreate the strawberry splash effect in the foreg
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/surface_tension_example-strawberry.jpg">
-<p align="center"><a href="https://gfycat.com/BeautifulWealthyFreshwatereel">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265522208-8f52ac4e-7864-4551-a485-cc4c41437ca4.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -139,7 +138,7 @@ This example .blend file will recreate the surface tension splash effect in the 
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/surface_tension_example-zerog_splash.jpg">
-<p align="center"><a href="https://gfycat.com/AnimatedOccasionalGlassfrog">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265522412-50a4ba4c-bcd9-486d-8afd-5dec5762b00f.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -208,7 +207,7 @@ In this example scene, a repelling point force is used to agitate the shape of a
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-point_rhino.jpg">
-<p align="center"><a href="https://gfycat.com/activegrippingafricanaugurbuzzard">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265522802-a78cb8f6-670c-46cc-8e00-dc673e8f201f.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -231,7 +230,7 @@ In this example scene, a surface force is used to attract fluid to flow along th
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-mobius_strip.jpg">
-<p align="center"><a href="https://gfycat.com/blueunevenlamprey">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265522921-142a436b-6ca4-4053-a7d4-3c9abb5ce7b2.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -255,7 +254,7 @@ Getting fluid to effectively stick to a moving object can be difficult in fluid 
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-fluid_adhesion.jpg">
-<p align="center"><a href="https://gfycat.com/cloudythirdhoiho">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523020-1047c0a7-3a0c-483b-aa55-c59b68fcb388.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -278,7 +277,7 @@ In this example scene, a surface force is used to align the direction of gravity
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-curved_ocean.jpg">
-<p align="center"><a href="https://gfycat.com/idioticposhfallowdeer">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523119-e23ea18d-3e6b-45b1-a3a8-8abd8fed5a0c.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -301,7 +300,7 @@ In this example scene, a surface force is used to align the direction of gravity
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-control_object.jpg">
-<p align="center"><a href="https://gfycat.com/readyhairydutchshepherddog">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523213-078bdd62-fb9d-43d7-afd7-cebaf9b2dcd3.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -324,7 +323,7 @@ In this example scene, an animated character is used as a volume force to create
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-animated_character.jpg">
-<p align="center"><a href="https://gfycat.com/adorableflusteredasianconstablebutterfly">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523280-39aef5f2-cc82-47bb-b0a6-a1bb74a5a322.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -347,7 +346,7 @@ In this example scene, a curve guided force field is used to direct fluid to flo
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-curve_guide.jpg">
-<p align="center"><a href="https://gfycat.com/alertnewcoral">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523362-1cedff8f-e407-44fa-9ea2-fb697d86c575.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -374,7 +373,7 @@ As a whole, this simulation setup is more complex than our other example scenes,
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-stairstep_ocean.jpg">
-<p align="center"><a href="https://gfycat.com/warlikesecondaryfieldmouse">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523588-05fae36c-f900-4013-982a-b92e884e5592.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -401,7 +400,7 @@ Due to the high final resolution of 800, 32 GB of RAM is recommended to run this
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-boat_race.jpg">
-<p align="center"><a href="https://gfycat.com/thirstyhalfduck">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523662-c40683e5-d50f-4784-aac2-15d41f8b0f5d.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -430,7 +429,7 @@ In this example scene, a staircase is modeled to scale to match camera tracked f
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-camera_tracked_steps.jpg">
-<p align="center"><a href="https://gfycat.com/happyimmediatehind">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523727-02e50f07-de82-4438-a035-f9714e542788.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -480,7 +479,7 @@ render engine.</p>
 </td>
 <td width="60%" valign="top">
 <img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/1_basic_motion_blur_thumbnail.jpg">
-<p align="center"><a href="https://gfycat.com/tastydishonestamericanshorthair">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523837-030665a9-b29d-4f3f-a5f2-ac1724ade497.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -498,7 +497,7 @@ to render the particles with motion blur.</p>
 </td>
 <td width="60%" valign="top">
 <img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/2_whitewater_velocity_attribute_thumbnail.jpg">
-<p align="center"><a href="https://gfycat.com/necessarywhisperedbarbet">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523937-521058fe-7376-4e20-93eb-a5a0223e82cc.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -514,7 +513,7 @@ This type of feature is only available for the Cycles render engine.</p>
 </td>
 <td width="60%" valign="top">
 <img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/3_whitewater_id_attribute_thumbnail.jpg">
-<p align="center"><a href="https://gfycat.com/deliciousactualamericanlobster">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265524023-7be86973-2128-45d4-8782-bc0e7fa0bb8d.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -535,7 +534,7 @@ of feature is only available for the Cycles render engine.</p>
 </td>
 <td width="60%" valign="top">
 <img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/4_whitewater_lifetime_attribute_thumbnail.jpg">
-<p align="center"><a href="https://gfycat.com/portlyhoarsechipmunk">Example Render</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265524115-5f2eb201-7250-4a52-9b5c-7ce749aa1b69.mp4">Example Render</a></p>
 </sub></td>
 </table>
 
@@ -719,7 +718,7 @@ A basic fluid simulation scene. Water cascades over a series of obstacles before
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/test_case-cascading_water_feature.png">
-<p align="center"><a href="https://gfycat.com/pinkinsecurearachnid">Example Render (711 frames @ 60fps)</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265524273-71948f1a-9e5f-4cab-b54d-ea7ac55f81c0.mp4">Example Render (711 frames @ 60fps)</a></p>
 </sub></td>
 </table>
 
@@ -742,7 +741,7 @@ An invisible box tumbles over pillar supports while an inflow fills it with wate
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/test_case-fluid_in_an_invisible_box.jpg">
-<p align="center"><a href="https://gfycat.com/SpryIllCicada">Example Render (901 frames @ 60fps)</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265524357-fc456a1f-cb43-4359-96fc-52328d3f42b2.mp4">Example Render (901 frames @ 60fps)</a></p>
 </sub></td>
 </table>
 
@@ -765,7 +764,7 @@ A sticky grid drapes over a set of floating orbs. The orbs drop to the ground an
 </sub></td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/test_case-viscous_grid.jpg">
-<p align="center"><a href="https://gfycat.com/ReflectingPointlessGadwall">Example Render (901 frames @ 60fps)</a></p>
+<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265524446-02547149-38b6-4c3d-ae17-aaed7063cef5.mp4">Example Render (901 frames @ 60fps)</a></p>
 </sub></td>
 </table>
 
