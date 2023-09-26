@@ -17,4 +17,4 @@ Get started creating your first simulation with our [beginners guide](https://gi
 
 ### Have any questions?
 
-Feel free to send us a message on any of the [official marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon), or send us an email at support@flipfluids.com. We're always glad to help!
+Feel free to send us a message on any of the [official marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon), or send us an email at support@flipfluids.com, or join the [FLIP Fluids Discord server](https://discord.gg/FLIPFluids). We're always glad to help!
