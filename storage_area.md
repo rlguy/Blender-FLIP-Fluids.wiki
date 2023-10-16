@@ -93,5 +93,8 @@ https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/5bc68065-20f4-49ab-b
 <!-- upscaling_simulation_example.mp4 -->
 https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/d0529d32-6a46-4b6a-b297-669f226e4530
 
+<!-- mixbox_blue_yellow_example.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/b30e148f-53fd-4795-852d-56adeb484d1c
+
 </details>
 
