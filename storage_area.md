@@ -87,5 +87,11 @@ https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/ab7b2e74-6efc-4dd8-9
 <!-- pipe_example_viewport_render.mp4 -->
 https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/5bc68065-20f4-49ab-baa5-354c4689829b
 
+<!-- pipe_example_viewport_render.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/5bc68065-20f4-49ab-baa5-354c4689829b
+
+<!-- upscaling_simulation_example.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/d0529d32-6a46-4b6a-b297-669f226e4530
+
 </details>
 
