@@ -11,7 +11,9 @@ The **FLIP Fluids Mixbox plugin** is an optional feature set that simulates the 
 
 The Mixbox pigment mixing technology is developed by Secret Weapons. Learn more about Mixbox here: https://scrtwpns.com/mixbox/
 
-Without the the Mixbox color blending feature, liquid colors will be mixed by using additive RGB blending, which can produce incorrect results. For example, mixing blue and yellow using RGB blending results in a shade of grey when in reality the mix of these colors should produce a shade of green ([See animation comparison](https://gfycat.com/sarcasticdimaurochs)).
+Without the the Mixbox color blending feature, liquid colors will be mixed by using additive RGB blending, which can produce incorrect results. For example, mixing blue and yellow using RGB blending results in a shade of grey when in reality the mix of these colors should produce a shade of green:
+
+<a href="https://user-images.githubusercontent.com/4285191/275606986-b30e148f-53fd-4795-852d-56adeb484d1c.mp4">Example Animation</a>
 
 ![rgb_vs_mixbox](https://user-images.githubusercontent.com/4285191/187748680-14d0bc72-3360-4833-80b3-262d1e3fbfed.jpeg)
 
