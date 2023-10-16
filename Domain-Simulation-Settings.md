@@ -110,7 +110,9 @@ Changing the simulation resolution can cause side effects that affect the simula
 
 When resuming a bake from a paused state, the simulation can be upscaled to a higher resolution. Simply stop/pause your simulation, increase resolution, and then resume baking. The simulator will automatically upscale the simulation data to the new resolution.
 
-This is a helpful workflow feature to save time for certain simulation effects. Useful for if you have a simulation that takes some time to generate motion before you want to render the animation. For example, the initial motion and fill of a river could be simulated at a low resolution quickly, and then upscaled and continued at a higher final resolution ([See animation example](https://gfycat.com/affectionatespectacularindigobunting)).
+This is a helpful workflow feature to save time for certain simulation effects. Useful for if you have a simulation that takes some time to generate motion before you want to render the animation. For example, the initial motion and fill of a river could be simulated at a low resolution quickly, and then upscaled and continued at a higher final resolution.
+
+<a href="https://user-images.githubusercontent.com/4285191/275605056-d0529d32-6a46-4b6a-b297-669f226e4530.mp4">Animation Example</a>
 
 # Grid Info
 
