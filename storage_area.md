@@ -81,5 +81,11 @@ https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/fc456a1f-cb43-4359-9
 <!-- viscous_net.mp4 -->
 https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/02547149-38b6-4c3d-ae17-aaed7063cef5
 
+<!-- submerged_inflow_viewport_render.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/ab7b2e74-6efc-4dd8-9031-fcf43ba298d1
+
+<!-- pipe_example_viewport_render.mp4 -->
+https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/5bc68065-20f4-49ab-baa5-354c4689829b
+
 </details>
 
