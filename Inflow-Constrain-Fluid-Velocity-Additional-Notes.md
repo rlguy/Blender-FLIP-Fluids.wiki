@@ -22,7 +22,7 @@ When this option is disabled, spawned fluid immediately begins dropping to the g
 
 Inflow objects only emit fluid where there is empty space. When this option is disabled, the inflow will do nothing when completely submerged. By enabling this option, you can use a submerged inflow to push around fluid, since this option forces fluid to match its emission velocity. 
 
-~~[Here is a simple example animation](https://gfycat.com/EuphoricMedicalBarasinga) of how a submerged inflow can circulate fluid around a domain.~~ - _Gfycat video missing, an alternative link will be available soon._
+<a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/275599097-ab7b2e74-6efc-4dd8-9031-fcf43ba298d1.mp4">Example Animation</a>
 
 ### Creating a Submerged Pipe That Fills a Tank
 
@@ -36,4 +36,4 @@ _**Important Note:** That gap between the inflow and the back of the 'pipe' is n
 
 Using this pipe setup, the inflow is now able to push out fluid and fill up the tank, even when submerged. The pipe object that surrounds the inflow prevents outside fluid from entering the inflow object and being recirculated.
 
-~~[Here is a simple example animation](https://gfycat.com/ScaredPepperyAplomadofalcon) of using this pipe setup to fill the domain.~~ - _Gfycat video missing, an alternative link will be available soon._
+<a href="https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/5bc68065-20f4-49ab-baa5-354c4689829b">Example Animation</a>
