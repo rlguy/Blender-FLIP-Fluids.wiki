@@ -9,6 +9,7 @@ If you want to try out the addon to see if it's right for you, install our [[Fre
 - [Scale and Time Limitations](Limitations-of-the-FLIP-Fluids-addon#scale-and-time-limitations)
 - [Volume and Mass Preservation](Limitations-of-the-FLIP-Fluids-addon#volume-and-mass-preservation)
 - [Usage in Scientific or Engineering simulations](Limitations-of-the-FLIP-Fluids-addon#usage-in-scientific-or-engineering-simulations)
+- [Usage in other software or export to other software](Limitations-of-the-FLIP-Fluids-addon#usage-in-other-software-or-export-to-other-software)
 - [Motion Blur Support](Limitations-of-the-FLIP-Fluids-addon#motion-blur-support)
 - [Force Field Support](Limitations-of-the-FLIP-Fluids-addon#force-field-support)
 - [Multiple Fluid Interaction and Mixing Fluid Materials](Limitations-of-the-FLIP-Fluids-addon#multiple-fluid-interaction-and-mixing-fluid-materials)
@@ -49,6 +50,14 @@ In general, the FLIP Fluids simulator and Blender simulation systems should not 
 Some of the features/parameters in the simulator are not physically based, do not correspond to real-world physical values, and are just graphics tricks to help produce visually pleasing results. The simulator will not contain many of the parameters that you would find in a simulator aimed towards producing scientific/engineering simulations.
 
 For simulation systems targeted for use in scientific and engineering, check out software packages such as [OpenFOAM](https://www.openfoam.com/), [SOLIDWORKS Flow Simulation](https://www.solidworks.com/product/solidworks-flow-simulation), [XFlow](https://www.3ds.com/products-services/simulia/products/xflow/).
+
+## Usage in other software or export to other software
+
+The FLIP Fluids addon and simulator is only designed to be installed and run within Blender. Installing into and using within other software outside of Blender is not supported.
+
+Fluid simulation output can be exported from Blender for use in other software by using Blender's Alembic exporter. However, there may be compatibility issues upon import into other software. Not all software will support the Alembic structure that Blender imports. See this topic for more information [[Alembic Export Support > Alembic export for use in other software|Alembic-Export-Support#alembic-export-for-use-in-other-software]].
+
+If you would like to test Alembic export using the FLIP Fluids addon in your workflow, [[try our free demo|FLIP-Fluids-Demo-Addon]].
 
 ## Motion Blur Support
 
