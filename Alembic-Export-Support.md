@@ -41,6 +41,8 @@ The resulting Alembic cache after export works well for importing back into Blen
 
 A common problem with exporting FLIP Fluids whitewater meshes is that some third-party softwares cannot import this data properly. The Blender Alembic exporter does not support exporting particles or instances, so whitewater simulation meshes are structured as vertex-only meshes where each vertex represents the position of a whitewater particle. Some softwares do not recognize vertex-only meshes as valid geometry.
 
+Another limitation is that the Alembic exporter does not have features to export generic attributes, so most of the FLIP Fluids addon attributes will not be exported ([[Attribute documentation|Domain-Attributes-and-Data-Settings]]). The Alembic exporter currently only supports exporting the _velocity_ attribute for usage in motion blur rendering and this attribute must be named exactly as ```velocity``` on the mesh to be exported. A developer task discussion for adding generic attribute export features can be found on the Blender tracker here: [Alembic/USD Attribute Export #101092](https://projects.blender.org/blender/blender/issues/101092).
+
 If you would like to test Alembic export using the FLIP Fluids addon in your workflow, [try our free demo](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Demo-Addon).
 
 ## Rendering Alembic Whitewater
