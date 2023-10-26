@@ -41,7 +41,7 @@ Our goal is to improve on many aspects of the built-in Blender fluid simulator s
   * [[Obstacle|Obstacle Object Settings]]
   * [[Inflow|Inflow Object Settings]]
   * [[Outflow|Outflow Object Settings]]
-  * [[Force Field (Experimental)|Force-Field-Object-Settings]]
+  * [[Force Field|Force-Field-Object-Settings]]
 
 ### Menu Documentation
 
