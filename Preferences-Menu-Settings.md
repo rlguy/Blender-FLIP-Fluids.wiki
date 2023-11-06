@@ -81,7 +81,7 @@ These settings can also be activated through the [[FLIP Fluids Helper Menu|Helpe
 The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the FLIP Fluids tab within Blender's sidebar area in the 3d viewport (expand with the hotkey '**N**').
 
 ![flip_fluids_sidebar](https://user-images.githubusercontent.com/4285191/188979556-0786cad3-574c-4ca9-9c15-181e9c5a0688.jpg)  
-![ui_options](https://user-images.githubusercontent.com/4285191/188979738-d46776fb-6756-44f0-862d-5b9fc551aa94.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/875a05df-b9c8-412e-ba61-d1c9b26bc736)
 
 <table>
   <tr>
