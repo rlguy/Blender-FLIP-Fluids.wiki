@@ -48,13 +48,13 @@ For the full FLIP Fluids addon attribute feature set, an installation of FLIP Fl
 
 Surface attributes are generated on the vertices of the fluid surface mesh. The options to generate surface attributes are located in the [[Domain > FLIP Fluid Surface > Geometry Attributes|Domain-Surface-Settings#surface-geometry-attributes]] panel with the exception of the variable viscosity attribute which can be enabled in the [[Domain > FLIP Fluid World > Viscosity|Domain-World-Settings#viscosity]] panel.
 
-![image](https://user-images.githubusercontent.com/4285191/189220165-6039d6c4-5830-4518-b2db-02c036c2ed34.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/21090c2a-3953-496e-9075-efa8f96ed6c9)
 
 ### Velocity Based Attributes
 
 This set of attributes are based on and derived from the fluid velocity data within the simulation. 
 
-![image](https://user-images.githubusercontent.com/4285191/189219919-1dc6867e-aa32-44f7-a799-fbddea9afcc0.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/25d00eb1-fcca-4879-a383-c19696cb5e9d)
 
 <table>
   <tr>
@@ -68,6 +68,10 @@ This set of attributes are based on and derived from the fluid velocity data wit
   <tr>
     <td align="right" width="200"><b><sub>Generate Vorticity Attributes</sub></b></td>
     <td align="left"  width="600px"><sub>Generate fluid 3D vorticity vector attributes for the fluid surface. After baking, the vorticity vectors can be accessed in Blender using the name <b><i>flip_vorticity</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output.<br> Fluid vorticity can be thought of as a measure of rotation, where the length of the vector is local rotation speed and the direction is the axis of rotation. The magnitude of vorticity (vector math length node) can be helpful for determining areas where the liquid is in turbulent motion.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Initialize Motion Blur operator</sub></b></td>
+    <td align="left"  width="600px"><sub>Refer to the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#geometry-node-tools">FLIP Fluids sidebar > Geometry Node Tools</a> documentation.</sub></td>
   </tr>
 </table>
 
@@ -95,11 +99,11 @@ This section enables generation of the color attribute as well as parameters to 
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Mix Rate</sub></b></td>
-    <td align="left"  width="600px"><sub>Controls how quickly particles will absorb color from nearby particles. Higher values will cause colors to mix and spread more quickly. Lower values will cause colors to mix and spread more slowly.</sub></td>
+    <td align="left"  width="600px"><sub>Controls how quickly particles will absorb color from nearby particles. Higher values will cause colors to mix and spread more quickly. Lower values will cause colors to mix and spread more slowly. Changing this value from the default is not often needed.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Mix Radius</sub></b></td>
-    <td align="left"  width="600px"><sub>Radius in which a particle can absorb color from nearby particles. Increasing this value can result in smoother mixing transitions at the cost of simulation performance. This value is the search radius of nearby particles in number of voxels.</sub></td>
+    <td align="left"  width="600px"><sub>Radius in which a particle can absorb color from nearby particles. Increasing this value can result in smoother mixing transitions at the cost of simulation performance. This value is the search radius of nearby particles in number of voxels. Changing this value from the default is not often needed.</sub></td>
   </tr>
 <tr>
     <td align="right" width="200"><b><sub>Mixing Mode</sub></b></td>
@@ -113,21 +117,31 @@ This section enables generation of the color attribute as well as parameters to 
 
 ### Other Attributes
 
-![image](https://user-images.githubusercontent.com/4285191/189221973-e96da061-55dc-4bee-870e-ac2d00d0cae7.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/d178afa5-c390-4bb1-99df-d100cf931dab)
 
 <table>
  <tr>
     <td align="right" width="200"><b><sub>Age Attributes</sub></b></td>
     <td align="left"  width="600px"><sub>Generate fluid age attributes for the fluid surface. After baking, the age values (in seconds) can be accessed in Blender using the name <b><i>flip_age</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. Fluid is spawned with an initial age of 0.0 and increases according to time within the simulation.</sub></td>
   </tr>
+ <tr>
+    <td align="right" width="200"><b><sub>Lifetime Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid lifetime attributes for the fluid surface. This attribute allows the fluid to start with a lifetime value that counts down in seconds and once the lifetime reaches 0, the fluid is removed from the simulation. Each Inflow/Fluid object can be set to assign a starting lifetime to the generated fluid. After baking, the lifetime remaining values can be accessed in a Cycles Attribute Node or in Geometry Nodes with the the name <b><i>flip_lifetime</i></bb> from the <b><i>Fac</i></b> output.</sub></td>
+  </tr>
 <tr>
-    <td align="right" width="200"><b><sub>Age Attribute Smoothing</sub></b></td>
-    <td align="left"  width="600px"><sub>Amount of smoothing when transferring the age attribute to the surface mesh. Higher values result in smoother attribute transitions at the cost of simulation performance. The smoothing value represents the search radius for nearby particles in number of voxels.</sub></td>
+    <td align="right" width="200"><b><sub>Base Death Time</sub></b></td>
+    <td align="left"  width="600px"><sub>Base time in seconds at which the fluid is removed from the simulation. At the default of 0.0, fluid will be removed when their lifetime attribute counts down to 0.0. Increase or decrease this value to offset the base time of death. Increasing will result in fluid dying earlier. Decreasing will result in fluid dying later.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Whitewater Proximity Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate whitewater proximity attributes for the fluid surface. The attribute values represent how many foam, bubble, or spray particles are near the surface mesh and can be used in a material to shade parts of the surface that are near whitewater particles. After baking, the proximity attribute can be accessed in a Cycles Attribute Node or in Geometry Nodes with the names <b><i>fluid_foam_proximity</i></b>, <b><i>fluid_bubble_proximity</i></b>, and <b><i>fluid_spray_proximity</i></b> from the <b><i>Fac</i></b> output.<br>
+    <b>Notes:</b> Since this attribute measures the number of local whitewater particles, the attribute values can be quite large and vary a large amount between resolutions. To get an idea for the range of values and how to map the range, scan the Blender Spreadsheet Editor for these attributes.<br>
+    There is not a separate proximity attribute for dust particles and dust particles are added to the <b><i>flip_bubble_proximity</i></b> attribute.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Generate Source ID Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate fluid source identifiers for the fluid surface. Each Inflow/Fluid object can be set to assign a source ID value to the generated fluid. After baking, the ID values (integers) can be accessed in Blender using the name <b><i>flip_source_id</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.<br>
-    This feature is currently deprecated and will be eventually removed and replaced with a similar feature that expands its functionality and use cases.</sub></td>
+    <td align="right" width="200"><b><sub>Source ID Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate fluid source identifiers for the fluid surface. Each Inflow/Fluid object can be set to assign a source ID value to the generated fluid. This attribute can be used to identify fluid from different sources in a material or geometry node group. After baking, the ID values (integers) can be accessed in Blender using the name <b><i>flip_source_id</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.<br>
+    <b>Warning:</b> This attribute is not supported with sheeting effects or resolution upscaling features.</sub></td>
   </tr>
   </table>
 
