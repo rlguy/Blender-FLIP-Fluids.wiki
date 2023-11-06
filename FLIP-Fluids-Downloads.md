@@ -1,4 +1,4 @@
-_Last updated September 25th, 2023_
+_Last updated November 7th, 2023_
 
 This document will detail the current FLIP Fluids product downloads available on the [marketplace where you have purchased the FLIP Fluids addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon).
 
@@ -15,15 +15,15 @@ This document will detail the current FLIP Fluids product downloads available on
     <td><sub>Contains info and links about the FLIP Fluids addon.</sub></td>
   </tr>
   <tr>
-    <td><sub><b>FLIP_Fluids_addon_1.7.1_stable_(25_jul_2023).zip</b></sub></td>
-    <td><sub>Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.80 to Blender 3.6.</sub></td>
+    <td><sub><b>FLIP_Fluids_addon_1.7.2_release_(25_jul_2023).zip</b></sub></td>
+    <td><sub>Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.80 to Blender 4.0.</sub></td>
   </tr>
   <tr>
     <td><sub><b>Mixbox.plugin</b></sub></td>
     <td><sub><a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Mixbox-Installation-and-Uninstallation">The FLIP Fluids Mixbox color blending plugin</a>. Install this plugin within the FLIP Fluids addon preferences.</sub></td>
   </tr>
   <tr>
-    <td><sub><b>Example_Scenes_(unzip)_(04_sep_2023).zip</b></sub></td>
+    <td><sub><b>Example_Scenes_(unzip)_(29_mar_2023).zip</b></sub></td>
     <td><sub><a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions">Example Scenes</a> for Blender 2.8 and later.</sub></td>
   </tr>
   <tr>
@@ -31,7 +31,7 @@ This document will detail the current FLIP Fluids product downloads available on
     <td><sub>Package contains work-In-Progress preset scenes for popular liquid types. More in development! This package can now be installed into the Blender asset Browser (<a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Preset-Library-Installation-and-Uninstallation">Installation instructions</a>). <a href="https://www.youtube.com/watch?v=7oSWpinc_-I&list=PL62tDrdcQTmc9C4TO7lkz-8QJmhIalNB6">View the current presets on YouTube</a>.</sub></td>
   </tr>
   <tr>
-    <td><sub><b>Older_Versions_(unzip)_(27_jun_2023).zip</b></sub></td>
-    <td><sub>Older releases of the FLIP Fluids addon including experimental versions (unzip this file).</sub></td>
+    <td><sub><b>Older_Versions_(unzip)_(07_nov_2023).zip</b></sub></td>
+    <td><sub>Older releases of the FLIP Fluids addon including demo and experimental versions (unzip this file).</sub></td>
   </tr>
 <table>
