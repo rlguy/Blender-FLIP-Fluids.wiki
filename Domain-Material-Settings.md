@@ -9,12 +9,16 @@ Parameters
 
 ### Fluid Materials
 
-![image](https://user-images.githubusercontent.com/4285191/189236386-f362a493-ee45-4d52-9296-51b256c11f7e.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/d13c60a2-3351-47c7-89f2-00d06afd27a5)
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Surface</sub></b></td>
     <td align="left"  width="600px"><sub>Material to use for the fluid surface mesh.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Fluid Particles</sub></b></td>
+    <td align="left"  width="600px"><sub>Material to use for the fluid particles.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Whitewater Foam</sub></b></td>
@@ -38,7 +42,7 @@ _**Tip:** Materials can also be set by applying a material directly to the fluid
 
 _**Tip:** A good material in general for whitewater particles is a white Diffuse shader. This shader is quick to compute in Cycles. Another good alternative to increase the brightness of whitewater particles is to use an emission shader._
 
-**Note:** If the whitewater simulation meshes have been converted to a Blender Point Cloud object type, the material set in the geometry node network will override the material set in both these settings and the material set on the objects. In this case, the material will need to be set in either the geometry node modifier or geometry node group. For more information, see the [[Attributes > Whitewater Point Clouds|Domain-Attributes-and-Data-Settings#whitewater-point-clouds]] documentation.
+**Note:** If the whitewater simulation meshes or fluid particle meshes have been converted to a Blender Point Cloud object type, the material set in the geometry node network will override the material set in both these settings and the material set on the objects. In this case, the material will need to be set in either the geometry node modifier or geometry node group. For more information, see the [[Attributes > Whitewater Point Clouds|Domain-Attributes-and-Data-Settings#whitewater-point-clouds]] documentation.
 
 ### Material Library
 
