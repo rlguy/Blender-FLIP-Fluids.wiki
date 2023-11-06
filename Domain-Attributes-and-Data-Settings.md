@@ -10,6 +10,9 @@ This page documents the current simulation attributes that can be generated for 
     + [Surface Color Attributes and Color Attribute Mixing](#surface-color-attributes-and-color-attribute-mixing)
     + [Other Attributes](#other-attributes)
     + [Surface Attribute Limitations](#surface-attribute-limitations)
+  * [Fluid Particle Attributes](#fluid-particle-attributes)
+    + [Built-In Fluid Particle Attributes](#built-in-fluid-particle-attributes)
+    + [Fluid Particle Attribute Limitations](#fluid-particle-attribute-limitations)
   * [Whitewater Attributes](#whitewater-attributes)
     + [Whitewater Point Clouds](#whitewater-point-clouds)
 - [How to Use Attributes](#how-to-use-attributes)
@@ -152,6 +155,46 @@ This section enables generation of the color attribute as well as parameters to 
 - The following surface attributes are not currently supported when using the [[sheeting effects feature|Domain-World-Settings#sheeting-effects]]: **Source ID**.
 - The following surface attributes are not currently supported when using the [[upscale simulation to a higher resolution feature|Domain-Simulation-Settings#upscaling-a-simulation-to-a-higher-resolution]]: **Source ID**.
 - Surface attributes are not supported for the surface preview mesh. Only the final surface mesh can hold attribute data.
+
+## Fluid Particle Attributes
+
+Fluid particle attributes are generated on the vertices of the fluid particle mesh. The options to generate fluid particle attributes are located in the [[Domain > FLIP Fluid Particles > Geometry Attributes|Domain-Particle-Settings#fluid-particle-geometry-attributes]] panel.
+
+The fluid particles contain the same set of attributes as the fluid surface: _**Velocity**_, _**Speed**_, _**Vorticity**_, _**Color**_, _**Age**_, _**Lifetime**_, _**Whitewater Proximity**_, and _**Source ID**_. For details on these attributes, refer to the [[Surface Attributes documentation|Domain-Attributes-and-Data-Settings#surface-attributes]] above.
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/405fbbef-adf0-4c21-8cf8-41031d9e7f87)
+
+### Built-In Fluid Particle Attributes
+
+In addition to having the same attributes as the fluid surface, the fluid particles also have built-in attributes that are automatically loaded.
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/387ed60e-8010-44d8-9eac-c7aff4e6e733)
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Fluid Particle ID</sub></b></td>
+    <td align="left"  width="600px"><sub>The fluid particle ID values can be accessed in Blender using the name <b><i>flip_id</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. Use where consistent particle attributes are needed between frames, such as for varying particle size or varying color.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Is Surface Particle</sub></b></td>
+    <td align="left"  width="600px"><sub>These attribute values can be accessed in Blender using the name <b><i>flip_is_surface_particle</i></b> and is true if the particle is near the fluid surface. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.</sub></td>
+  </tr>
+</tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Is Boundary Particle</sub></b></td>
+    <td align="left"  width="600px"><sub>These attribute values can be accessed in Blender using the name <b><i>flip_is_boundary_particle</i></b> and is true if the particle is near the domain boundary. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.</sub></td>
+  </tr>
+</tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Is Interior Particle</sub></b></td>
+    <td align="left"  width="600px"><sub>These attribute values can be accessed in Blender using the name <b><i>flip_is_interior_particle</i></b> and is true if the particle is within the interior of the fluid. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output.</sub></td>
+  </tr>
+</table>
+
+### Fluid Particle Attribute Limitations
+
+- The following fluid particle attributes are not currently supported when using the [[sheeting effects feature|Domain-World-Settings#sheeting-effects]]: **Source ID**.
+- The following surface attributes are not currently supported when using the [[upscale simulation to a higher resolution feature|Domain-Simulation-Settings#upscaling-a-simulation-to-a-higher-resolution]]: **Source ID**.
 
 ## Whitewater Attributes
 
