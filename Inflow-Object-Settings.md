@@ -18,7 +18,7 @@ Inflow object settings can be viewed in the Physics Properties by selecting the 
 - Inflow objects are required to be Blender mesh type objects.
 - Object geometry is required to be [[Manifold/Closed/Watertight|Manifold-Meshes]] in order to work correctly and predictably within the FLIP Fluids simulator. The objects are required to have volume and planar surfaces cannot be used.
 - The object should be sufficiently large/thick in order to be resolved on the simulation grid. The smallest/thinnest geometry features of the object should cover at least one voxel on the simulation grid ([What is the simulation grid?](Domain-Simulation-Settings#what-is-the-domain-simulation-grid)).
-- If the object is animated, the mesh geometry must not change topology between frames. This means that each frame of the animation must have the same number of vertices and triangles and that the vertices are always connected to the same neighboring vertices.
+- If the object is animated, the mesh geometry must not change topology between frames if the _Add Object Velocity to Inflow_ option is enabled. This means that each frame of the animation must have the same number of vertices and triangles and that the vertices are always connected to the same neighboring vertices.
 - If the object animation is more complex than keyframed location/rotation/scale, enabling the [[Export Animation Mesh|Inflow-Object-Settings#mesh-data-export]] option will be required.
 
 # Parameters
