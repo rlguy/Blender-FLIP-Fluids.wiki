@@ -13,15 +13,19 @@ This page documents the domain settings for the **FLIP Fluid Surface** panel.
 
 All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/758cc2ad-1bc2-4b09-a6de-2bb49595db35)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/779481ac-e73f-461b-916e-3a41a128b3ad)
 
 ## Surface Mesh
 
 This section contains settings to control the mesh generation quality.
 
-![image](https://user-images.githubusercontent.com/4285191/189224972-056cad2d-7530-40d0-9081-dae266a7043a.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/ff7bcffc-f239-47f6-8a50-4644156989fd)
 
 <table>
+<tr>
+    <td align="right" width="200"><b><sub>Enable Surface Mesh Generation</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable the generation of the liquid surface mesh. If disabled, the surface mesh and any surface attributes will not be generator or exported to the simulation cache.</sub></td>
+  </tr>
   <tr>
     <td align="right" width="200"><b><sub>Subdivisions</sub></b></td>
     <td align="left"  width="600px"><sub>The level of detail of the generated surface mesh. This value is the number of times that the simulation voxels are split. For example, a subdivision of 1 splits each voxel into 2x2x2 blocks, and a subdivision of 2 splits each voxel into 3x3x3 blocks. Higher subdivision levels result in a higher resolution mesh. In general our advice is:<br>- A value of 0 is good for speeding up the simulation while testing or for situations where high detail is not needed such as effects viewed from a distance <br>- A value of 1 is good for a final simulation result and is the default value<br>- A value of 2 is good in situations where very high detail is needed such as in slow motion simulations or high viscosity simulations where flickering artifacts can be noticeable<br>- Higher values can help with further reducing flickering issues but at a large added cost of simulation performance and diminishing returns in quality</sub></td>
@@ -113,7 +117,7 @@ This submenu contains options to enable exporting simulation attributes for the 
 
 These features are currently affected by a bug in Blender and are hidden by default. Unhide this feature by enabling the _Developer Tools_ option in the addon preferences. See the [[Preferences > Developer Tools documentation|Preferences-Menu-Settings#developer-tools]] for more information on how to enable this feature, the features affected by this bug, and how to work around this issue.
 
-![image](https://user-images.githubusercontent.com/4285191/189226635-45544570-66a3-4ff4-b1f1-9658360f7ed5.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/c9ff8ea0-6313-4818-97c5-fb2bd77d1da2)
 
 ## Mesh Smoothing
 - To produce a smoother mesh surface, try increasing the [Blender Smooth Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/smooth.html) values on the fluid surface object.
