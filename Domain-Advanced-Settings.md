@@ -90,7 +90,7 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
   </tr>
 <tr>
     <td align="right" width="200"><b><sub>Jitter Surface Particles</sub></b></td>
-    <td align="left"  width="600px"><sub>If disabled, only fluid that is within the interior of the fluid or inflow object will be jittered. Enabling this object will jitter both surface and interior particles, but may cause bumpy mesh artifacts on the initial fluid shape.</sub></td>
+    <td align="left"  width="600px"><sub>If disabled, a random jitter position will only be added to particles within the interior of the Inflow or Fluid object. If enabled, all emitted particles will be jittered. Enabling may cause bumpy mesh artifacts on the initial surface mesh shape and may require additional smoothing. Enabling is recommended for fluid particles effects and results in more natural fluid particle generation.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Remove Particles With Extreme Velocities</sub></b></td>
