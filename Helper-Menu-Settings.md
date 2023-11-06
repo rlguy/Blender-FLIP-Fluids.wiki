@@ -410,7 +410,7 @@ The Blender Alembic Exporter can suffer from instability and incorrect mesh expo
 
 Related topic: [[Alembic Export Support|Alembic-Export-Support]]
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/0d09e9fa-483d-4570-8c8c-79fb2d645b5e)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/65d7d7b6-1452-4053-af53-4c08ce4a2334)
 
 <table>
   <tr>
@@ -424,7 +424,7 @@ Related topic: [[Alembic Export Support|Alembic-Export-Support]]
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Mesh Export</sub></b></td>
-    <td align="left"  width="600px"><sub>Select the fluid surface and whitewater foam/bubble/spray/dust meshes that will be exported. If the whitewater simulation feature is disabled, any enabled meshes in this section will be ignored.</sub></td>
+    <td align="left"  width="600px"><sub>Select the fluid surface, fluid particles, and whitewater foam/bubble/spray/dust meshes that will be exported. If the surface, fluid particles, or whitewater features are disabled, any enabled meshes in this section will be ignored.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Export Velocity</sub></b></td>
