@@ -19,6 +19,7 @@
       * [[Cache|Domain Cache Settings]]
       * [[Display|Domain Display Settings]]
       * [[Surface|Domain Surface Settings]]
+      * [[Particles|Domain-Particle-Settings]]
       * [[Whitewater|Domain Whitewater Settings]]
       * [[Attributes|Domain Attributes and Data Settings]]
       * [[World|Domain World Settings]]
