@@ -20,7 +20,7 @@
       - [Linux Support](#linux-support)
   * [Geometry Node Tools (Initialize Motion Blur)](#geometry-node-tools)
   * [Measure Object Speed Tool](#measure-object-speed-tool)
-  * [Beginner Tools and Tips](#beginner-tools-and-tips)
+  * [Beginner Tips](#beginner-tips)
   * [Disable Addon](#disable-addon)
   * [Viewport Display Operators](#viewport-display-operators)
     + [Simulation Visibility](#simulation-visibility)
@@ -58,7 +58,7 @@ This section will detail the operators and settings of the FLIP Fluids Helper Me
 - [Command Line Tools](#command-line-tools) <- _(Highly Recommended!)_
 - [Measure Object Speed Tool](#measure-object-speed-tool)
 - [Geometry Node Tools (Initialize Motion Blur)](#geometry-node-tools)
-- [Beginner Tools and Tips](#beginner-tools-and-tips)
+- [Beginner Tips](#beginner-tips)
 - [Disable Addon](#disable-addon)
 - [Viewport Display Operators](#viewport-display-operators)
 - [Simulation Playback](#simulation-playback)
@@ -507,11 +507,11 @@ The _Measure Object Speed_ tool can be used to measure the speed of the active s
 - [[The importance of scale|Domain-World-Settings#the-importance-of-scale]]
 - [[Domain > Simulation > Frame Rate and Time Settings|Domain-Simulation-Settings#frame-rate-and-time-settings]]
 
-## Beginner Tools and Tips
+## Beginner Tips
 
-This section contains options links that are helpful to beginners (and experienced users too!). Refer to the [[Preferences: UI Options|Preferences-Menu-Settings#ui-options]] topic for documentation on these options.
+This section contains options and links that are helpful to beginners (and experienced users too!). Refer to the [[Preferences: UI Options|Preferences-Menu-Settings#ui-options]] topic for documentation on these options.
 
-![image](https://user-images.githubusercontent.com/4285191/188995106-88f040b4-efab-407a-96cc-ac8358b203b0.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/de9224f2-f8ac-4c11-a771-dbf2d1adb578)
 
 - [[Video Learning Series|Video-Learning-Series]]
 - [[Documentation and Wiki|home]]
