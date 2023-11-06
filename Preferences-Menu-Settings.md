@@ -63,15 +63,11 @@ This section is common to all addons and displays information about the installe
 
 # UI Options
 
-If you're new to the FLIP Fluids addon or new to fluid simulation, we recommend trying out these settings.
+UI options to control how to display the Domain settings, documentation links, and the FLIP Fluids sidebar Helper Menu.
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/61a07c09-6271-4ff8-9641-401418b13773)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/53b32af7-ba91-4b10-91d5-6be058a122c5)
 
 <table>
-  <tr>
-    <td align="right" width="200"><b><sub>Beginner Friendly Mode</sub></b></td>
-    <td align="left"  width="600px"><sub>Beginner Friendly Mode will show only the most important settings used in basic simulations and hide the more advanced settings. Enabling this mode will simplify the UI which will help you focus on the settings that matter the most while you learn.</sub></td>
-  </tr>
   <tr>
     <td align="right" width="200"><b><sub>Display Documentation Links in UI</sub></b></td>
     <td align="left"  width="600px"><sub>Display relevant documentation and troubleshooting links in the UI. Documentation links will open in your default web browser. Reading the documentation links will help you understand common fluid simulation concepts and help you master the addon!</sub></td>
