@@ -137,7 +137,7 @@ Tip: When changing the number of threads, check the Performance Score stat in th
   <tr>
     <td align="right" width="200"><b><sub>Disable Changing Topology Warning</sub></b></td>
     <td align="left"  width="600px"><sub>If attempting to use an animated mesh that changes topology between frames, the addon will display a warning and stop the baking process. Enable this option to bypass the changing topology warning.<br>
-    <b>WARNING:</b> Mesh data velocity cannot and will not be computed for meshes that change topology between frames. This may result in inaccurate fluid-solid interaction since these objects will not be able to effectively push around the fluid.</sub></td>
+    <b>Warning:</b> Mesh data velocity cannot and will not be computed for meshes that change topology between frames. This may result in inaccurate fluid-solid interaction since these objects will not be able to effectively push around the fluid. This warning will only be displayed if dynamic topology can affect the simulation and will ignore situations where dynamic topology is okay.</sub></td>
   </tr>
 </table>
 
