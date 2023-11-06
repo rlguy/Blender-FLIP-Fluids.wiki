@@ -3,15 +3,11 @@ This page documents the domain settings for the **FLIP Fluid Display Settings** 
 - [Parameters](#parameters)
   * [Simulation Visibility](#simulation-visibility)
   * [Surface Display Settings](#surface-display-settings)
+  * [Fluid Particle Display Settings](#fluid-particle-display-settings)
+    + [Fluid Particle Object Settings](#fluid-particle-object-settings)
   * [Whitewater Display Settings](#whitewater-display-settings)
     + [Particle Display Settings](#particle-display-settings)
     + [Particle Object Settings](#particle-object-settings)
-      - [Whitewater Object Settings](#whitewater-object-settings)
-      - [Foam Object Settings](#foam-object-settings)
-      - [Bubble Object Settings](#bubble-object-settings)
-      - [Spray Object Settings](#spray-object-settings)
-      - [Dust Object Settings](#dust-object-settings)
-  * [Render Tools](#render-tools)
 
 # Parameters
 
@@ -58,6 +54,71 @@ All parameters in this panel can be set before or after baking a simulation.
 &nbsp;&nbsp;&nbsp;&nbsp;Display nothing</sub></td>
   </tr>
 </table>
+
+## Fluid Particle Display Settings
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/31338594-6c33-46d4-913b-273518a36d02)
+
+Fluid particle data can be large and slow to load into the frame. From this reason, the preview display is set as the default for the viewport. By setting a low display amount, the fluid can playback quickly - and sometimes much faster than the preview surface mesh.
+
+For rendering you may want to set the Surface, Boundary, and Interior fluid particles to have the same display amounts. This prevents particles from flickering out between frames as they transition between particles types. In close-up shots, the flickering may be more noticeable compared to shots viewed from a distance.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Render Display Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>How to display the fluid particles for rendering.<br>
+<b>Final</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display final quality results.<br>
+<b>Preview</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display preview quality results.<br>
+<b>None</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display nothing</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Viewport Display Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>How to display the fluid particles in the viewport.<br>
+<b>Final</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display final quality results.<br>
+<b>Preview</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display preview quality results.<br>
+<b>None</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display nothing</sub></td>
+  </tr>
+</table>
+
+<table>
+<tr>
+    <td align="right" width="200"><b><sub>Surface Display Amount (Final)</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of total surface fluid particles to display during render. Surface particles are near the fluid surface and border empty air, but are not near the domain boundary.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Boundary Display Amount (Final)</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of total boundary fluid particles to display during render. Boundary particles are located near the the domain boundary.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Interior Display Amount (Final)</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of total interior fluid particles to display during render. Interior particles are within the fluid and are particles that have not been classified as either surface or boundary particles.</sub></td>
+  </tr>
+
+<tr>
+    <td align="right" width="200"><b><sub>Surface Display Amount (Preview)</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of total surface fluid particles to display in the viewport. Surface particles are near the fluid surface and border empty air, but are not near the domain boundary.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Boundary Display Amount (Preview)</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of total boundary fluid particles to display in the viewport. Boundary particles are located near the the domain boundary.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Interior Display Amount (Preview)</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of total interior fluid particles to display in the viewport. Interior particles are within the fluid and are particles that have not been classified as either surface or boundary particles.</sub></td>
+  </tr>
+</table>
+
+### Fluid Particle Object Settings
+
+By default, fluid particles are rendered as a Point Cloud object that is generated in a Geometry Nodes modifier. This section contains settings to adjust the particle scale and motion blur. For more settings and customization, see the Geometry Node modifier or node group on the _fluid\_particles_ object.
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/b966f682-ade3-422b-ba6c-9bede20daa29)
 
 ## Whitewater Display Settings
 
@@ -280,20 +341,5 @@ All parameters in this panel can be set before or after baking a simulation.
   <tr>
     <td align="right" width="200"><b><sub>Hide particles in viewport</sub></b></td>
     <td align="left"  width="600px"><sub>If enabled, only display whitewater particle objects during render. Hiding particles in the viewport will improve viewport performance.</sub></td>
-  </tr>
-</table>
-
-## Render Tools
-
-![image](https://user-images.githubusercontent.com/4285191/189237532-30a97d74-4f61-46dc-ae9a-be55a36eb368.png)
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Enable Stable Rendering</sub></b></td>
-    <td align="left"  width="600px"><sub>When activated, this operator will automatically configure Blender settings to ensure stable rendering and prevent incorrect render results and crashes.<br>
-<b>Blender 2.80</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Activation will automatically lock the Blender interface during render (<i>Blender > Render > Lock Interface</i>) and is highly recommended to prevent crashes. Note: due to severe bugs in Blender 2.80, stable rendering may not be possible. Blender version 2.81 or higher is recommended.<br>
-<b>Blender 2.81 or higher</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Activation will automatically lock the Blender interface during render (<i>Blender > Render > Lock Interface</i>) and is highly recommended to prevent crashes.</sub></td>
   </tr>
 </table>
