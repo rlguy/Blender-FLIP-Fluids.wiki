@@ -22,9 +22,9 @@ Need help with how to create a FLIP Fluid Domain? Take a look at our getting sta
 
 # Domain Settings Panels
 
-The many domain settings are split into collapsible panels, each with their own documentation page.
+The many domain settings are split into collapsible panels, each with their own documentation page. The domain settings can be also viewed in a _Tabbed View Mode_ by enabling the [[FLIP Fluids Preferences > Tabbed Domain Settings|Preferences-Menu-Settings#tabbed-domain-settings]] option.
 
-![image](https://user-images.githubusercontent.com/4285191/189241068-34e46fb8-f1a2-43f4-8e91-0b34624540f5.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/ec0fc5d3-4fe7-4b39-bcde-b0bcf267a17b)
 
 <table>
   <tr>
@@ -42,6 +42,10 @@ The many domain settings are split into collapsible panels, each with their own 
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Surface-Settings">Surface Settings</a></sub></b></td>
     <td align="left"  width="600px"><sub>Configure mesh generation and data settings for the fluid surface.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub><a href="Domain-Particle-Settings">Particle Settings</a></sub></b></td>
+    <td align="left"  width="600px"><sub>Enable and configure fluid particle export and data settings for fluid particles.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Whitewater-Settings">Whitewater Settings</a></sub></b></td>
