@@ -32,12 +32,12 @@ _**Shortcut:**_ Use the **Help > FLIP Fluids > FLIP Fluids Preferences** operato
 
 This section is common to all addons and displays information about the installed addon. If you are sending us a message and are not sure which version of the addon you have installed, send us a screenshot of this info section. Feel free to send us a message at support[at]flipfluids.com anytime!
 
-![addon_info](https://user-images.githubusercontent.com/4285191/188978338-cbbaf127-797b-46f0-8995-d42a15385f2f.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/d4c3b16f-d45a-4d69-90d3-577319e9dadb)
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Description</sub></b></td>
-    <td align="left"  width="600px"><sub>This field will display a description label of our addon: <i>A FLIP Fluid Simulation Tool for Blender</i>. This label will be followed by the exact version number, release type (such as stable, demo, or experimental), and the release date.</sub></td>
+    <td align="left"  width="600px"><sub>This field will display a description label of our addon: <i>A FLIP Fluid Simulation Tool for Blender</i>. This label will be followed by the exact version number, release type (such as release, demo, or experimental), and the release date.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Location</sub></b></td>
