@@ -94,8 +94,45 @@
 - FLIP Fluids 1.7.2 adds official compatibility support for Blender 4.0, a particle rendering feature set, bug fixes, and improvements.
 - Compatibility Notes:
     - FLIP Fluids 1.7.2 is officially supported in Blender 2.80 to Blender 4.0.
-    - Blender 4.1: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and the latest daily build of Blender 4.1, but this may change as Blender 4.0 develops.
-- **Full release notes and updated documentation coming soon!**
+    - Blender 4.1: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and the latest daily build of Blender 4.1, but this may change as Blender 4.1 develops.
+- Added: Feature set to display and render fluid particles and fluid particle attributes ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Particle-Settings)).
+    - Fluid particle export settings can be found in a new _Domain > FLIP Fluid Particles_ panel.
+    - Options to adjust amount of particles to export, and whether to export surface, boundary, and interior particles.
+    - Display and render options to set the amount of particles to display ([Display Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Display-Settings#fluid-particle-display-settings)).
+    - Attribute support for all Surface attributes: Velocity, Speed, Vorticity, Color, Age, Lifetime, Whitewater Proximity, and Source ID ([Attribute Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings#fluid-particle-attributes)).
+    - Built-in attributes for particle ID, and whether particles are a surface, boundary, or interior particles.
+- Added: Feature to generate a Lifetime attribute for the fluid surface ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings#other-attributes)).
+    - The Lifetime attribute allows the fluid to start with a lifetime value that counts down in seconds and once the lifetime reaches 0, the fluid is removed from the simulation. Each Inflow/Fluid object can be set to assign a starting lifetime to the generated fluid.
+    - After baking, the lifetime remaining values can be accessed in a material or in Geometry Nodes with the name _flip_lifetime_
+- Added: Feature to generate a Whitewater Proximity attributes for the fluid surface ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings#other-attributes)).
+    - These attribute values represent the number of foam, bubble, or spray whitewater particles that are near a point on the surface and can be used in a material to shade parts of the surface that are near whitewater particles.
+    - After baking, the proximity attribute can be accessed in a material or in Geometry Nodes with the names _flip\_foam\_proximity_, _flip\_bubble\_proximity_, and _flip\_spray\_proximity_.
+- Added: A _Refresh Stats_ operator to the _Domain > Stats_ panel. Useful for updating the stats if running a command line bake.
+- Change: Surface mesh generation can now be disabled in the _Domain > Surface_ panel.
+- Change: Whitewater simulation mesh objects (whitewater_foam, whitewater_bubble, ...) will no longer be removed from the scene after disabling the the _Domain > Whitewater > Enable Whitewater Simulation_ option.
+    - This is to prevent removing any important modifications that the artist has added to the object such as custom modifiers and materials.
+    - These scene objects can be deleted manually or by using the _Domain > Whitewater > Delete Whitewater Mesh Objects_ operator.
+    - These changes also apply to settings that enabled/disable surface mesh generation or fluid particle export.
+- Change: The whitewater and fluid particle Geometry Nodes modifiers created when using the _Initialize Motion Blur_ operator will now contain options for enabling/disabling motion blur and conversion to point clouds.
+    - Note: This will only apply to new scenes created with FLIP Fluids 1.7.2 or later.
+- Removed: _FLIP Fluids Preferences > Beginner Friendly Mode_ option. This UI mode ended up resulting in frequent confusion due to UI mismatch in tutorials and other learning material.
+- Bug Fix: Fixed errors that could be generated when switching tabs in the tabbed domain UI mode.
+- Bug Fix: Fixed issue where errors could halt addon functionality due to MacOS generated system files located in the cache directory.
+- Bug Fix: Fixed issue where stats could display incorrect data for the _flip\_viscosity_ attribute.
+- Bug Fix: Fixed error message that could prevent generating full _Help > FLIP Fluids > Copy System & Blend Info_ data on older Blender versions or older MacOS versions.
+- Bug Fix: Fixed _AttributeError_ that could be generated in older versions of Blender that are using Python 3.8.x or earlier.
+- Bug Fix: Changing topology warning will now only trigger when dynamic topology could affect the simulation. Notes:
+    - Dynamic topology prevents the addon from being able to calculate the vertex velocities of the object. Sometimes vertex velocities are not needed and it can be okay for a FLIP object to have dynamic topology.
+    - Obstacle objects should not have dynamic topology. 
+    - Force Field and Outflow objects are allowed to have dynamic topology. 
+    - Fluid and Inflow objects are allowed to have dynamic topology as long as the _Add object velocity to Fluid/Inflow_ option is not enabled on the object.
+- Bug Fix: Added workaround to a Blender issue ([#71908](https://projects.blender.org/blender/blender/issues/71908)) that resulted in keyframed motion blur scale not to be applied during render.
+- Bug Fix: Fixed issue where the _Domain > Stats > Cache Info > Start Frame_ could be displayed incorrectly after running a command line bake.
+- Bug Fix: Fixed _std::length\_error_ baking error that could be triggered if a FLIP type object was much larger than the domain object.
+    - Note: It is okay for FLIP object to be larger than the domain, but it is not recommended to be very large compared to the domain ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings#does-my-obstacle-object-need-to-be-completely-contained-by-the-domain)).
+- Bug Fix: Fixed UI issue where savestates list could be listed out of order ([Issue #626](https://github.com/rlguy/Blender-FLIP-Fluids/issues/626)).
+- Bug Fix: Fixed UI issue where the _FLIP Fluids sidebar > Domain Resolution_ value would not be greyed out if the _Domain > Simulation > Lock Voxel Size_ option is enabled.
+- Bug Fix: Fixed possible _Domain > Stats > Cache Info > Mes Stats_ UI alignment issue.
 
 ### version 1.7.1 (Jul 25 2023)
 - FLIP Fluids 1.7.1 fixes compatibility issues for MacOS/Linux, updates support for Blender 4.0 Alpha, and adds new features and bug fixes.
