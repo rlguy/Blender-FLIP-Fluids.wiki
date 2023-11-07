@@ -6,6 +6,8 @@ This page documents the domain settings for the **FLIP Fluid Particles** panel.
   * [Fluid Particle Display and Render Settings](#fluid-particle-display-and-render-settings)
   * [Fluid Particle Geometry Attributes](#fluid-particle-geometry-attributes)
 
+![flip_fluids_particles_cover](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/d266d44e-daf6-43bb-b44f-957bc433eceb)
+
 # Parameters
 
 All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
