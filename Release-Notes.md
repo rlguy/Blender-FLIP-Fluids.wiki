@@ -132,7 +132,7 @@
     - Note: It is okay for FLIP object to be larger than the domain, but it is not recommended to be very large compared to the domain ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Obstacle-Object-Settings#does-my-obstacle-object-need-to-be-completely-contained-by-the-domain)).
 - Bug Fix: Fixed UI issue where savestates list could be listed out of order ([Issue #626](https://github.com/rlguy/Blender-FLIP-Fluids/issues/626)).
 - Bug Fix: Fixed UI issue where the _FLIP Fluids sidebar > Domain Resolution_ value would not be greyed out if the _Domain > Simulation > Lock Voxel Size_ option is enabled.
-- Bug Fix: Fixed possible _Domain > Stats > Cache Info > Mes Stats_ UI alignment issue.
+- Bug Fix: Fixed possible _Domain > Stats > Cache Info > Mesh Stats_ UI alignment issue.
 
 ### version 1.7.1 (Jul 25 2023)
 - FLIP Fluids 1.7.1 fixes compatibility issues for MacOS/Linux, updates support for Blender 4.0 Alpha, and adds new features and bug fixes.
