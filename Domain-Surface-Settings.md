@@ -32,7 +32,7 @@ This section contains settings to control the mesh generation quality.
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Particle Scale</sub></b></td>
-    <td align="left"  width="600px"><sub>The particle scaling factor to use for mesh generation. Values less than 1.0 are not recommended and could result in incomplete meshes or produce meshing artifacts.</sub></td>
+    <td align="left"  width="600px"><sub>The particle scaling factor to use for mesh generation. The surface mesh generation works by converting the internal fluid particles into a triangle mesh. This is done by giving the particles a size, merging them together into a volume, and then creating a mesh around the volume. A larger particle scale value such as around 1.0 - 1.5 can help smooth out the surface mesh, but also can result in a more 'blobby' mesh with less detail. Values lower than 1.0 are not recommended and can result in a mesh with holes and gaps. For most situations, this setting does not need to be adjusted.</sub></td>
   </tr>
 <table>
 
