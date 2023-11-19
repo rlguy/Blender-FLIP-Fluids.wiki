@@ -109,6 +109,8 @@ If the domain resolution is low and the inflow mesh is small/narrow, fluid may n
 
 The inflow thickness/size should be at least one voxel large to begin emitting fluid. _Tip_: You can visualize the domain grid by enabling the [[Display Grid setting in the Debug Panel|Domain-Debug-Settings#grid-display-settings]].
 
+[Video guide (timestamp 9:10)](https://youtu.be/NjV9C2NZy6c?si=Y4WmLsLvd29L_zrr&t=550)
+
 ---
 
 ### Mesh banding artifacts against curved obstacles
