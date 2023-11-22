@@ -1,4 +1,5 @@
 - **[Stable Releases](#stable-releases)**
+  * [version 1.7.3 (Nov 24 2023)](#version-173-nov-24-2023)
   * [version 1.7.2 (Nov 07 2023)](#version-172-nov-07-2023)
   * [version 1.7.1 (Jul 25 2023)](#version-171-jul-25-2023)
   * [version 1.7.0 (Jun 27 2023)](#version-170-jun-27-2023)
@@ -89,6 +90,10 @@
 
 
 ## Stable Releases
+
+### version 1.7.3 (Nov 24 2023)
+- FLIP Fluids 1.7.3 is a small update to add bug fixes and smaller improvements.
+- This version is now available. Full release notes coming soon!
 
 ### version 1.7.2 (Nov 07 2023)
 - FLIP Fluids 1.7.2 adds official compatibility support for Blender 4.0, a particle rendering feature set, bug fixes, and improvements.
