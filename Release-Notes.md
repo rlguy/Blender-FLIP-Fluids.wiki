@@ -92,8 +92,19 @@
 ## Stable Releases
 
 ### version 1.7.3 (Nov 24 2023)
-- FLIP Fluids 1.7.3 is a small update to add bug fixes and smaller improvements.
-- This version is now available. Full release notes coming soon!
+- FLIP Fluids 1.7.3 is a small update to add bug fixes and performance improvements.
+- Compatibility Notes:
+    - FLIP Fluids 1.7.3 is officially supported in Blender 2.80 to Blender 4.0.
+        - MacOS Support: Due to an issue in Blender 4.0.0 that can result in a baking error, the updated Blender 4.0.1 release may be required.
+    - Blender 4.1: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and the latest daily build of Blender 4.1, but this may change as Blender 4.1 develops.
+- Added: _Domain > Particles > Skip Particles With Source ID Value_ option.
+    - If the fluid particle Source ID attribute is enabled, this setting can be used to skip exporting fluid particles that have the specified Source ID value.
+    - Useful to reduce cache size and speed up playback in situations where particles are not needed from a specific Fluid or Inflow objects.
+- Bug Fix: Fixed issue where Inflow/Fluid UI may not be fully drawn if a Domain object was not present in the scene.
+- Bug Fix: Removed costly simulation calculation that was not required if the fluid particle export feature was enabled.
+- Bug Fix: Fixed issue where keyframed _Domain > Particles > Particle Export Amount_ values may be incorrect within the simulation.
+- Bug Fix: Fixed UI issue where _Domain > Particles > Display and Render Settings_ submenu label would be greyed out incorrectly.
+- Improvement: Performance optimizations for lower resolution simulations.
 
 ### version 1.7.2 (Nov 07 2023)
 - FLIP Fluids 1.7.2 adds official compatibility support for Blender 4.0, a particle rendering feature set, bug fixes, and improvements.
