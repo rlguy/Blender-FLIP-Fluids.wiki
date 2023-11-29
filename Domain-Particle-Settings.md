@@ -10,7 +10,7 @@ This page documents the domain settings for the **FLIP Fluid Particles** panel.
 
 # Parameters
 
-All parameters in this panel must be set **before** baking for changes in the simulation to take effect.
+All parameters in this panel except the display and render settings must be set **before** baking for changes in the simulation to take effect.
 
 ![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/af7eb1bf-31a5-483a-a9bb-4187d6f3aa40)
 
@@ -18,7 +18,7 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 This section contains settings to control the export of fluid particles to the simulation cache. Fluid particles are the internal particles of the fluid simulation that are used to track where the liquid exists as well as track properties of the liquid. 
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/43a5d614-c2e8-4445-9977-786f5efff194)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/54ce469c-0ddb-4201-ba20-a006cbbd3e7f)
 
 <table>
   <tr>
@@ -40,6 +40,10 @@ This section contains settings to control the export of fluid particles to the s
   <tr>
     <td align="right" width="200"><b><sub>Export Interior Particles</sub></b></td>
     <td align="left"  width="600px"><sub>Export fluid particles that are inside of the fluid surface. Particles are considered to be interior particles if they are not classified as either surface or boundary particles. In many situations, interior particles will make up the majority of fluid particles and can require the largest portion of cache storage.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Skip Particles With Source ID Value</sub></b></td>
+    <td align="left"  width="600px"><sub>If the fluid particle Source ID attribute is enabled, this setting can be used to skip exporting fluid particles that have the specified Source ID value. Fluid particle data can require a large amount of cache storage. This option is useful to reduce cache size and speed up playback in situations where particles are not needed from a specific Fluid or Inflow objects.</sub></td>
   </tr>
 <table>
 
