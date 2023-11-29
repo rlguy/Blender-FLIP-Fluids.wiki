@@ -104,6 +104,7 @@
 - Bug Fix: Removed costly simulation calculation that was not required if the fluid particle export feature was enabled.
 - Bug Fix: Fixed issue where keyframed _Domain > Particles > Particle Export Amount_ values may be incorrect within the simulation.
 - Bug Fix: Fixed UI issue where _Domain > Particles > Display and Render Settings_ submenu label would be greyed out incorrectly.
+- Bug Fix: Fixed issue where exported fluid particles against an obstacle could result in render flickering due to intersecting with the obstacle.
 - Improvement: Performance optimizations for lower resolution simulations.
 
 ### version 1.7.2 (Nov 07 2023)
