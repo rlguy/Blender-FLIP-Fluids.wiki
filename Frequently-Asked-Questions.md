@@ -3,12 +3,14 @@ The purpose of this page is to provide responses to questions that we are freque
 - [Where can I buy the FLIP Fluids addon?](Frequently-Asked-Questions#where-can-i-buy-the-flip-fluids-addon)
 - [How do I download the FLIP Fluids addon?](Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-product-files)
 - [Are future version updates free?](Frequently-Asked-Questions#are-future-version-updates-free)
+- [Can the FLIP Fluids addon be installed on multiple systems?](Frequently-Asked-Questions#can-the-flip-fluids-addon-be-installed-on-multiple-systems)
 - [How do I update the FLIP Fluids addon to a new version?](Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version)
 - [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
 - [How is the FLIP Fluids addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
 - [What is the difference between Blender's Mantaflow fluid simulator and the FLIP Fluids addon?](Frequently-Asked-Questions#what-is-the-difference-between-blenders-mantaflow-fluid-simulator-and-the-flip-fluids-addon)
 - [Why are some features hidden behind the Developer Tools option?](Frequently-Asked-Questions#why-are-some-features-hidden-behind-the-developer-tools-option)
 - [What are the limitations of the FLIP Fluids addon?](Frequently-Asked-Questions#what-are-the-limitations-of-the-flip-fluids-addon)
+- [Can FLIP Fluids addon simulations be exported to Unreal Engine?](Frequently-Asked-Questions#can-flip-fluids-addon-simulations-be-exported-to-unreal-engine)
 - [Can the fluid simulation push around rigid body objects?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-push-around-rigid-body-objects)
 - [Can the FLIP Fluids simulator be used to produce scientific/engineering simulations?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-be-used-to-produce-scientificengineering-simulations)
 - [Does the FLIP Fluids simulator support Blender forces and force fields?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
@@ -34,6 +36,12 @@ See the [Official Marketplaces FAQ](https://github.com/rlguy/Blender-FLIP-Fluids
 ### Are future version updates free?
 
 Yes! All future version updates for the product are provided at no extra cost.
+
+***
+
+### Can the FLIP Fluids addon be installed on multiple systems?
+
+Yes! There is no restrictions for how many systems the product can be installed on.
 
 ***
 
@@ -125,6 +133,17 @@ For the current issues, affected features, and workarounds, see the [[Preference
 Is the **FLIP Fluids addon** right for your project? The FLIP Fluids addon is a liquid simulation tool based on the popular FLIP simulation method which is short for **FL**uid **I**mplicit **P**article. You should always choose the right tool for the job, and like a hammer, this addon might not always be the right tool to use. 
 
 There may be limitations in the FLIP Fluids development project, limitations in the FLIP simulation method, or limitations of Blender that may affect success in creating your desired fluid effect. See this documentation topic that details common limitations of the FLIP Fluids addon and Blender: [Limitations of the FLIP Fluids addon](Limitations-of-the-FLIP-Fluids-addon).
+
+***
+
+### Can FLIP Fluids addon simulations be exported to Unreal Engine?
+
+Export of a FLIP Fluids addon simulation to Unreal Engine is only partially supported. Simulations can be exported to the Alembic (.abc) format, but only the fluid surface can be imported into Unreal Engine. Whitewater (foam/bubble/spray) and fluid particles cannot be imported into Unreal Engine due to the limitation that the Alembic mesh must contain polygon geometry. The whitewater and fluid particles contain only vertex geometry and do not contain polygons.
+
+> From: [Unreal Engine 5.0 Documentation > Alembic File Importer > Importing Alembic Files](https://docs.unrealengine.com/5.0/en-US/alembic-file-importer-in-unreal-engine/)  
+> _**Warning:** Currently, Unreal Engine only supports meshes containing three and four-sided polygons. Your Alembic data will fail to load if your geometry contains any polygons with greater than four sides, or if your geometry is made from NURBS or SubDiv surfaces._
+
+Related Topic: [[Alembic Export Support > Alembic export for use in other software|Alembic-Export-Support#alembic-export-for-use-in-other-software]]
 
 ***
 
