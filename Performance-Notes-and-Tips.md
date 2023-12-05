@@ -114,78 +114,78 @@ As an example, here are the performance score results on a high powered Intel i9
 
 ## Force Fields
 
-| CPU Model              | Threads  | Base / Max Freq. (GHz)  | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
-|---                     |---       |---                      |---                 |---         |---                    |
-| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 1415               | 1000       | 00:22:20              |
-| Intel i9 13900K        | 32       | 3.00 / 5.80             | 1205               | 851        | 00:26:14              |
-| Apple M2 Max           | 12       | 3.49 / --               | 1114               | 787        | 00:28:23              |
-| Intel i9 12900K        | 24       | 3.20 / 5.20             | 926                | 654        | 00:33:33              |
-| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 739                | 523        | 00:42:47              |
-| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 666                | 470        | 00:47:28              |
-| Apple M2               | 8        | 3.49 / --               | 561                | 397        | 00:56:21              |
-| Intel i7 7700          | 8        | 3.60 / 4.20             | 363                | 257        | 01:27:05              |
+| CPU Model              | Threads  | Base / Max Freq. (GHz)  | Rank | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
+|---                     |---       |---                      |---   |---                 |---         |---                    |
+| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 1    | 1415               | 1000       | 00:22:20              |
+| Intel i9 13900K        | 32       | 3.00 / 5.80             | 2    | 1205               | 851        | 00:26:14              |
+| Apple M2 Max           | 12       | 3.49 / --               | 3    | 1114               | 787        | 00:28:23              |
+| Intel i9 12900K        | 24       | 3.20 / 5.20             | 4    | 926                | 654        | 00:33:33              |
+| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 5    | 739                | 523        | 00:42:47              |
+| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 6    | 666                | 470        | 00:47:28              |
+| Apple M2               | 8        | 3.49 / --               | 7    | 561                | 397        | 00:56:21              |
+| Intel i7 7700          | 8        | 3.60 / 4.20             | 8    | 363                | 257        | 01:27:05              |
 
 ## Dam Break
 
-| CPU Model              | Threads  | Base / Max Freq. (GHz)  | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
-|---                     |---       |---                      |---                 |---         |---                    |
-| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 1608               | 1000       | 00:10:46              |
-| Intel i9 13900K        | 32       | 3.00 / 5.80             | 1359               | 844        | 00:12:44              |
-| Apple M2 Max           | 12       | 3.49 / --               | 1215               | 755        | 00:14:15              |
-| Intel i9 12900K        | 24       | 3.20 / 5.20             | 1074               | 668        | 00:16:07              |
-| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 833                | 518        | 00:20:46              |
-| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 777                | 483        | 00:22:16              |
-| Apple M2               | 8        | 3.49 / --               | 674                | 419        | 00:25:40              |
-| Intel i7 7700          | 8        | 3.60 / 4.20             | 387                | 240        | 00:44:43              |
+| CPU Model              | Threads  | Base / Max Freq. (GHz)  | Rank  | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
+|---                     |---       |---                      |---    |---                 |---         |---                    |
+| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 1     | 1608               | 1000       | 00:10:46              |
+| Intel i9 13900K        | 32       | 3.00 / 5.80             | 2     | 1359               | 844        | 00:12:44              |
+| Apple M2 Max           | 12       | 3.49 / --               | 3     | 1215               | 755        | 00:14:15              |
+| Intel i9 12900K        | 24       | 3.20 / 5.20             | 4     | 1074               | 668        | 00:16:07              |
+| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 5     | 833                | 518        | 00:20:46              |
+| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 6     | 777                | 483        | 00:22:16              |
+| Apple M2               | 8        | 3.49 / --               | 7     | 674                | 419        | 00:25:40              |
+| Intel i7 7700          | 8        | 3.60 / 4.20             | 8     | 387                | 240        | 00:44:43              |
 
 ## Collapsing
 
-| CPU Model              | Threads  | Base / Max Freq. (GHz)  | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
-|---                     |---       |---                      |---                 |---         |---                    |
-| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 1034               | 1000       | 00:16:20              |
-| Intel i9 13900K        | 32       | 3.00 / 5.80             | 613                | 591        | 00:27:33              |
-| Apple M2 Max           | 12       | 3.49 / --               | 883                | 852        | 00:19:08              |
-| Intel i9 12900K        | 24       | 3.20 / 5.20             | 606                | 585        | 00:27:52              |
-| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 483                | 466        | 00:34:58              |
-| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 362                | 349        | 00:46:39              |
-| Apple M2               | 8        | 3.49 / --               | 551                | 532        | 00:30:39              |
-| Intel i7 7700          | 8        | 3.60 / 4.20             | 300                | 290        | 00:56:18              |
+| CPU Model              | Threads  | Base / Max Freq. (GHz)  | Rank | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
+|---                     |---       |---                      |---   |---                 |---         |---                    |
+| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 1    | 1034               | 1000       | 00:16:20              |
+| Intel i9 13900K        | 32       | 3.00 / 5.80             | 3    | 613                | 591        | 00:27:33              |
+| Apple M2 Max           | 12       | 3.49 / --               | 2    | 883                | 852        | 00:19:08              |
+| Intel i9 12900K        | 24       | 3.20 / 5.20             | 4    | 606                | 585        | 00:27:52              |
+| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 6    | 483                | 466        | 00:34:58              |
+| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 7    | 362                | 349        | 00:46:39              |
+| Apple M2               | 8        | 3.49 / --               | 5    | 551                | 532        | 00:30:39              |
+| Intel i7 7700          | 8        | 3.60 / 4.20             | 8    | 300                | 290        | 00:56:18              |
 
 ## Fluid in an Invisible Box
 
-| CPU Model              | Threads  | Base / Max Freq. (GHz)  | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
-|---                     |---       |---                      |---                 |---         |---                    |
-| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 884                | 1000       | 01:28:33              |
-| Intel i9 13900K        | 32       | 3.00 / 5.80             | 688                | 778        | 01:53:47              |
-| Apple M2 Max           | 12       | 3.49 / --               | 691                | 781        | 01:53:17              |
-| Intel i9 12900K        | 24       | 3.20 / 5.20             | 625                | 707        | 02:05:15              |
-| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 497                | 563        | 02:37:31              |
-| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 447                | 506        | 02:55:08              |
-| Apple M2               | 8        | 3.49 / --               | 373                | 422        | 03:29:52              |
-| Intel i7 7700          | 8        | 3.60 / 4.20             | 244                | 276        | 05:20:50              |
+| CPU Model              | Threads  | Base / Max Freq. (GHz)  | Rank | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
+|---                     |---       |---                      |---   |---                 |---         |---                    |
+| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 1    | 884                | 1000       | 01:28:33              |
+| Intel i9 13900K        | 32       | 3.00 / 5.80             | 3    | 688                | 778        | 01:53:47              |
+| Apple M2 Max           | 12       | 3.49 / --               | 2    | 691                | 781        | 01:53:17              |
+| Intel i9 12900K        | 24       | 3.20 / 5.20             | 4    | 625                | 707        | 02:05:15              |
+| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 5    | 497                | 563        | 02:37:31              |
+| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 6    | 447                | 506        | 02:55:08              |
+| Apple M2               | 8        | 3.49 / --               | 7    | 373                | 422        | 03:29:52              |
+| Intel i7 7700          | 8        | 3.60 / 4.20             | 8    | 244                | 276        | 05:20:50              |
 
 ## Viscosity
 
-| CPU Model              | Threads  | Base / Max Freq. (GHz)  | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
-|---                     |---       |---                      |---                 |---         |---                    |
-| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 23                 | 1000       | 00:50:30              |
-| Intel i9 13900K        | 32       | 3.00 / 5.80             | 20                 | 869        | 00:58:05              |
-| Apple M2 Max           | 12       | 3.49 / --               | 23                 | 1000       | 00:50:30              |
-| Intel i9 12900K        | 24       | 3.20 / 5.20             | 19                 | 826        | 01:01:08              |
-| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 16                 | 695        | 01:12:36              |
-| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 9                  | 391        | 02:09:04              |
-| Apple M2               | 8        | 3.49 / --               | 19                 | 826        | 01:01:08              |
-| Intel i7 7700          | 8        | 3.60 / 4.20             | 14                 | 608        | 01:22:59              |
+| CPU Model              | Threads  | Base / Max Freq. (GHz)  | Rank | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
+|---                     |---       |---                      |---   |---                 |---         |---                    |
+| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 1    | 23                 | 1000       | 00:50:30              |
+| Intel i9 13900K        | 32       | 3.00 / 5.80             | 2    | 20                 | 869        | 00:58:05              |
+| Apple M2 Max           | 12       | 3.49 / --               | 1    | 23                 | 1000       | 00:50:30              |
+| Intel i9 12900K        | 24       | 3.20 / 5.20             | 3    | 19                 | 826        | 01:01:08              |
+| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 4    | 16                 | 695        | 01:12:36              |
+| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 6    | 9                  | 391        | 02:09:04              |
+| Apple M2               | 8        | 3.49 / --               | 3    | 19                 | 826        | 01:01:08              |
+| Intel i7 7700          | 8        | 3.60 / 4.20             | 5    | 14                 | 608        | 01:22:59              |
 
 ## Attributes A
 
-| CPU Model              | Threads  | Base / Max Freq. (GHz)  | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
-|---                     |---       |---                      |---                 |---         |---                    |
-| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 407                | 1000       | 00:15:32              |
-| Intel i9 13900K        | 32       | 3.00 / 5.80             | 104                | 255        | 01:00:45              |
-| Apple M2 Max           | 12       | 3.49 / --               | 48                 | 118        | 02:11:36              |
-| Intel i9 12900K        | 24       | 3.20 / 5.20             | 74                 | 182        | 01:25:25              |
-| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 264                | 648        | 00:23:58              |
-| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 77                 | 189        | 01:22:04              |
-| Apple M2               | 8        | 3.49 / --               | 22                 | 54         | 04:47:10              |
-| Intel i7 7700          | 8        | 3.60 / 4.20             | 18                 | 44         | 05:50:59              |
+| CPU Model              | Threads  | Base / Max Freq. (GHz)  | Rank | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
+|---                     |---       |---                      |---   |---                 |---         |---                    |
+| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 1    | 407                | 1000       | 00:15:32              |
+| Intel i9 13900K        | 32       | 3.00 / 5.80             | 3    | 104                | 255        | 01:00:45              |
+| Apple M2 Max           | 12       | 3.49 / --               | 6    | 48                 | 118        | 02:11:36              |
+| Intel i9 12900K        | 24       | 3.20 / 5.20             | 5    | 74                 | 182        | 01:25:25              |
+| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 2    | 264                | 648        | 00:23:58              |
+| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 4    | 77                 | 189        | 01:22:04              |
+| Apple M2               | 8        | 3.49 / --               | 7    | 22                 | 54         | 04:47:10              |
+| Intel i7 7700          | 8        | 3.60 / 4.20             | 8    | 18                 | 44         | 05:50:59              |
