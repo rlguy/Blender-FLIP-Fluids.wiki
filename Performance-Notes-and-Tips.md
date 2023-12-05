@@ -5,6 +5,7 @@ This documentation page is a collection of information on topics related to simu
   * [What CPU works best with the FLIP Fluids simulator?](#what-cpu-works-best-with-the-flip-fluids-simulator)
   * [Does caching on a hard disk drive versus a solid state drive affect performance?](#does-caching-on-a-hard-disk-drive-versus-a-solid-state-drive-affect-performance)
   * [Can operating system power management settings affect performance?](#can-operating-system-power-management-settings-affect-performance)
+  * [Can minimizing Blender affect performance?](#can-minimizing-blender-affect-performance)
   * [Is the FLIP Fluids simulator GPU accelerated?](#is-the-flip-fluids-simulator-gpu-accelerated)
 - [Simulation Optimization Tips](#simulation-optimization-tips)
 - [Performance Score and Measuring Performance](#performance-score-and-measuring-performance)
@@ -32,7 +33,7 @@ For highly threaded CPUs, these perform best for high resolution simulations wit
 
 Highly threaded CPUs can perform very well for running multiple simulations simultaneously which can be useful for testing different variations of a simulation setup or simulation settings. Running multiple simulations may require a system with a large amount of RAM and 64GB of RAM is recommended for running two or more large simulations at the same time.
 
-Related topic: See the [[Example Scene Descriptions|Example-Scene-Descriptions]] for simulation time comparisons between different CPUs.
+For comparisons between difference CPUs, see the [[FLIP Fluids Benchmark|Performance-Notes-and-Tips#flip-fluids-benchmark]] results below. The [[Example Scene Descriptions|Example-Scene-Descriptions]] also detail time comparisons between CPUs.
 
 ## Does caching on a hard disk drive versus a solid state drive affect performance?
 
@@ -49,6 +50,10 @@ See these OS help topics for how to set the power management settings on your sy
 - **Windows 10/11** - [Change the power mode for your Windows PC](https://support.microsoft.com/en-us/windows/change-the-power-mode-for-your-windows-pc-c2aff038-22c9-f46d-5ca0-78696fdf2de8)
 - **macOS** - [Save energy on your Mac](https://support.apple.com/en-ke/guide/mac-help/mh35848/mac) | [Change Battery settings on a Mac laptop](https://support.apple.com/en-ke/guide/mac-help/mchlfc3b7879/13.0/mac/13.0)
 - **Ubuntu Linux** - [PowerManagement/ReducedPower](https://help.ubuntu.com/community/PowerManagement/ReducedPower)
+
+## Can minimizing Blender affect performance?
+
+Yes, it is possible that minimizing Blender can affect performance. Depending on operating system settings such as how the OS handles background tasks, performance can decrease when minimizing the Blender application during simulation or when using other areas of Blender such as rendering. Running a simulation or render from the command line can help prevent this performance decrease ([[See Command Line Tools|Helper-Menu-Settings#command-line-tools]]).
 
 ## Is the FLIP Fluids simulator GPU accelerated?
 
@@ -110,9 +115,23 @@ As an example, here are the performance score results on a high powered Intel i9
 
 # FLIP Fluids Benchmark
 
-[Placeholder]
+The FLIP Fluids addon benchmark is composed of six simulation scenes, each with a setup designed to test performance of different simulation features and  aspects of your hardware such as multi-threaded CPU performance, single-threaded and boosted CPU performance, memory performance, and more.
+
+[Visit our FLIP Fluids Benchmark page for information on how to submit results](https://flipfluids.com/benchmark/)
+
+The following two charts are based on the latest benchmarks from November 2023. While one chart shows the average performance score of various systems in direct comparison, the other shows a "normalized" version of the same benchmark scenes where performance scores were scaled vertically to the same level, without losing the performance difference.
+
+![ff_benchmark_november_2023](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/cd870b5a-b687-43d5-9420-b70e4b807cd9)
+
+![ff_benchmark_normalized_november_2023](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/405ce5b9-e2c2-4eaa-b37e-d4980136f831)
+
+Below are notes and the tabulated results for each benchmark scene.
 
 ## Force Fields
+
+The Force Fields benchmark scene tests force field computation and chaotic fluid motion. This is a balanced scene that benefits from both single-threaded and multi-threaded CPU performance.
+
+![ff_force_fields](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/4dd39fcc-6f07-49cd-ae5c-f5450471a4b1)
 
 | CPU Model              | Threads  | Base / Max Freq. (GHz)  | Rank | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
 |---                     |---       |---                      |---   |---                 |---         |---                    |
@@ -127,6 +146,10 @@ As an example, here are the performance score results on a high powered Intel i9
 
 ## Dam Break
 
+The Dam Break benchmark scene is a classic liquid simulation scenario where a block of liquid is dropped on one side of the simulation domain. This scene tests a basic liquid simulation at mostly default settings. This is a balanced scene that benefits from both single-threaded and multi-threaded CPU performance.
+
+![ff_dam_break](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/526e3f2a-7486-41c4-ab61-552193064f4d)
+
 | CPU Model              | Threads  | Base / Max Freq. (GHz)  | Rank  | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
 |---                     |---       |---                      |---    |---                 |---         |---                    |
 | Apple M2 Studio Ultra  | 24       | 3.68 / --               | 1     | 1608               | 1000       | 00:10:46              |
@@ -139,6 +162,10 @@ As an example, here are the performance score results on a high powered Intel i9
 | Intel i7 7700          | 8        | 3.60 / 4.20             | 8     | 387                | 240        | 00:44:43              |
 
 ## Collapsing
+
+The Collapsing benchmark scene tests a 714 piece fracture simulation scenario and tests simulation performance in processing a large number of obstacle objects. This scene can benefit greatly from single-threaded CPU performance, but multi-threaded performance will still play a significant role in obstacle processing.
+
+![ff_collapsing](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/7ecd4249-b7cd-4659-9e34-bf54b5ef9ab2)
 
 | CPU Model              | Threads  | Base / Max Freq. (GHz)  | Rank | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
 |---                     |---       |---                      |---   |---                 |---         |---                    |
@@ -153,6 +180,10 @@ As an example, here are the performance score results on a high powered Intel i9
 
 ## Fluid in an Invisible Box
 
+The Fluid in and Invisible Box benchmark scene tests performance for a common simulation setup: a smaller amount of fluid simulated within a much larger simulation domain. In this setup, fluid contained in a box falls and tumbles within a large domain. For maximum performance the domain should fit tightly around the fluid effect with minimal empty space ([[documentation|Domain-Object-Settings#how-large-should-i-make-my-domain-object]]), but this ideal setup is not always possible such as in this simulation scenario. This scene tests sparse fluid computations of the simulator, meaning optimizations where the simulator only computes over areas where fluid exists and ignores empty areas.
+
+![ff_fluid_in_an_invisible_box](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/49cbaf61-0a6e-4f75-a3fc-2b94296ec91c)
+
 | CPU Model              | Threads  | Base / Max Freq. (GHz)  | Rank | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
 |---                     |---       |---                      |---   |---                 |---         |---                    |
 | Apple M2 Studio Ultra  | 24       | 3.68 / --               | 1    | 884                | 1000       | 01:28:33              |
@@ -166,6 +197,10 @@ As an example, here are the performance score results on a high powered Intel i9
 
 ## Viscosity
 
+The Viscosity benchmark scene tests the viscosity solver of the simulator. Viscosity solving is largely a single-threaded process in this simulator and this scene is designed to focus on the single-threaded performance of your CPU.
+
+![ff_viscosity](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/38dfec4d-ed34-4485-b551-862a93a00d72)
+
 | CPU Model              | Threads  | Base / Max Freq. (GHz)  | Rank | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
 |---                     |---       |---                      |---   |---                 |---         |---                    |
 | Apple M2 Studio Ultra  | 24       | 3.68 / --               | 1    | 23                 | 1000       | 00:50:30              |
@@ -178,6 +213,10 @@ As an example, here are the performance score results on a high powered Intel i9
 | Intel i7 7700          | 8        | 3.60 / 4.20             | 5    | 14                 | 608        | 01:22:59              |
 
 ## Attributes A
+
+The Attributes A benchmark scene tests fluid surface attribute generation and color blending features of the simulator. This scene involves processing large amounts of data and is designed to focus on the multi-threaded performance of your CPU.
+
+![ff_attributes_a](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/62ed8b32-4884-44ef-a6bb-62d2077f33be)
 
 | CPU Model              | Threads  | Base / Max Freq. (GHz)  | Rank | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
 |---                     |---       |---                      |---   |---                 |---         |---                    |
