@@ -181,11 +181,11 @@ As an example, here are the performance score results on a high powered Intel i9
 
 | CPU Model              | Threads  | Base / Max Freq. (GHz)  | Performance Score  | Normalized | Bake Time (HH:MM:SS)  |
 |---                     |---       |---                      |---                 |---         |---                    |
-| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 407                | 1000       | 00:03:43              |
-| Intel i9 13900K        | 32       | 3.00 / 5.80             | 104                | 255        | 00:14:32              |
-| Apple M2 Max           | 12       | 3.49 / --               | 48                 | 118        | 00:31:29              |
-| Intel i9 12900K        | 24       | 3.20 / 5.20             | 74                 | 182        | 00:20:26              |
-| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 264                | 648        | 00:05:44              |
-| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 77                 | 189        | 00:19:38              |
-| Apple M2               | 8        | 3.49 / --               | 22                 | 54         | 01:08:42              |
-| Intel i7 7700          | 8        | 3.60 / 4.20             | 18                 | 44         | 01:23:58              |
+| Apple M2 Studio Ultra  | 24       | 3.68 / --               | 407                | 1000       | 00:15:32              |
+| Intel i9 13900K        | 32       | 3.00 / 5.80             | 104                | 255        | 01:00:45              |
+| Apple M2 Max           | 12       | 3.49 / --               | 48                 | 118        | 02:11:36              |
+| Intel i9 12900K        | 24       | 3.20 / 5.20             | 74                 | 182        | 01:25:25              |
+| AMD Ryzen 9 3900X      | 24       | 3.80 / 4.60             | 264                | 648        | 00:23:58              |
+| AMD Ryzen 9 3950X      | 32       | 3.50 / 4.70             | 77                 | 189        | 01:22:04              |
+| Apple M2               | 8        | 3.49 / --               | 22                 | 54         | 04:47:10              |
+| Intel i7 7700          | 8        | 3.60 / 4.20             | 18                 | 44         | 05:50:59              |
