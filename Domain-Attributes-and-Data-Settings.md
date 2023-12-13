@@ -252,7 +252,7 @@ Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attrib
 
 This guide will provide instructions for how to quickly set up your simulation for motion blur rendering. [Watch the video guide on YouTube: How to Use Motion Blur in the FLIP Fluids Addon](https://youtu.be/pUOPlN45U30?si=-cCRmiX4wuq4jjrG).
 
-Setting up motion blur rendering is a bit more involved than just enabling motion blur in the render settings. Motion blur rendering requires a geometry node setup on the fluid surface and whitewater particles, and will require a workaround for stable rendering due to an open bug in Blender ([T88811 03-jun-2021](https://developer.blender.org/T88811)). The FLIP Fluids addon contains tools to help you automatically set up motion blur rendering and for starting a stable render. 
+Setting up motion blur rendering is a bit more involved than just enabling motion blur in the render settings. Motion blur rendering requires a geometry node setup on the fluid surface, fluid particles, and whitewater particles, and will require a workaround for stable rendering due to an open bug in Blender ([T88811 03-jun-2021](https://developer.blender.org/T88811)). The FLIP Fluids addon contains tools to help you automatically set up motion blur rendering and for starting a stable render. 
 
 1. Open the FLIP Fluids addon preferences with **Help > FLIP Fluids > FLIP Fluids Preferences** and activate the **[[Enable Developer Tools option|Preferences-Menu-Settings#developer-tools]]**. This option unhides hidden features that are affected by bugs that are outside of our control.
 
