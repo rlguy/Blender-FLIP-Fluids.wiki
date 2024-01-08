@@ -1,6 +1,11 @@
+- [FLIP Fluids addon: The Complete Guide](#flip-fluids-addon--the-complete-guide) - Guides focusing on the fundamentals of using the FLIP Fluids addon
+- [BlenderPhysics: Creative Learning Series](#blenderphysics--creative-learning-series) - Guides for creative effects
+- [Artists Reels](#artists-reels) - Demo and artists reals
+- [Development Updates](#development-updates) - Yearly development updates
+
 ## FLIP Fluids addon: The Complete Guide
 
-As Blender 2.8 updated with a new GUI we will be updating the info in our older videos with a new series **FLIP Fluids addon: The Complete Guide** that focuses on settings, features, and how to use them! In addition to this new series, the Creative Learning Series lower on this page will also continue using the latest versions of Blender.
+As Blender 2.8 and later updated with a new GUI we will be updating the info in our older videos with a new series **FLIP Fluids addon: The Complete Guide** that focuses on settings, features, and how to use them! In addition to this new series, the Creative Learning Series lower on this page will also continue using the latest versions of Blender.
 
 If you are new to FLIP Fluids or Blender 2.8+, start with this series!
 
@@ -90,6 +95,9 @@ Visit the <a href="https://www.youtube.com/channel/BlenderPhysicsVideos">Blender
 
 <table>
 <tr>
+<td width="45%"><a href="https://youtu.be/Jxeil4XOtGw"><b>FLIP Fluids Spring Sale 2018 Demo Reel</b></a></td><td>Animations created by the FLIP Fluids Beta Team and Developers</a>.</td>
+</tr>
+<tr>
 <td width="45%"><a href="https://youtu.be/FARyt4s3T7E"><b>FLIP Fluids Customer Reel 2020</b></a></td><td>We are proud to present the FLIP Fluids 2020 Customer Reel! We thank all participants that put in so much hard work, and countless hours of simulation baking and rendering to help us create this video. Visit the video description for full credits and links to help support and keep connected with the artists. <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Customer-Reel-2021">Click here for info on the 2021 Customer Reel!</a></td>
 </tr>
 <tr>
@@ -115,14 +123,4 @@ Visit the <a href="https://www.youtube.com/channel/BlenderPhysicsVideos">Blender
 <tr>
 <td width="45%"><a href="https://youtu.be/CQ3wpIyZlm4"><b>FLIP Fluids Development Update 2022-2023</b></a></td><td>It's been a fantastic year as always! In our 2022 - 2023 development video discuss not only the recent improvements and updates to the addon but also cautiously touch upon our work on FLIP Fluids 2.0 - a complete rewrite of both the FLIP Fluids addon and simulation engine.</td>
 </tr>
-</table>
-
-## Miscellaneous Videos
-
-<table>
-<tr>
-<td width="45%"><a href="https://youtu.be/Jxeil4XOtGw"><b>FLIP Fluids Spring Sale 2018 Demo Reel</b></a></td><td>Animations created by the FLIP Fluids Beta Team and Developers</a>.</td>
-</tr>
-<tr>
-<td width="45%"><a href="https://youtu.be/TK94_SvbvnQ"><b>10 tips and tricks to improve your FLIP Fluids workflow in Blender</b></a></td><td>Our favourite tips and tricks! Also available as a <a href="https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow">written article</a>.</td>
 </table>
