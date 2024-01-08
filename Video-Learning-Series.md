@@ -1,5 +1,6 @@
 - [FLIP Fluids addon: The Complete Guide](#flip-fluids-addon--the-complete-guide) - Guides focusing on the fundamentals of using the FLIP Fluids addon
 - [BlenderPhysics: Creative Learning Series](#blenderphysics--creative-learning-series) - Guides for creative effects
+- [Community Videos and Resources](#community-videos-and-resources) - A collection of video resource created by the community
 - [Artists Reels](#artists-reels) - Demo and artists reals
 - [Development Updates](#development-updates) - Yearly development updates
 
@@ -90,6 +91,34 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 </table>
 
 Visit the <a href="https://www.youtube.com/channel/BlenderPhysicsVideos">Blender Physics YouTube Channel</a> for more creative **FLIP Fluids** videos!
+
+## Community Videos and Resources
+
+A collection of video resources created by the FLIP Fluids addon community!
+
+<table>
+<tr>
+<td width="45%"><a href="https://www.youtube.com/watch?v=Iu_YxibkUn8&list=PLrhrQthKvIG3CTiISXzyrLFhvJubs5vTB"><b>Pixel Planet Studios - Intro to FLIP Fluids</b></a></td>
+<td>A series of training videos to explore the fundamentals of the FLIP Fluids addon created by Pixel Planet Studios.</td>
+</tr>
+<tr>
+<td width="45%"><a href="https://www.youtube.com/@Olav3D/search?query=FLIP%20Fluids"><b>Olav3D Tutorials - FLIP Fluids addon videos</b></a></td>
+<td>Quick and easy tutorials created by Olav3D Tutorials.</td>
+</tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/KH1faiqE1d4"><b>Blender Guru - CGI vs Real - Can you tell the difference?</b></a></td>
+<td>Blender Guru Andrew Price recreates the iconic elevator scene from The Shining using Blender and the FLIP Fluids addon.</td>
+</tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/TwJiGmCfaV4?si"><b>Blender Cinematic - How to blend FLIP simulation onto Ocean</b></a></td>
+<td>A workflow using Blender, the FLIP Fluids addon, and DaVinci Resolve to seamlessly blend a FLIP sim into the ocean. Created by 
+Blender Cinematic (fxartist_b3d).</td>
+</tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/KysGI1HRWCE"><b>Morten Lu - FLIP Fluids Tutorial</b></a></td>
+<td>Morten Jensen shares a workflow for creating their <a href="https://www.youtube.com/watch?v=UDOz6_HbIU8&list=PLRTNK0MMbiwSb83q1ZbJEBZQtHXsSTSoS&ab_channel=MortenLu">stylistic fluid effects</a>.</td>
+</tr>
+</table>
 
 ## Artists Reels
 
