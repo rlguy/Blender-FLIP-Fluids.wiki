@@ -150,6 +150,6 @@ Blender Cinematic (fxartist_b3d).</td>
 <td width="45%"><a href="https://youtu.be/B_FgV9eKQXw"><b>FLIP Fluids Development Update 2021-2022</b></a></td><td>What a great year of development - both for the FLIP Fluids Addon and for Blender! Check out our yearly development video for 2021-2022 covering new features and how to use them.</td>
 </tr>
 <tr>
-<td width="45%"><a href="https://youtu.be/CQ3wpIyZlm4"><b>FLIP Fluids Development Update 2022-2023</b></a></td><td>It's been a fantastic year as always! In our 2022 - 2023 development video discuss not only the recent improvements and updates to the addon but also cautiously touch upon our work on [[FLIP Fluids 2.0|FLIP-Fluids-2.0]] - a complete rewrite of both the FLIP Fluids addon and simulation engine.</td>
+<td width="45%"><a href="https://youtu.be/CQ3wpIyZlm4"><b>FLIP Fluids Development Update 2022-2023</b></a></td><td>It's been a fantastic year as always! In our 2022 - 2023 development video, we discuss not only the recent improvements and updates to the addon but also cautiously touch upon our work on [[FLIP Fluids 2.0|FLIP-Fluids-2.0]] - a complete rewrite of both the FLIP Fluids addon and simulation engine.</td>
 </tr>
 </table>
