@@ -55,7 +55,7 @@ Inflow object settings can be viewed in the Physics Properties by selecting the 
 <b>Manual</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Set the inflow velocity vector manually.<br>
 <b>Axis</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Set the inflow velocity in the direction of the object's local X, Y, or Z axis.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Set the inflow velocity in the direction of the object's local X, Y, or Z axis. Note: Animations controlled by an armature may not update the object local X/Y/Z axis as expected. If this is the case, an empty object should be parented to a bone and the inflow <i>Target</i> mode set to the empty should be used instead.<br>
 <b>Target</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Set the inflow velocity vector towards a target object.</sub></td>
   </tr>
