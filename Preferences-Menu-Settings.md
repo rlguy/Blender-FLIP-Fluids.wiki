@@ -268,6 +268,6 @@ Some features of the FLIP Fluids addon may be affected by current bugs in Blende
   </tr>
 <tr>
     <td align="right" width="200"><b><sub>Dismiss 'Export Animated Mesh' parented relation hint</sub></b></td>
-    <td align="left"  width="600px"><sub>Dismiss hints about enabling the 'Export Animated Mesh' option in the FLIP object type UI when parented relations are detected. The 'Export Animated Mesh' option is required for any animation that is more complex than just keyframed loc/rot/scale or F-Curved, such as parented relations, armatures, animated modifiers, deformable meshes, etc. This option is not needed for static objects.</sub></td>
+    <td align="left"  width="600px"><sub>Dismiss hints about enabling the 'Export Animated Mesh' option in the FLIP object type UI when parented relations are detected. The 'Export Animated Mesh' option is required for any animation that is more complex than just keyframed loc/rot/scale or F-Curves, such as parented relations, armatures, animated modifiers, deformable meshes, etc. This option is not needed for static objects.</sub></td>
   </tr>
 </table>
