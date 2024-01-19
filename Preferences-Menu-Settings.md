@@ -260,7 +260,7 @@ Some features of the FLIP Fluids addon may be affected by current bugs in Blende
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Dismiss render crash bug warnings</sub></b></td>
-    <td align="left"  width="600px"><sub>Dissmiss warnings in UI when features are enabled that can trigger a bug in Blender (<a href="https://developer.blender.org/T88811">T88811</a>) that can cause frequent render crashes or incorrect renders. The workaround to this issue is to render from the command line. See the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools">FLIP Fluids sidebar helper menu for tools to help automatically launch a cmd render.</a></sub></td>
+    <td align="left"  width="600px"><sub>Dismiss warnings in UI when features are enabled that can trigger a bug in Blender (<a href="https://developer.blender.org/T88811">T88811</a>) that can cause frequent render crashes or incorrect renders. The workaround to this issue is to render from the command line. See the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools">FLIP Fluids sidebar helper menu for tools to help automatically launch a cmd render.</a></sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Dismiss persistent data warnings</sub></b></td>
