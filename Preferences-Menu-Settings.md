@@ -114,9 +114,13 @@ If you are new to the FLIP Fluids addon, we recommend the default view as this w
 
 Preferences related to the FLIP Fluids sidebar [[Command Line Tools|Helper-Menu-Settings#command-line-tools]].
 
-![command_line_tools_options](https://user-images.githubusercontent.com/4285191/188980551-2da291d5-f425-434b-8158-fa501684df6a.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/f706f25e-fc1e-4176-8369-6ef4211e4ae0)
 
 <table>
+    <tr>
+    <td align="right" width="200"><b><sub>Autosave Blend file before launching command line operators</sub></b></td>
+    <td align="left"  width="600px"><sub>Command line operators require the Blend file to be saved for changes to take effect when using command line operators. If enabled, the Blend file will be automatically saved when using command line operators so that manual saving is not necessary. Enabling this option is recommended to prevent accidental render issues.</sub></td>
+  </tr>
   <tr>
     <td align="right" width="200"><b><sub>Re-launch Bake After Crash</sub></b></td>
     <td align="left"  width="600px"><sub>When using the command line bake operator, if a bake fails due to a crash or an error, attempt to automatically re-launch and resume the baking process. This value is the maximum number of attempts that the addon will try to resume the baking process. Set to a value greater than 0 to activate.</sub></td>
