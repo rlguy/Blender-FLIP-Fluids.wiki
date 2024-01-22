@@ -41,7 +41,31 @@
 - Compatibility Notes:
     - FLIP Fluids 1.7.4 is officially supported in Blender 2.80 to Blender 4.0.
     - Blender 4.1: At this moment there are no known compatibility issues between this version of the FLIP Fluids addon and the latest daily build of Blender 4.1, but this may change as Blender 4.1 develops.
-- Full release notes coming soon!
+- Added: _Render During Bake_ option to the _FLIP Fluid Sidebar > Command Line Bake Tool_ to render the simulation as frames are completed baking ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-bake)).
+    - This bake and render mode will require more system memory.
+    - Tip: When starting or resuming the command line process, the render will begin from the first frame by default. If you want to skip already rendered frames, disable the _Blender Output Properties > Output > Overwrite_ setting.
+    - The _Render Instances_ value can be set to control the maximum number of render instances to run simultaneously. This controls how many frames are allowed to be rendered at the same time. More render instances maximizes system resource usage if the simulation is running faster than the render, but will require more RAM and also GPU VRAM if rendering on the GPU.
+- Added: Option to _FLIP Fluids Preferences Menu_ to autosave the Blend file before launching command line operators ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Preferences-Menu-Settings#command-line-tools)).
+    - Command line operators require the Blend file to be saved for changes to take effect within the command line process. If enabled, the Blend file will be automatically saved when using command line operators so that manual saving is not necessary.
+    - Enabling this option is recommended to prevent accidental render issues.
+    - This option is disabled by default so that it does not interfere with any user versioning systems or preferences.
+- Added: Command line frame and animation operators can now be accessed in the _Blender > Render > FLIP Fluids CMD Render_ menu.
+- Added: Shortcut keys for the command line frame and animation operators. _Shift + F12_ for frame render and _Shift + Ctrl + F12_ for animation render.
+- UI: Command line batch frame rendering mode will now display an error popup if the render output is set to a video format.
+- UI: Added UI warning to _Domain > Surface > Surface Attributes_ submenu that surface attributes will not be loaded in surface mesh _Preview_ mode. This warning will be displayed if both the mesh is in _Preview_ mode and any surface attributes are enabled.
+- Change: FLIP simulation objects that are disabled in the viewport (outliner monitor icon) will no longer be included within the simulation.
+    - In past versions, the addon would attempt to export these objects, but the result could be unpredictable in certain situations due to the objects not being fully evaluated in the viewport.
+    - A side effect of this change is that individual object or collections of objects can now be quickly excluded from the simulation within the outliner.
+- Change: _Domain > Simulation > Domain Boundary Collisions > Open Boundary Width_ setting now has a soft minimum value of 2. We do not recommend setting this value lower. The default value of 4 is recommended as a good value for general use.
+- Bug Fix: Fixed issue where fluid may not be removed correctly a domain boundary if an inflow intersected with an open domain boundary side.
+- Bug Fix: Fixed issue where fluid particles outside of a custom domain meshing volume would be exported instead of ignoring these particles.
+- Bug Fix: Fixed issue where the command line Alembic export tool could incorrectly export instances instead of vertices if instances were being loaded into the viewport.
+- Bug Fix: Fixed integer overflow bug that could result in displaying a negative performance score.
+- Bug Fix: Fixed error message that could be triggered if viewport screen layout information was not available during save or when using the _Copy System & Blend File Info_ operator.
+- Bug Fix: Fixed _AttributeError_ error message that could be triggered during render if the _FLIP Fluids Sidebar > Measure Object Speed Tool > Update on frame change_ option was enabled.
+- Bug Fix: Fixed non-human-readable error message in popup window that could be triggered if file permission errors were encountered during simulation bake.
+- Bug Fix: Missing declaration of uint16_t, that could result in a compile error ([issue #630](https://github.com/rlguy/Blender-FLIP-Fluids/pull/630)).
+- Improvement: Simulation frames will now compute faster when there is no fluid in the domain.
 
 ### version 1.7.3 (Nov 24 2023)
 - FLIP Fluids 1.7.3 is a small update to add bug fixes and performance improvements.
