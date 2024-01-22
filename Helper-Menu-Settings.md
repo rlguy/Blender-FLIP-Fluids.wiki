@@ -328,7 +328,7 @@ This issue can be highly dependent on the system. Some artists will experience t
 
 ### Command Line Bake
 
-![image](https://user-images.githubusercontent.com/4285191/188994814-34ff37b9-60f5-464f-8353-4c46304b163c.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/c4f26dd3-d854-4ffb-a56e-3f44e0395ece)
 
 <table>
   <tr>
@@ -341,8 +341,20 @@ This issue can be highly dependent on the system. Some artists will experience t
     <td align="left"  width="600px"><sub>Click to copy the command line baking command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the baking task. You will need to save your .blend file before running this command.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Render After Bake</sub></b></td>
-    <td align="left"  width="600px"><sub>When enabled, automatically start a command line animation render after the command line bake process is completed. This option also offers a selection between a normal command line render or to launch a frame by frame batch file render.</sub></td>
+    <td align="right" width="200"><b><sub>Bake and Render</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable both baking and rendering in the command line process.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Bake and Render Mode Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>How to bake and render the simulation<br>
+<b>Render After Bake</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Start a command line animation render after the command line bake process is completed. This option also offers a selection between a normal command line render or to launch a frame by frame batch file render..<br>
+<b>Render During Bake</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Start command line rendering the simulation as frames are completed while baking. This mode will require more system memory. Tip: When starting or resuming the command line process, the render will begin from the first frame by default. If you want to skip already rendered frames, disable the <i>Blender Output Properties > Output > Overwrite</i> setting.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Render Instances</sub></b></td>
+    <td align="left"  width="600px"><sub>Maximum number of render instances to run simultaneously. This number is how many frames are allowed to be rendered at the same time. More render instances maximizes system resource usage if the simulation is running faster than the render, but will require more RAM and also GPU VRAM if rendering on the GPU. Only available in <i>Render After Bake</i> mode.</sub></td>
   </tr>
 </table>
 
