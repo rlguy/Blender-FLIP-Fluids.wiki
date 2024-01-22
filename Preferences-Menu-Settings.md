@@ -119,7 +119,7 @@ Preferences related to the FLIP Fluids sidebar [[Command Line Tools|Helper-Menu-
 <table>
     <tr>
     <td align="right" width="200"><b><sub>Autosave Blend file before launching command line operators</sub></b></td>
-    <td align="left"  width="600px"><sub>Command line operators require the Blend file to be saved for changes to take effect when using command line operators. If enabled, the Blend file will be automatically saved when using command line operators so that manual saving is not necessary. Enabling this option is recommended to prevent accidental render issues.</sub></td>
+    <td align="left"  width="600px"><sub>Command line operators require the Blend file to be saved for changes to take effect in the command line process. If enabled, the Blend file will be automatically saved when using command line operators so that manual saving is not necessary. Enabling this option is recommended to prevent accidental render issues.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Re-launch Bake After Crash</sub></b></td>
