@@ -1,4 +1,4 @@
-_Last updated November 24th, 2023_
+_Last updated January 22nd, 2024_
 
 This document will detail the current FLIP Fluids product downloads available on the [marketplace where you have purchased the FLIP Fluids addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon).
 
@@ -15,7 +15,7 @@ This document will detail the current FLIP Fluids product downloads available on
     <td><sub>Contains info and links about the FLIP Fluids addon.</sub></td>
   </tr>
   <tr>
-    <td><sub><b>FLIP_Fluids_addon_1.7.3_release_(24_nov_2023).zip</b></sub></td>
+    <td><sub><b>FLIP_Fluids_addon_1.7.4_release_(22_jan_2024).zip</b></sub></td>
     <td><sub>Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 2.80 to Blender 4.0.</sub></td>
   </tr>
   <tr>
@@ -31,7 +31,7 @@ This document will detail the current FLIP Fluids product downloads available on
     <td><sub>Package contains work-In-Progress preset scenes for popular liquid types. More in development! This package can now be installed into the Blender asset Browser (<a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Preset-Library-Installation-and-Uninstallation">Installation instructions</a>). <a href="https://www.youtube.com/watch?v=7oSWpinc_-I&list=PL62tDrdcQTmc9C4TO7lkz-8QJmhIalNB6">View the current presets on YouTube</a>.</sub></td>
   </tr>
   <tr>
-    <td><sub><b>Older_Versions_(unzip)_(07_nov_2023).zip</b></sub></td>
+    <td><sub><b>Older_Versions_(unzip)_(22_jan_2024).zip</b></sub></td>
     <td><sub>Older releases of the FLIP Fluids addon including demo and experimental versions (unzip this file).</sub></td>
   </tr>
 <table>
