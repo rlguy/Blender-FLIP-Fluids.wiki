@@ -36,7 +36,7 @@
 
 ## Stable Releases
 
-### version 1.7.4 (Jan 22 2023)
+### version 1.7.4 (Jan 22 2024)
 - FLIP Fluids 1.7.4 is a small update to mainly add bug fixes and improvements to the command line tools.
 - Compatibility Notes:
     - FLIP Fluids 1.7.4 is officially supported in Blender 2.80 to Blender 4.0.
