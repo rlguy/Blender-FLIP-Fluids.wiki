@@ -348,7 +348,7 @@ This issue can be highly dependent on the system. Some artists will experience t
     <td align="right" width="200"><b><sub>Bake and Render Mode Mode</sub></b></td>
     <td align="left"  width="600px"><sub>How to bake and render the simulation<br>
 <b>Render After Bake</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Start a command line animation render after the command line bake process is completed. This option also offers a selection between a normal command line render or to launch a frame by frame batch file render..<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Start a command line animation render after the command line bake process is completed. This option also offers a selection between a normal command line render or to launch a frame by frame batch file render.<br>
 <b>Render During Bake</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Start command line rendering the simulation as frames are completed while baking. This mode will require more system memory. Tip: When starting or resuming the command line process, the render will begin from the first frame by default. If you want to skip already rendered frames, disable the <i>Blender Output Properties > Output > Overwrite</i> setting.</sub></td>
   </tr>
