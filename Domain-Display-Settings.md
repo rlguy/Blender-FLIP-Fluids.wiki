@@ -61,7 +61,7 @@ All parameters in this panel can be set before or after baking a simulation.
 
 Fluid particle data can be large and slow to load into the frame. From this reason, the preview display is set as the default for the viewport. By setting a low display amount, the fluid can playback quickly - and sometimes much faster than the preview surface mesh.
 
-For rendering you may want to set the Surface, Boundary, and Interior fluid particles to have the same display amounts. This prevents particles from flickering out between frames as they transition between particles types. In close-up shots, the flickering may be more noticeable compared to shots viewed from a distance.
+**Tip:** For rendering you may want to set the Surface, Boundary, and Interior fluid particles to have the same display amounts. This prevents particles from flickering out between frames as they transition between particles types. In close-up shots, the flickering may be more noticeable compared to shots viewed from a distance.
 
 <table>
   <tr>
