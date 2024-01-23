@@ -70,7 +70,7 @@ Next, we will create the simulation _**Domain**_ object. The simulation domain i
     - ![add_flip_fluid_object](https://user-images.githubusercontent.com/4285191/188007598-3af1b65e-10f3-46f4-bac1-a9b19734deba.jpg)
 
 3. **Set FLIP Fluid object type to Domain**
-    - In the _**Type**_ dropdown list, select _**Domain**__. This will activate the object as a domain object. 
+    - In the _**Type**_ dropdown list, select _**Domain**_. This will activate the object as a domain object. 
     - The physics panel will now contain many panels and settings to control the simulation. We will only need to focus on small number of these settings in this guide.
 
     - ![set_flip_fluid_domain](https://user-images.githubusercontent.com/4285191/188008449-489b98a3-834b-4cc3-8e7a-cbefcbbe8662.jpg)
