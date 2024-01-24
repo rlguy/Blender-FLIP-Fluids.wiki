@@ -118,6 +118,10 @@ Blender Cinematic (fxartist_b3d).</td>
 <td width="45%"><a href="https://youtu.be/KysGI1HRWCE"><b>Morten Lu - FLIP Fluids Tutorial</b></a></td>
 <td>Morten Jensen shares a workflow for creating their <a href="https://www.youtube.com/watch?v=UDOz6_HbIU8&list=PLRTNK0MMbiwSb83q1ZbJEBZQtHXsSTSoS&ab_channel=MortenLu">stylistic fluid effects</a>.</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/pW9Aezhm7vE"><b>InspirationTuts - No One Was Able To Make A Blender Tool Like This!</b></a></td>
+<td>InspirationTuts presents an overview of the creation of the simulator and the benefits of the FLIP Fluids addon.</a></td>
+</tr>
 </table>
 
 ## Artists Reels
