@@ -94,7 +94,10 @@ _**Important Note:** this operator will not select intersecting faces which are 
 
 Blender's built-in **3D-Print Toolbox** addon can also be used to check for non-manifold geometry, and also checks for other mesh issues such as intersecting faces (of which can cause problems within the simulator). This addon also can be enabled in **Blender > Edit > Preferences > Addons** by searching for _3D-Print Toolbox_. The addon operators can be found in the sidebar menu.
 
-The _3D-Print Toolbox_ can also automatically repair non-manifold geometry using the _Make Manifold_ operator. The _Make Manifold_ operator needs to make a guess on how to repair your geometry and may not produce desirable or correct results if the geometry of your mesh is complex.
+**Tips:**
+
+- Geometry issues produced by modifiers in the modifier stack will not be detected. You may be required to apply all modifiers in order to accurately detect geometry issues.
+- The _3D-Print Toolbox_ can also automatically repair non-manifold geometry using the _Make Manifold_ operator. The _Make Manifold_ operator needs to make a guess on how to repair your geometry and may not produce desirable or correct results if the geometry of your mesh is complex.
 
 ![image](https://user-images.githubusercontent.com/4285191/189245841-449d51db-e668-4529-9d6d-f6691306ce0e.png)
 
