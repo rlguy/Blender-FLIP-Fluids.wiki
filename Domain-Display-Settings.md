@@ -13,6 +13,8 @@ This page documents the domain settings for the **FLIP Fluid Display Settings** 
 
 All parameters in this panel can be set before or after baking a simulation.
 
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/5bfac57e-5171-4de5-90ed-66ebdb838191)
+
 ## Simulation Visibility
 
 ![image](https://user-images.githubusercontent.com/4285191/189237330-005d3510-db0d-44dd-a24b-d99231c43d5e.png)
