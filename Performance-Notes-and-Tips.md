@@ -57,11 +57,13 @@ Yes, it is possible that minimizing Blender can affect performance. Depending on
 
 ## Is the FLIP Fluids simulator GPU accelerated?
 
-The FLIP Fluids simulator is not GPU accelerated. As of addon version 1.0.4 (Aug 09 2018), GPU acceleration features using OpenCL have been removed and all GPU methods have been entirely replaced with higher performance CPU methods.
+The FLIP Fluids simulator is not GPU accelerated and runs fully on the CPU.
 
 The simulation methods and techniques used in many of our features are not suitable for GPU processing. This is due to the nature of the types of calculations that our simulator runs. Many calculations of these features are not parallelizable enough to benefit from running on a GPU. Some features would benefit from being run on the GPU, however, switching between computations on the CPU and GPU can be slow and harm performance.
 
-At the moment we do not have plans to add GPU acceleration features to the FLIP Fluids addon. We may visit this idea in a future development project separate from the FLIP Fluids addon.
+At the moment we do not have plans to develop a liquid simulator that runs fully on the GPU. We may visit this idea in a future development project separate from the FLIP Fluids addon, but this in not planned at the moment.
+
+We are experimenting with accelerating some computations on the GPU as part of the [[FLIP Fluids 2.0 project|FLIP-Fluids-2.0]], but this will not be a major feature of the new simulation engine ([[Will the FLIP Fluids 2.0 engine be GPU accelerated?|FLIP-Fluids-2.0#will-the-flip-fluids-20-engine-be-gpu-accelerated]]).
 
 # Simulation Optimization Tips
 
