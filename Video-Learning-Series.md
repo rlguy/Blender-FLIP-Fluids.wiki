@@ -110,6 +110,10 @@ A collection of video resources created by the FLIP Fluids addon community!
 <td>Blender Guru Andrew Price recreates the iconic elevator scene from The Shining using Blender and the FLIP Fluids addon.</td>
 </tr>
 <tr>
+<td width="45%"><a href="https://youtu.be/O-52enqUSNw"><b>Two Minute Papers - Is a Realistic Water Bubble Simulation Possible?</b></a></td>
+<td>In this Two Minute Papers episode, Károly Zsolnai-Fehér covers the paper for the whitewater simulation method that is implemented within the FLIP Fluids addon: <a href="https://cg.informatik.uni-freiburg.de/publications/2012_CGI_sprayFoamBubbles.pdf">Unified Spray, Foam and Bubbles for Particle-Based Fluids</a> by Markus Ihmsen, Nadir Akinci, Gizem Akinci, Matthias Teschner.</td>
+</tr>
+<tr>
 <td width="45%"><a href="https://youtu.be/TwJiGmCfaV4?si"><b>Blender Cinematic - How to blend FLIP simulation onto Ocean</b></a></td>
 <td>A workflow using Blender, the FLIP Fluids addon, and DaVinci Resolve to seamlessly blend a FLIP sim into the ocean. Created by 
 Blender Cinematic (fxartist_b3d).</td>
