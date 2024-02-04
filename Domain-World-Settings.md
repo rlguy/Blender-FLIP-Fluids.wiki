@@ -170,7 +170,7 @@ Viscosity in this simulator is a value that controls the liquid's resistance to 
 <b><i>NOTE:</i></b> The visual 'thickness' of the fluid is dependant on the size of the simulation domain. For example, a viscosity value may appear 'thick' in a small domain size, but if the same value is used in a larger domain, the fluid may appear visually 'thin'.
 <br>
 <b><i>NOTE:</i></b> The viscosity value does not correspond to any real-life physical quantity. It is just a number that specifies the amount of viscosity.<br>
-<b><i>TIP:</i></b> The viscosity method is highly accurate for high viscosity fluids that buckle and coil and this level of accuracy will increase simulation time. For very low viscosity or thin fluids, enabling the viscosity solver can be overkill. A trick to bypass the solver for very low viscosity fluids is to instead increase the [[PIC/FLIP Ratio setting in the Advanced Panel|Domain-Advanced-Settings#simulation-stability]]. This will lower the accuracy of the simulation which naturally results in a more viscous looking fluid. Try comparing the default value of 0.05 with a value of 1.0 to get an idea for how this changes the behaviour of the fluid.</sub></td>
+<b><i>TIP:</i></b> The viscosity method is highly accurate for high viscosity fluids that buckle and coil and this level of accuracy will increase simulation time. For very low viscosity or thin fluids, enabling the viscosity solver can be overkill. A trick to bypass the solver for very low viscosity fluids is to instead increase the [[PIC/FLIP Ratio setting in the Advanced Panel|Domain-Advanced-Settings#simulation-stability]]. This will lower the accuracy of the simulation which naturally results in a more viscous looking fluid. Try comparing the default value of 0.05 with a value of 1.0 to get an idea for how this changes the behavior of the fluid.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Accuracy</sub></b></td>
@@ -189,7 +189,7 @@ Viscosity in this simulator is a value that controls the liquid's resistance to 
 
 ## Side effects that affect viscosity
 
-There are other simulation settings that can affect the amount of viscosity during a simulation. In general, settings that increase simulation accuracy such as resolution, frame rate, speed/timescale, and substeps will result in more viscosity experienced compared to lower accuracy simulations. For more information on settings that affect simulation accuracy, see this topic: [[Scene Troubleshooting: Fluid behaviour changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
+There are other simulation settings that can affect the amount of viscosity during a simulation when the viscosity solver is enabled. In general, settings that increase simulation accuracy such as resolution, frame rate, speed/timescale, and substeps can result in more viscosity experienced compared to lower accuracy simulations. For more information on settings that affect simulation accuracy, see this topic: [[Scene Troubleshooting: Fluid behavior changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
 
 # Surface Tension
 
@@ -213,7 +213,7 @@ Surface Tension in this simulator is a property of the liquid and simulates the 
     <td align="right" width="200"><b><sub>Estimated Substeps (Info)</sub></b></td>
     <td align="left"  width="600px"><sub>Displays the estimated number of substeps per frame that the simulator will run in order to keep simulation stable during surface tension computation. This number will depend on domain resolution and size, framerate, amount of surface tension, and surface tension accuracy.<br>
 <b><i>NOTE:</i></b> The number of estimated substeps may exceed the <i>Max Substeps</i> value in the [[Advanced Settings panel|Domain-Advanced-Settings#frame-substeps]]. In this case, the <i>Max Substep</i> value should be increased to at least the number of estimated substeps or the amount of surface tension should be decreased.<br>
-<b><i>NOTE:</i></b> Changing surface tension settings may change the number of substeps that the simulator is required to run. This can affect simulation accuracy which can affect the result of the simulation. For more information see this topic: <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps">Scene Troubleshooting: Fluid behaviour changes when changing Frame Rate, Speed, or Substeps</a>.<br>
+<b><i>NOTE:</i></b> Changing surface tension settings may change the number of substeps that the simulator is required to run. This can affect simulation accuracy which can affect the result of the simulation. For more information see this topic: <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps">Scene Troubleshooting: Fluid behavior changes when changing Frame Rate, Speed, or Substeps</a>.<br>
 <b><i>Related Documentation:</i></b> [[What are substeps, and how do the min, max, and CFL parameters relate to each other?|Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other]] </sub></td>
   </tr>
 </table>
@@ -245,7 +245,7 @@ The Sheeting Effects feature fills in gaps between fluid particles to help prese
 
 ## Side effects that affect sheeting
 
-There are other simulation settings that can affect the amount of sheeting during a simulation. In general, settings that can increase the frequency of simulation calculations such as resolution, frame rate, speed/timescale, and substeps will result in higher sheeting strength experienced compared to simulations running at a lower frequency of calculations. For more information on settings that affect the frequency of simulation calculations, see this topic: [[Scene Troubleshooting: Fluid behaviour changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
+There are other simulation settings that can affect the amount of sheeting during a simulation when this feature is enabled. In general, settings that can increase the frequency of simulation calculations such as resolution, frame rate, speed/timescale, and substeps can result in higher sheeting strength experienced compared to simulations running at a lower frequency of calculations. For more information on settings that affect the frequency of simulation calculations, see this topic: [[Scene Troubleshooting: Fluid behavior changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
 
 # Boundary Friction
 
@@ -262,6 +262,6 @@ This parameter controls the amount of friction on the boundary walls. Friction v
 
 ## Side effects that affect friction
 
-There are other simulation settings that can affect the amount of friction during a simulation. In general, settings that increase simulation accuracy such as resolution, frame rate, speed/timescale, and substeps will result in more friction experienced compared to lower accuracy simulations. For more information on settings that affect simulation accuracy, see this topic: [[Scene Troubleshooting: Fluid behaviour changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
+There are other simulation settings that can affect the amount of friction during a simulation when the friction value is greater than 0.0. In general, settings that increase simulation accuracy such as resolution, frame rate, speed/timescale, and substeps can result in more friction experienced compared to lower accuracy simulations. For more information on settings that affect simulation accuracy, see this topic: [[Scene Troubleshooting: Fluid behavior changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
 
 **Related topic:** Getting fluid to effectively stick to a moving object can be difficult in fluid simulation. For a trick to aid in fluid adhesion, see this example scene that uses an attractive surface force that helps liquid stick to a moving obstacle: [[Example Scenes: Surface Force Fluid Adhesion|Example-Scene-Descriptions#surface_force_fluid_adhesionblend]].
