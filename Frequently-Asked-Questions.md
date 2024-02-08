@@ -42,7 +42,7 @@ Yes! All future version updates for the product are provided at no extra cost.
 
 ### Can the FLIP Fluids addon be installed on multiple systems?
 
-Yes! There is no restrictions for how many systems the product can be installed on.
+Yes! There are no restrictions for how many systems the product can be installed on.
 
 ***
 
