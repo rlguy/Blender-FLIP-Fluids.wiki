@@ -740,7 +740,7 @@
     - How to manually install the FLIP Fluids addon.
 ### version 1.0.9 (Nov 26 2020)
 - FLIP Fluids version 1.0.9 is our biggest update yet! This version includes a large new force field feature set as well as many other features, tweaks, and workflow improvements. Thank you to all of the testers who helped us develop this new version!
-- Compatibility notes on older .blend files:
+- **Blend File Compatibility Notes**:
     - FLIP Fluids 1.0.9 is fully compatible with .blend files and caches created in 1.0.8, however some settings have been replaced and updated. If opening an older .blend file, you may want to check the following settings and adjust if necessary:
         - Check that the [[Surface/Whitewater display modes|Domain-Display-Settings#surface-display-settings]] in the FLIP Fluid Display Settings panel are correct.
         - If using a Fluid/Inflow object with velocity set to a target object, check that the [[Velocity Mode|Inflow-Object-Settings#inflow-velocity]] is correct.
