@@ -162,10 +162,10 @@ Current bugs in Blender or stability issues in Blender can affect some features 
 
 **Current Issues:** An open bug in Blender ([T88811 (03-jun-2021)](https://developer.blender.org/T88811)) that can cause frequent render crashes or incorrect renders will affect the following features of the FLIP Fluids addon and are hidden by default: 
 - Rendering of surface, whitewater, or fluid particle attributes including color blending simulations and motion blur rendering.
-    - These features are located in the _Domain > Surface > Geometry Attributes_ panel, _Domain > Whitewater > Geometry Attributes_ panel, _Domain > Particles panel, and in the _Fluid_ and _Inflow_ object properties.
+    - These features are located in the _**Domain > Surface > Geometry Attributes**_ panel, _**Domain > Whitewater > Geometry Attributes**_ panel, _**Domain > Particles**_ panel, and in the _**Fluid**_ and _**Inflow**_ object properties.
     - [[See Domain Attributes documentation|Domain-Attributes-and-Data-Settings]] for more information on attributes in Blender.
 - Rendering variable viscosity simulation features.
-    - These features are located in the _Domain > FLIP Fluid World > Viscosity_ panel as well as in the _Fluid_ and _Inflow_ object properties.
+    - These features are located in the _**Domain > FLIP Fluid World > Viscosity**_ panel as well as in the _**Fluid**_ and _**Inflow**_ object properties.
 
 **Workaround:** When using these features, rendering from the command line will be necessary to prevent this bug and for complete render stability. The FLIP Fluids sidebar helper menu contains command line tools to help you automatically set up and launch a command line render ([read more](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools)).
 
