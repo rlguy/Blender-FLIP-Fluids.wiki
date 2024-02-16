@@ -140,6 +140,9 @@ Blender Cinematic (fxartist_b3d).</td>
 <tr>
 <td width="45%"><a href="https://youtu.be/KH1faiqE1d4"><b>FLIP Fluids Customer Reel 2021</b></a></td><td>We are proud to present the FLIP Fluids 2021 Customer Reel, a video made with love, made with Blender, made by amazing artists from all over the world! Visit the video description for full credits and links to help support and keep connected with the artists. <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Customer-Reel-2022">Click here for info on the 2022 Customer Reel!</a></td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/X9RPMbaE2C0"><b>FLIP Fluids Customer Reel 2022 - 2023</b></a></td><td>excited to finally present the Customer Reel 2022-2023. Talented artists from around the world have submitted some top-notch animations over the past two years, allowing us to realize this fantastic project for the third consecutive year. We extend our heartfelt thanks to all participants! A list of the artists featured in the video, including links, can be found on our website on the Customer Reel page: <a href="https://flipfluids.com/customer-reel-2022-23/">https://flipfluids.com/customer-reel-2022-23/</a></td>
+</tr>
 </table>
 
 ## Development Updates
