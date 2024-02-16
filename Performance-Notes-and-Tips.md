@@ -111,7 +111,7 @@ As an example, here are the performance score results on a high powered Intel i9
     16 thread: 417
     32 thread: 249
     ```
-- The performance score may increase for larger high resolution simulations as there is more fluid to process and take advantage of more CPU resources.
+- The performance score may increase for larger high resolution simulations as there is more fluid to process and can take advantage of more CPU resources.
 - Enabling more addon features will often increase how long it takes to compute the fluid, and in turn will decrease the performance score.
 - If the simulation setup contains a domain with a large amount of empty space, this can lower the performance score. Sizing the domain so that it fits more tightly around the fluid effect can help improve performance. Related topic: [[How large should I make my domain object?|Domain-Object-Settings#how-large-should-i-make-my-domain-object]]
 
