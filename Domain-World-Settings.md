@@ -260,8 +260,8 @@ This parameter controls the amount of friction on the boundary walls. Friction v
   </tr>
 </table>
 
+**Related topic:** Getting fluid to effectively stick to a moving object can be difficult in fluid simulation. For a trick to aid in fluid adhesion, see this example scene that uses an attractive surface force that helps liquid stick to a moving obstacle: [[Example Scenes: Surface Force Fluid Adhesion|Example-Scene-Descriptions#surface_force_fluid_adhesionblend]].
+
 ## Side effects that affect friction
 
 There are other simulation settings that can affect the amount of friction during a simulation when the friction value is greater than 0.0. In general, settings that increase simulation accuracy such as resolution, frame rate, speed/timescale, and substeps can result in more friction experienced compared to lower accuracy simulations. For more information on settings that affect simulation accuracy, see this topic: [[Scene Troubleshooting: Fluid behavior changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
-
-**Related topic:** Getting fluid to effectively stick to a moving object can be difficult in fluid simulation. For a trick to aid in fluid adhesion, see this example scene that uses an attractive surface force that helps liquid stick to a moving obstacle: [[Example Scenes: Surface Force Fluid Adhesion|Example-Scene-Descriptions#surface_force_fluid_adhesionblend]].
