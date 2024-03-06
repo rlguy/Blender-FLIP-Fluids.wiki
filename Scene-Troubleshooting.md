@@ -225,6 +225,13 @@ See these steps for troubleshooting this issue:
 
 If there is no geometry generated when there should be, there may be issues unrelated to rendering. If you are still experiencing issues, feel free to contact us at support@flipfluids.com for [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]].
 
+**5. Test playback within a factory clean Blender environment:**
+
+If the above steps do not show issue and playback within the viewport is still not working as expected, this could indicate a problem contained within the Blender userdata. In this case, playback should be tested within a factory clean environment to help isolate the issue. This test involves temporarily renaming the Blender userdata folder. More information and a guide on this test can be found here [[Create a Clean Installation of Blender|Addon-Installation-Troubleshooting#create-a-clean-installation-of-blender]].
+
+If viewport playback is still not working correctly, this could indicate an unknown issue. If you are still experiencing issues, feel free to contact us at support@flipfluids.com for [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]].
+
+
 ---
 
 ### Render crashes or incorrect frame renders
