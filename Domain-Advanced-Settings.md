@@ -4,7 +4,7 @@ This page documents the domain settings for the **FLIP Fluid Advanced** panel. A
   * [Frame Substeps](#frame-substeps)
   * [Simulation Method](#simulation-method)
   * [Simulation Stability](#simulation-stability)
-  * [Multithreading Settings](#multithreading-settings)
+  * [Multithreading and Performance](#multithreading-and-performance)
   * [Warnings and Errors](#warnings-and-errors)
 - [What are substeps, and how do the min, max, and CFL parameters relate to each other?](#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other)
   * [Substep Side Effects](#substep-side-effects)
@@ -106,11 +106,11 @@ See the [[FLIP vs APIC|Domain-Advanced-Settings#flip-vs-apic]] topic for a more 
   </tr>
 </table>
 
-### Multithreading Settings
+### Multithreading and Performance
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/5530a999-8bd8-4a0f-9a6d-296183d09c56)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/b97419ff-64f4-4e6f-8787-95866f240e66)
 
-These multithreading settings are also available in the [[FLIP Fluids Sidebar > Bake Simulation menu|Helper-Menu-Settings#bake-simulation]] to allow for quick adjustment of these settings.
+The multithreading settings are also available in the [[FLIP Fluids Sidebar > Bake Simulation menu|Helper-Menu-Settings#bake-simulation]] to allow for quick adjustment of these settings.
 
 Tip: When changing the number of threads, check the Performance Score stat in the _Domain > Stats > Cache/Frame Info_ as the simulation is running to view if the change is increasing or decreasing the simulation performance. See [[Performance Notes and Tips > Performance Score|Performance-Notes-and-Tips#performance-score-and-measuring-performance]].
 
@@ -122,6 +122,10 @@ Tip: When changing the number of threads, check the Performance Score stat in th
 &nbsp;&nbsp;&nbsp;&nbsp;Use the maximum number of threads available on the CPU for simulation. Tip: Running smaller low resolution simulation with too many threads may actually harm performance due to overhead of thread management - this mode may be more performant for running medium to high resolution simulations.<br>
 <b>Fixed</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Use a specified number of threads for the simulation. Tip: Running smaller low resolution simulations with less threads may boost baking speed due to reducing overhead from thread management - try values around 4 thread for default lower resolution simulations.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Fracture Optimizations</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable fracture optimizations when using certain animated fracture simulations as FLIP obstacles. These optimizations can greatly improve simulation performance where there are a large number of small <u>separate FLIP obstacle objects</u>, such as in Cell Fracture and RBDLab simulations. This option should not be enabled for fracture simulations where all pieces are contained within a single FLIP Obstacle as this can harm performance - these types of fracture obstacles are already optimized. Enabling this option can increase memory requirements.</sub></td>
   </tr>
 </table>
 
