@@ -345,7 +345,7 @@ This issue can be highly dependent on the system. Some artists will experience t
     <td align="left"  width="600px"><sub>Enable both baking and rendering in the command line process.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Bake and Render Mode Mode</sub></b></td>
+    <td align="right" width="200"><b><sub>Bake and Render Mode</sub></b></td>
     <td align="left"  width="600px"><sub>How to bake and render the simulation<br>
 <b>Render After Bake</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Start a command line animation render after the command line bake process is completed. This option also offers a selection between a normal command line render or to launch a frame by frame batch file render.<br>
@@ -355,6 +355,10 @@ This issue can be highly dependent on the system. Some artists will experience t
   <tr>
     <td align="right" width="200"><b><sub>Render Instances</sub></b></td>
     <td align="left"  width="600px"><sub>Maximum number of render instances to run simultaneously. This number is how many frames are allowed to be rendered at the same time. More render instances maximizes system resource usage if the simulation is running faster than the render, but will require more RAM and also GPU VRAM if rendering on the GPU. Only available in <i>Render After Bake</i> mode.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Continue render from last rendered frame</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, already rendered frames will not be overwritten and the render will begin after the last rendered frame and any already rendered frames will be skipped. If disabled, frames will be overwritten and rendering will begin from the first frame. Only available in <i>Render After Bake</i> mode.</sub></td>
   </tr>
 </table>
 
