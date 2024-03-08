@@ -422,7 +422,7 @@ The Blender Alembic Exporter can suffer from instability and incorrect mesh expo
 
 Related topic: [[Alembic Export Support|Alembic-Export-Support]]
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/65d7d7b6-1452-4053-af53-4c08ce4a2334)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/2d8da7c1-7456-4eb8-975c-4f9fc3fad00b)
 
 <table>
   <tr>
@@ -441,6 +441,10 @@ Related topic: [[Alembic Export Support|Alembic-Export-Support]]
   <tr>
     <td align="right" width="200"><b><sub>Export Velocity</sub></b></td>
     <td align="left"  width="600px"><sub>Enable to include velocity data in the Alembic export. This data will be available under the <i>velocity</i> attribute of the Alembic export and can be used for motion blur rendering. Velocity attributes for the surface and/or whitewater are required to be baked before export. Tip: to verify that the Alembic export contains a velocity attribute, this data can be viewed in the Blender Spreadsheet Editor after importing the Alembic file.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Scale</sub></b></td>
+    <td align="left"  width="600px"><sub>Scale value by which to enlarge or shrink the simulation meshes with respect to the world's origin.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Frame Range Mode</sub></b></td>
