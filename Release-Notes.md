@@ -1,4 +1,5 @@
 - **[Stable Releases](#stable-releases)**
+  * [version 1.7.5 (Mar 14 2024)](#version-175-mar-14-2024)
   * [version 1.7.4 (Jan 22 2024)](#version-174-jan-22-2024)
   * [version 1.7.3 (Nov 24 2023)](#version-173-nov-24-2023)
   * [version 1.7.2 (Nov 07 2023)](#version-172-nov-07-2023)
@@ -35,6 +36,39 @@
 
 
 ## Stable Releases
+
+### version 1.7.5 (Mar 14 2024)
+- **_FLIP Fluid 1.7.5 is coming soon!_**
+- FLIP Fluids 1.7.5 is an update to add official support for Blender 4.1 as well as small features, bug fixes, and improvements. 
+- Video Overview: https://youtu.be/K0LvmY9b7eM
+- Compatibility Notes:
+    - FLIP Fluids 1.7.5 is officially supported in Blender 2.80 to Blender 4.1.
+    - Blender 4.2: At this moment, Blender 4.2 Alpha contains known issues that may cause the addon not to be fully functional in this version and may break Blend files saved in this version ([Blender 4.2 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/634)).
+- Added: _Domain > Advanced > Enable Fracture Optimizations_ performance option for simulations with many separate obstacle objects such as Cell Fracture or [RBDLab Addon](https://blendermarket.com/products/rbdlab) simulations ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#multithreading-and-performance)).
+- Added: Settings to the _Domain > World > Gravity and Force Fields_ to adjust separate force field weights for the fluid and whitewater particle types ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#force-field-weights)).
+- Added: Setting to set the exported scale when using the _FLIP Fluids sidebar > Command Line Tools > Alembic Export Tool_ ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-alembic-export)).
+- Added: UI warning and tooltip to the FLIP object properties to notify the user that the selected FLIP object is currently disabled from the viewport (outliner monitor icon) will not be included within the simulation.
+- Added: Option to continue render from the last rendered frame when using the _Command Line Bake > Render While Baking Mode_ ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-bake)).
+- Added: Shortcut key for the command line batch animation render: _Shift + Ctrl + B_.
+- Added: Option to the _Domain > Simulation > Grid Info_ section to select the displayed info and visualization for the simulation/mesh/preview/forcefield grids.
+- Change: The FLIP Fluids addon name in the addon preferences will no longer include the version number to improve compatibility with the [Clean Panels](https://blendermarket.com/products/clean-panels) addon which identifies the addon by an unchanging name.
+- Improvement: Installing the preset library in Blender 3.5 or later will now automatically set the import method to the recommended _Append_ mode instead of the Blender default _Append (reuse data)_ mode.
+- Bug Fix: Fixed simulation crash that can be triggered if a custom meshing volume is set and there is no fluid in the domain.
+- Bug Fix: Fixed "_NoneType is not subscriptable_" baking error that could be triggered if FLIP objects were in an invalid state due to missing data when updating the Blend file from Blender <= 3.6 to Blender >= 4.0.
+- Bug Fix: Updated command line render shortcuts for MacOS to prevent issues on MacOS keyboard layout.
+- Bug Fix: Fixed bug where frames with no fluid could result in a negative performance score, lowering the average performance score. Frames with no fluid will no longer contribute to the average performance score.
+- Bug Fix: Fixed issue in _FF Water (clear)_ and _FF Water (iced)_ materials where the white color was not set to the maximum value.
+- Bug Fix: Fixed warning that could be displayed when running command line operators if the grid visualization, fluid particle debugging, or force field debugging features were enabled.
+- Bug Fix: Fixed potential "_ZeroDivisionError_" that could be triggered when updating stats for simulations with no fluid that could be run in a measured 0.0 seconds.
+- Bug Fix: Fixed issue in _Command Line Bake > Render While Baking Mode_ where the frame range _Step_ value would not be taken into account when generating the render sequence.
+- Bug Fix: Fixed error that would be triggered if a FLIP object had the _Object Properties > Transform > Rotation Mode_ keyframed.
+- Bug Fix: Fixed issue where grid visualization bounds could draw incorrect bounding volumes at low resolutions or for thin domains.
+- Bug Fix: Fixed issue where the _Domain > Simulation > More Bake Settings > Skip Mesh Re-Export_ menu could freeze Blender when drawing a large number of FLIP objects. The menu will no longer display when there are more than 128 FLIP objects in a scene and will present a warning.
+- Bug Fix: Fixed issue where the _Help > FLIP FLuid > Copy System & Blend Info_ operator could result in missing data if the user preferences contained and enabled addon with missing script files.
+- Bug Fix: Fixed _Uninitialized variable_ warnings on Clang compilers.
+- Bug Fix: Fixed stray debug print statements during simulation bake.
+- Bug Fix: Fixed various typos in UI and in tooltips.
+- Blender Bug Fix: A crash that could be triggered when using the _Points to Volume_ geometry node on a simulation mesh has been fixed in Blender 4.1 ([#114946](https://projects.blender.org/blender/blender/issues/114946)).
 
 ### version 1.7.4 (Jan 22 2024)
 - FLIP Fluids 1.7.4 is a small update to mainly add bug fixes and improvements to the command line tools. 
