@@ -39,16 +39,22 @@ Refer to this topic on CPU usage and performance information: [[FAQ: My CPU is r
 
 ### Thin obstacles, leaking fluid
 
-Fluid leaking through thin obstacles is a common issue with FLIP simulations. The simulator uses particles to track where the fluid exists and if particles are moving quickly, they may clip through the walls of a thin obstacles and a collision won't be detected. The simulation works on a grid, and if the obstacle is too thin, it may not show up effectively on the simulation grid. This will cause fluid to slip through the obstacle. There are two solutions for this type issue:
+Fluid leaking through thin obstacles is a common issue with FLIP simulations. The simulator runs on a grid where the domain resolution controls how the domain box is split into a grid of voxels. Obstacles are handled by converting their geometry to a volume on the grid. If the obstacle is too thin, there may not be enough voxel coverage and the smaller details of the obstacle may not show up effectively on the grid. This can cause fluid to leak through the obstacle.
 
-1. **Increase domain resolution ([[Simulation Panel|Domain-Simulation-Settings]])** - This will increase grid detail to help the object show up better on the simulation grid, but will require more time to simulate.
-2. **Increase obstacle thickness** - A thicker obstacle will show up better on the simulation grid at lower resolutions. Tip: Use a thick object for simulation and the original thin object for rendering.
+In most cases, the thinnest or smallest details of the obstacle should be at least 1 voxel thick in order to be resolved on the grid, but a thickness of at least 2 voxels is best to be fully resolved in all cases (Related topic: [[What is the domain simulation grid?|Domain-Simulation-Settings#what-is-the-domain-simulation-grid]]).
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/ee1a20b1-9752-4095-a954-6a4829ad328c)
+<br><sub><i>Visualization of how an obstacle with thin walls is converted into a volume on a grid. On the left, a low resolution results in an incomplete volume due to low voxel coverage. On the right, a higher resolution results in a fully resolved volume.</i></sub>
+
+There are two solutions for this type issue:
+
+1. **Increase domain resolution ([[Simulation Panel|Domain-Simulation-Settings]])** - A domain with a higher resolution will help the obstacle show up better on the simulation grid due to increased voxel coverage, but this solution will take longer to simulate.
+2. **Increase obstacle thickness** - An obstacle with thicker walls will show up better on the simulation grid at lower resolutions due to increased voxel coverage. When possible, this is the preferred solution as it does not add extra time to simulate. Tip: Use a thick object for simulation and the original thin object for rendering.
 
 Related Resources:
 - For the obstacle to work correctly within the simulator, the object geometry must be **[[Manifold|Manifold-Meshes]]**.
-- See the first tip in our **[10 Tips to Improve Your FLIP Fluids Workflow in Blender](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow)** article/video for tips to debug issues with obstacle objects.
-- Depending on our simulation scenario, you may be able to avoid all issues related to thin obstacle objects using the **[[Inverse Obstacle Workflow|Obstacle-Inverse-Workflow]]**.
-- [[What is the domain simulation grid?|Domain-Simulation-Settings#what-is-the-domain-simulation-grid]]
+- See the first tip in our **[10 Tips to Improve Your FLIP Fluids Workflow in Blender](https://blendermarket.com/posts/flip-fluids-10-tips-to-improve-your-blender-workflow)** article/video for tips on visualizing how the obstacle is being treated by the simulator and how to debug issues with obstacle objects.
+- Depending on your simulation scenario, you may be able to avoid all issues related to thin obstacle objects using the **[[Inverse Obstacle Workflow|Obstacle-Inverse-Workflow]]**.
 
 ---
 
