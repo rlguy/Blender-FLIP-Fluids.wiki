@@ -1,5 +1,5 @@
 - **[Stable Releases](#stable-releases)**
-  * [version 1.7.5 (Mar 14 2024)](#version-175-mar-14-2024)
+  * [version 1.7.5 (Mar 12 2024)](#version-175-mar-12-2024)
   * [version 1.7.4 (Jan 22 2024)](#version-174-jan-22-2024)
   * [version 1.7.3 (Nov 24 2023)](#version-173-nov-24-2023)
   * [version 1.7.2 (Nov 07 2023)](#version-172-nov-07-2023)
@@ -37,8 +37,7 @@
 
 ## Stable Releases
 
-### version 1.7.5 (Mar 14 2024)
-- **_FLIP Fluid 1.7.5 is coming soon!_**
+### version 1.7.5 (Mar 12 2024)
 - FLIP Fluids 1.7.5 is an update to add official support for Blender 4.1 as well as small features, bug fixes, and improvements. 
 - Video Overview: https://youtu.be/K0LvmY9b7eM
 - Compatibility Notes:
