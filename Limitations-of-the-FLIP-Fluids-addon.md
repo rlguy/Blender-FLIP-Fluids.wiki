@@ -41,7 +41,7 @@ Tips:
     - Related topic: Does your liquid appear to lose volume when the liquid motion is calm or settling? See this topic for more information: [[Scene Troubleshooting: Volume Loss - Fluid amount shrinking while liquid is settling|Scene-Troubleshooting#volume-loss---fluid-amount-shrinking-while-liquid-is-settling]].
 - If using a FLIP-based simulator in an effect where volume loss can be noticeable, a workaround can be to continuously emit fluid throughout the animation to hide the fact that the volume is decreasing.
 - It is also possible that the volume of fluid can increase over time. Our [[Particle Sheeting Feature|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#sheeting-effects]] is an artificial simulation technique that helps create large thin splashes by adding more fluid to the simulation.
-- If you require volume to be preserved over time, a particle-based simulation method such as SPH (Smoothed Particle Hydrodynamics) may be more suitable. The [Blender particle system fluids](https://docs.blender.org/manual/en/latest/physics/particles/emitter/physics/fluid.html) are based on the SPH method and is able to preserve volume.
+- If you require volume to be preserved over time, a particle-based simulation method such as SPH (Smoothed Particle Hydrodynamics) may be more suitable. The [Blender particle system fluids](https://docs.blender.org/manual/en/latest/physics/particles/emitter/physics/fluid.html) and [RBDLab Studio's FluidLab addon](https://blendermarket.com/products/fluidlab) are based on the SPH method and is able to preserve volume.
 
 ## Usage in Scientific or Engineering simulations
 
