@@ -261,13 +261,11 @@ This UI section lists the [[FLIP Fluid Obstacle|https://github.com/rlguy/Blender
 
 ![image](https://user-images.githubusercontent.com/4285191/189228316-1e5ef90b-6ab1-40d8-9b7e-5d989100e5f9.png)
 
-## Particle Display Settings
+## Whitewater Display and Render Settings
 
-This section is a simplified copy of the whitewater particle display settings in the [[Domain > FLIP Fluid Display Settings panel|Domain-Display-Settings]].
+Refer to [[Domain > Display > Whitewater Particle Display and Render|Domain-Display-Settings#whitewater-display-and-render-settings]].
 
-Note: If you have converted the whitewater meshes to the Point Cloud object type, the geometry node settings will override these display settings. See this topic for more information: [[Domain Attributes > Whitewater Point Clouds|Domain-Attributes-and-Data-Settings#whitewater-point-clouds]].
-
-![image](https://user-images.githubusercontent.com/4285191/189228915-8697f797-6377-476c-bd01-97a4e5f05c4a.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/e96d66f0-31c2-4c13-99b9-8ed26db0f6c9)
 
 ## Whitewater Geometry Attributes
 
@@ -286,8 +284,7 @@ Whitewater in the FLIP Fluids addon, Blender's fluid simulators, and many other 
     - We also suggest increasing the Wavecrest/Turbulence emission rates if your simulation is not generating enough whitewater. It is often good to set these both as the same value.
     - Tip: If you end up simulating too much whitewater, you can always reduce the amount of particles rendered by adjusting the display percentages in the [[FLIP Fluid Display Settings > Whitewater Display menu|Domain-Display-Settings#particle-display-settings]]
     - Tip: you can see how many whitewater particles are contained in each frame by viewing the [[FLIP Fluid Stats > Frame Info panel|Domain-Stats-Settings#frame-info]].
-    - Point Clouds: Blender 3.1's new point cloud object type make rendering many points much more efficient in both render speed and memory usage compared to default particle instancing. Point clouds will allow you to render more particles than you ever could before. Point clouds also add support motion blur and attribute rendering, allowing for interesting effects. Refer to the [[point cloud, attributes, and motion blur example scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] for examples on how to use point clouds.
 - For rendering, you will want to set the size of the particles so that they are quite small. Often small enough so that individual particle floating by themselves are barely visible in the render. This helps the particles blend into each other during rendering and helps hide the fact that they are just a large amount of separate spheres. This option can be found in the [[FLIP Fluid Display Settings > Particle Scale menu|Domain-Display-Settings#whitewater-object-settings]].
 - The camera angle and distance can also play a very large role in rendering your effect. Whitewater is often best rendered at a distance, which makes the individual spheres less noticeable. 
 - A popular technique is to render with motion blur or to use post-processing software to quickly add motion blur to the rendered animation. Motion blur helps smooth the particle motion in the render which has the effect of blending the particles into each other. Motion blur also helps with video compression when rendering particles as a bonus! Common software for post-processing motion blur are [Adobe After Effects](https://www.adobe.com/ca/products/aftereffects.html), [DaVinci Resolve](https://www.blackmagicdesign.com/ca/products/davinciresolve/), and [ReelSmart Motion Blur](https://revisionfx.com/products/rsmb/).
-    - Related topic: [[FLIP Fluids Motion Blur Support|Motion-Blur-Support]]
+    - Related topic: [[Setting up motion blur|Domain-Attributes-and-Data-Settings#motion-blur-rendering-automatic-setup]]
