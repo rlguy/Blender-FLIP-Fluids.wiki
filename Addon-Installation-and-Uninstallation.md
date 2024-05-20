@@ -77,11 +77,11 @@ _**Important:**_ Only one version of the addon should be installed at a time. If
 
 11. After completing the installation, the full FLIP Fluids addon preferences are now available and the addon is now ready to be used.
 
-![flip_fluids_full_preferences](https://user-images.githubusercontent.com/4285191/187791683-48514384-0b90-41dd-bf46-a4ef35604e4b.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/d578c4b1-5c65-4ad1-b8a9-7f728d020842)
 
-12. Upon closing Blender, your enabled addons and preferences will be automatically saved by default. To manually save the preferences now, click the **☰** icon in the lower left corner and select _**Save Preferences**_.
+12. Upon closing Blender, your enabled addons and preferences will be automatically saved by default. We recommend saving the preferences now. Click the **☰** icon in the lower left corner and select _**Save Preferences**_.
 
-![manually_save_preferences](https://user-images.githubusercontent.com/4285191/187792217-550b454c-c416-4395-b9d5-ed4845e88c50.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/4a690a11-a84b-414f-9137-bbc2733a675d)
 
 13. (Optional) Install the FLIP Fluids Mixbox color blending plugin. See [[Mixbox Installation Instructions|Mixbox-Installation-and-Uninstallation]] for more information.
 
