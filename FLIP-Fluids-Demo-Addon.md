@@ -11,7 +11,7 @@ Want to try the FLIP Fluids addon before buying the [full marketplace product](h
 
 ### Getting Started
 
-Download the latest FLIP Fluids Demo installation file here: [FLIP_Fluids_addon_0.7.5_demo_(12_mar_2024.zip)](https://github.com/rlguy/Blender-FLIP-Fluids/releases/download/v0.7.5/FLIP_Fluids_addon_0.7.5_demo_.12_mar_2024.zip)
+Download the latest FLIP Fluids Demo installation file here: [FLIP_Fluids_addon_0.8.0_demo_(21_may_2024.zip)](https://github.com/rlguy/Blender-FLIP-Fluids/releases/download/v0.8.0/FLIP_Fluids_addon_0.8.0_demo_.21_may_2024.zip)
 
 After downloading the demo addon, follow our [Installation Instructions](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-and-Uninstallation). The instructions are similar to installing any other Blender addon.
 
