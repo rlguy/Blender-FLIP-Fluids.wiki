@@ -486,7 +486,7 @@ This section contains operations related to geometry nodes. These features requi
 - [[Domain Attributes Documentation|Domain-Attributes-and-Data-Settings]].
 - For details on what this operator does and how to set up motion blur rendering manually, refer to the [[Basic Motion Blur example scene|Example-Scene-Descriptions#1_basic_motion_blurblend]].
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/a6584120-260a-47d3-b7ee-6d4777439d38)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/f89eb0fa-4296-4dae-a940-36ddcb0e1edb)
 
 <table>
   <tr>
@@ -496,8 +496,8 @@ This section contains operations related to geometry nodes. These features requi
     This operator is best used before baking a simulation, as the attribute data may need to be baked.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Remove Motion Blur</sub></b></td>
-    <td align="left"  width="600px"><sub>Remove the motion blur setup from the fluid surface and whitewater particles (if enabled). This will remove the motion blur Geometry Node groups and display object motion blur for the surface/whitewater. Notes: This operator will not disable the Domain surface/whitewater velocity attribute settings. This operator will only remove motion blur geometry node groups that were generated using the <i>Initialize Motion Blur</i> operator. Custom motion blur node groups will need to be removed manually.</sub></td>
+    <td align="right" width="200"><b><sub>Toggle Motion Blur Rendering ON/OFF</sub></b></td>
+    <td align="left"  width="600px"><sub>Toggle Motion blur rendering for the simulation meshes on or off. This operator will enable or disable the simulation mesh object and geometry node settings for motion blur rendering.</sub></td>
   </tr>
 </table>
 
