@@ -39,13 +39,28 @@
 ## Stable Releases
 
 ### version 1.8.0 (May 21 2024)
-- FLIP Fluids 1.8.0 is an update to improve user experience, as well as add improvements and bug fixes. 
+- FLIP Fluids 1.8.0 is an update to make whitewater point cloud rendering a default, as well as add improvements and bug fixes. 
 - Video Overview: Coming Soon!
 - Compatibility Notes:
     - FLIP Fluids 1.8.0 is officially supported in Blender 3.1 to Blender 4.1.
-        - Support for Blender versions 2.80 to 3.0 have been dropped in favor modernizing the addon and supporting future versions of Blender.
     - Blender 4.2: At this moment, Blender 4.2 Alpha contains known issues that may cause the addon not to be fully functional in this version and may break Blend files saved in this version ([Blender 4.2 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/634)).
-- **Full release notes coming soon!**
+- Change: Whitewater simulation meshes are now initialized to render using the Point Cloud object type by default instead of the older particle instancing system.
+    - Features related to setting up whitewater particle instancing have been removed. Blender's _Object Properties > Instancing_ system may be removed in a future version of Blender in favor of using Geometry Nodes for instancing.
+    - Point Cloud rendering is currently not supported in EEVEE. For rendering whitewater in EEVEE, enable the whitewater geometry nodes modifier to use particle instancing instead of point clouds. However, rendering a large amount of particles in EEVEE can be very slow and use more resources compared to the Cycles render engine. ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Display-Settings#whitewater-particle-display-settings)). 
+    - Blend files created using older versions of the FLIP Fluids addon will be automatically updated to use point cloud rendering, if not already set up.
+    - For the most up-to-date FLIP Fluids geometry node modifiers, these will only be automatically applied to new Blend files created in FLIP Fluids 1.8.0. To update older Blend files, delete any _FF\_MotionBlur_ modifiers, save the Blend file, restart Blender, and reload the frame to re-initialize the modifiers.
+- Change: _Preferences > Tabbed Domain Settings_ is now enabled by default ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Preferences-Menu-Settings#tabbed-domain-settings)).
+- Change: _Preferences > Autosave Blend file before launching command line operators_ option is now enabled by default ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Preferences-Menu-Settings#command-line-tools)).
+- Change: The _FLIP Fluids Sidebar > Geometry Node Tools > Remove Motion Blur_ operator has been removed as it is no longer relevant. Instead, and ON/OFF toggle has been added to quickly toggle motion blur rendering on or off. ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#geometry-node-tools)).
+- UI: Preferences menu is now organized into tabbed categories ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Preferences-Menu-Settings)).
+- UI: General UI and organization improvements.
+- Bug Fix: Fixed issue where the force field antigravity feature could result in surface mesh artifacts.
+- Bug Fix: Fixed issue where whitewater materials may not be correctly transferred to geometry node modifiers initialized by the addon.
+- Bug Fix: Fixed error that could be triggered during Bake + Batch Render operator that could result in the process finished alarm not to be triggered.
+- Bug Fix: Fixed issue where an error could be triggered during render that could prevent keyframed motion blur scale from being applied.
+- Bug Fix: Fixed issue where fluid particle speed and/or vorticity attributes may not be loaded into the fluid particle mesh.
+- Bug Fix: Fixed icon missing error due to the Geometry Nodes icon not being available in Blender 3.2 or earlier.
+- Bug Fix: Fixed issue where the Turbo Tools command line menu was missing from the UI when an installation [Turbo Tools Addon by 3d illusions](https://blendermarket.com/products/turbo-tools-v3---turbo-render-turbo-comp-temporal-stabilizer) was detected ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#turbo-tools-addon-support)).
 
 ### version 1.7.5 (Mar 12 2024)
 - FLIP Fluids 1.7.5 is an update to add official support for Blender 4.1 as well as small features, bug fixes, and improvements. 
