@@ -81,7 +81,7 @@ UI options to control how to display the Domain settings, documentation links, a
 
 The simulation _Domain_ object contains many settings to customize and control the simulation. Two domain settings view modes are offered in the preferences. The default tabbed view displays a single panel category at a time and the panel to display can be selected in the tab selection. The older classic view lists all of the settings in a vertical stack of panel categories.
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/05de392c-0cf2-4e60-994b-0449bcc68471)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/a4f21b90-4b62-4bfb-9ac1-85fc2aba26d2)
 
 <table>
   <tr>
