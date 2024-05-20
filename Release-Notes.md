@@ -1,4 +1,5 @@
 - **[Stable Releases](#stable-releases)**
+  * [version 1.8.0 (Mar 12 2024)](#version-180-may-21-2024)
   * [version 1.7.5 (Mar 12 2024)](#version-175-mar-12-2024)
   * [version 1.7.4 (Jan 22 2024)](#version-174-jan-22-2024)
   * [version 1.7.3 (Nov 24 2023)](#version-173-nov-24-2023)
@@ -36,6 +37,15 @@
 
 
 ## Stable Releases
+
+### version 1.8.0 (May 21 2024)
+- FLIP Fluids 1.8.0 is an update to improve user experience, as well as add improvements and bug fixes. 
+- Video Overview: Coming Soon!
+- Compatibility Notes:
+    - FLIP Fluids 1.8.0 is officially supported in Blender 3.1 to Blender 4.1.
+        - Support for Blender versions 2.80 to 3.0 have been dropped in favor modernizing the addon and supporting future versions of Blender.
+    - Blender 4.2: At this moment, Blender 4.2 Alpha contains known issues that may cause the addon not to be fully functional in this version and may break Blend files saved in this version ([Blender 4.2 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/634)).
+- **Full release notes coming soon!**
 
 ### version 1.7.5 (Mar 12 2024)
 - FLIP Fluids 1.7.5 is an update to add official support for Blender 4.1 as well as small features, bug fixes, and improvements. 
