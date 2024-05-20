@@ -2,18 +2,17 @@ This page documents the domain settings for the **FLIP Fluid Display Settings** 
 
 - [Parameters](#parameters)
   * [Simulation Visibility](#simulation-visibility)
-  * [Surface Display Settings](#surface-display-settings)
-  * [Fluid Particle Display Settings](#fluid-particle-display-settings)
-    + [Fluid Particle Object Settings](#fluid-particle-object-settings)
-  * [Whitewater Display Settings](#whitewater-display-settings)
-    + [Particle Display Settings](#particle-display-settings)
-    + [Particle Object Settings](#particle-object-settings)
+  * [Surface Display and Render Settings](#surface-display-and-render-settings)
+  * [Fluid Particle Display and Render Settings](#fluid-particle-display-and-render-settings)
+    + [Fluid Particle Display Settings](#fluid-particle-display-settings)
+  * [Whitewater Display and Render Settings](#whitewater-display-and-render-settings)
+    + [Whitewater Particle Display Settings](#whitewater-particle-display-settings)
 
 # Parameters
 
 All parameters in this panel can be set before or after baking a simulation.
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/5bfac57e-5171-4de5-90ed-66ebdb838191)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/c1c09b85-e1c7-4d6d-8695-a8e836d8ea1d)
 
 ## Simulation Visibility
 
@@ -30,9 +29,9 @@ All parameters in this panel can be set before or after baking a simulation.
   </tr>
 </table>
 
-## Surface Display Settings
+## Surface Display and Render Settings
 
-![image](https://user-images.githubusercontent.com/4285191/189237348-f5b0b8fd-0b2d-4537-8c50-a803e67e86ed.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/f7f6c704-3674-4bb5-9da8-6486bb071e09)
 
 <table>
   <tr>
@@ -57,9 +56,9 @@ All parameters in this panel can be set before or after baking a simulation.
   </tr>
 </table>
 
-## Fluid Particle Display Settings
+## Fluid Particle Display and Render Settings
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/31338594-6c33-46d4-913b-273518a36d02)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/2f3ccf2f-fd49-4ed7-b2f3-17e1463e28ce)
 
 Fluid particle data can be large and slow to load into the frame. From this reason, the preview display is set as the default for the viewport. By setting a low display amount, the fluid can playback quickly - and sometimes much faster than the preview surface mesh.
 
@@ -116,15 +115,25 @@ Fluid particle data can be large and slow to load into the frame. From this reas
   </tr>
 </table>
 
-### Fluid Particle Object Settings
+### Fluid Particle Display Settings
 
-By default, fluid particles are rendered as a Point Cloud object that is generated in a Geometry Nodes modifier. This section contains settings to adjust the particle scale and motion blur. For more settings and customization, see the Geometry Node modifier or node group on the _fluid\_particles_ object.
+By default, fluid particles are rendered as a Point Cloud object that is generated in a Geometry Nodes modifier. This section contains settings to adjust the particle scale and motion blur settings.
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/b966f682-ade3-422b-ba6c-9bede20daa29)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/7adae4b3-ab3e-4763-a692-4cab84c35ebf)
 
-## Whitewater Display Settings
+For more settings, see the Geometry Node modifier on the _fluid\_particles_ object.
 
-![image](https://user-images.githubusercontent.com/4285191/189237413-f2ccea36-8624-4c6c-8693-b3a7044040f9.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/918e5513-6d3b-4bd0-af25-50b84d1e9967)
+
+**Custom Geometry Node Notes:** If you would like to customize the geometry node setup, we do not recommend directly editing the geometry nodes modifier created by the FLIP Fluids addon. Instead, a new geometry nodes modifier should be added to the bottom of the modifier stack.
+
+**EEVEE Support Notes:** The EEVEE render engine does not current support rendering Point Cloud objects. For rendering particles in EEVEE, use the **Enable Particle Instancing** option to convert the whitewater meshes to instanced icospheres. However, rendering a large amount of particles in EEVEE can be very slow and use more resources compared to the Cycles render engine.
+
+**Related Topic:** Setting up [[Motion Blur Rendering|Domain-Attributes-and-Data-Settings#motion-blur-rendering-automatic-setup]]
+
+## Whitewater Display and Render Settings
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/6eec7987-3c08-479e-a6a7-0dd376b8e095)
 
 <table>
   <tr>
@@ -149,199 +158,56 @@ By default, fluid particles are rendered as a Point Cloud object that is generat
   </tr>
 </table>
 
-### Particle Display Settings
-
 <table>
   <tr>
-    <td align="right" width="200"><b><sub>Display Settings Mode</sub></b></td>
-    <td align="left"  width="600px"><sub>How display settings will be applied to the whitewater particles.<br>
-<b>Whitewater</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Adjust display settings for all whitewater particles.<br>
-<b>Foam Bubble Spray Dust</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Adjust display settings for foam, bubble, spray, and dust particles separately.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Whitewater Display % (Final)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of all whitewater particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Whitewater</b>.</sub></td>
-  </tr>
-  <tr>
     <td align="right" width="200"><b><sub>Foam Display % (Final)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of foam particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of foam particles to display when the display mode is set to <b>Final</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Bubble Display % (Final)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of bubble particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of bubble particles to display when the display mode is set to <b>Final</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Spray Display % (Final)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of spray particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of spray particles to display when the display mode is set to <b>Final</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Dust Display % (Final)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of dust particles to display when the display mode is set to <b>Final</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Whitewater Display % (Preview)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of all whitewater particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Whitewater</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of dust particles to display when the display mode is set to <b>Final</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Foam Display % (Preview)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of foam particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of foam particles to display when the display mode is set to <b>Preview</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Bubble Display % (Preview)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of bubble particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is  set to <b>Foam Bubble Spray Dust</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of bubble particles to display when the display mode is set to <b>Preview</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Spray Display % (Preview)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of spray particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of spray particles to display when the display mode is set to <b>Preview</b>.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Dust Display % (Preview)</sub></b></td>
-    <td align="left"  width="600px"><sub>The percentage of dust particles to display when the display mode is set to <b>Preview</b>. This setting is only active when <b>Display Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub></td>
+    <td align="left"  width="600px"><sub>The percentage of dust particles to display when the display mode is set to <b>Preview</b>.</sub></td>
   </tr>
 </table>
 
-### Particle Object Settings
+### Whitewater Particle Display Settings
 
-![image](https://user-images.githubusercontent.com/4285191/189237480-640a4064-5744-4cdb-bf72-8b6c5f5b78d9.png)
+By default, whitewater particles are rendered as Point Cloud objects that are generated in a Geometry Nodes modifier. This section contains settings to adjust the particle scale and motion blur settings for each whitewater particle type.
 
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Particle Object Settings Mode</sub></b></td>
-    <td align="left"  width="600px"><sub>How particle object settings will be applied to the whitewater particles.<br>
-<b>Whitewater</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Adjust particle object settings for all whitewater particles.<br>
-<b>Foam Bubble Spray</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Adjust particle object settings for foam, bubble, spray, and dust particles separately.</sub></td>
-  </tr>
-</table>
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/43996bb8-b8c1-4e38-83a4-36ce510a05bf)
 
-**Note:** If you have converted the whitewater meshes to the Point Cloud object type, the geometry node settings will override these particle object settings. See this topic for more information: [Domain Attributes > Whitewater Point Clouds](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings#whitewater-point-clouds).
+For more settings, see the Geometry Node modifier on the _whitewater\_foam_, _whitewater\_bubble_, _whitewater\_spray_, _whitewater\_dust_ objects.
 
-#### Whitewater Object Settings
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/7166f270-8eb5-4252-acad-87f36ccb2ee0)
 
-<sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Whitewater</b>.</sub>
+**Custom Geometry Node Notes:** If you would like to customize the geometry node setup, we do not recommend directly editing the geometry nodes modifier created by the FLIP Fluids addon. Instead, a new geometry nodes modifier should be added to the bottom of the modifier stack.
 
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Particle Object</sub></b></td>
-    <td align="left"  width="600px"><sub>Type of whitewater particle geometry to display during render.<br>
-<b>Icosphere</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 20-sided icosphere.<br>
-<b>Cube</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 6-sided cube.<br>
-<b>Custom</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a custom object.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Particle Scale</sub></b></td>
-    <td align="left"  width="600px"><sub>Scale the whitewater particle object by this value.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Hide particles in viewport</sub></b></td>
-    <td align="left"  width="600px"><sub>If enabled, only display whitewater particle objects during render. Hiding particles in the viewport will improve viewport performance.</sub></td>
-  </tr>
-</table>
+**EEVEE Support Notes:** The EEVEE render engine does not current support rendering Point Cloud objects. For rendering particles in EEVEE, use the **Enable Particle Instancing** option to convert the whitewater meshes to instanced icospheres. However, rendering a large amount of particles in EEVEE can be very slow and use more resources compared to the Cycles render engine.
 
+**Related Topics:** 
 
-
-#### Foam Object Settings
-
-<sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray Dust</b>.</sub>
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Foam Particle Object</sub></b></td>
-    <td align="left"  width="600px"><sub>Type of whitewater particle geometry to display during render.<br>
-<b>Icosphere</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 20-sided icosphere.<br>
-<b>Cube</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 6-sided cube.<br>
-<b>Custom</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a custom object.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Scale</sub></b></td>
-    <td align="left"  width="600px"><sub>Scale the foam particle object by this value.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Hide particles in viewport</sub></b></td>
-    <td align="left"  width="600px"><sub>If enabled, only display whitewater particle objects during render. Hiding particles in the viewport will improve viewport performance.</sub></td>
-  </tr>
-</table>
-
-#### Bubble Object Settings
-
-<sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub>
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Bubble Particle Object</sub></b></td>
-    <td align="left"  width="600px"><sub>Type of whitewater particle geometry to display during render.<br>
-<b>Icosphere</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 20-sided icosphere.<br>
-<b>Cube</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 6-sided cube.<br>
-<b>Custom</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a custom object.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Scale</sub></b></td>
-    <td align="left"  width="600px"><sub>Scale the bubble particle object by this value.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Hide particles in viewport</sub></b></td>
-    <td align="left"  width="600px"><sub>If enabled, only display whitewater particle objects during render. Hiding particles in the viewport will improve viewport performance.</sub></td>
-  </tr>
-</table>
-
-#### Spray Object Settings
-
-<sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub>
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Spray Particle Object</sub></b></td>
-    <td align="left"  width="600px"><sub>Type of whitewater particle geometry to display during render.<br>
-<b>Icosphere</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 20-sided icosphere.<br>
-<b>Cube</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 6-sided cube.<br>
-<b>Custom</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a custom object.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Scale</sub></b></td>
-    <td align="left"  width="600px"><sub>Scale the spray particle object by this value.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Hide particles in viewport</sub></b></td>
-    <td align="left"  width="600px"><sub>If enabled, only display whitewater particle objects during render. Hiding particles in the viewport will improve viewport performance.</sub></td>
-  </tr>
-</table>
-
-#### Dust Object Settings
-
-<sub>The following settings are only active when <b>Particle Object Settings Mode</b> is set to <b>Foam Bubble Spray</b>.</sub>
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Dust Particle Object</sub></b></td>
-    <td align="left"  width="600px"><sub>Type of whitewater particle geometry to display during render.<br>
-<b>Icosphere</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 20-sided icosphere.<br>
-<b>Cube</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a 6-sided cube.<br>
-<b>Custom</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Render whitewater particles as a custom object.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Scale</sub></b></td>
-    <td align="left"  width="600px"><sub>Scale the dust particle object by this value.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Hide particles in viewport</sub></b></td>
-    <td align="left"  width="600px"><sub>If enabled, only display whitewater particle objects during render. Hiding particles in the viewport will improve viewport performance.</sub></td>
-  </tr>
-</table>
+- Setting up [[Motion Blur Rendering|Domain-Attributes-and-Data-Settings#motion-blur-rendering-automatic-setup]]
+- [[Whitewater Rendering Tips|Domain-Whitewater-Settings#whitewater-rendering-tips]]
