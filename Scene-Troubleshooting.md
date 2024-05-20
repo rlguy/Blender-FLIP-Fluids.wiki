@@ -2,13 +2,13 @@ This document will detail common scene and simulation problems and how they can 
 
 * [[Simulation baking is taking too long to compute!|Scene-Troubleshooting#simulation-baking-is-taking-too-long-to-compute]]
 * [[Low CPU usage|Scene-Troubleshooting#low-cpu-usage]]
+* [[Render crashes or incorrect frame renders|Scene-Troubleshooting#render-crashes-or-incorrect-frame-renders]]
 * [[Thin obstacles, leaking fluid|Scene-Troubleshooting#thin-obstacles-leaking-fluid]]
 * [[Thick obstacles, leaking fluid, unexpected behaviour|Scene-Troubleshooting#thick-obstacles-leaking-fluid-unexpected-behaviour]]
 * [[Large domain with a high resolution takes a long time to bake|Scene-Troubleshooting#large-domain-with-a-high-resolution-takes-a-long-time-to-bake]]
 * [[Animated obstacle is static when running the simulation|Scene-Troubleshooting#animated-obstacle-is-static-when-running-the-simulation]]
 * [[Simulation not generating enough whitewater (foam/bubble/spray)|Scene-Troubleshooting#simulation-not-generating-enough-whitewater-foambubblespray]]
 * [[Whitewater particles are too large/small when rendered|Scene-Troubleshooting#whitewater-particles-are-too-largesmall-when-rendered]]
-* [[Whitewater particles are not rendered when viewport shading is set to Rendered|Scene-Troubleshooting#whitewater-particles-are-not-rendered-when-viewport-shading-is-set-to-rendered]]
 * [[Inflow will not fill up a tank when submerged|Scene-Troubleshooting#inflow-will-not-fill-up-a-tank-when-submerged]]
 * [[Small inflow not emitting fluid (low resolution simulation)|Scene-Troubleshooting#small-inflow-not-emitting-fluid-low-resolution-simulation]]
 * [[Mesh banding artifacts against curved obstacles|Scene-Troubleshooting#mesh-banding-artifacts-against-curved-obstacles]]
@@ -19,7 +19,6 @@ This document will detail common scene and simulation problems and how they can 
 * [[Volume Loss - Fluid amount shrinking while liquid is settling|Scene-Troubleshooting#volume-loss---fluid-amount-shrinking-while-liquid-is-settling]]
 * [[Difficulty achieving small scale fluid effects with small World Size|Scene-Troubleshooting#difficulty-achieving-small-scale-fluid-effects-with-small-world-size]]
 * [[Simulation meshes are not appearing in the viewport and/or render|Scene-Troubleshooting#simulation-meshes-are-not-appearing-in-the-viewport-andor-render]]
-* [[Render crashes or incorrect frame renders|Scene-Troubleshooting#render-crashes-or-incorrect-frame-renders]]
 * [[Simulation does not render with motion blur|Scene-Troubleshooting#simulation-does-not-render-with-motion-blur]]
 * [[Export to Alembic cache is not exporting animated meshes|Scene-Troubleshooting#export-to-alembic-cache-is-not-exporting-animated-meshes]]
 
@@ -34,6 +33,23 @@ See: [[Performance Notes and Tips > Simulation Optimization Tips|Performance-Not
 ### Low CPU usage
 
 Refer to this topic on CPU usage and performance information: [[Performance Notes and Tips > Performance FAQ|Performance-Notes-and-Tips#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal]]
+
+---
+
+### Render crashes or incorrect frame renders
+
+#### Symptoms
+
+- Crashes before or after a frame renders
+- Incorrect object transforms (location/rotation/scale)
+- Very large whitewater particles (icospheres)
+- Rendering artifacts, animation flickering, incorrect shading
+
+These issues can be caused by instability handling large meshes in the 3D viewport. At the moment the cause is understood to be a deep design issue in Blender. For complete render stability, rendering from the command line may be necessary as command line rendering is the most stable method of rendering in Blender. See this topic for more information: [[Why render from the command line?|Helper-Menu-Settings#why-render-from-the-command-line]]
+
+The FLIP Fluids sidebar menu contains helpful tools to [[automatically launch a command line render|Helper-Menu-Settings#command-line-tools]] with the press of a button:
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/2aeb8c45-9022-4414-ae44-7eea206a0b03)
 
 ---
 
@@ -89,17 +105,7 @@ If your object has animation more complex than keyframed location/rotation/scale
 
 ### Whitewater particles are too large/small when rendered
 
-Adjust the whitewater particle scale in the **[[Display Settings|Domain-Display-Settings#whitewater-object-settings]]**.
-
----
-
-### Whitewater particles are not rendered when viewport shading is set to _Rendered_
-
-Whitewater particles are rendered using instanced particle geometry and are not loaded in the 3D viewport by default to keep the viewport responsive. 
-
-Uncheck the _Hide particle in viewport_ setting in the **[[Domain > Display Settings > Whitewater Display Settings|Domain-Display-Settings#whitewater-object-settings]]** and reload the frame. This will make the particles visible in the 3D viewport.
-
-![image](https://user-images.githubusercontent.com/4285191/219497614-a1881ca0-cb0b-4812-8ac0-6ef4713495fb.png)
+Adjust the whitewater particle scale in the **[[Domain Display Settings|Domain-Display-Settings#whitewater-particle-display-settings]]**.
 
 ---
 
@@ -236,24 +242,6 @@ If there is no geometry generated when there should be, there may be issues unre
 If the above steps do not show issue and playback within the viewport is still not working as expected, this could indicate a problem contained within the Blender userdata. In this case, playback should be tested within a factory clean environment to help isolate the issue. This test involves temporarily renaming the Blender userdata folder. More information and a guide on this test can be found here [[Create a Clean Installation of Blender|Addon-Installation-Troubleshooting#create-a-clean-installation-of-blender]].
 
 If viewport playback is still not working correctly, this could indicate an unknown issue. If you are still experiencing issues, feel free to contact us at support@flipfluids.com for [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]].
-
-
----
-
-### Render crashes or incorrect frame renders
-
-#### Symptoms
-
-- Crashes before or after a frame renders
-- Incorrect object transforms (location/rotation/scale)
-- Very large whitewater particles (icospheres)
-- Rendering artifacts, animation flickering, incorrect shading
-
-These issues can be caused by instability handling large meshes in the 3D viewport. At the moment the cause is understood to be a deep design issue in Blender. For complete render stability, rendering from the command line may be necessary as command line rendering is the most stable method of rendering in Blender. See this topic for more information: [[Why render from the command line?|Helper-Menu-Settings#why-render-from-the-command-line]]
-
-The FLIP Fluids sidebar menu contains helpful tools to [[automatically launch a command line render|Helper-Menu-Settings#command-line-tools]] with the press of a button:
-
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/2aeb8c45-9022-4414-ae44-7eea206a0b03)
 
 ---
 
