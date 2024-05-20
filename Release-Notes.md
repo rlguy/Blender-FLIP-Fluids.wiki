@@ -1,5 +1,5 @@
 - **[Stable Releases](#stable-releases)**
-  * [version 1.8.0 (Mar 12 2024)](#version-180-may-21-2024)
+  * [version 1.8.0 (May 21 2024)](#version-180-may-21-2024)
   * [version 1.7.5 (Mar 12 2024)](#version-175-mar-12-2024)
   * [version 1.7.4 (Jan 22 2024)](#version-174-jan-22-2024)
   * [version 1.7.3 (Nov 24 2023)](#version-173-nov-24-2023)
