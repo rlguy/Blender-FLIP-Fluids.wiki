@@ -14,7 +14,7 @@ Video Guides: **[Part A: Mastering Foam](https://youtu.be/RLPPS_w8Bjo) | [Part B
     + [Particle Lifespan Settings](#particle-lifespan-settings)
     + [Domain Boundary Collisions](#domain-boundary-collisions)
   * [Obstacle Settings](#obstacle-settings)
-  * [Particle Display Settings](#particle-display-settings)
+  * [Whitewater Display and Render Settings](#whitewater-display-and-render-settings)
   * [Whitewater Geometry Attributes](#whitewater-geometry-attributes)
   * [Whitewater Rendering Tips](#whitewater-rendering-tips)
 
