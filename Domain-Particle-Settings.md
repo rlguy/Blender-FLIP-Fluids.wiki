@@ -55,9 +55,9 @@ This section contains settings to control the initial placement of fluid particl
 
 ## Fluid Particle Display and Render Settings
 
-By default, fluid particles are rendered as a Point Cloud object that is generated in a Geometry Nodes modifier. This section contains settings to adjust the particle scale and motion blur settings. More display settings such as final or preview mode, or display amounts can be found in the [[Domain > Display Settings > Fluid Particle Display Settings|Domain-Display-Settings#fluid-particle-display-settings]] panel. By default, the viewport display mode will be set to _Preview_ to reduce the amount of particles that are loaded into the viewport.
+Refer to [[Domain > Display > Fluid Particle Display and Render|Domain-Display-Settings#fluid-particle-display-and-render-settings]].
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/9c15a49d-4b1e-47ba-89b3-f90e0424a75c)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/8799d385-3fde-457b-b90e-37c431da472b)
 
 ## Fluid Particle Geometry Attributes
 
