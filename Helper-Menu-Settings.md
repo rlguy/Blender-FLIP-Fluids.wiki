@@ -478,6 +478,12 @@ On Linux, command line operators will launch a new terminal window and will star
 
 The _Render Frame_ operator requires the [```xdg-open```](https://linux.die.net/man/1/xdg-open) command to open frame renders in the default image program. This command may not always function correctly depending on distribution or system configuration. If this operation fails, the frame will still be available to be opened manually.
 
+#### Turbo Tools Addon Support
+
+If an installation of the [Turbo Tools Addon by 3d illusions](https://blendermarket.com/products/turbo-tools-v3---turbo-render-turbo-comp-temporal-stabilizer) is detected, an additional menu for launching a command line animation or frame render will be displayed. These operators will launch a render using the Turbo Tools render operators rather than the default Blender render operators. For more information on Turbo Tools command line rendering and for more options, refer to their [documentation](https://blendermarket.com/products/turbo-tools-v3---turbo-render-turbo-comp-temporal-stabilizer/docs).
+
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/95d76cc7-1161-4598-be49-73e8e6164306)
+
 ## Geometry Node Tools
 
 This section contains operations related to geometry nodes. These features require an installation of Blender 3.1 or later.
