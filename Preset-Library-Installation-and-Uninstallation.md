@@ -51,9 +51,9 @@ The FLIP Fluids Preset Library has now been installed into the Blender Asset Bro
 
 ![open_flip_fluids_preferences](https://user-images.githubusercontent.com/4285191/187743316-cd5bf0d0-cdd9-4ad6-afad-693dae6bf046.jpg)
 
-3. In the preferences menu, scroll down to the _**Mixbox Color Blending Plugin**_ options.
+3. In the preferences menu, select the _**Presets Installation**_ tab.
 
-![image](https://user-images.githubusercontent.com/4285191/203853232-84b840f4-ca3b-4eac-9a00-82c666f461c4.png)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/a1e71e3c-34ea-4560-9c4c-e5add0bca360)
 
 4. Select the _**Install Preset Library Zip File**_ option. This installation method is used if the preset library has not been installed into a another version of Blender already.
 
