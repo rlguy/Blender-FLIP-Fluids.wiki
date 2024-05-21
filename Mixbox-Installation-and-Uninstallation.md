@@ -49,13 +49,13 @@ The FLIP Fluids Mixbox plugin features have now been installed and can be used i
 
 ![open_flip_fluids_preferences](https://user-images.githubusercontent.com/4285191/187743316-cd5bf0d0-cdd9-4ad6-afad-693dae6bf046.jpg)
 
-3. In the preferences menu, scroll down to the _**Mixbox Color Blending Plugin**_ options and activate the _**Enable Developer Tools**_ option to enable the Mixbox plugin features.
+3. In the preferences menu, select the _**Mixbox Installation**_ tab and activate the _**Enable Developer Tools**_ option to enable the Mixbox plugin features.
 
-![mixbox_enable_developer_tools](https://user-images.githubusercontent.com/4285191/187743694-5108c746-76b8-4aa4-a2d0-6128b37b88c6.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/066d07ab-b99e-4f8d-82d1-2335a367f818)
 
 4. Click the _**Install Mixbox Plugin**_ operator.
 
-![install_mixbox_plugin_operator](https://user-images.githubusercontent.com/4285191/187744042-6a3d4018-3969-44e2-aacb-0db0744c15cc.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/7073eeb7-1524-4888-86d1-2305bc142e54)
 
 5. Select the downloaded ```Mixbox.plugin``` file and click _**Install Mixbox**_
 
@@ -63,11 +63,11 @@ The FLIP Fluids Mixbox plugin features have now been installed and can be used i
 
 6. The FLIP Fluids Mixbox plugin features have now been installed and a _Status: Installed_ message will be displayed.
 
-![mixbox_plugin_status_installed](https://user-images.githubusercontent.com/4285191/187744590-3d3d69da-813b-48ae-aad8-17071e582916.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/8777b868-0a11-4398-865f-cbc1750052d7)
 
 7. (Optional) The Mixbox plugin can be tested by expanding the _**Test Mixbox**_ submenu. This section lets you test and compare gradients between the Mixbox color blending and basic RGB color blending.
 
-![test_mixbox_expand](https://user-images.githubusercontent.com/4285191/187744923-7b2072d5-c3ec-4312-afbe-f4daa4880791.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/b94b6086-4b88-47ee-aa20-2112a4d80dca)
 
 The FLIP Fluids Mixbox plugin features have now been installed and can be used immediately. The downloaded Mixbox plugin file is no longer needed and you may delete or archive this file.
 
@@ -77,9 +77,9 @@ The Mixbox plugin and features can be uninstalled in the FLIP Fluids addon prefe
 
 1. Open the FLIP Fluids addon preferences menu.
     - Open the addon preferences by selecting **_Help > FLIP Fluids > FLIP Fluids Preferences_**.
-2. In the _**Mixbox Color Blending Plugin**_ options, click the _**Uninstall Mixbox Plugin**_ operator.
+2. In the _**Mixbox Installation**_ tab, click the _**Uninstall Mixbox Plugin**_ operator.
 
-![uninstall_mixbox_plugin](https://user-images.githubusercontent.com/4285191/187745825-19d42167-651e-4465-a272-af222502f9e8.jpg)
+![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/dc99c9f7-3c11-490e-90b6-19ae48f00c93)
 
 The FLIP Fluids Mixbox plugin has now been uninstalled and the Mixbox features have now been deactivated.
 
