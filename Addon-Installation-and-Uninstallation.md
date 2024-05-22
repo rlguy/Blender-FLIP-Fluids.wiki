@@ -177,6 +177,7 @@ Refer to the following instructions for how to update the FLIP Fluids addon to a
 2. Open or restart Blender.
 3. Uninstall the currently installed version of the FLIP Fluids addon and restart Blender (See [Uninstallation Instructions](#uninstallation-instructions)).
 5. Install the new version of the FLIP Fluids addon (See [Installation Instructions](#uninstallation-instructions)).
+6. Restart Blender to reload the updated addon scripts.
 
 The FLIP Fluids addon is in constant development and periodically receives updates to add new features, bug fixes, and compatibility support for newer versions of Blender. Newer versions of Blender often require changes in the FLIP Fluids addon for complete compatibility support. 
 
