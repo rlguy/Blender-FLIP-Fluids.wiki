@@ -40,7 +40,7 @@
 
 ### version 1.8.0 (May 21 2024)
 - FLIP Fluids 1.8.0 is an update to make whitewater point cloud rendering a default, as well as add improvements and bug fixes. 
-- Video Overview: https://discord.com/channels/1146591208181866610/1146591209205268564/1242261055871258695
+- Video Overview: https://youtu.be/18Hbx7SEUJY
 - Compatibility Notes:
     - FLIP Fluids 1.8.0 is officially supported in Blender 3.1 to Blender 4.1.
     - Blender 4.2: At this moment, Blender 4.2 Alpha contains known issues that may cause the addon not to be fully functional in this version and may break Blend files saved in this version ([Blender 4.2 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/634)).
