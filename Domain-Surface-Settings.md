@@ -19,6 +19,8 @@ All parameters in this panel must be set **before** baking for changes in the si
 
 This section contains settings to control the mesh generation quality.
 
+[Video: Comparing Surface Mesh Subdivisions](https://youtu.be/OOJw7FbaOhk)
+
 ![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/ff7bcffc-f239-47f6-8a50-4644156989fd)
 
 <table>
