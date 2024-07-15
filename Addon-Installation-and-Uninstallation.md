@@ -9,8 +9,8 @@
     + [Installation Error Messages](#installation-error-messages)
     + [Contact Us](#contact-us)
 - [Uninstallation Instructions](#uninstallation-instructions)
-  * [Quick Uninstallation Instructions](#quick-uninstallation-instructions)
-  * [Detailed Uninstallation Instructions](#detailed-uninstallation-instructions)
+  * [Uninstalling Extension Addons](#uninstalling-extension-addons)
+  * [Uninstalling Legacy Addons](#uninstalling-legacy-addons)
 - [Updating the FLIP Fluids Addon](#updating-the-flip-fluids-addon)
 
 # Installation Instructions
