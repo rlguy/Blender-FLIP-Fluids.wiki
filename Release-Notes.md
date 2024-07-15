@@ -44,7 +44,7 @@
 - Compatibility Notes:
     - FLIP Fluids 1.8.1 is officially supported in Blender 3.1 to Blender 4.2.
     - **Blender 4.2 Installation:** Changes have been made to the addon format and installation process in Blender 4.2+ due to the new extensions platform. It is very important to uninstall any previous versions of the FLIP Fluids addon from Blender 4.2 before installing this new version. [Updated addon installation/uninstallation guide can be found here](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-and-Uninstallation).
-    - Blender 4.3: At this moment there are no known compatibility issues specific to Blender 4.3 Alpha, but this could change as Blender 4.3 develops. ([Blender 4.2 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/639)).
+    - Blender 4.3: At this moment there are no known compatibility issues specific to Blender 4.3 Alpha, but this could change as Blender 4.3 develops. ([Blender 4.3 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/639)).
 - **Full release notes coming soon!**
 
 ### version 1.8.0 (May 21 2024)
