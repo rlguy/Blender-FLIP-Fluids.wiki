@@ -13,7 +13,6 @@ This documentation topic will detail the settings, info, and links in the FLIP F
   * [Experimental and Extra Features](#experimental-and-extra-features)
     + [Developer Tools](#developer-tools)
     + [Engine Mode](#engine-mode)
-    + [Allow Addon Directory Renaming](#allow-addon-directory-renaming)
     + [Save Blender Installation and Simulation Info to Blend File](#save-blender-installation-and-simulation-info-to-blend-file)
     + [Technical Support Tools](#technical-support-tools)
   * [Warnings and Errors](#warnings-and-errors)
@@ -199,6 +198,7 @@ Our FLIP Fluids simulation engine is incredibly stable and simulation crashes un
   </tr>
 </table>
 
+<!--
 ### Allow Addon Directory Renaming
 
 - Enables functionality to rename the addon folder from the default ```flip_fluids_addon``` name in the Blender addons directory.
@@ -214,6 +214,8 @@ Our FLIP Fluids simulation engine is incredibly stable and simulation crashes un
     <td align="left"  width="600px"><sub>Enable to allow renaming of the default FLIP Fluids addon folder name.</sub></td>
   </tr>
 </table>
+
+-->
 
 ### Save Blender Installation and Simulation Info to Blend File
 
