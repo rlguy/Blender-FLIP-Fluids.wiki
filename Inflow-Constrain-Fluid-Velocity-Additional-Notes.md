@@ -2,6 +2,12 @@ This document details additional notes and applications for the Inflow object [[
 
 ![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/60db17fe-fac4-4383-9792-90d7acf4d705)
 
+- [What does this setting do?](#what-does-this-setting-do)
+- [What are the applications of enabling this setting?](#what-are-the-applications-of-enabling-this-setting)
+  * [Slowing Inflow Fluid Emission](#slowing-inflow-fluid-emission)
+  * [Pushing Around Fluid When Submerged](#pushing-around-fluid-when-submerged)
+  * [Creating a Submerged Pipe That Fills a Tank](#creating-a-submerged-pipe-that-fills-a-tank)
+
 ## What does this setting do?
 
 By default (when this option is disabled), an inflow object works by filling empty space with fluid. After the fluid is spawned, the simulation immediately takes control of the fluid and drops the fluid according to the force of gravity.
