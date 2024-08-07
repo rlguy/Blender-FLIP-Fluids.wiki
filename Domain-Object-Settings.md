@@ -6,7 +6,7 @@ Need help with how to create a FLIP Fluid Domain? Take a look at our getting sta
 - [Domain Settings Panels](#domain-settings-panels)
 - [Cache Meshes](#cache-meshes)
 - [Notes and Tips](#notes-and-tips)
-  * [I am new to FLIP Fluids or fluid simulation, how do I start learning what all of these settings do?](#i-am-new-to-flip-fluids-or-fluid-simulation--how-do-i-start-learning-what-all-of-these-settings-do)
+  * [I am new to FLIP Fluids or fluid simulation, how do I start learning what all of these settings do?](#i-am-new-to-the-flip-fluids-addon-or-fluid-simulation-how-do-i-start-learning-what-all-of-these-settings-do)
     + [But there are so many domain settings! Which ones should I use?](#but-there-are-so-many-domain-settings-which-ones-should-i-use)
     + [What settings need to be set before baking?](#what-settings-need-to-be-set-before-baking)
   * [How large should I make my domain object?](#how-large-should-i-make-my-domain-object)
