@@ -5,8 +5,8 @@ Exporting to the Alembic (.abc) cache can be useful for archiving simulation dat
 - [Important Notes and Known Issues](#important-notes-and-known-issues)
 - [Alembic export for use in other software](#alembic-export-for-use-in-other-software)
 - [Rendering Alembic Whitewater](#rendering-alembic-whitewater)
-  * [Rendering Using Instancing](#rendering-using-instancing)
   * [Rendering Using Point Clouds](#rendering-using-point-clouds)
+  * [Rendering Using Instancing](#rendering-using-instancing)
 
 ## How to export to Alembic: Automatic Method
 
@@ -49,16 +49,6 @@ If you would like to test Alembic export using the FLIP Fluids addon in your wor
 
 The whitewater Alembic meshes are vertex-only meshes where each vertex represents the location of a particle. When rendering a FLIP Fluids simulation, the addon will automatically set up whitewater rendering. An important note for rendering the Alembic whitewater meshes is that you will need to set up particle rendering manually since the addon does not have control over these objects.
 
-### Rendering Using Instancing
-
-This particle rendering method uses instancing to place icospheres (or another object) over the mesh vertices.
-
-Blender Documentation for how to instance particles over an object vertices can be found here: https://docs.blender.org/manual/en/latest/scene_layout/object/properties/instancing/verts.html
-
-Basic instancing setup:
-
-![image](https://user-images.githubusercontent.com/4285191/216836808-f6d30b4c-eb4e-4540-a222-3a6bd1630a1b.png)
-
 ### Rendering Using Point Clouds
 
 In Blender 3.1 or later, vertex meshes can be converted to a new Point Cloud object type as an alternative to instancing. Rending point clouds greatly improves render efficiency in both render time and resource requirements compared to instancing, and also improves render stability. This will allow you to render a much larger amount of whitewater particles that requires less time to render and less memory requirements compared to instancing. Another benefit of Point Clouds is that the viewport can remain responsive when there are a large number of particles.
@@ -68,3 +58,13 @@ See the [[Domain Attributes > Whitewater Point Clouds|Domain-Attributes-and-Data
 Basic point cloud setup:
 
 ![image](https://user-images.githubusercontent.com/4285191/216837147-28d15b59-217b-44c2-9737-89420b87e27d.png)
+
+### Rendering Using Instancing
+
+This particle rendering method uses instancing to place icospheres (or another object) over the mesh vertices.
+
+Blender Documentation for how to instance particles over an object vertices can be found here: https://docs.blender.org/manual/en/latest/scene_layout/object/properties/instancing/verts.html
+
+Basic instancing setup:
+
+![image](https://user-images.githubusercontent.com/4285191/216836808-f6d30b4c-eb4e-4540-a222-3a6bd1630a1b.png)
