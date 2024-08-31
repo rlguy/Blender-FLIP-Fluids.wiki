@@ -34,6 +34,7 @@ The Mixbox color blending features require FLIP Fluids version 1.5.0 or later an
 The following steps are brief instructions for how to install the FLIP Fluids Mixbox plugin. For detailed instructions with screenshots, see the [Detailed Installation Instructions](#detailed-installation-instructions) below.
 
 1. Download the ```Mixbox.plugin``` file from the FLIP Fluids addon product downloads.
+    - Note: If the file downloads as ```Mixbox.zip```, rename the file to ```Mixbox.plugin```.
 2. Open the FLIP Fluids addon preferences menu.
 3. Activate the _**Enable Developer Tools**_ option to enable the Mixbox plugin features.
 4. Click the _**Install Mixbox Plugin**_ operator and select the ```Mixbox.plugin``` file.
@@ -44,6 +45,7 @@ The FLIP Fluids Mixbox plugin features have now been installed and can be used i
 
 1. Download the ```Mixbox.plugin``` file from the FLIP Fluids addon product downloads.
     - [[How do I download the FLIP Fluids addon product files?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
+    - Note: If the file downloads as ```Mixbox.zip```, rename the file to ```Mixbox.plugin```.
 2. Open the FLIP Fluids addon preferences menu.
     - Open the addon preferences by selecting **_Help > FLIP Fluids > FLIP Fluids Preferences_**.
 
