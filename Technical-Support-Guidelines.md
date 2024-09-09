@@ -29,8 +29,8 @@ This section will detail our current support/business hours, and support status.
 
 | |  |
 | ------------- | ------------- |
-| **Support Status** | Moving offices until Sept 9th |
-| **Response Time** | Within 3 Business Days |
+| **Support Status** | Normal |
+| **Response Time** | Within 1 Business Day |
 
 ## Reporting Bugs and Issues
 
