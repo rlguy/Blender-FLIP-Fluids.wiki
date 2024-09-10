@@ -20,7 +20,7 @@ If you want to try out the addon to see if it's right for you, install our [[Fre
 
 ## Scale and Time Limitations
 
-**Physical scale:** The FLIP Fluids simulator is designed for small- to mid-scale fluid effects. It is designed for physical scales ranging from a glass of water to large sections of a beach. The simulator is not designed for micro-scale phenomena such as accurately simulating the interaction between individual droplets of liquid. It is also not designed for larger scale simulations such as river networks, or entire seas and oceans.
+**Physical scale:** The FLIP Fluids simulator is designed for small- to large-scale fluid effects. It is designed for physical scales ranging from a glass of water to large sections of a beach. The simulator is not designed for micro-scale phenomena such as accurately simulating the interaction between individual droplets of liquid. It is also not designed for very large scale simulations such as river networks, or entire seas and oceans.
 
 Tip: If your effect involves a small area of dynamic liquid within a large ocean, you will likely need to resort to visual effects tricks. Rather than simulating the entire section of ocean, you will want to simulate smaller local fluid simulation effects and composite into larger ocean footage or blend with a larger ocean plane generated with the [Blender Ocean Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/simulate/ocean.html).
 
