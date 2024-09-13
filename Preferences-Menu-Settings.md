@@ -141,7 +141,7 @@ Preferences related to the FLIP Fluids sidebar [[Command Line Tools|Helper-Menu-
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Play alarm after simulation finishes</sub></b></td>
-    <td align="left"  width="600px"><sub>Play an alarm sound when the simulation baking process completes. The alarm will sound on both a successful bake as well as a bake where an error is encountered. This feature may not work correctly if a Blender crash is encountered.</sub></td>
+    <td align="left"  width="600px"><sub>Play an alarm sound when the simulation baking process completes. The alarm will sound on both a successful bake as well as a bake where an error is encountered. This feature may not work correctly if a Blender crash is encountered. The alarm may not sound when running a command line bake depending on OS version and/or Blender version.</sub></td>
   </tr>
     <tr>
     <td align="right" width="200"><b><sub>Test Alarm (operator)</sub></b></td>
