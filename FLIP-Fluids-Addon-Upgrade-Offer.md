@@ -14,10 +14,10 @@ See below for details.
 
 To receive a discount code for 50% off for the FLIP Fluids addon:
 
-1. Create, or login to your Blender Market account: https://blendermarket.com/sign_up
-2. Send us a message through the Blender Market messaging system: https://blendermarket.com/products/flipfluids
-    * In the subject, write **Humble Bundle Upgrade**
-    * In the message, include an attachment or screenshot of your **Blender Market Best of 2024 Humble Bundle receipt**. You may block out any personal information.
+1. Login to your Blender Market account: https://blendermarket.com/login
+2. Send us a message through the Blender Market messaging system on the product page: https://blendermarket.com/products/flipfluids
+    * In the message, mention **Humble Bundle Upgrade** and include an attachment or screenshot of your **Blender Market Best of 2024 Humble Bundle receipt**. You may block out any personal information.
+    * ![image](https://github.com/user-attachments/assets/ba796aa0-0f3c-4a1e-96df-94508e4909d3)
 3. We will get back to you shortly with a 50% off discount code for the FLIP Fluids addon.
 
 This offer expires on April 15th, 2025.
