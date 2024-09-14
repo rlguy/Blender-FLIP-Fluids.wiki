@@ -36,7 +36,7 @@ See the [Official Marketplaces FAQ](https://github.com/rlguy/Blender-FLIP-Fluids
 
 ### Are future version updates free?
 
-Yes! All future version updates for the product are provided at no extra cost.
+Yes! All future version updates for the product are provided at no extra cost when purchased through any of the [supported marketplace platforms](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon) ([Blender Market](https://blendermarket.com/products/flipfluids), [Gumroad](https://flipfluids.gumroad.com/l/flipfluids), [FlippedNormals](https://flippednormals.com/product/the-flip-fluids-addon-for-blender-16173?dst=4DxRZXXT)).
 
 ***
 
