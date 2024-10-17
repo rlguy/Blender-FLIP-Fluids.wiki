@@ -1,4 +1,5 @@
 - **[Stable Releases](#stable-releases)**
+  * [version 1.8.2 (Oct 18 2024)](#version-182-oct-18-2024)
   * [version 1.8.1 (Jul 16 2024)](#version-181-jul-16-2024)
   * [version 1.8.0 (May 21 2024)](#version-180-may-21-2024)
   * [version 1.7.5 (Mar 12 2024)](#version-175-mar-12-2024)
@@ -38,6 +39,10 @@
 
 
 ## Stable Releases
+
+### version 1.8.2 (Oct 18 2024)
+- FLIP Fluids 1.8.2 is a small maintenance update to add bug fixes and support for Blender 4.3.
+- **Full release notes coming soon!** 
 
 ### version 1.8.1 (Jul 16 2024)
 - FLIP Fluids 1.8.1 is an update to add support for Blender 4.2 and the new addon extension system. 
