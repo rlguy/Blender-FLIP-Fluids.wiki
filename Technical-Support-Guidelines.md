@@ -29,8 +29,8 @@ This section will detail our current support/business hours, and support status.
 
 | |  |
 | ------------- | ------------- |
-| **Support Status** | Development break for Blender Conference 2024. Regular support will resume on Oct 28th. |
-| **Response Time** | Within 4 Business Days |
+| **Support Status** | Normal |
+| **Response Time** | Within 1 Business Day |
 
 ## Reporting Bugs and Issues
 
