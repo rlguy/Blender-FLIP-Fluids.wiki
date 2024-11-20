@@ -24,13 +24,13 @@ This section will detail our current support/business hours, and support status.
 
 |  |  |
 | ------------- | ------------- |
-| **Holidays 2023:** | Jan 1, 2, 20, Feb 6, 20, Mar 10, Apr 3, 7, 10, May 1, 22, Jun 5, Jul 3, 28, Aug 4, 7, Sep 7, 8, Oct 2, 9, Nov 6, 12, Dec 4, 25, 26 |
 | **Holidays 2024:** | Jan 1, 2, Feb 19, Mar 4, 29, Apr 1, May 6, 17, Jun 3, 21, Jul 1, Aug 5, Sep 2, 30, Oct 7, 14, Nov 4, 11, Dec 2, 24, 25, 26, 31|
+| **Holidays 2025:** | Jan 1, 2, 3, Feb 3, 17, Mar 3, Apr 7, 18, 21, May 5, 19, Jun 2, Jul 1, 7, Aug 1, 4, Sep 1, 30, Oct 6, 13, Nov 3, 11, Dec 1, 24, 25, 26, 31 |
 
 | |  |
 | ------------- | ------------- |
-| **Support Status** | Out of the Office |
-| **Response Time** | Within 3 Business Days |
+| **Support Status** | Normal |
+| **Response Time** | Within 1 Business Day |
 
 ## Reporting Bugs and Issues
 
