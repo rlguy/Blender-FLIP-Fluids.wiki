@@ -27,7 +27,7 @@ Paraphrased from this [Twitter thread](https://twitter.com/MasonBlender/status/1
 >
 > Since release, funding through market sales has allowed us continue development full time for the last 20 months. It's these thousands of hours of continued development that has furthered the usability, optimization, stability, and expanded features.
 >
-> Usability: A large focus of our development is in usability and workflow features. Providing tools to help artists create simulation effects quickly and painlessly. Recently we have re-designed our product page to better highlight our usability features: https://blendermarket.com/products/flipfluids
+> Usability: A large focus of our development is in usability and workflow features. Providing tools to help artists create simulation effects quickly and painlessly. Recently we have re-designed our product page to better highlight our usability features: [https://blendermarket.com/products/flipfluids](https://blendermarket.com/products/flipfluids?ref=2685)
 >
 > Stability: Our fluid engine rarely ever crashes during simulation. Our beta testers really stressed our engine, putting it into situations we had never expected. Stability has been mentioned frequently as something that helps our users to run complex and long running simulations.
 >
