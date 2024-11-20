@@ -6,7 +6,7 @@ This version of the FLIP Fluids addon included in the [Blender Market Best of 20
 
 This edition of the addon can be used indefinitely and is officially supported in Blender 3.1 to Blender 4.2.
 
-To gain access to lifetime updates and dedicated support, consider purchasing a copy of the [FLIP Fluids addon on the Blender Market](https://blendermarket.com/products/flipfluids). For a limited time only, this offer is available at a special price.
+To gain access to lifetime updates and dedicated support, consider purchasing a copy of the [FLIP Fluids addon on the Blender Market](https://blendermarket.com/products/flipfluids?ref=2685). For a limited time only, this offer is available at a special price.
 
 See below for details.
 
