@@ -4,9 +4,9 @@ This page will detail the official marketplaces that sell the **FLIP Fluids addo
 
 The FLIP Fluids addon is available on the following Marketplaces:
 
-- **Blender Market:** https://blendermarket.com/products/flipfluids
+- **Blender Market:** [https://blendermarket.com/products/flipfluids](https://blendermarket.com/products/flipfluids?ref=2685)
 - **Gumroad:** https://flipfluids.gumroad.com/l/flipfluids
-- **FlippedNormals:** https://flippednormals.com/product/the-flip-fluids-addon-for-blender-16173?dst=4DxRZXXT
+- **FlippedNormals:** [https://flippednormals.com/product/the-flip-fluids-addon-for-blender-16173](https://flippednormals.com/product/the-flip-fluids-addon-for-blender-16173?dst=4DxRZXXT)
 
 ## Frequently Asked Questions
 
@@ -30,7 +30,9 @@ The base price of the FLIP Fluids addon across all marketplaces is $76 USD. Mark
 
 There may be marketplace events where the addon is available at a discount sale price for a limited time.
 
-**Current Sales:** _There are no sales running at this time_.
+**Current Sales: Black Friday Sales 2024** 
+- [30% off on The Blender Market](https://blendermarket.com/products/flipfluids?ref=2685) November 29th - December 3rd.
+- [30% off on FlippedNormals](https://flippednormals.com/product/the-flip-fluids-addon-for-blender-16173?dst=4DxRZXXT) during November 25th - December 6th.
 
 <!--
 **Current Sales:** _There are no sales running at this time_.
