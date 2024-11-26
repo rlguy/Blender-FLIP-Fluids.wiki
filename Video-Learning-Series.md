@@ -114,9 +114,13 @@ A collection of video resources created by the FLIP Fluids addon community!
 <td>In this Two Minute Papers episode, Károly Zsolnai-Fehér covers the paper for the whitewater simulation method that is implemented within the FLIP Fluids addon: <a href="https://cg.informatik.uni-freiburg.de/publications/2012_CGI_sprayFoamBubbles.pdf">Unified Spray, Foam and Bubbles for Particle-Based Fluids</a> by Markus Ihmsen, Nadir Akinci, Gizem Akinci, Matthias Teschner.</td>
 </tr>
 <tr>
-<td width="45%"><a href="https://youtu.be/TwJiGmCfaV4?si"><b>Blender Cinematic - How to blend FLIP simulation onto Ocean</b></a></td>
+<td width="45%"><a href="https://youtu.be/TwJiGmCfaV4"><b>Blender Cinematic - How to blend FLIP simulation onto Ocean</b></a></td>
 <td>A workflow using Blender, the FLIP Fluids addon, and DaVinci Resolve to seamlessly blend a FLIP sim into the ocean. Created by 
 Blender Cinematic (fxartist_b3d).</td>
+</tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/GlzgVeEDSHM"><b>Raffo VFX - How I Made a Godzilla VFX scene in Blender</b></a></td>
+<td>Raffo VFX provides an overview for how they blended a swimming Godzilla simulation into video footage of the Seine river. For a full guide, check out <a href="https://www.patreon.com/RaffoVFX">Raffo VFX on Patreon</a>.</td>
 </tr>
 <tr>
 <td width="45%"><a href="https://youtu.be/KysGI1HRWCE"><b>Morten Lu - FLIP Fluids Tutorial</b></a></td>
