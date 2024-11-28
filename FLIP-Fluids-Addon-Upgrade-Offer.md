@@ -1,6 +1,6 @@
 # FLIP Fluids Humble Bundle Edition
 
-Thank you for using the FLIP Fluids Humble Bundle Edition!
+Thank you for purchasing and using the FLIP Fluids Humble Bundle Edition!
 
 This version of the FLIP Fluids addon included in the [Blender Market Best of 2024 Software Bundle](https://www.humblebundle.com/software/blender-market-best-2024-software) is a snapshot of the addon in its current development state at the time of the Humble Bundle release and does not include lifetime updates or personalized dedicated support.
 
@@ -23,6 +23,9 @@ To receive a discount code for 50% off for the FLIP Fluids addon:
 This offer expires on April 15th, 2025.
 
 ## Frequently Asked Questions
+
+**Q: What do I need to receive this offer?**  
+A: You will have needed to have purchased the [Blender Market Best of 2024 Software Bundle](https://www.humblebundle.com/software/blender-market-best-2024-software) offered between September 13, 2024 to October 18, 2024. You will also need a screenshot of your Humble Bundle receipt. The Humble Bundle receipt will have been sent to your email after purchase with the subject "Your Humble Bundle receipt".
 
 **Q: When should I receive a response with a discount code?**  
 A: We will get back to you as soon as we can. See our [[current response time and status here|Technical-Support-Guidelines#support-and-development-hours]].
