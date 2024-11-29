@@ -4,7 +4,7 @@ Thank you for purchasing and using the FLIP Fluids Humble Bundle Edition!
 
 This version of the FLIP Fluids addon included in the [Blender Market Best of 2024 Software Bundle](https://www.humblebundle.com/software/blender-market-best-2024-software) is a snapshot of the addon in its current development state at the time of the Humble Bundle release and does not include lifetime updates or personalized dedicated support.
 
-This edition of the addon can be used indefinitely and is officially supported in Blender 3.1 to Blender 4.2.
+This edition of the addon can be used indefinitely and is officially supported in Blender 3.1 to Blender 4.3.
 
 To gain access to lifetime updates and dedicated support, consider purchasing a copy of the [FLIP Fluids addon on the Blender Market](https://blendermarket.com/products/flipfluids?ref=2685). For a limited time only, this offer is available at a special price.
 
