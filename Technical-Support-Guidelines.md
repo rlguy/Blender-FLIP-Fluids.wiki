@@ -29,8 +29,8 @@ This section will detail our current support/business hours, and support status.
 
 | |  |
 | ------------- | ------------- |
-| **Support Status** | Winter Holidays |
-| **Response Time** | Within 2 Business Days |
+| **Support Status** | Normal |
+| **Response Time** | 1 Business Day |
 
 ## Reporting Bugs and Issues
 
