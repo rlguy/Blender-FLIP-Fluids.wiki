@@ -642,7 +642,7 @@ Controls how the simulation animation is played back in the viewport or render.
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Frame Offset</sub></b></td>
-    <td align="left"  width="600px"><sub>Frame offset for simulation playback. For example, setting this value to -10 will shift the simulation playback backwards by 10 frames.</sub></td>
+    <td align="left"  width="600px"><sub>Frame offset for simulation playback. For example, setting this value to -10 will shift the simulation playback backwards in the timeline by 10 frames. Setting this value to +10 will shift the simulation playback forwards in the timeline by 10 frames.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Current Simulation Frame (info)</sub></b></td>
