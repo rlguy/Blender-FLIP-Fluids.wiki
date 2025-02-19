@@ -42,12 +42,19 @@ After installing the FLIP Fluids addon through Blender, you may want to verify t
 
 ### Finding Your Blender Addons Directory
 
-First, locate your Blender addons directory depending on your operating system:
-- **Windows:** ```C:\Users\username\AppData\Roaming\Blender Foundation\Blender\2.90\scripts\addons```
-- **MacOS:** ```/Users/username/Library/Application Support/Blender/2.90/scripts/addons```
-- **Linux:** ```/home/username/.config/blender/2.90/scripts/addons```
+First, locate your Blender addons directory depending on your operating system and Blender version:
 
-Replace ```username``` with your username and replace ```2.90``` with the Blender version that you are using.
+**Blender 4.2 and later**
+- **Windows:** ```C:\Users\username\AppData\Roaming\Blender Foundation\Blender\4.2\extensions/user_default```
+- **MacOS:** ```/Users/username/Library/Application Support/Blender/4.2/extensions/user_default```
+- **Linux:** ```/home/username/.config/blender/4.2/extensions/user_default```
+
+**Blender 4.1 and earlier**
+- **Windows:** ```C:\Users\username\AppData\Roaming\Blender Foundation\Blender\4.1\scripts\addons```
+- **MacOS:** ```/Users/username/Library/Application Support/Blender/4.1/scripts/addons```
+- **Linux:** ```/home/username/.config/blender/4.1/scripts/addons```
+
+Replace ```username``` with your username and replace ```4.2``` or ```4.1``` with the Blender version that you are using.
 
 ### Now, let's verify that the structure of the addon installation is correct:
 
