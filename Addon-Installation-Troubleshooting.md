@@ -45,7 +45,7 @@ After installing the FLIP Fluids addon through Blender, you may want to verify t
 First, locate your Blender addons directory depending on your operating system and Blender version:
 
 **Blender 4.2 and later**
-- **Windows:** ```C:\Users\username\AppData\Roaming\Blender Foundation\Blender\4.2\extensions/user_default```
+- **Windows:** ```C:\Users\username\AppData\Roaming\Blender Foundation\Blender\4.2\extensions\user_default```
 - **MacOS:** ```/Users/username/Library/Application Support/Blender/4.2/extensions/user_default```
 - **Linux:** ```/home/username/.config/blender/4.2/extensions/user_default```
 
