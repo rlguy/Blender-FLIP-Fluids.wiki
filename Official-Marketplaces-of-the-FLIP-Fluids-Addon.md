@@ -30,8 +30,7 @@ The base price of the FLIP Fluids addon across all marketplaces is $76 USD. Mark
 
 There may be marketplace events where the addon is available at a discount sale price for a limited time.
 
-**Current Sales: Blender Market Winter Sale 2025** 
-- [25% off on The Blender Market](https://blendermarket.com/products/flipfluids?ref=2685) during February 25th - March 3rd.
+**Current Sales:** _There are no sales running at this time_.
 
 <!--
 **Current Sales:** _There are no sales running at this time_.
