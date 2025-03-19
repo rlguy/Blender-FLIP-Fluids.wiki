@@ -30,7 +30,7 @@ This section will detail our current support/business hours, and support status.
 | |  |
 | ------------- | ------------- |
 | **Support Status** | Normal |
-| **Response Time** | 3 Business Days - Unexpectedly out of the office |
+| **Response Time** | 1 Business Day |
 
 ## Reporting Bugs and Issues
 
