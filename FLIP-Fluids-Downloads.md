@@ -28,6 +28,6 @@ This document will detail the current FLIP Fluids product downloads available on
   </tr>
 <tr>
     <td><sub><b>Example_Scenes_(unzip)_(26_nov_2024).zip</b></sub></td>
-    <td><sub><a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions">Example Scenes</a> for Blender 3.1 and later.</sub></td>
+    <td><sub><a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Example-Scene-Descriptions">Example Scenes</a> for Blender 3.6 and later.</sub></td>
   </tr>
 <table>
