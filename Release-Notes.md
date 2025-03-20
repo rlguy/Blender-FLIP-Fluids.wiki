@@ -1,4 +1,5 @@
 - **[Stable Releases](#stable-releases)**
+  * [version 1.8.3 (Mar 21 2025)](#version-183-mar-21-2025)
   * [version 1.8.2 (Oct 18 2024)](#version-182-oct-18-2024)
   * [version 1.8.1 (Jul 16 2024)](#version-181-jul-16-2024)
   * [version 1.8.0 (May 21 2024)](#version-180-may-21-2024)
@@ -39,6 +40,12 @@
 
 
 ## Stable Releases
+
+### version 1.8.3 (Mar 21 2025)
+- FLIP Fluids 1.8.3 includes a compositing tools feature set, bug fixes, stability improvements, and official compatibility support for Blender 4.4.
+- Compatibility Notes:
+    - FLIP Fluids 1.8.3 is officially supported in Blender 3.6 to Blender 4.4.
+- **Full release notes coming soon!**
 
 ### version 1.8.2 (Oct 18 2024)
 - FLIP Fluids 1.8.2 is a small maintenance and stability update to add bug fixes and official compatibility support for Blender 4.3, set to release on November 12, 2024.
