@@ -117,8 +117,6 @@ The choice meshing offset mode will affect how the fluid-solid interface appears
 
 This submenu contains options to enable exporting simulation attributes for the surface mesh vertices. After baking, these attributes can then be accessed in a shader, in a geometry node network, or in other areas of Blender. Refer to the [[Attributes and Data|Domain-Attributes-and-Data-Settings]] documentation for more information.
 
-These features are currently affected by a bug in Blender and are hidden by default. Unhide this feature by enabling the _Developer Tools_ option in the addon preferences. See the [[Preferences > Developer Tools documentation|Preferences-Menu-Settings#developer-tools]] for more information on how to enable this feature, the features affected by this bug, and how to work around this issue.
-
 ![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/c9ff8ea0-6313-4818-97c5-fb2bd77d1da2)
 
 ## Mesh Smoothing
