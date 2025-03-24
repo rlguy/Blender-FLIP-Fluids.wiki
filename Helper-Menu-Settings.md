@@ -325,21 +325,21 @@ This issue can be highly dependent on the system. Some artists will experience t
 
 ---
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/88bd7db7-c73d-4f66-82ce-0cb616ebdc47)
+![image](https://github.com/user-attachments/assets/0062c352-4dc3-441a-9527-94bbb2e92295)
 
 ### Command Line Bake
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/c4f26dd3-d854-4ffb-a56e-3f44e0395ece)
+![image](https://github.com/user-attachments/assets/c484c9cf-d48a-4168-b42e-7b89c9d1a053)
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Launch Bake</sub></b></td>
-    <td align="left"  width="600px"><sub>Automatically launch a new command line window and start baking the simulation. You will need to save your .blend file before running this operator. Any unsaved changes will not take effect in the command line bake. After launching the baking task, you may close Blender and the bake will keep running. If you want to view your simulation progress, you can open your scene and scrub through the timeline as you normally would.<br>
+    <td align="left"  width="600px"><sub>Automatically launch a new command line window and start baking the simulation. After launching the baking task, you may close Blender and the bake will keep running. If you want to view your simulation progress, you can open your scene and scrub through the timeline as you normally would.<br>
 <b><i>Notes:</i></b> Depending on system security settings, this automatic command line baking feature may be considered a security risk and may not start. If this is the case, see the documentation below on copying the baking command and starting the command line bake manually.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Copy Bake Command</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to copy the command line baking command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the baking task. You will need to save your .blend file before running this command.</sub></td>
+    <td align="left"  width="600px"><sub>Click to copy the command line baking command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the baking task.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Bake and Render</sub></b></td>
@@ -349,48 +349,55 @@ This issue can be highly dependent on the system. Some artists will experience t
     <td align="right" width="200"><b><sub>Bake and Render Mode</sub></b></td>
     <td align="left"  width="600px"><sub>How to bake and render the simulation<br>
 <b>Render After Bake</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Start a command line animation render after the command line bake process is completed. This option also offers a selection between a normal command line render or to launch a frame by frame batch file render.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Start a command line animation render after the command line bake process is completed. The method of rendering will follow <i>Command Line Render Animation</i> settings.<br>
 <b>Render During Bake</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Start command line rendering the simulation as frames are completed while baking. This mode will require more system memory. Tip: When starting or resuming the command line process, the render will begin from the first frame by default. If you want to skip already rendered frames, disable the <i>Blender Output Properties > Output > Overwrite</i> setting.</sub></td>
+&nbsp;&nbsp;&nbsp;&nbsp;Start command line rendering the simulation as frames are completed while baking. This mode will require more system memory.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Render Instances</sub></b></td>
-    <td align="left"  width="600px"><sub>Maximum number of render instances to run simultaneously. This number is how many frames are allowed to be rendered at the same time. More render instances maximizes system resource usage if the simulation is running faster than the render, but will require more RAM and also GPU VRAM if rendering on the GPU. Only available in <i>Render After Bake</i> mode.</sub></td>
+    <td align="left"  width="600px"><sub>Maximum number of render instances to run simultaneously. This number is how many frames are allowed to be rendered at the same time. More render instances maximizes system resource usage if the simulation is running faster than the render, but will require more RAM and also GPU VRAM if rendering on the GPU. Only available in <i>Render During Bake</i> mode.</sub></td>
   </tr>
 <tr>
-    <td align="right" width="200"><b><sub>Continue render from last rendered frame</sub></b></td>
-    <td align="left"  width="600px"><sub>If enabled, already rendered frames will not be overwritten and the render will begin after the last rendered frame and any already rendered frames will be skipped. If disabled, frames will be overwritten and rendering will begin from the first frame. Only available in <i>Render After Bake</i> mode.</sub></td>
+    <td align="right" width="200"><b><sub>Skip rendered frames</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, already rendered frames will be skipped. If disabled, frames will be overwritten and rendering will begin from the first frame. Only available in <i>Render During Bake</i> mode.</sub></td>
   </tr>
 </table>
 
 ### Command Line Animation Render
 
-![image](https://user-images.githubusercontent.com/4285191/188994840-8a2008d1-c5f2-414c-9197-7b6878646261.png)
+![image](https://github.com/user-attachments/assets/beca7edd-0ace-492b-ac7c-bdfede8ea073)
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Launch Render</sub></b></td>
-    <td align="left"  width="600px"><sub>Automatically launch a new command line window and start rendering the scene. You will need to save your .blend file before running this operator. Any unsaved changes will not take effect in the command line render. After launching the render, you may close Blender and the render will keep running.<br>
+    <td align="left"  width="600px"><sub>Automatically launch a new command line window and start rendering the scene. After launching the render, you may close Blender and the render will keep running.<br>
 <b><i>Notes:</i></b> Depending on system security settings, this automatic command line rendering feature may be considered a security risk and may not start. If this is the case, see the documentation below on copying the rendering command and starting the command line render manually.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Copy Render Command</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to copy the command line animation rendering command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the rendering task. You will need to save your .blend file before running this command.</sub></td>
+    <td align="left"  width="600px"><sub>Click to copy the command line animation rendering command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the rendering task.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Generate Batch File (Windows OS only)</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to generate a Windows batch (.bat) file set up to render each frame one by one. The .bat file will be saved in the same directory as your .blend file and will be labeled in the form: <i>RENDER_[blend_filename].bat</i>.<br>
-<b><i>Notes:</i></b> This operator will detect already rendered frames in the output directory and disregard these from the batch file. To re-render all frames, make sure to delete the rendered frames in the output directory.<br> 
-<b><i>Notes:</i></b> Upon a render crash, the batch file will start up Blender again and begin rendering the next frame. In this way, you can minimize unrendered frames if your system is prone to render crashes.<br>
-<b><i>Notes:</i></b> This operator can also be used outside of the FLIP Fluids addon to render a sequence of frames individually. There are some bugs in Blender which can cause an animation to be rendered incorrectly and a workaround to these issues is to render each frame one by one.</sub></td>
+    <td align="right" width="200"><b><sub>Open Output Folder</sub></b></td>
+    <td align="left"  width="600px"><sub>(Folder icon) Open the render output folder in your file browser.</sub></td>
   </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Launch Batch File Render (Windows OS only)</sub></b></td>
-    <td align="left"  width="600px"><sub>(Play icon) Automatically launch the generated batch file. If no file has been generated yet, the <i>Generate Batch File</i> operator will be run before launching.</sub></td>
+<tr>
+    <td align="right" width="200"><b><sub>Render Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>How to render the simulation<br>
+<b>Normal</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Launch a normal command line animation render. This is equivalent to the Blender 'Render Animation' operator and will render the entire frame frame.<br>
+<b>Batch</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Launch a batch command line animation render that renders each frame one by one, closing Blender after each frame. Useful for freeing system resources between frames and for automatically continuing the render if a crash is encountered.<br>
+<b>Multi Instance</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Launch multiple command line instances of Blender to render the animation. Each render instance will render separate frames simultaneously.<br></sub></td>
   </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Open Output Folder (Windows OS only)</sub></b></td>
-    <td align="left"  width="600px"><sub>(Folder icon) Open the render output folder in your Windows filebrowser.</sub></td>
+<tr>
+    <td align="right" width="200"><b><sub>Skip rendered frames</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, already rendered frames will be skipped. If disabled, frames will be overwritten. Only available in <i>Batch</i> or <i>Multi Instance</i> mode.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Render Instances</sub></b></td>
+    <td align="left"  width="600px"><sub>Maximum number of render instances to run simultaneously. This number is how many frames are allowed to be rendered at the same time. More render instances maximizes system resource usage if the simulation is running faster than the render, but will require more RAM and also GPU VRAM if rendering on the GPU. Only available in <i>Multi Instance</i> mode.</sub></td>
   </tr>
 </table>
 
@@ -477,7 +484,7 @@ Blender's Alembic exporter can only export _Mesh_ type data for simulation meshe
 
 On Linux, command line operators will launch a new terminal window and will start executing commands in the [Bash Unix Shell](https://www.gnu.org/software/bash/), which is a popular default shell among many Linux distributions. The [```gnome-terminal```](https://help.gnome.org/users/gnome-terminal/index.html.en_GB) command is required to launch the Bash shell. If either Bash or gnome-terminal is not available on the system path, command line operators will fallback to launching the [xterm](https://en.wikipedia.org/wiki/Xterm) terminal emulator. If there are no available tools to launch a new terminal window, you should use the _Copy Command to Clipboard_ operators and paste the commands manually in the terminal program of your choice.
 
-The _Render Frame_ operator requires the [```xdg-open```](https://linux.die.net/man/1/xdg-open) command to open frame renders in the default image program. This command may not always function correctly depending on distribution or system configuration. If this operation fails, the frame will still be available to be opened manually.
+The _open Folder_ operators and the _Render Frame_ operator requires the [```xdg-open```](https://linux.die.net/man/1/xdg-open) command to open frame renders in the default image program. This command may not always function correctly depending on distribution or system configuration. If this operation fails, the renders will still be available to be opened manually.
 
 #### Turbo Tools Addon Support
 
