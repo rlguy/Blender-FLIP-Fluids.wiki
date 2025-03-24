@@ -162,7 +162,21 @@ Fluid particle attributes are generated on the vertices of the fluid particle me
 
 The fluid particles contain the same set of attributes as the fluid surface: _**Velocity**_, _**Speed**_, _**Vorticity**_, _**Color**_, _**Age**_, _**Lifetime**_, _**Whitewater Proximity**_, and _**Source ID**_. For details on these attributes, refer to the [[Surface Attributes documentation|Domain-Attributes-and-Data-Settings#surface-attributes]] above.
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/405fbbef-adf0-4c21-8cf8-41031d9e7f87)
+![image](https://github.com/user-attachments/assets/fb7f4f33-c9fa-4785-828a-0f6cd81d4973)
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>UID Attributes</sub></b></td>
+    <td align="left"  width="600px"><sub>Generate Unique IDs for fluid particles. After baking, the UID values can be accessed in a Cycles Attribute Node or in Geometry Nodes with the name <i>flip_uid</i> from the <i>Fac</i> output. This can be used to uniquely select and track particles which can be useful for attribute storage and tracking in simulation nodes. Generated UID values start at 1 and count upwards.<br>
+<b>Tip:</b> There may be situations where you will want to reduce the maximum UID value, such as for use in simulation nodes to reduce the amount of geometry required to manage a UID table. Enabling <b>Reuse UIDs</b> can help in this situation, if applicable to the effect. Limiting the amount of fluid particles exported can also be a good idea to prevent amount of UIDs - only fluid particles that are exported to the cache will generate a UID. Depending on the effect, you may not require all fluid particles to be visualized. Sometimes you may only need to export less than 1% of fluid particles for the effect.<br>
+<b>Warning:</b> This attribute can require a larger amount of cache storage compared to the built-in <i>flip_id</i> attribute. If unique IDs are not required, leave this attribute disabled.<br>
+<b>Limitation:</b> Due to a 32-bit value limitation in geometry nodes, the maximum UID value that can be used within geometry nodes will be 2,147,483,647 (2<sup>31</sup>-1). You may reach this number in high resolution simulation when cycling fluid with an inflow/outflow. To avoid this limitation, you may want to reduce the amount of fluid particles exported.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Reuse UIDs</sub></b></td>
+    <td align="left"  width="600px"><sub>Reuse UID attribute values. If enabled, particles that are removed from the simulation may have their UID reused in a later frame. If a particle is removed from the simulation, the UID will not be reused until at least a 1 frame gap has passed. If enabled, UID values will only be unique to a single frame. Enabling is recommended for use in simulation nodes to reduce resource usage and amount of storage geometry required. If disabled, UID values will be unique to the entire simulation. Disabling is recommended for tracking individual particles in geometry nodes when simulation zones are not used.</sub></td>
+  </tr>
+</table>
 
 ### Built-In Fluid Particle Attributes
 
