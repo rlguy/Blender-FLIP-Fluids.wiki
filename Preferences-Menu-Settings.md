@@ -161,27 +161,17 @@ You can replace the sound file with your own custom alarm sound:
 
 ## Experimental and Extra Features
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/b71b7cf7-48ce-4545-9de2-6e41fe59f127)
+![image](https://github.com/user-attachments/assets/24b6d286-6fc7-44c0-a104-378bf86e9fe6)
 
 ### Developer Tools
 
-Current bugs in Blender or stability issues in Blender can affect some features of the FLIP Fluids addon. Since these features are affected by an issue that is outside of our control, these features will be hidden by default. Some experimental addon features or newer features that are currently in a test-phase will also be hidden by default. Enable the developer tools option to unhide these features.
+#### Enable Extra Features
 
-**Current Issues:** An open bug in Blender ([T88811 (03-jun-2021)](https://developer.blender.org/T88811)) that can cause frequent render crashes or incorrect renders will affect the following features of the FLIP Fluids addon and are hidden by default: 
-- Rendering of surface, whitewater, or fluid particle attributes including color blending simulations and motion blur rendering.
-    - These features are located in the _**Domain > Surface > Geometry Attributes**_ panel, _**Domain > Whitewater > Geometry Attributes**_ panel, _**Domain > Particles**_ panel, and in the _**Fluid**_ and _**Inflow**_ object properties.
-    - [[See Domain Attributes documentation|Domain-Attributes-and-Data-Settings]] for more information on attributes in Blender.
-- Rendering variable viscosity simulation features.
-    - These features are located in the _**Domain > FLIP Fluid World > Viscosity**_ panel as well as in the _**Fluid**_ and _**Inflow**_ object properties.
+This is a deprecated option to enable/disable features that are affected by a current stability bug in Blender ([T88811 (03-jun-2021)](https://developer.blender.org/T88811)).
 
-**Workaround:** When using these features, rendering from the command line will be necessary to prevent this bug and for complete render stability. The FLIP Fluids sidebar helper menu contains command line tools to help you automatically set up and launch a command line render ([read more](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools)).
+The original purpose of this option was to disable features to help prevent triggering a Blender instability bug related to attributes and geometry nodes. Now that attributes and geometry nodes have become more deeply integrated into the addon, this option can no longer avoid these issues and has become irrelevant. In later development, this option will likely be removed entirely.
 
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Enable Developer Tools</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable to unlock features that may be affected by issues related to known bugs in Blender, issues related to Blender stability, or addon features that are experimental or in a test phase.</sub></td>
-  </tr>
-</table>
+To avoid this bug, rendering from the command line will be necessary and for complete render stability. The FLIP Fluids sidebar helper menu contains command line tools to help you automatically set up and launch a command line render ([read more](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools)).
 
 ### Engine Mode
 
