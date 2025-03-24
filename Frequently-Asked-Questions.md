@@ -9,7 +9,6 @@ The purpose of this page is to provide responses to questions that we are freque
 - [How is the FLIP Fluids addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
 - [What is the difference between Blender's Mantaflow fluid simulator and the FLIP Fluids addon?](Frequently-Asked-Questions#what-is-the-difference-between-blenders-mantaflow-fluid-simulator-and-the-flip-fluids-addon)
 - [Is the FLIP Fluids addon still being developed?](Frequently-Asked-Questions#is-the-flip-fluids-addon-still-being-developed)
-- [Why are some features hidden behind the Developer Tools option?](Frequently-Asked-Questions#why-are-some-features-hidden-behind-the-developer-tools-option)
 - [What are the limitations of the FLIP Fluids addon?](Frequently-Asked-Questions#what-are-the-limitations-of-the-flip-fluids-addon)
 - [Can FLIP Fluids addon simulations be exported to Unreal Engine?](Frequently-Asked-Questions#can-flip-fluids-addon-simulations-be-exported-to-unreal-engine)
 - [Can the fluid simulation push around rigid body objects?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-push-around-rigid-body-objects)
@@ -92,14 +91,6 @@ View our [[yearly development recaps here|Video-Learning-Series#development-upda
 **Blender Version Compatibility:** The FLIP Fluids addon receives compatibility updates for all newer versions of Blender, typically shortly before the official Blender release. The addon often remains functional for [Blender daily builds](https://builder.blender.org/download/daily/) months before the official release.
 
 **FLIP Fluids 2.0:** Alongside the main FLIP Fluids addon project, we have also been developing a long-term project we call **FLIP Fluids 2.0**. This project is a complete re-write and re-design of both the liquid simulation engine and addon with the goal of expanding the simulation and effects capabilities of Blender. FLIP Fluids 2.0 will eventually replace the main FLIP Fluids addon and will be included as a free update. [[Read and watch more about the FLIP Fluids 2.0 project here|FLIP-Fluids-2.0]].
-
-***
-
-### Why are some features hidden behind the Developer Tools option?
-
-Current bugs in Blender or stability issues in Blender can affect some features of the FLIP Fluids addon. Since these features are affected by an issue that is outside of our control, these features will be hidden by default. Enable the developer tools option in the FLIP Fluids preferences menu to unhide these features. The preferences menu can be opened with _**Help > FLIP Fluids > FLIP Fluids Preferences**_.
-
-For the current issues, affected features, and workarounds, see the [[Preferences > Developer Tools|Preferences-Menu-Settings#developer-tools]] documentation.
 
 ***
 
