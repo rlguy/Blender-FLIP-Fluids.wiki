@@ -22,6 +22,7 @@
   * [Measure Object Speed Tool](#measure-object-speed-tool)
   * [Beginner Tips](#beginner-tips)
   * [Disable Addon](#disable-addon)
+  * [Compositing Tools](#compositing-tools)
   * [Viewport Display Operators](#viewport-display-operators)
     + [Simulation Visibility](#simulation-visibility)
     + [Load Frame](#load-frame)
@@ -552,6 +553,12 @@ The FLIP Fluids addon is continuously running scripts in order to manage all of 
 While the addon is disabled, all functionality will be disabled. To continue using the addon, simply re-enable the addon using _Enable FLIP Fluids in Blend File_ operator displayed in the FLIP Fluids sidebar or the Physics Properties panel.
 
 ![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/d4c861d2-0530-476c-8bab-3334375abb25)
+
+## Compositing Tools
+
+The Compositing Tools feature set is located in this section. Documentation and video productions for this feature are in progress.
+
+Placeholder documentation: [[Compositing Tools|Compositing-Tools]]
 
 ## Viewport Display Operators
 
