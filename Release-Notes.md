@@ -1,5 +1,5 @@
 - **[Stable Releases](#stable-releases)**
-  * [version 1.8.3 (Mar 23 2025)](#version-183-mar-21-2025)
+  * [version 1.8.3 (Mar 23 2025)](#version-183-mar-23-2025)
   * [version 1.8.2 (Oct 18 2024)](#version-182-oct-18-2024)
   * [version 1.8.1 (Jul 16 2024)](#version-181-jul-16-2024)
   * [version 1.8.0 (May 21 2024)](#version-180-may-21-2024)
@@ -43,9 +43,31 @@
 
 ### version 1.8.3 (Mar 23 2025)
 - FLIP Fluids 1.8.3 includes a compositing tools feature set, bug fixes, stability improvements, and official compatibility support for Blender 4.4.
+- Video Overview: [_placeholder for development video_]
 - Compatibility Notes:
     - FLIP Fluids 1.8.3 is officially supported in Blender 3.6 to Blender 4.4.
-- **Full release notes coming soon!**
+    - Blender 4.5: At this moment there are no known compatibility issues specific to Blender 4.5 Alpha, but this could change as Blender 4.5 develops. ([Blender 4.5 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/647)).
+- Added: A Compositing Tools feature set to the FLIP Fluids sidebar. Documentation and video productions for this large feature set are in progress ([Documentation](Compositing-Tools)).
+- Added: A UID attribute to the fluid particles to generate a unique ID values to select and track individual particles ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings#fluid-particle-attributes)).
+- Added: Whitewater and Fluid Particle geometry node modifiers will now contain a _Particle Scale Random_ value to control the random scaling of particles. This change will take effect on newly created Blend files.
+- Added: Fluid Surface, Whitewater, and Fluid Particle geometry node modifiers will now contain a set of parameters to control fading for usage in compositing tools. This change will take effect on newly created Blend files.
+- Added: Dual function for the _FLIP Fluids Sidebar > Add Fluid/Inflow_ operators to quickly add sized Fluid or Inflow objects. If the domain is selected, these operators will add a Fluid or Inflow object sized to the domain width and scaled 25% of the domain height.
+- Added: Options to select which sides of the fluid surface to remove when using the _Domain > Surface > Remove Mesh Near Boundary_ feature.
+- Added: A Multi-Instance rendering mode when launching a command line animation render. This mode allows you to set how many Blender instances are allowed to run and render separate frames simultaneously.
+- Change: All features that were hidden under the _Enable Developer Tools_ option are now enabled by default and this option has been renamed to _Enable Extra Features_.
+    - The original purpose of this option was to disable features that could trigger a Blender render instability bug related to attributes and geometry nodes. Now that attributes and geometry nodes have become more deeply integrated into the addon, this option can no longer avoid these issues and has become irrelevant. In later development, this option will be removed entirely.
+    - Reminder: It is always recommended to render from the command line for complete render stability. Related topic: [Why render from the command line?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#why-render-from-the-command-line).
+- Change: Command line operators have been largely rewritten and reorganized to accommodate new features and to improve macOS/Linux support ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools)).
+- Bug Fix: Fixed '_Python: RuntimeError: could not create instance of FLIP_FLUID_OPERATORS_OT_bake_fluid_simulation..._' operator errors in Blender 4.4+.
+- Bug Fix: Fixed '_TypeError: Cannot assign a 'int' value to the existing 'Input_2_use_attribute' Boolean IDProperty_' error when using 'FLIP Fluids Sidebar > Initialize Motion Blur' operator in Blender 4.4+.
+- Bug Fix: Fixed memory out of bounds bug that could result in memory corruption and random crashes during simulation baking.
+- Bug Fix: Fixed keymap errors which could be displayed during Blender shutdown.
+- Bug Fix: Fixed '_Preferences not found_' warnings during Blender shutdown that could be displayed when running command line operators.
+- Bug Fix: Fixed syntax error when installing as a legacy addon in Blender 4.2+. Note: It is strongly recommended to install the addon as an extension, which is the default behavior.
+- Bug Fix: Fixed issue where fluid surface object could disappear when opening the Blend file in an installation of Blender with an earlier FLIP Fluids 1.7.5 or less installed.
+- Bug Fix: Fixed issue where the _Auto-load Baked Frames_ feature would not factor in the playback offset when loading newly baked frames.
+- Bug Fix: Fixed issue where keyframed _Simulation Playback > Override Frame_ value may not update during render, resulting in a static animation.
+
 
 ### version 1.8.2 (Oct 18 2024)
 - FLIP Fluids 1.8.2 is a small maintenance and stability update to add bug fixes and official compatibility support for Blender 4.3, set to release on November 12, 2024.
