@@ -69,12 +69,16 @@ This section contains settings to control what areas of the domain or which port
 
 Settings to control weather or not the surface that touches the domain boundary walls will be meshed.
 
-![image](https://user-images.githubusercontent.com/4285191/189226464-8c38d79b-f1fa-4cbf-a336-cbefd2665594.png)
+![image](https://github.com/user-attachments/assets/bcc09092-1921-4628-8b03-c0de73faca7a)
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Remove Mesh Near Boundary</sub></b></td>
     <td align="left"  width="600px"><sub>Remove parts of the surface mesh that are near the domain boundary. If a meshing volume object is set, parts of the mesh that are near the volume object boundary will also be removed.</sub></td>
+  </tr>
+<tr>
+    <td align="right" width="200"><b><sub>Removed Sides</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable or disable removing the fluid surface against this side of the domain. For example, X- represents the side of the domain that is in the negative X direction and X+, the side of that is in the positive X direction. If enabled, the fluid surface against this side of the mesh will be removed.</sub></td>
   </tr>
 <tr>
     <td align="right" width="200"><b><sub>Distance</sub></b></td>
