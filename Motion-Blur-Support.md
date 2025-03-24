@@ -2,7 +2,7 @@ This page documents the current status of motion blur support.
 
 ## Current Motion Blur Support
 
-As of FLIP Fluids 1.5.0 (07-sep-2022) in Blender 3.1 or later, Cycles motion blur support has been improved and is supported on both the liquid surface and whitewater (foam/bubble/spray/dust) particles by exporting and using the FLIP Fluids velocity attribute. However, these features are hidden by default due to a current bug in Blender that can cause frequent render crashes or incorrect renders when using these features. See the [[FLIP Fluids Preferences > Developer Tools|Preferences-Menu-Settings#developer-tools]] documentation for affected features, a workaround to this bug, and how to enable these features.
+As of FLIP Fluids 1.5.0 (07-sep-2022) in Blender 3.1 or later, Cycles motion blur support has been improved and is supported on both the liquid surface and whitewater (foam/bubble/spray/dust) particles by exporting and using the FLIP Fluids velocity attribute.
 
 **Related Documentation**
 - See the [[Domain Attributes and Data Settings > Motion Blur Rendering: Automatic Setup|Domain-Attributes-and-Data-Settings#motion-blur-rendering-automatic-setup]] documentation for how to quickly get started with motion blur rendering.
@@ -10,6 +10,10 @@ As of FLIP Fluids 1.5.0 (07-sep-2022) in Blender 3.1 or later, Cycles motion blu
 - See the [[FLIP Fluids Sidebar Helper > Geometry Node Tools > Initialize Motion Blur|Helper-Menu-Settings#geometry-node-tools]] operator to automatically set up motion blur rendering.
 
 Alternative: A popular workaround is to add motion blur as a post-processing effect using software such as Adobe After Effects, DaVinci Resolve, and ReelSmart Motion Blur.
+
+---
+
+**All information and topics past this point are preserved as legacy documentation**
 
 ## Potential Workarounds for the Future
 
