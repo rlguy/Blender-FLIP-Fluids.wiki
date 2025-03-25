@@ -36,7 +36,7 @@ A: We will get back to you as soon as we can. See our [[current response time an
 A: See this Blender Market help topic: [How to Redeem Coupon Codes for Discounts](https://support.blendermarket.com/article/234-how-to-redeem-coupon-codes-for-discounts).
 
 **Q: Does the discount code expire?**  
-A: The discount code will expire on April 15th, 2025.
+A: The discount code will expire on April 30th, 2025.
 
 **Q: Are there any restrictions on when the discount code can be used?**  
 A: The Blender Market does not accept discount codes while sales are running. If there is a sale running, you will need to wait until the sale ends before the discount code can be used. 
