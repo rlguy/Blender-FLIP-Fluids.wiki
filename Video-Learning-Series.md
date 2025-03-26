@@ -167,4 +167,7 @@ Blender Cinematic (fxartist_b3d).</td>
 <tr>
 <td width="45%"><a href="https://youtu.be/CQ3wpIyZlm4"><b>FLIP Fluids Development Update 2022-2023</b></a></td><td>It's been a fantastic year as always! In our 2022 - 2023 development video, we discuss not only the recent improvements and updates to the addon but also cautiously touch upon our work on [[FLIP Fluids 2.0|FLIP-Fluids-2.0]] - a complete rewrite of both the FLIP Fluids addon and simulation engine.</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/GOuV0loiH2M"><b>FLIP Fluids Development Update 2024</b></a></td><td>This year's FLIP Fluids Development Update 2024 comes with a whole new look — and a bit of behind-the-scenes work! For the first time, the entire video takes place inside a 3D environment, created using our new Compositing Tools. We’re switching perspectives, using green screen footage, and exploring new workflows — all inside Blender. The video also includes a full instructional segment that shows exactly how this 3D scene was built, using our latest compositing features.</td>
+</tr>
 </table>
