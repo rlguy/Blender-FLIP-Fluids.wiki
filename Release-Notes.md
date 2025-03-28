@@ -45,7 +45,7 @@
 - FLIP Fluids 1.8.3 includes a compositing tools feature set, bug fixes, stability improvements, and official compatibility support for Blender 4.4.
 - Video Overview: [FLIP Fluids Development Update 2024](https://youtu.be/GOuV0loiH2M)
 - Compatibility Notes:
-    - FLIP Fluids 1.8.3 is officially supported in Blender 3.6 to Blender 4.4.
+    - FLIP Fluids 1.8.3 is officially supported in Blender 4.1 to Blender 4.4.
     - Blender 4.5: At this moment there are no known compatibility issues specific to Blender 4.5 Alpha, but this could change as Blender 4.5 develops. ([Blender 4.5 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/647)).
 - Added: A Compositing Tools feature set to the FLIP Fluids sidebar. Documentation and video productions for this large feature set are in progress ([Documentation](Compositing-Tools)).
 - Added: A UID attribute to the fluid particles to generate a unique ID values to select and track individual particles ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings#fluid-particle-attributes)).
