@@ -1,3 +1,13 @@
+## Table of Contents
+
+- [Introduction](#introduction)
+- [Installation](#installation)
+- [Fading System](#fading-system)
+- [Compositing Workflow](#compositing-workflow)
+- [Troubleshooting](#troubleshooting)
+
+##introduction
+
 The **compositing tools** are designed to simplify the process of combining simulated/rendered FLIP Fluids animations with real-world video footage.
 
 ![image](https://github.com/user-attachments/assets/4385f397-944f-4d4f-a7a6-115090a36c46)
