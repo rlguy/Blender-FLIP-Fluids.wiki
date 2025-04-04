@@ -26,6 +26,8 @@ A quick first video introduction can be seen in our Development Update Video:
 
 - [Requirements](#Requirements)
 - [Preperation](#Preperation)
+  - [Create a Domain Box](#1-create-a-domain-box)
+- [Overview](#Overview)
 
 ## Requirements
 The Compositing Tools were introduced in **FLIP Fluids Addon version 1.8.3**.
@@ -51,7 +53,7 @@ _You are free to modify the render settings afterward to suit your project._
 
 Required Setup Steps (in order):
 
-1. Create a Domain Box
+### 1-create-a-domain-box
 Start by creating a FLIP Fluids domain in the scene using the regular domain creation method:
 
 ![image](https://github.com/user-attachments/assets/4a3e9cc5-605f-40a5-986b-05d1e6ef5ecd)
@@ -74,6 +76,10 @@ Here, you can load your footage – whether it's a single image, an image sequen
 Once imported, the footage is stored in memory and becomes accessible to other compositing operations.
 For this reason, the footage import is considered an essential part of the initialization process.
 
+💡 This also means that the frame range and resolution in Blender have been automatically adjusted to match the imported footage.
+The only thing you still need to verify manually is whether the FPS (frames per second) setting in Blender matches your footage.
+(The addon currently cannot read this information automatically.)
+
 Once the CameraScreen object has been created, it acts as a virtual screen within the 3D scene. When rendering is enabled in the viewport, your loaded footage will now appear on this surface:
 
 ![image](https://github.com/user-attachments/assets/23887bd2-50da-483b-9a99-f480b4198bfe)
@@ -95,4 +101,11 @@ The CameraScreen is automatically parented to the camera, ensuring it stays perf
 
 This setup is especially important when working with tracked footage, where real-world camera motion is matched in the 3D scene – a standard workflow in VFX production. No matter how the camera moves or rotates, the CameraScreen will follow precisely, keeping the footage correctly positioned behind the simulation.
 
+## Overview
+Once the initialization steps are completed, the full Compositing Tools interface becomes visible within the FLIP Fluids panel.
+This interface is divided into several sections, each providing tools for specific stages of the compositing workflow:
+
+![image](https://github.com/user-attachments/assets/0ba9b8e4-7e7a-42fa-8031-f4c780d3802c)
+
+In the following sections, we will take a closer look at each part of the interface and explain its purpose and functionality.
 
