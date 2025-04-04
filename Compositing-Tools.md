@@ -26,8 +26,33 @@ A quick first video introduction can be seen in our Development Update Video:
 
 - [Requirements](#Requirements)
 - [Preperation](#Preperation)
-  - [Create a Domain Box](#1-create-a-domain-box)
+  - [1. Create a Domain Box](#1-create-a-domain-box)
+  - [2. Run the Initialization Routine](#2-run-the-initialization-routine)
+  - [3. Add a CameraScreen Object](#3-add-a-camerascreen-object)
+  - [4. Load your Footage](#4-load-your-Footage)
+    - [The CameraScreen Object](#the-camerascreen-object)
+    - [CameraScreen Fading](#camerascreen-fading)
 - [Overview](#Overview)
+  - The Passes Area (available passes)
+  - The CameraScreen Area
+    - Functions (Desitance, Opacity, etc...)
+    - Still Image Mode (quick introduction with links)
+  - The Objects List and operators
+    - Adding/Removing Objects
+    - Adding/Removing Elements
+       - FG Elements
+       - BG Elements
+       - REF Elements
+       - Ground Objects
+       - Import Images as Elements (Still Image Mode, quick introduction with links)
+  - The FADER Area
+    - Enabling/Disabling fading methods
+    - Advanced Fader Settings
+    - Buttons and Sliders
+  - Comfort Area (Select Domain, etc...)
+- Creating a first Compositing Scene
+- Creating 2.5D Animations with the Still Image Mode
+
 
 ## Requirements
 The Compositing Tools were introduced in **FLIP Fluids Addon version 1.8.3**.
@@ -53,25 +78,28 @@ _You are free to modify the render settings afterward to suit your project._
 
 Required Setup Steps (in order):
 
-### 1-create-a-domain-box
+### 1. Create a Domain Box
 Start by creating a FLIP Fluids domain in the scene using the regular domain creation method:
 
 ![image](https://github.com/user-attachments/assets/4a3e9cc5-605f-40a5-986b-05d1e6ef5ecd)
 
-2. Run the Initialization Routine
+### 2. Run the Initialization Routine
 This will execute the setup mentioned above – enabling attributes, activating features, and modifying render settings:
 
 ![image](https://github.com/user-attachments/assets/3a40b7f1-17dc-4ea9-8aa7-118d4e778539)
 
-3. Add a CameraScreen Object
+### 3. Add a CameraScreen Object
 The CameraScreen is used to display and align your real-world footage in 3D space:
 
 ![image](https://github.com/user-attachments/assets/ee85105e-04ce-4d62-ad8f-094f48af6b48)
 
-4. After clicking Add CameraScreen, a file browser will open.
+### 4. Load your Footage
+After clicking Add CameraScreen, a file browser will open.
 Here, you can load your footage – whether it's a single image, an image sequence, or a video file – to be used as background for blending your FLIP Fluids simulation with live-action content:
 
 ![image](https://github.com/user-attachments/assets/f5b20b92-0748-4a67-b7b1-e459f93f8ad4)
+
+#### The CameraScreen Object
 
 Once imported, the footage is stored in memory and becomes accessible to other compositing operations.
 For this reason, the footage import is considered an essential part of the initialization process.
@@ -83,6 +111,8 @@ The only thing you still need to verify manually is whether the FPS (frames per 
 Once the CameraScreen object has been created, it acts as a virtual screen within the 3D scene. When rendering is enabled in the viewport, your loaded footage will now appear on this surface:
 
 ![image](https://github.com/user-attachments/assets/23887bd2-50da-483b-9a99-f480b4198bfe)
+
+#### CameraScreen Fading
 
 Surrounding the CameraScreen, you will notice a visible border – this is a special Fading Object.
 
