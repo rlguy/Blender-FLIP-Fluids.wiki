@@ -24,8 +24,8 @@ A quick first video introduction can be seen in our Development Update Video:
 
 ## Table of Contents
 
-- [Requirements](#Requirements)
-- [Preperation](#Preperation)
+- [Requirements](#requirements)
+- [Preperation](#preperation)
   - [1. Create a Domain Box](#1-create-a-domain-box)
   - [2. Run the Initialization Routine](#2-run-the-initialization-routine)
   - [3. Add a CameraScreen Object](#3-add-a-camerascreen-object)
@@ -59,7 +59,7 @@ The Compositing Tools were introduced in **FLIP Fluids Addon version 1.8.3**.
 
 Since these tools rely on specific Shader and Geometry Nodes that were added in recent Blender releases, **Blender 4.1 or higher** is required to use the tools correctly. Please ensure that both your FLIP Fluids Addon and Blender installation are up to date before using the Compositing Tools.
 
-## Preparation
+## Preperation
 _**Important:**_ Always start with a fresh Blender scene in which no FLIP Fluids domain has been created (or deleted) before.
 Leftover data in memory from previously existing domains can cause unexpected behavior and conflicts.
 
