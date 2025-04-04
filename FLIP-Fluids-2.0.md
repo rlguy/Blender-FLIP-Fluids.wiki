@@ -1,4 +1,14 @@
-# FLIP Fluids 2.0
+- [FLIP Fluids 2.0 - 2023 Development Update](#flip-fluids-20---2023-development-update)
+  * [How is the development of FLIP Fluids 2.0 progressing?](#how-is-the-development-of-flip-fluids-20-progressing)
+  * [Why re-write the FLIP Fluids addon and simulator?](#why-re-write-the-flip-fluids-addon-and-simulator)
+  * [Will the FLIP Fluids 2.0 codebase be open source?](#will-the-flip-fluids-20-codebase-be-open-source)
+  * [Will you develop simulation systems outside of liquid simulation?](#will-you-develop-simulation-systems-outside-of-liquid-simulation)
+  * [Will the FLIP Fluids 2.0 engine be GPU accelerated?](#will-the-flip-fluids-20-engine-be-gpu-accelerated)
+  * [What types of features can be expected in FLIP Fluids 2.0?](#what-types-of-features-can-be-expected-in-flip-fluids-20)
+- [FLIP Fluids 2.0 - 2024 Development Update](#flip-fluids-20---2024-development-update)
+  * [FLIP Fluids 2.0 Sparse Domain](#flip-fluids-20-sparse-domain)
+
+# FLIP Fluids 2.0 - 2023 Development Update
 
 **_The following text is an edited transcript from the [FLIP Fluids Addon Development Update 2022-2023 video (timestamp 11:15)](https://youtu.be/CQ3wpIyZlm4?si=LC1pHEoE83Jt_YOt&t=675)_**.
 
@@ -49,3 +59,61 @@ Our primary goals for the FLIP Fluids 2.0 engine are to greatly improve performa
 - These are just a few, and there will be many more changes, improvements, workflow features, and surprises for FLIP Fluids 2.0.
 
 Thank you for taking time to listen about what we have been working on. The Blender community has been so friendly and supportive during the development of the FLIP Fluids addon project and it has been a real pleasure to develop this tool for the community. We are looking forward to the day we can launch the FLIP Fluids 2.0 project and are so excited to see all of the animations and effects that you will create. We are certain that the wait will be worth it.
+
+# FLIP Fluids 2.0 - 2024 Development Update
+
+**_The following text is an edited transcript from the [FLIP Fluids Addon Development Update 2024 video (timestamp 00:00 - 04:00)](https://youtu.be/GOuV0loiH2M)_**.
+
+Hello and welcome to this video!
+This time, it's a bit later than usual – and for a good reason. As you’ve probably noticed, we’ve been working hard on Version 2.0 of the FLIP Fluids Addon. And to be upfront: we’re far from done!
+
+Our goal is to push performance and features to the max, and that requires a lot of research, coding, debugging, and testing. Let’s start with some visual examples before we move on to the latest numbers and development updates for FLIP Fluids Version 1.
+
+In the background, you can already see an animation – the first-ever visualized simulation from FLIP Fluids 2.0!
+Let me explain what this is all about...
+
+## FLIP Fluids 2.0 Sparse Domain
+
+As was mentioned in our last development update, one of the core design features of the FLIP Fluids 2.0 engine is a fully sparse domain system. This sparse domain is a major improvement for both performance and resource usage compared to the current engine.
+
+But what exactly is a sparse domain? Let's first explain how the FLIP Fluids 1.0 domain works.
+
+![image](https://github.com/user-attachments/assets/56f67e83-549b-4c4d-a16e-f3c730f86d2e)
+
+In 1.0, the domain is a static grid that fills the entire domain box. The benefit of this dense domain is that it was simple to implement, but the downside is that this can be an excessive waste of system resources. All of that empty space requires memory and extra computations that harm performance. This is why we have always recommended to size the domain in a way that reduces empty space as much as possible.
+
+![image](https://github.com/user-attachments/assets/2268d22a-4208-40e5-b051-2da29fc10be0)
+
+For FLIP Fluids 2.0, we are building a smarter domain. A domain that is dynamic and changes shape from frame-to-frame. With this new domain system, resources are only used and computed over where the fluid exists. This is what we mean by a "sparse domain".
+
+![image](https://github.com/user-attachments/assets/be51ed37-7f07-46da-bbe2-b9331ef1afe5)
+
+Decreasing resource usage in this way will enable you to create larger, more detailed, and more complex simulations.
+
+![image](https://github.com/user-attachments/assets/e7c9896c-a4a9-45d4-bc7c-0565e440a4e3)
+
+In this 2D visualization, you can see that the sparse domain requires about half of the resources compared to a dense domain. But in 3D, the benefits can be larger in certain situations.
+
+![image](https://github.com/user-attachments/assets/9f03ea6a-74ab-4ce2-8921-88abba319cc0)
+
+In 2D, this narrow stream uses about 30% of the domain area while in 3D, only 7% of the domain volume is used.
+
+And the savings can improve even more in higher detail and larger simulations.
+
+![image](https://github.com/user-attachments/assets/ccd6163d-cad6-4990-8874-a2b087d2ebd5)
+
+After doubling the resolution detail and scale of this setup, less than 3% of the domain volume is used.
+
+![image](https://github.com/user-attachments/assets/c239093f-83d0-4f15-aa41-8b8f2d30993e)
+
+With a sparse domain, you can create a domain box as large as you want and you will not see any resource penalty from empty space. In this example, it is like you can create a moving domain.
+
+![image](https://github.com/user-attachments/assets/cfdfe779-d31b-419f-aa26-64c824e9885c)
+
+A sparse domain doesn't just improve memory usage. There are also huge performance and speed benefits. A dense domain requires traversing a large memory footprint. Accessing memory in RAM is slow, and if there is a lot of empty space, the CPU can spend a long time waiting until there is a piece of fluid to operate on.
+
+With a sparse domain, the simulator is only focusing on areas where the fluid exists. This reduces the amount of RAM accesses and also helps keep more relevant fluid data in the CPU cache. CPU cache memory is so much faster to access compared to RAM, and efficient cache usage results in less CPU downtime and increased CPU utilization.
+
+
+
+
