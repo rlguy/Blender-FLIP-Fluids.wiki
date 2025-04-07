@@ -87,9 +87,9 @@ Here, you can load your footage – whether it's a single image, an image sequen
 Once imported, the footage is stored in memory and becomes accessible to other compositing operations.
 For this reason, the footage import is considered an essential part of the initialization process.
 
-💡 This also means that the frame range and resolution in Blender have been automatically adjusted to match the imported footage.
-The only thing you still need to verify manually is whether the FPS (frames per second) setting in Blender matches your footage.
-(The addon currently cannot read this information automatically.)
+>💡 This also means that the frame range and resolution in Blender have been automatically adjusted to match the imported footage.
+>The only thing you still need to verify manually is whether the FPS (frames per second) setting in Blender matches your footage.
+>(The addon currently cannot read this information automatically.)
 
 Once the CameraScreen object has been created, it acts as a virtual screen within the 3D scene. When rendering is enabled in the viewport, your loaded footage will now appear on this surface:
 
@@ -104,9 +104,9 @@ For the CameraScreen, this means that the edge fading of the footage can be easi
 
 ![image](https://github.com/user-attachments/assets/5302a1a5-5538-4a8c-a3fb-1a30181134c5)
 
-💡 Why is fading applied to the CameraScreen?
-In some scenarios, the visible edges of the screen were reflected too prominently within the simulation (especially in reflections on the fluid surface).
-Applying a subtle fade to the screen helps hide these edges and prevents this visual distraction – making the compositing look much cleaner.
+>💡 Why is fading applied to the CameraScreen?
+>In some scenarios, the visible edges of the screen were reflected too prominently within the simulation (especially in reflections on the fluid >surface).
+>Applying a subtle fade to the screen helps hide these edges and prevents this visual distraction – making the compositing look much cleaner.
 
 The CameraScreen is automatically parented to the camera, ensuring it stays perfectly aligned during camera movement or animation:
 
