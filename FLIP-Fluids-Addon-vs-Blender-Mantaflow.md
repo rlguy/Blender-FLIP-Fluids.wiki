@@ -15,7 +15,7 @@ The short answer is Yes! At the time of this writing (2021), it has now been one
 
 Over the past year since the official release, Blender Mantaflow has come a long way in improvements, adding bug fixes and impressive new features. Our FLIP Fluids addon has also continued to improve and stay as a competitive alternative - and thanks to the amazing support from the Blender Community and funding via sales, we're still able to keep up development on a daily basis.
 
-Many of the aspects described in the topic below are still relevant reasons why our FLIP Fluids addon remains one of the [Blender Market's best selling products](https://blendermarket.com/products?sort_sales=desc) and a popular choice as a liquid simulation tool for Blender.
+Many of the aspects described in the topic below are still relevant reasons why our FLIP Fluids addon remains one of the [Superhive's best selling products](https://superhivemarket.com/products?sort_sales=desc) and a popular choice as a liquid simulation tool for Blender.
 
 _**Update:** The most recent weekly report from the Mantaflow maintainer was posted in September 2021 ([view report here](https://wiki.blender.org/wiki/User:Sebbas/Reports/2021#September_06_-_10)). According to a Blender developer, the Mantaflow fluid simulator currently has no active developer and current bugs will be marked as Known Issues ([developer comment here](https://projects.blender.org/blender/blender/issues/77170#issuecomment-322975) | [known issues here](https://projects.blender.org/blender/blender/issues?&q=Mantaflow))._
 
@@ -27,11 +27,11 @@ Paraphrased from this [Twitter thread](https://twitter.com/MasonBlender/status/1
 >
 > Since release, funding through market sales has allowed us continue development full time for the last 20 months. It's these thousands of hours of continued development that has furthered the usability, optimization, stability, and expanded features.
 >
-> Usability: A large focus of our development is in usability and workflow features. Providing tools to help artists create simulation effects quickly and painlessly. Recently we have re-designed our product page to better highlight our usability features: [https://blendermarket.com/products/flipfluids](https://blendermarket.com/products/flipfluids?ref=2685)
+> Usability: A large focus of our development is in usability and workflow features. Providing tools to help artists create simulation effects quickly and painlessly. Recently we have re-designed our product page to better highlight our usability features: [https://superhivemarket.com/products/flipfluids](https://superhivemarket.com/products/flipfluids?ref=2685)
 >
 > Stability: Our fluid engine rarely ever crashes during simulation. Our beta testers really stressed our engine, putting it into situations we had never expected. Stability has been mentioned frequently as something that helps our users to run complex and long running simulations.
 >
-> Customer Support: Another large focus for us is providing responsive support Monday - Friday. We have maintained a 5 star rating on the Blender Market and many reviews mention our helpful support. Communication with our users is very important for us to help improve our addon.
+> Customer Support: Another large focus for us is providing responsive support Monday - Friday. We have maintained a 5 star rating on the Superhive and many reviews mention our helpful support. Communication with our users is very important for us to help improve our addon.
 >
 > Documentation: Upon release, our documentation was a bit sparse. Over time, through support and feedback, we were able to better understand our users' needs. Adding and improving on many topics, filling out our settings/UI docs with helpful notes and tips on common issues.
 >
