@@ -4,6 +4,9 @@
 
 ## Table of Contents
 
+
+- [Requirements](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Compositing-Tools)
+- [Preparation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Compositing-Tools#preparation)
 - [The User Interface](#the-user-interface)
   - [The Passes Section](#the-passes-section)
   - [The CameraScreen Section](#the-camerascreen-section)
