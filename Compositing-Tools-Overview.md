@@ -106,7 +106,7 @@ Additionally, it also covers the use of Blender's native **background image sett
   ![image](https://github.com/user-attachments/assets/7ca12163-33d3-4ade-aa22-0ef27e08c4b9)
 
 - **Still Image Mode**  
-  Toggles the Still Image Mode for 2.5D-Animations.
+  Toggles the Still Image Mode for 2.5D-Animations.<br>
   A quick first video introduction can be seen in our Development Update Video:
   - [Compositing tools video overview (beginning 38:21)](https://youtu.be/GOuV0loiH2M?si=_mvqB-NRA-rfiJaS&t=2300)
 
