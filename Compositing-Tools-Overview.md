@@ -62,7 +62,7 @@ The Compositing Tools are organized into multiple categories, each representing 
   _Requires **Whitewater simulation** to be enabled. → [More about Whitewater Settings](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Whitewater-Settings)_
 
 > 💡 In order to render individual passes, make sure the **Activate Passes Rendering** checkbox is enabled.  
-> Not all passes are available by default — their visibility depends on which features are currently active in the FLIP Fluids Addon.
+> Not all passes are available by default — their visibility depends on which features are currently active in the FLIP Fluids Addon.<br>
 > ![image](https://github.com/user-attachments/assets/3cc423a9-837d-49ca-96c3-0d1c4c1dce7f)
 
 ## The CameraScreen Section
