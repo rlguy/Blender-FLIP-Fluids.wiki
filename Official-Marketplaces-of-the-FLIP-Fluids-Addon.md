@@ -4,7 +4,7 @@ This page will detail the official marketplaces that sell the **FLIP Fluids addo
 
 The FLIP Fluids addon is available on the following Marketplaces:
 
-- **Blender Market:** [https://blendermarket.com/products/flipfluids](https://blendermarket.com/products/flipfluids?ref=2685)
+- **Superhive (_formerly Blender Market_):** [https://superhivemarket.com/products/flipfluids](https://superhivemarket.com/products/flipfluids?ref=2685)
 - **Gumroad:** https://flipfluids.gumroad.com/l/flipfluids
 - **FlippedNormals:** [https://flippednormals.com/product/the-flip-fluids-addon-for-blender-16173](https://flippednormals.com/product/the-flip-fluids-addon-for-blender-16173?dst=4DxRZXXT)
 
@@ -14,7 +14,7 @@ The FLIP Fluids addon is available on the following Marketplaces:
 
 Refer to these marketplace help topics depending on where you have purchased the FLIP Fluids addon:
 
-- **Blender Market:** [How to Find and Download Your Purchases](https://support.blendermarket.com/article/16-how-to-find-retrieve-purchases)
+- **Superhive (_formerly Blender Market_):** [How to Find and Download Your Purchases](https://support.superhivemarket.com/article/16-how-to-find-retrieve-purchases)
 - **Gumroad:** Log in to your Gumroad account and navigate to your purchases _Library_: https://gumroad.com/library
 - **FlippedNormals:** [How do I access my purchases?](https://help.flippednormals.com/article/40-how-do-i-access-my-purchases)
 
@@ -38,7 +38,7 @@ There may be marketplace events where the addon is available at a discount sale 
 
 <!--
 **Current Sales: Spring Sale 2022** 
-- [25% off on The Blender Market](https://blendermarket.com/products/flipfluids?ref=2685) during April 13th - April 18th.
+- [25% off on Superhive](https://superhivemarket.com/products/flipfluids?ref=2685) during April 13th - April 18th.
 - [25% off on Gumroad](https://flipfluids.gumroad.com/l/flipfluids) during April 13th - April 18th.
 - [25% off on FlippedNormals](https://flippednormals.com/product/the-flip-fluids-addon-for-blender-16173?dst=4DxRZXXT) during April 13th - April 18th.
 -->
