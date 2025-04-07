@@ -6,7 +6,7 @@ This version of the FLIP Fluids addon included in the [Blender Market Best of 20
 
 This edition of the addon can be used indefinitely and is officially supported in Blender 3.1 to Blender 4.3.
 
-To gain access to lifetime updates and dedicated support, consider purchasing a copy of the [FLIP Fluids addon on the Blender Market](https://blendermarket.com/products/flipfluids?ref=2685). For a limited time only, this offer is available at a special price.
+To gain access to lifetime updates and dedicated support, consider purchasing a copy of the [FLIP Fluids addon on Superhive (formerly Blender Market)](https://superhivemarket.com/products/flipfluids?ref=2685). For a limited time only, this offer is available at a special price.
 
 See below for details.
 
@@ -16,8 +16,8 @@ This upgrade offer is for those who had purchased the [Blender Market Best of 20
 
 To receive a discount code for 50% off for the FLIP Fluids addon:
 
-1. Login to your Blender Market account: https://blendermarket.com/login
-2. Send us a message through the Blender Market messaging system on the product page: https://blendermarket.com/products/flipfluids
+1. Login to your Superhive (formerly Blender Market) account: https://superhivemarket.com/login
+2. Send us a message through the Superhive messaging system on the product page: https://superhivemarket.com/products/flipfluids
     * In the message, mention **Humble Bundle Upgrade** and include an attachment or screenshot of your **Blender Market Best of 2024 Humble Bundle receipt**. You may block out any personal information.
     * ![image](https://github.com/user-attachments/assets/ba796aa0-0f3c-4a1e-96df-94508e4909d3)
 3. We will get back to you shortly with a 50% off discount code for the FLIP Fluids addon.
@@ -33,11 +33,11 @@ A: You will have needed to have purchased the [Blender Market Best of 2024 Softw
 A: We will get back to you as soon as we can. See our [[current response time and status here|Technical-Support-Guidelines#support-and-development-hours]].
 
 **Q: How do I redeem the discount code?**  
-A: See this Blender Market help topic: [How to Redeem Coupon Codes for Discounts](https://support.blendermarket.com/article/234-how-to-redeem-coupon-codes-for-discounts).
+A: See this Superhive help topic: [How to Redeem Coupon Codes for Discounts](https://support.superhivemarket.com/article/234-how-to-redeem-coupon-codes-for-discounts).
 
 **Q: Does the discount code expire?**  
 A: The discount code will expire on April 30th, 2025.
 
 **Q: Are there any restrictions on when the discount code can be used?**  
-A: The Blender Market does not accept discount codes while sales are running. If there is a sale running, you will need to wait until the sale ends before the discount code can be used. 
+A: The Superhive Market does not accept discount codes while sales are running. If there is a sale running, you will need to wait until the sale ends before the discount code can be used. 
 
