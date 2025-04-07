@@ -1124,6 +1124,6 @@ Legacy Experimental Release Notes can be viewed [[here|Legacy-Experimental-Relea
     
 ## Related Topics
 
-- [[How do I download the FLIP Fluids addon from the Blender Market?|Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-from-the-blender-market]]
+- [[How do I download the FLIP Fluids addon product files?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
 - [[How do I install the FLIP Fluids addon?|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Addon-Installation-and-Uninstallation]]
 - [[How do I update the FLIP Fluids addon?|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version]]
