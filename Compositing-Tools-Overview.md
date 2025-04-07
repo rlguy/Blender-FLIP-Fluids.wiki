@@ -35,36 +35,35 @@ The Compositing Tools are organized into multiple categories, each representing 
 
 ![image](https://github.com/user-attachments/assets/cc7195c0-af97-4f45-bb6d-3cd08ee1ee69)
 
-**Fluid Surface**  
-Refers to the final surface mesh of the fluid simulation — essentially, the visible water surface. This is the main simulation result.
+• **Fluid Surface**  
+  Refers to the final surface mesh of the fluid simulation — essentially, the visible water surface. This is the main simulation result.  
+  _Always available, as it is a core part of every simulation._
 
-**Objects**  
-These are scene objects that you manually add to the object list `(i)`. Once added, they are treated as separate elements during compositing and can be individually faded or isolated in passes.
+• **Objects**  
+  These are scene objects that you manually add to the object list `(i)`. Once added, they are treated as separate elements during compositing and can be individually faded or isolated in passes.  
+  _Becomes available once at least one object is added to the object list._
 
-**Elements**  
-A special type of object added to the same object list `(i)`, but with a dedicated role in the compositing process.  
-Elements can be used to define **foreground**, **background**, **reflection**, or **ground** objects. Their exact function is explained in more detail later in this documentation.
+• **Elements**  
+  A special type of object added to the same object list `(i)`, but with a dedicated role in the compositing process.  
+  Elements can be used to define **foreground**, **background**, **reflection**, or **ground** objects.  
+  _Becomes available once at least one element object is added to the list.  
+  Their specific function is explained later in this documentation._
 
-**Fluid Particles**  
-This includes fluid particles (unmeshed simulation) that can be rendered separately from the fluid surface.
+• **Fluid Particles**  
+  Includes unmeshed fluid particles that can be rendered separately from the fluid surface.  
+  _Requires **fluid particles** to be enabled in the simulation settings. → [More about Fluid Particles](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Particle-Settings)_
 
-**Foam and Spray**  
-These are grouped together and rendered as one pass. They generally appear **on or above the fluid surface**, making them visually distinct from other particles.
+• **Foam and Spray**  
+  Grouped and rendered together in one pass. These particles generally appear **on or above** the fluid surface.  
+  _Requires **Whitewater simulation** to be enabled. → [More about Whitewater Settings](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Whitewater-Settings)_
 
-**Bubbles and Dust**  
-Combined into a single pass, these particles usually exist **below or inside the fluid**, giving them a different visual role than foam or spray.
+• **Bubbles and Dust**  
+  Also grouped into a single pass. These particles usually exist **below or inside** the fluid volume, giving them a distinct visual role.  
+  _Requires **Whitewater simulation** to be enabled. → [More about Whitewater Settings](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Whitewater-Settings)_
 
 > 💡 In order to render individual passes, make sure the **Activate Passes Rendering** checkbox is enabled.  
 > Not all passes are available by default — their visibility depends on which features are currently active in the FLIP Fluids Addon.
 > ![image](https://github.com/user-attachments/assets/3cc423a9-837d-49ca-96c3-0d1c4c1dce7f)
-
-- **Fluid Surface** is always available, as it is a core part of every simulation.
-- **Objects** becomes available once objects have been added to the object list (i).
-- **Elements** appears when one or more element objects are added to the same list (i).
-- **Fluid Particles** requires that fluid particles are enabled in the simulation settings.  
-  → [More about Fluid Particles](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Particle-Settings)
-- **Foam and Spray**, as well as **Bubbles and Dust**, are only available when **Whitewater simulation** is enabled.  
-  → [More about Whitewater Settings](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Whitewater-Settings)
 
 ## The CameraScreen Section
 ### Functions
