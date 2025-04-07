@@ -8,7 +8,6 @@
   - [The Passes Section](#the-passes-section)
   - [The CameraScreen Section](#the-camerascreen-section)
     - [Functions](#functions)
-    - [Still Image Mode](#still-image-mode)
   - [The Objects List and Operators](#the-objects-list-and-operators)
     - [Adding/Removing Objects](#addingremoving-objects)
     - [Adding/Removing Elements](#addingremoving-elements)
@@ -98,16 +97,29 @@ Additionally, it also covers the use of Blender's native **background image sett
   Although the object moves closer or farther away, it is **automatically scaled** to always fit perfectly within the camera’s view frame.  
   This feature allows you to influence how the background footage appears **through transparent or refractive surfaces**, without altering its visual size on screen.
 
-**Distance = 50:**  
-![image](https://github.com/user-attachments/assets/d68d29c2-1ddb-497d-8530-978a3663dee9)
+  **Distance = 50:**  
+  ![image](https://github.com/user-attachments/assets/d68d29c2-1ddb-497d-8530-978a3663dee9)
 
-**Distance = 25:**  
-![image](https://github.com/user-attachments/assets/6fcfb507-48e4-4166-9edf-bbf299572677)
+  **Distance = 25:**  
+  ![image](https://github.com/user-attachments/assets/6fcfb507-48e4-4166-9edf-bbf299572677)
 
-**Distance = 10:**  
-![image](https://github.com/user-attachments/assets/7ca12163-33d3-4ade-aa22-0ef27e08c4b9)
+  **Distance = 10:**  
+  ![image](https://github.com/user-attachments/assets/7ca12163-33d3-4ade-aa22-0ef27e08c4b9)
 
-### Still Image Mode
+- **Still Image Mode**  
+  Toggles the Still Image Mode for 2.5D-Animations.
+  A quick first video introduction can be seen in our Development Update Video:
+  - [Compositing tools video overview (beginning 38:21)](https://youtu.be/GOuV0loiH2M?si=_mvqB-NRA-rfiJaS&t=2300)
+
+- **View Transform**  
+  This is a duplicate control of Blender's native **View Transform** setting, which affects how color data is interpreted and displayed during rendering.  
+  The Compositing Tools automatically set this to **Standard** by default.  
+
+  ![image](https://github.com/user-attachments/assets/0487f342-923a-4841-85ab-01a2b9731aa7) <b>
+
+  > ⚠️ It is important that the user manually chooses the appropriate view transform for their workflow.  
+  > Incorrect settings may lead to mismatched colors between the 3D elements and the background footage, especially when rendering passes for compositing.
+
 
 ## The Objects List and Operators
 
