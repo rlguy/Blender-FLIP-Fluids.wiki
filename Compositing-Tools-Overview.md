@@ -137,7 +137,7 @@ Objects added to this list are treated as **isolated elements** and will appear 
 
 Once an object is part of the list, it will also influence the surrounding fluid fading:
 ![image](https://github.com/user-attachments/assets/d50dfb64-8a81-4af8-b7cf-0d547a453767) <br>
-> 💡 The red color indicated the fluid_surface. It´s not red by default. We have been using the Find Fluid Feature to enable red coloring to help with fading visualization: 
+> 💡 The red color indicated the fluid_surface. It´s not red by default. We have been using the Find Fluid Feature to enable red coloring to help with fading visualization: <br>
 ![image](https://github.com/user-attachments/assets/6fc66dd5-4130-46f2-bc9d-bcb64b140080) <br>
 
 You have full control over the fading. Settings can be found in the (Advanced) Fading Settings Section:
@@ -146,7 +146,7 @@ You have full control over the fading. Settings can be found in the (Advanced) F
 <br>
 
 ### Adding/Removing Elements
-You can also add **Elements** (`(i)`) to the list by clicking one of the dedicated element buttons. The selected object will automatically be added to the list and assigned its role:
+You can also add **Elements** (`(i)`) to the list by clicking one of the dedicated element buttons. The selected object will automatically be added to the list and assigned its role: <br>
 ![image](https://github.com/user-attachments/assets/7a920ed4-1459-4693-aec8-91ef3e1fb2a3) <br>
 
 Elements can be faded directly in the 3D viewport using their associated **fader geometry**.  
