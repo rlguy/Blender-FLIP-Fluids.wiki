@@ -117,22 +117,39 @@ Additionally, it also covers the use of Blender's native **background image sett
   This is a duplicate control of Blender's native **View Transform** setting, which affects how color data is interpreted and displayed during rendering.  
   The Compositing Tools automatically set this to **Standard** by default.  
 
-  ![image](https://github.com/user-attachments/assets/0487f342-923a-4841-85ab-01a2b9731aa7) <b>
+  ![image](https://github.com/user-attachments/assets/0487f342-923a-4841-85ab-01a2b9731aa7) <br>
 
   > ⚠️ It is important that the user manually chooses the appropriate view transform for their workflow.  
   > Incorrect settings may lead to mismatched colors between the 3D elements and the background footage, especially when rendering passes for compositing.
 
 
-### Object List
+### The Objects List and Operators
 
-The **Object List** allows you to define which non-simulated objects should be included in the compositing workflow.
+![image](https://github.com/user-attachments/assets/6072cfe4-cf3c-44e5-9bb2-cb66d025a32d) <br>
 
-Objects added to this list are treated as **isolated elements** and will appear in the **Objects render pass**. They can also be faded directly in the 3D viewport using the surrounding fade geometry, just like simulation elements.
+The **Objects List** allows you to define which non-simulated (non-FLIP Fluids) objects should be included in the compositing workflow.
 
-This feature gives you fine control over how additional scene elements interact with the simulation and the background footage.
+### Adding/Removing Objects:
+To add or remove objects, simply select them in the viewport and use the **+** or **–** buttons:
+
+<img src="https://github.com/user-attachments/assets/5d170478-40a6-48db-95d9-6d5d3c99e5d3" /> <br>
+<img src="https://github.com/user-attachments/assets/577f6b82-f521-4b40-8f0e-c5cac59f0509" /> <br>
+
+Objects added to this list are treated as **isolated elements** and will appear in the **Objects render pass**.  
+Once an object is part of the list, it will also influence the surrounding fluid fading:
+![image](https://github.com/user-attachments/assets/d50dfb64-8a81-4af8-b7cf-0d547a453767) <br>
+> 💡 The red color indicated the fluid_surface. It´s not red by default. We have been using the Find Fluid Feature to enable red coloring to help with fading visualization: 
+![image](https://github.com/user-attachments/assets/6fc66dd5-4130-46f2-bc9d-bcb64b140080) <br>
 
 
-*The Objects pass only becomes available once at least one object has been added to the list.*
+You can also add **Elements** (`(i)`) to the list by clicking one of the dedicated element buttons. The selected object will automatically be added to the list and assigned its role:
+*PICTURE*
+
+Elements can be faded directly in the 3D viewport using their associated **fader geometry**.  
+Switching between the element and its fader is quick and intuitive — just click on the parent object in the list to toggle between both (dual function).
+
+> 💡 The **Objects** pass becomes available once at least one object has been added to the list.
+
 
 
 
