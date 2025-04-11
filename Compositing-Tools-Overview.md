@@ -123,7 +123,18 @@ Additionally, it also covers the use of Blender's native **background image sett
   > Incorrect settings may lead to mismatched colors between the 3D elements and the background footage, especially when rendering passes for compositing.
 
 
-## The Objects List and Operators
+### Object List
+
+The **Object List** allows you to define which non-simulated objects should be included in the compositing workflow.
+
+Objects added to this list are treated as **isolated elements** and will appear in the **Objects render pass**. They can also be faded directly in the 3D viewport using the surrounding fade geometry, just like simulation elements.
+
+This feature gives you fine control over how additional scene elements interact with the simulation and the background footage.
+
+
+*The Objects pass only becomes available once at least one object has been added to the list.*
+
+
 
 ### Adding/Removing Objects
 
