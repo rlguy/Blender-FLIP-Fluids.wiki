@@ -122,6 +122,7 @@ Additionally, it also covers the use of Blender's native **background image sett
   > ⚠️ It is important that the user manually chooses the appropriate view transform for their workflow.  
   > Incorrect settings may lead to mismatched colors between the 3D elements and the background footage, especially when rendering passes for compositing.
 
+<br>
 
 ### The Objects List and Operators
 
@@ -137,7 +138,7 @@ Objects added to this list are treated as **isolated elements** and will appear 
 
 Once an object is part of the list, it will also influence the surrounding fluid fading:
 ![image](https://github.com/user-attachments/assets/d50dfb64-8a81-4af8-b7cf-0d547a453767) <br>
-> 💡 The red color indicated the fluid_surface. It´s not red by default. We have been using the Find Fluid Feature to enable red coloring to help with fading visualization: <br>
+> 💡 The red color indicates the fluid_surface. It´s not red by default. We have been using the Find Fluid Feature to enable red coloring to help with fading visualization: <br>
 ![image](https://github.com/user-attachments/assets/6fc66dd5-4130-46f2-bc9d-bcb64b140080) <br>
 
 You have full control over the fading. Settings can be found in the (Advanced) Fading Settings Section:
@@ -146,29 +147,34 @@ You have full control over the fading. Settings can be found in the (Advanced) F
 <br>
 
 ### Adding/Removing Elements
-You can also add **Elements** (`(i)`) to the list by clicking one of the dedicated element buttons. The selected object will automatically be added to the list and assigned its role: <br>
+You can also add **Elements** to the list by clicking one of the dedicated element buttons. The selected object will automatically be added to the list and assigned its role: <br>
 ![image](https://github.com/user-attachments/assets/7a920ed4-1459-4693-aec8-91ef3e1fb2a3) <br>
 
 Elements can be faded directly in the 3D viewport using their associated **fader geometry**.  
 Switching between the element and its fader is quick and intuitive — just click on the parent object in the list to toggle between both (dual function).
-... FLAGS/SWITCHES ...
 
 > 💡 The **Elements** pass becomes available once at least one object has been added to the list. When enabled each Element will be rendered as a seperated pass.
 <br>
 
-Available Elements in detail:
-
+To seamlessly integrate 3D elements into real footage, the FF Elements_Passes material uses three object types: <br>
 #### FG Elements
-Foreground Elements
+![image](https://github.com/user-attachments/assets/bcb34c77-5f46-43f8-91be-65a0389cf70e)<br>
+FG (Foreground): Used to mask out fluid behind real objects. These are similar to roto masks and help simulate occlusion from elements in the footage.
 
 #### BG Elements
-Background Elements
+![image](https://github.com/user-attachments/assets/66352c33-064c-49a2-9b0c-04747d4ddd36)<br>
+BG (Background): Shadow catchers or caustic receivers. These objects remain invisible but display shadows or lighting effects from the simulation to blend it naturally into the scene.
 
 #### REF Elements
-Reflection Elements
+![image](https://github.com/user-attachments/assets/d17f138c-15ed-4449-bf81-a467e0aa5b3a)<br>
+REF (Reflection): Like BG elements, but with subtle reflections enabled to simulate reflective surfaces such as floors or water.
+<br>
 
 #### Ground Objects
-Ground Objects
+![image](https://github.com/user-attachments/assets/d92fcc00-15db-4f05-a7c2-ede218cc639e)<br>
+Ground Elements work like the other element types but are specifically designed to be placed beneath the water surface. They appear only in reflections and help enhance realism by mimicking a visible ground plane from the footage.
+
+These objects do not produce a separate render pass — they are processed in the background and show up only through reflections. Like all elements, they support the Fader system to softly blend edges and avoid hard transitions.
 
 #### Import Images as Elements
 Own Section...
