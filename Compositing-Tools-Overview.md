@@ -232,14 +232,35 @@ To avoid rendering issues like black dots from transparency, particle fading is 
 > ⚠️ Important:
 > If Whitewater wasn’t enabled during the initial material setup, you must click Apply All Materials again. This assigns the correct compositing shader > to all Whitewater particle objects. The process is fully automatic, but this step is required anytime new features are added after the first material > assignment.
 <br>
-![image](https://github.com/user-attachments/assets/d6c854c0-ab2a-4815-af87-1a8e812ab6e4)<br>
+![image](https://github.com/user-attachments/assets/e23e3130-4c63-4c99-ba46-4dd96faea8a1)<br>
 
-
-Das andere
+The Velocity and Invert buttons provide advanced control for special cases — for example, in a river simulation where the fluid is constantly in motion. In such cases, Speed Fading is ineffective, as there’s no still water to fade out.
+By enabling Velocity, you can fade areas based on acceleration and deceleration instead of just movement. The Invert button is useful if the fade direction appears reversed — for instance, depending on the river’s flow direction.
+Details on how to use these features will be covered in a dedicated tutorial.<br>
 ![image](https://github.com/user-attachments/assets/0a1d85ef-d049-48c6-8128-8ba21669a637)<br>
 
 ### Advanced Fader Settings
+Yes — there are customization options for all fading types. You’ll find them by expanding the Advanced Fader Settings section.
+Each fade method (Object, Fader, Speed, Domain) has its own Color Ramp, pre-configured with handles that can be adjusted to fine-tune the fade effect and enhance the final result.
+At the bottom of this section, you'll also find the Particle Fading Controls — a set of sliders specifically for whitewater particles. These sliders control values inside internal modifier or geometry node networks to further refine particle behavior.<br>
+![image](https://github.com/user-attachments/assets/96f4e791-cb05-4569-9c6b-1b610b31a6b4)<br>
 
 ### Buttons and Sliders
+At the bottom of the fading section, you'll find the Fade Footage row with two sliders: Footage and Normal.
+The Footage slider controls whether fading transitions into transparency (value = 0) or directly into the footage (value = 1). Setting this to 1 lets you preview the composited result directly in the viewport, with fluid fading into the background plate.
+This works best when Remove Mesh Near Boundaries is disabled, allowing the fluid mesh to fully enclose the scene. That way, objects viewed from the front are properly covered and visually "disappear" beneath the water surface via the projected footage.
+The Normal slider adjusts the influence of surface normals on the fade and can be used for fine-tuning visual blending. <br>
+![image](https://github.com/user-attachments/assets/04113a72-7565-4d9e-b3bf-b0867671e0ea)<br>
+![image](https://github.com/user-attachments/assets/db8862c4-094d-43a9-9ea5-201960ec4357)<br>
+![image](https://github.com/user-attachments/assets/25d94c13-6ee9-4dca-97ca-fae26252164d)<br>
+![image](https://github.com/user-attachments/assets/ce6ac188-3e04-4ead-affa-988dede762ca)<br>
 
 ## Comfort Section
+At the very bottom of the panel, you'll find the Comfort Area — a collection of helpful shortcuts for quick access to essential functions already found elsewhere in the UI:
+Select Domain: Quickly selects the simulation domain.
+Resolution / Bake Settings: Direct access to key simulation settings.
+Set Resiliency Options: Applies visibility presets to help keep the scene clean and organized.
+Apply All Materials: Reassigns the correct compositing shaders to all relevant objects — useful after enabling new features like Whitewater.
+Refresh Fix All: A general-purpose reset button. If something appears broken or out of sync, this will usually fix it.
+At the bottom, you'll also see Launch Render Passes — this button remains disabled until Passes Rendering is enabled.<br>
+![image](https://github.com/user-attachments/assets/0a9e43b8-4430-4e80-ab27-60242070fe77)<br>
