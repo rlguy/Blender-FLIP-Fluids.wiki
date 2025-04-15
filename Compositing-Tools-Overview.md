@@ -258,11 +258,22 @@ The Normal slider adjusts the influence of surface normals on the fade and can b
 
 ## Comfort Section
 At the very bottom of the panel, you'll find the Comfort Area — a collection of helpful shortcuts for quick access to essential functions already found elsewhere in the UI:
-- **Select Domain:** Quickly selects the simulation domain.
-- **Resolution / Bake Settings:** Direct access to key simulation settings.
-- **Set Visibility Options:** Applies visibility presets to help keep the scene clean and organized.
-- **Apply All Materials:** Reassigns the correct compositing shaders to all relevant objects — useful after enabling new features like Whitewater.
-- **Refresh / Fix All:** A general-purpose reset button. If something appears broken or out of sync, this will usually fix it.
+- **Select Domain** 
+  Quickly selects the simulation domain.
+
+- **Resolution / Bake Settings** 
+  Direct access to key simulation settings.
+
+- **Set Visibility Options** 
+  Applies visibility presets to help keep the scene clean and organized.
+
+- **Apply All Materials** 
+  Reassigns the correct compositing shaders to all relevant objects — useful after enabling new features like Whitewater.
+
+- **Refresh / Fix All** 
+  A general-purpose reset button. If something appears broken or out of sync, this will usually fix it.
+
 <br>
 At the bottom, you'll also see Launch Render Passes — this button remains disabled until Passes Rendering is enabled.<br>
+
 ![image](https://github.com/user-attachments/assets/0a9e43b8-4430-4e80-ab27-60242070fe77)<br>
