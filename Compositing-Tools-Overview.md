@@ -24,6 +24,7 @@
     - [Advanced Fader Settings](#advanced-fader-settings)
     - [Buttons and Sliders](#buttons-and-sliders)
   - [Comfort Section](#comfort-section)
+- Creating 2.5D Animations with the Still Image Mode (SOON)
 
 ## The User Interface
 Once the initialization steps are completed, the full Compositing Tools interface becomes visible within the FLIP Fluids panel.
