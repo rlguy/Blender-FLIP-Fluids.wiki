@@ -177,11 +177,66 @@ Ground Elements work like the other element types but are specifically designed 
 These objects do not produce a separate render pass — they are processed in the background and show up only through reflections. Like all elements, they support the Fader system to softly blend edges and avoid hard transitions.
 
 #### Import Images as Elements
-Own Section...
+![image](https://github.com/user-attachments/assets/de53a990-1566-42bd-bc5e-71fcc4a8b17d)<br>
+The Import Images as Elements button becomes available after enabling Still Image Mode. It opens a file dialog that allows you to select multiple image files, which are then each added as separate elements to the object list.
+
+This feature is primarily intended for 2.5D animation workflows. A dedicated section in this documentation covers it in more detail.
+<br>
+
 
 ## The FADER Section
+![image](https://github.com/user-attachments/assets/4a073996-b2a5-4cdb-b713-cae5e40f3e0d)<br>
+The Fading Section is the core of the compositing toolkit. It allows you to control how the fluid surface, whitewater particles, or even unmeshed fluid particles are faded into the scene.
+<br>
+> ⚠️To use the Fading Section, a **simulation must already exist**, as it generates the **required fluid_surface** object. Once available, you must click the
+> **Apply All Materials** button. This assigns a special compositing shader developed specifically for the Fading tools.
+> This shader is tightly connected to the Fading settings and enables seamless integration of fluid surfaces and particles into your scene. Without this > step, the fading features will not function correctly.
+<br>
+
+![image](https://github.com/user-attachments/assets/6fe055bf-6c57-4b95-85c6-93e1f1cdc39a)<br>
+
+Multiple fading methods are available and can be combined for more advanced control. The following sections will break down each option in detail.
+<br>
 
 ### Enabling & Disabling Fading Methods
+Once all requirements are met and the fluid_surface object has its material assigned, you'll initially see the fluid without any fading. At this point, no fade effects are applied — it's simply the raw fluid surface.
+
+> 💡 In the example shown, the Remove Mesh Near Boundary option is enabled to hide fluid near the domain edges, leaving only the top surface visible for > compositing. Read more here: https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Surface-Settings#meshing-against-boundary <br>
+![image](https://github.com/user-attachments/assets/4a13f365-3d62-4125-94fe-20983abb9180)<br>
+
+To start fading the fluid, enable the Fader checkbox. At first, the fluid surface may disappear — this is expected.
+By default, the fader object is positioned in the corner of the domain box. To reveal the fluid again, simply move the fader over the water surface. You'll then see the fading effect in action, allowing the fluid to blend seamlessly into your footage.<br>
+![image](https://github.com/user-attachments/assets/0b72cba3-9c01-412b-ade1-a2b6d0bfde80)<br>
+![image](https://github.com/user-attachments/assets/673c2886-fc3e-4cbd-b1d0-114e3bfc7c57)<br>
+Depending on the camera angle and lighting, it can sometimes be difficult to see the fluid surface while adjusting the fader. To solve this, the Find Fluid button temporarily colors the fluid bright red and removes transparency, making it much easier to identify and fine-tune the fade area.
+This is especially useful during setup and is used throughout this guide to keep the fading process clearly visible.<br>
+![image](https://github.com/user-attachments/assets/2a383e8b-0f40-4e0b-b3f6-182e0048ae0a)<br>
+If the main fader is moved close to the edges of the domain box, you might get a clean fade toward the center — but sharp, visible edges toward the domain borders.
+To fix this, enable the Domain checkbox. This adds an additional fade effect from all domain box sides inward, softening the fluid near the outer edges.
+This option works seamlessly alongside all other fading methods and helps prevent hard transitions in compositing. <br>
+![image](https://github.com/user-attachments/assets/74409cf9-5a88-4804-852c-27666a5570b8)
+![image](https://github.com/user-attachments/assets/c0032743-4ec1-462d-a37a-83dc31240fd7)<br>
+Another powerful option is Speed Fading. When enabling the Speed checkbox, the fluid surface becomes visible only where the fluid is in motion. Areas where the fluid has come to rest are faded out automatically.
+This creates a dynamic fade effect based on fluid velocity and can be combined with any other fading methods. It uses the Speed attribute, which is automatically enabled during the simulation’s initialization process. More about attributes: https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Attributes-and-Data-Settings<br>
+![image](https://github.com/user-attachments/assets/360d1a60-d10b-41e2-a4aa-3c38a2cad73d)<br>
+
+Object Fading is automatically enabled when you add any object to the object list (except elements) — no checkbox required.
+As soon as an object is added, it acts as a fader. In the example shown, all other fading methods are disabled to clearly demonstrate this effect. Of course, Object Fading can also be combined with all other fade types for more complex results.<br>
+
+![image](https://github.com/user-attachments/assets/8ab0e868-7ca9-4cf9-9d58-a2fafffa6289)<br>
+![image](https://github.com/user-attachments/assets/97d27601-24e6-436e-b560-97703f3a8934)<br>
+When Whitewater is enabled (foam, bubbles, spray), the fading settings for the fluid surface are automatically applied to the particles — no extra setup needed.
+
+To avoid rendering issues like black dots from transparency, particle fading is handled through scale reduction: particles shrink to zero based on the same fading logic as the fluid.
+
+> ⚠️ Important:
+> If Whitewater wasn’t enabled during the initial material setup, you must click Apply All Materials again. This assigns the correct compositing shader > to all Whitewater particle objects. The process is fully automatic, but this step is required anytime new features are added after the first material > assignment.
+<br>
+![image](https://github.com/user-attachments/assets/d6c854c0-ab2a-4815-af87-1a8e812ab6e4)<br>
+
+
+Das andere
+![image](https://github.com/user-attachments/assets/0a1d85ef-d049-48c6-8128-8ba21669a637)<br>
 
 ### Advanced Fader Settings
 
