@@ -102,6 +102,6 @@ Using this workflow, you can now align all imported elements to match the Camera
 
 And once you start mixing these with real 3D elements, you get a powerful hybrid between 2D and 3D, which is exactly what Still Image Mode was built for.
 
-![image](https://github.com/user-attachments/assets/ab625e18-5fa3-4c17-a6ae-d9982ec5f2f3) <br>
+![image](https://github.com/user-attachments/assets/07287c4c-f961-4494-9b26-3f55b4ba6eb9) <br>
 
 
