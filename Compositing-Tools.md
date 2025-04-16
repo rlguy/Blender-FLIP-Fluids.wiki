@@ -33,7 +33,7 @@ A quick first video introduction can be seen in our Development Update Video:
     - [The CameraScreen Object](#the-camerascreen-object)
     - [CameraScreen Fading](#camerascreen-fading)
 - [Overview](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Compositing-Tools-Overview)
-- Creating 2.5D Animations with the Still Image Mode (SOON)
+- [Still Image Mode](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Compositing-Tools-Still-Image-Mode)
 
 
 ## Requirements
