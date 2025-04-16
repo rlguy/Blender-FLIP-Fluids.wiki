@@ -234,9 +234,9 @@ To avoid rendering issues like black dots from transparency, particle fading is 
 > If Whitewater wasn’t enabled during the initial material setup, you must click Apply All Materials again. This assigns the correct compositing shader > to all Whitewater particle objects. The process is fully automatic, but this step is required anytime new features are added after the first material > assignment.
 > 
 ![image](https://github.com/user-attachments/assets/0627af39-cd16-4805-bbc2-e8665e9b7f76)
-
 <br>
-![image](https://github.com/user-attachments/assets/b787b87f-c656-4554-b0af-54f54989361f)<br>
+
+![image](https://github.com/user-attachments/assets/b787b87f-c656-4554-b0af-54f54989361f) <br>
 
 The Velocity and Invert buttons provide advanced control for special cases — for example, in a river simulation where the fluid is constantly in motion. In such cases, Speed Fading is ineffective, as there’s no still water to fade out.
 By enabling Velocity, you can fade areas based on acceleration and deceleration instead of just movement. The Invert button is useful if the fade direction appears reversed — for instance, depending on the river’s flow direction.
