@@ -279,3 +279,7 @@ At the very bottom of the panel, you'll find the Comfort Area — a collection o
 At the bottom, you'll also see Launch Render Passes — this button remains disabled until Passes Rendering is enabled.<br>
 
 ![image](https://github.com/user-attachments/assets/0a9e43b8-4430-4e80-ab27-60242070fe77)<br>
+
+---
+
+[[Introduction|Compositing-Tools]] < Previous &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Next > [[Still Image Mode|Compositing-Tools-Still-Image-Mode]]
