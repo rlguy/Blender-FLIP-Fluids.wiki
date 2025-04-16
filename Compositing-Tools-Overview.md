@@ -6,7 +6,7 @@
 
 
 - [Requirements](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Compositing-Tools)
-- [Preperation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Compositing-Tools#preperation)
+- [Preparation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Compositing-Tools#preparation)
 - [The User Interface](#the-user-interface)
   - [The Passes Section](#the-passes-section)
   - [The CameraScreen Section](#the-camerascreen-section)
