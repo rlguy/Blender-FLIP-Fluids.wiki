@@ -1,5 +1,7 @@
 # FLIP Fluids Humble Bundle Edition
 
+### **This upgrade offer expired on April 15th 2025**
+
 Thank you for purchasing and using the FLIP Fluids Humble Bundle Edition!
 
 This version of the FLIP Fluids addon included in the [Blender Market Best of 2024 Software Bundle](https://www.humblebundle.com/software/blender-market-best-2024-software) is a snapshot of the addon in its current development state at the time of the Humble Bundle release and does not include lifetime updates or personalized dedicated support.
@@ -12,19 +14,23 @@ See below for details.
 
 ## Upgrade Offer: 50% off until April 15th 2025
 
-This upgrade offer is for those who had purchased the [Blender Market Best of 2024 Software Bundle](https://www.humblebundle.com/software/blender-market-best-2024-software) between September 13, 2024 to December 19, 2024.
+### **This upgrade offer expired on April 15th 2025**
 
-To receive a discount code for 50% off for the FLIP Fluids addon:
+~~This upgrade offer is for those who had purchased the [Blender Market Best of 2024 Software Bundle](https://www.humblebundle.com/software/blender-market-best-2024-software) between September 13, 2024 to December 19, 2024.~~
 
-1. Login to your Superhive (formerly Blender Market) account: https://superhivemarket.com/login
-2. Send us a message through the Superhive messaging system on the product page: https://superhivemarket.com/products/flipfluids
-    * In the message, mention **Humble Bundle Upgrade** and include an attachment or screenshot of your **Blender Market Best of 2024 Humble Bundle receipt**. You may block out any personal information.
-    * ![image](https://github.com/user-attachments/assets/ba796aa0-0f3c-4a1e-96df-94508e4909d3)
-3. We will get back to you shortly with a 50% off discount code for the FLIP Fluids addon.
+~~To receive a discount code for 50% off for the FLIP Fluids addon:~~
 
-This offer expires on April 15th, 2025.
+1. ~~Login to your Superhive (formerly Blender Market) account: https://superhivemarket.com/login~~
+2. ~~Send us a message through the Superhive messaging system on the product page: https://superhivemarket.com/products/flipfluids~~
+    * ~~In the message, mention **Humble Bundle Upgrade** and include an attachment or screenshot of your **Blender Market Best of 2024 Humble Bundle receipt**. You may block out any personal information.~~
+    * ~~![image](https://github.com/user-attachments/assets/ba796aa0-0f3c-4a1e-96df-94508e4909d3)~~
+3. ~~We will get back to you shortly with a 50% off discount code for the FLIP Fluids addon.~~
+
+~~This offer expires on April 15th, 2025.~~
 
 ## Frequently Asked Questions
+
+### **This upgrade offer expired on April 15th 2025**
 
 **Q: What do I need to receive this offer?**  
 A: You will have needed to have purchased the [Blender Market Best of 2024 Software Bundle](https://www.humblebundle.com/software/blender-market-best-2024-software) offered between September 13, 2024 to December 19, 2024. You will also need a screenshot of your Humble Bundle receipt. The Humble Bundle receipt will have been sent to your email after purchase with the subject "_Your Humble Bundle receipt_".
