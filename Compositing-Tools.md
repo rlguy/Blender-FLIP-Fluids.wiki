@@ -114,5 +114,8 @@ The CameraScreen is automatically parented to the camera, ensuring it stays perf
 This setup is especially important when working with tracked footage, where real-world camera motion is matched in the 3D scene – a standard workflow in VFX production. No matter how the camera moves or rotates, the CameraScreen will follow precisely, keeping the footage correctly positioned behind the simulation.
 
 Once the initialization steps are completed, the full Compositing Tools interface becomes visible within the FLIP Fluids panel.
-- [Overview](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Compositing-Tools-Overview)
+
+---
+
+Next > [[Overview|Compositing-Tools-Overview]]
 
