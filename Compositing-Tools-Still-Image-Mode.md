@@ -8,7 +8,7 @@ In this mode, users can import their own images into the scene with just a few c
 
 Despite the name, Still Image Mode doesn’t limit you to static images — it's named this way simply because it works from a fixed camera perspective, like working with a still frame. The setup is perfect for creating dimensional parallax effects or animated depth using layered 2D artwork.
 
-A quick  introduction can be seen here: https://youtu.be/GOuV0loiH2M?si=hBJyqpY-JYRfzSDb&t=2299
+A quick introduction can be seen here: [Compositing Tools > Still Image Mode (beginning 38:19)](https://youtu.be/GOuV0loiH2M?t=2299)
 
 
 ## Table of Contents
