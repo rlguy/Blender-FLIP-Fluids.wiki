@@ -23,7 +23,7 @@
     - [Advanced Fader Settings](#advanced-fader-settings)
     - [Buttons and Sliders](#buttons-and-sliders)
   - [Comfort Section](#comfort-section)
-- Still Image Mode (#still-image-mode)
+- [Still Image Mode] (https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Compositing-Tools-Still-Image-Mode)
 
 ## The User Interface
 Once the initialization steps are completed, the full Compositing Tools interface becomes visible within the FLIP Fluids panel.
