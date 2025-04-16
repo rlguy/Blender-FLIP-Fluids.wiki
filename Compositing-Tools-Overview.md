@@ -4,7 +4,6 @@
 
 ## Table of Contents
 
-
 - [Requirements](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Compositing-Tools)
 - [Preparation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Compositing-Tools#preparation)
 - [The User Interface](#the-user-interface)
@@ -24,7 +23,7 @@
     - [Advanced Fader Settings](#advanced-fader-settings)
     - [Buttons and Sliders](#buttons-and-sliders)
   - [Comfort Section](#comfort-section)
-- Creating 2.5D Animations with the Still Image Mode (SOON)
+- Still Image Mode (#still-image-mode)
 
 ## The User Interface
 Once the initialization steps are completed, the full Compositing Tools interface becomes visible within the FLIP Fluids panel.
