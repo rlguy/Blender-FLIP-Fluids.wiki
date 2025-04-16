@@ -20,6 +20,7 @@ A quick  introduction can be seen here: https://youtu.be/GOuV0loiH2M?si=hBJyqpY-
   - [Prepare Material](#prepare-material)
   - [Prepare The Scene](#prepare-the-scene)
   - [Import Images as Elements](#import-images-as-elements)
+  - [Aligning and Revealing Imported Elements](#aligning-and-revealing-imported-elements)
 
 # Prepare Material
 Before using Still Image Mode, it's important to properly prepare your image material. This typically involves:
@@ -76,5 +77,31 @@ A key feature of the import process is that each image becomes an object named a
 If needed, you can change the element type (Foreground, Background, or Reflection) by clicking the type button next to each object in the list. The shading is automatically adjusted based on the selected type.
 
 > 💡Ground elements are technically available, but rarely useful in this context. <br>
+
+# Aligning and Revealing Imported Elements
+After import, all elements initially appear stacked on top of each other in the Viewport, making them hard to distinguish. Depending on the image content, you might even see nothing at all at first — that's because the object´s position in the projection field:
+![image](https://github.com/user-attachments/assets/f161bde4-11b1-493f-80a7-1792e2153fe5)
+<br>
+
+> 💡Since projection only works from the correct angle and position, each imported plane must first be moved into the projection area of the projector. > Only then will the image appear properly.
+
+To simplify this, the Camera Screen button has a dual function:
+After initialization, it creates the Camera Screen object.
+When an imported element is selected, clicking the Camera Screen button again will auto-scale and position that element to match the Camera Screen. This places it precisely where the original image appears in space.
+
+A good first step is to select the Clean Plate in the object list and click the Camera Screen button. The plane will snap into position and can then be slightly moved forward in depth to be clearly visible:
+![image](https://github.com/user-attachments/assets/02fb71d9-49f2-4ce0-9bed-7856419025ab)) <br>
+
+You’ll also notice the plane looks rounded — that’s due to an automatically added Subdivision Surface Modifier (Catmull-Clark), which ensures enough geometry for clean camera projection without texture distortion. You can adjust this in the modifier settings as needed:
+![image](https://github.com/user-attachments/assets/27c25f0b-63f3-4ea8-ba47-ee021becf1b0) <br>
+
+Whether the object should appear smooth or angular is up to you — some elements benefit from the rounded look provided by the Catmull-Clark subdivision, while others may work better with a low-poly, sharp-edged appearance.
+
+You can freely adjust the subdivision levels for viewport and render to balance visual quality and performance. 
+Using this workflow, you can now align all imported elements to match the Camera Screen in scale and position. From there, you’re free to push and shape them in 3D space. For example, in our demo, the couch element was slightly modeled into depth — turning a flat image into a semi-3D object.
+
+And once you start mixing these with real 3D elements, you get a powerful hybrid between 2D and 3D, which is exactly what Still Image Mode was built for.
+
+![image](https://github.com/user-attachments/assets/ab625e18-5fa3-4c17-a6ae-d9982ec5f2f3) <br>
 
 
