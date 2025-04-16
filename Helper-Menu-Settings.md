@@ -563,9 +563,9 @@ While the addon is disabled, all functionality will be disabled. To continue usi
 
 ## Compositing Tools
 
-The Compositing Tools feature set is located in this section. Documentation and video productions for this feature are in progress.
+What are the Compositing Tools? The Compositing Tools are designed to simplify the process of combining simulated/rendered FLIP Fluids animations with real-world video footage. Refer to the [[Compositing Tools|Compositing-Tools]] pages for guides and how to get started.
 
-Placeholder documentation: [[Compositing Tools|Compositing-Tools]]
+![image](https://github.com/user-attachments/assets/df3f36d3-05a9-459c-b66b-babff4815756)
 
 ## Viewport Display Operators
 
