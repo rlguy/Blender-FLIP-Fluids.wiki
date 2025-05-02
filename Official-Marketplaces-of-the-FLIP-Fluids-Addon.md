@@ -15,7 +15,7 @@ The FLIP Fluids addon is available on the following Marketplaces:
 Refer to these marketplace help topics depending on where you have purchased the FLIP Fluids addon:
 
 - **Superhive (_formerly Blender Market_):** [How to Find and Download Your Purchases](https://support.superhivemarket.com/article/16-how-to-find-retrieve-purchases)
-- **Gumroad:** Log in to your Gumroad account and navigate to your purchases _Library_: https://gumroad.com/library
+- **Gumroad:** [How do I access my purchase?](https://gumroad.com/help/article/199-how-do-i-access-my-purchase.html)
 - **FlippedNormals:** [How do I access my purchases?](https://help.flippednormals.com/article/40-how-do-i-access-my-purchases)
 
 Related topic: [What is available in the current product downloads?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Downloads)
