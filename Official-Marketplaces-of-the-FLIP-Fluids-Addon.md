@@ -30,7 +30,8 @@ The base price of the FLIP Fluids addon across all marketplaces is $76 USD. Mark
 
 There may be marketplace events where the addon is available at a discount sale price for a limited time.
 
-**Current Sales:** _There are no sales running at this time_.
+**Current Sales: Superhive Spring Sale 2025** 
+- [25% off on Superhive](https://superhivemarket.com/products/flipfluids?ref=2685) during May 20th - 26th.
 
 <!--
 **Current Sales:** _There are no sales running at this time_.
