@@ -29,8 +29,8 @@ This section will detail our current support/business hours, and support status.
 
 | |  |
 | ------------- | ------------- |
-| **Support Status** | Delayed - Out of office due to illness |
-| **Response Time** | 4 Business Days |
+| **Support Status** | Normal |
+| **Response Time** | 1 Business Day |
 
 ## Reporting Bugs and Issues
 
