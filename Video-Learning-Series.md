@@ -106,6 +106,10 @@ A collection of video resources created by the FLIP Fluids addon community!
 <td>Quick and easy tutorials created by Olav3D Tutorials.</td>
 </tr>
 <tr>
+<td width="45%"><a href="https://youtu.be/ok1ViHVcXYs"><b>Graphical Ninja - Photoreal Ocean Simulation in Blender</b></a></td>
+<td>Graphical Ninja presents an ocean beach wave tutorial, including clever simulation and render enhancements to improve realism. For a complete Blend file, check out <a href="https://www.patreon.com/posts/photoreal-ocean-130397550">Graphicalninja on Patreon</a>.</td>
+</tr>
+<tr>
 <td width="45%"><a href="https://youtu.be/KH1faiqE1d4"><b>Blender Guru - CGI vs Real - Can you tell the difference?</b></a></td>
 <td>Blender Guru Andrew Price recreates the iconic elevator scene from The Shining using Blender and the FLIP Fluids addon.</td>
 </tr>
