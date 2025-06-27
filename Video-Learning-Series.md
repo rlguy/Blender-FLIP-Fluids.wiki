@@ -44,6 +44,12 @@ If you are new to FLIP Fluids or Blender 2.8+, start with this series!
 <tr>
 <td width="45%"><a href="https://youtu.be/tZegjrdYJts"><b>Guide: Tips for Effective FLIP Fluids Support in Blender</b></a></td><td>Learn how to effectively submit support requests for the FLIP Fluid Addon and how to use the <a href="https://flipfluids.com/support/">support form</a>.</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/pUOPlN45U30"><b>Quick Tip: How to Use MotionBlur in the FLIP Fluids Addon</b></a></td><td>In this Quick Tip video, we would like to show you how to enable, simulate, and render motion blur with the FLIP Fluids addon with just a few clicks!</td>
+</tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/-gj8AEX_3-8"><b>Quick Tip: Wetmaps in Blender – Super Fast Setup for Realistic Surfaces</b></a></td><td>Learn how to create wetmaps in Blender using the FLIP Fluids addon in just a few steps! Perfect for adding realistic wetness effects like moisture stains, water trails, or surface darkening.</td>
+</tr>
 </table>
 
 Please subscribe to our [FLIP Fluids YouTube Channel](https://www.youtube.com/c/flipfluids)!
