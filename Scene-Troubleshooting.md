@@ -221,7 +221,7 @@ See these steps for troubleshooting this issue:
 
 **1. Check that the viewport/render display modes are set correctly in the [[FLIP Fluid Display Settings panel|Domain-Display-Settings]]:**
 
-![display_settings_modes](http://rlguy.com/blender_flip_fluids/images/wiki_general/display_settings_modes.jpg)
+![image](https://github.com/user-attachments/assets/03b399e9-df63-432d-a87e-b4a7506dfcb5)
 
 **2. Check that FLIP Fluid Domain is enabled for the viewport/render:**
 
@@ -233,7 +233,7 @@ See these steps for troubleshooting this issue:
 
 **4. Verify that simulation geometry has been generated in the current frame by checking if there is mesh data in the [[FLIP Fluid Stats panel|Domain-Stats-Settings]]:**
 
-![stats_panel_geometry](http://rlguy.com/blender_flip_fluids/images/wiki_general/stats_panel_geometry.jpg)
+![image](https://github.com/user-attachments/assets/5b93d8ab-ee2e-45ce-9556-14a24c17e355)
 
 If there is no geometry generated when there should be, there may be issues unrelated to rendering. If you are still experiencing issues, feel free to contact us at support@flipfluids.com for [[Scene Troubleshooting Help|Guidelines-for-Requesting-Scene-Troubleshooting-Help]].
 
