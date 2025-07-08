@@ -1128,43 +1128,43 @@ Legacy Experimental Release Notes can be viewed [[here|Legacy-Experimental-Relea
 - Y axis represents FLIP Fluids addon versions, X axis represents Blender versions.
 - The checkmarks (✅) highlight FLIP Fluids addon versions compatible with Blender versions.
 
-|        | 2.79 | 2.80 | 2.81  | 2.82 | 2.83 | 2.90 | 2.91 | 2.92 | 2.93 | 3.0 | 3.1 | 3.2 | 3.3 | 3.4 | 3.5 | 3.6 | 4.0 | 4.1 | 4.2 | 4.3 | 4.4 | 4.5 |
+|        | <sub>2.79</sub> | <sub>2.80</sub> | <sub>2.81</sub>  | <sub>2.82</sub> | <sub>2.83</sub> | <sub>2.90</sub> | <sub>2.91</sub> | <sub>2.92</sub> | <sub>2.93</sub> | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> | <sub>4.3</sub> | <sub>4.4</sub> | <sub>4.5</sub> |
 |---     |---   |---   |---    |---   |---   |---   |---   |---   |---   |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
-| 1.8.3  |     |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     | ✅  | ✅ | ✅ | ✅  |     |
-| 1.8.2  |     |       |       |      |      |      |      |      |      |     | ✅  | ✅ | ✅  | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅ |     |     |
-| 1.8.1  |     |       |       |      |      |      |      |      |      |     | ✅  | ✅ | ✅  | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ |     |     |     |
-| 1.8.0  |     |       |       |      |      |      |      |      |      |     | ✅  | ✅ | ✅  | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |
-| 1.7.5  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |
-| 1.7.4  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  | ✅  | ✅ | ✅ | ✅  |     |     |     |     |     |
-| 1.7.3  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  | ✅  | ✅ | ✅ | ✅  |     |     |     |     |     |
-| 1.7.2  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  | ✅  | ✅ | ✅ | ✅  |     |     |     |     |     |
-| 1.7.1  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  | ✅  | ✅ | ✅ |     |     |     |     |     |     |
-| 1.7.0  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  | ✅  | ✅ | ✅ |     |     |     |     |     |     |
-| 1.6.5  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  | ✅  | ✅ |     |     |     |     |     |     |     |
-| 1.6.4  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  | ✅  | ✅ |     |     |     |     |     |     |     |
-| 1.6.3  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  | ✅  | ✅ |     |     |     |     |     |     |     |
-| 1.6.2  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  | ✅  | ✅ |     |     |     |     |     |     |     |
-| 1.6.1  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  | ✅  |     |     |     |     |     |     |     |     |
-| 1.6.0  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  | ✅  |     |     |     |     |     |     |     |     |
-| 1.5.0  |     | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ | ✅  |     |     |     |     |     |     |     |     |     |
-| 1.4.0  | ✅  | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  | ✅ |     |     |     |     |     |     |     |     |     |     |
-| 1.3.1  | ✅  | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  |     |     |     |     |     |     |     |     |     |     |     |
-| 1.3.0  | ✅  | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ | ✅  |     |     |     |     |     |     |     |     |     |     |     |
-| 1.2.1  | ✅  | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.2.0  | ✅  | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅ |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.1.0  | ✅  | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.0.9b | ✅  | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  | ✅  |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.0.9a | ✅  | ✅   | ✅    | ✅  | ✅   | ✅   | ✅  |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.0.9  | ✅  | ✅   | ✅    | ✅  | ✅   |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.0.8  | ✅  | ✅   | ✅    | ✅  |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.0.7  | ✅  | ✅   | ✅    |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.0.6  | ✅  | ✅   | ✅    |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.0.5  | ✅  | ✅   |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.0.4  | ✅  |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.0.3  | ✅  |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.0.2  | ✅  |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| 1.0.1  | ✅  |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
-    
+| <sub>1.8.3</sub>  |     |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |
+| <sub>1.8.2</sub>  |     |       |       |      |      |      |      |      |      |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |
+| <sub>1.8.1</sub> |     |       |       |      |      |      |      |      |      |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |
+| <sub>1.8.0</sub>  |     |       |       |      |      |      |      |      |      |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |
+| <sub>1.7.5</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |
+| <sub>1.7.4</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |     |     |     |     |
+| <sub>1.7.3</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |     |     |     |     |
+| <sub>1.7.2</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |     |     |     |     |
+| <sub>1.7.1</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |     |     |     |     |
+| <sub>1.7.0</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |     |     |     |     |
+| <sub>1.6.5</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |     |     |     |
+| <sub>1.6.4</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |     |     |     |
+| <sub>1.6.3</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |     |     |     |
+| <sub>1.6.2</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |     |     |     |
+| <sub>1.6.1</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |     |     |     |     |
+| <sub>1.6.0</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |     |     |     |     |
+| <sub>1.5.0</sub>  |     | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  |     |     |     |     |     |     |     |     |     |
+| <sub>1.4.0</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.3.1</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.3.0</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> | <sub>✅</sub>  |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.2.1</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.2.0</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub> |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.1.0</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub>   |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.0.9b</sub> | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  | <sub>✅</sub>  |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.0.9a</sub> | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>   | <sub>✅</sub>  |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.0.9</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  | <sub>✅</sub>   |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.0.8</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>    | <sub>✅</sub>  |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.0.7</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>    |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.0.6</sub>  | <sub>✅</sub>  | <sub>✅</sub>   | <sub>✅</sub>    |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.0.5</sub>  | <sub>✅</sub>  | <sub>✅</sub>   |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.0.4</sub>  | <sub>✅</sub>  |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.0.3</sub>  | <sub>✅</sub>  |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.0.2</sub>  | <sub>✅</sub>  |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| <sub>1.0.1</sub>  | <sub>✅</sub>  |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
+
 ## Related Topics
 
 - [[How do I download the FLIP Fluids addon product files?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
