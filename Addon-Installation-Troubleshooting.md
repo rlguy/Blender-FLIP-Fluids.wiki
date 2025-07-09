@@ -72,11 +72,7 @@ Replace ```username``` with your username and replace ```4.2``` or ```4.1``` wit
 
 3. After verifying that your FLIP Fluids installation is correct, restart Blender and you will be able to find and enable the addon in the Blender addons menu by searching for _FLIP Fluids_:
 
-<p align="center">
-  <img src="http://rlguy.com/blender_flip_fluids/images/wiki_verifying_install/addon_preferences.jpg" width="800px">
-</p>
-
-Make sure your addons filter has _Community_ addons enabled so that Blender does not filter out our FLIP Fluids addon. The addon can be enabled with the checkbox.
+![image](https://github.com/user-attachments/assets/2109e7ce-5f92-4a5a-958c-eb7dd88aa1b3)
 
 If your addon installation structure differs, or is missing, you may want to try verifying the FLIP Fluids installation file and trying to install again. If you are still experiencing issues with installing the FLIP Fluids addon to your Blender addons directory, you may want to try manually installing the addon.
 
