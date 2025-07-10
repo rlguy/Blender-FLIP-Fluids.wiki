@@ -1135,10 +1135,11 @@ Legacy Experimental Release Notes can be viewed [[here|Legacy-Experimental-Relea
 
 - Y axis represents FLIP Fluids addon versions, X axis represents Blender versions.
 - The checkmarks (✅) highlight FLIP Fluids addon versions compatible with Blender versions.
+- If the table width does not fully display, scroll horizontally on your device.
 
 |        | <sub>2.79</sub> | <sub>2.80</sub> | <sub>2.81</sub>  | <sub>2.82</sub> | <sub>2.83</sub> | <sub>2.90</sub> | <sub>2.91</sub> | <sub>2.92</sub> | <sub>2.93</sub> | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> | <sub>4.3</sub> | <sub>4.4</sub> | <sub>4.5</sub> |
 |---     |---   |---   |---    |---   |---   |---   |---   |---   |---   |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
-| <sub>1.8.3</sub>  |     |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |
+| <sub>1.8.4</sub>  |     |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |
 | <sub>1.8.3</sub>  |     |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |
 | <sub>1.8.2</sub>  |     |       |       |      |      |      |      |      |      |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |
 | <sub>1.8.1</sub>  |     |       |       |      |      |      |      |      |      |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |
