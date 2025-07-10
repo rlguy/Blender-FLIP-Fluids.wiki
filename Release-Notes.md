@@ -1175,6 +1175,10 @@ Legacy Experimental Release Notes can be viewed [[here|Legacy-Experimental-Relea
 | <sub>1.0.2</sub>  | <sub>✅</sub>  |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
 | <sub>1.0.1</sub>  | <sub>✅</sub>  |       |       |      |      |      |      |      |      |     |     |     |     |     |     |     |     |     |     |     |     |     |
 
+**Notes:**
+- MacOS: Support for Apple Silicon processors is only available in FLIP Fluids versions 1.1.0 or later.
+- MacOS: Unsupported in Blender 2.80, 2.81, and 2.82 due to a misconfiguration of MacOS Blender builds ([Issue #68243](https://projects.blender.org/blender/blender-addons/issues/68243)).
+
 ## Related Topics
 
 - [[How do I download the FLIP Fluids addon product files?|Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files]]
