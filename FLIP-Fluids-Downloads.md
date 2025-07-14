@@ -11,7 +11,7 @@ This document will detail the current FLIP Fluids product downloads available on
 
 <table>
   <tr>
-    <td><sub><b>README_v1.8.4.html</b></sub></td>
+    <td width="40%"><sub><b>README_v1.8.4.html</b></sub></td>
     <td><sub>Contains info and links about the FLIP Fluids addon.</sub></td>
   </tr>
   <tr>
