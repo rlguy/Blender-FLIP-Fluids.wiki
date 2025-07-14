@@ -1,39 +1,70 @@
-Exporting to the Alembic (.abc) cache can be useful for archiving simulation data or for submitting jobs to render farms that do not support the FLIP Fluids addon.
+The Alembic (.abc) format is designed for storing animated simulation data and is the best format to export a FLIP Fluids addon simulation. Exporting to Alembic can be useful for archiving simulation data or for submitting jobs to render farms that do not support the FLIP Fluids addon.
 
-- [How to export to Alembic: Automatic Method](#how-to-export-to-alembic-automatic-method)
-- [How to export to Alembic: Manual Method](#how-to-export-to-alembic-manual-method)
+- [How to export to an Alembic file](#how-to-export-to-an-alembic-file)
+- [How to import an Alembic file](#how-to-import-an-alembic-file)
 - [Important Notes and Known Issues](#important-notes-and-known-issues)
 - [Alembic export for use in other software](#alembic-export-for-use-in-other-software)
-- [Rendering Alembic Whitewater](#rendering-alembic-whitewater)
-  * [Rendering Using Point Clouds](#rendering-using-point-clouds)
-  * [Rendering Using Instancing](#rendering-using-instancing)
 
-## How to export to Alembic: Automatic Method
+## How to export to an Alembic file
 
-Use the [[FLIP Fluids Sidebar > Command Line Alembic Export tool|Helper-Menu-Settings#command-line-alembic-export]] to automatically set up the Alembic export and to ensure a stable and correct export of the simulation.
+Use the **File > Export > FLIP Fluids Alembic (.abc)** operator to automatically set up the Alembic export and to ensure a stable and correct export of the simulations. This operator also adds optimizations that can speed up the export process compared to using the default Blender Alembic exporter, and works around current bugs in Blender that affect export correctness and stability.
 
-This tool automatically sets up the simulation meshes for export and can also export the surface/whitewater velocity attributes for motion blur rendering. This tool also adds optimizations that can speed up the export process compared to using the default Blender Alembic exporter.
+<img width="1375" height="611" alt="image" src="https://github.com/user-attachments/assets/4e0ac3da-bef7-4db6-a802-b3d593beaf46" />
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/c86675ab-f9ea-420e-b1c5-e86bd078f467)
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Export FF Alembic</sub></b></td>
+    <td align="left"  width="600px"><sub>Automatically launch a new command line window and start the Alembic export. After launching the export task, you may close Blender and the exporter will keep running. The command line window will display info about the export and the progress of the export.<br>
+<b><i>Notes:</i></b> Depending on system security settings, this automatic command line export feature may be considered a security risk and may not start. If this is the case, use the <i>Copy Command to Clipboard</i> operator (see below).</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Copy Command to Clipboard</sub></b></td>
+    <td align="left"  width="600px"><sub>Click to copy the command line Alembic export command to your system clipboard. After copying the command, you may paste this into your system's command line terminal to start the export task.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Frame Range Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>Frame range to use for Alembic export.<br>
+<b>Timeline</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use the start and end frame range from the timeline.<br>
+<b>Custom</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Use a custom start and end frame range.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Scale</sub></b></td>
+    <td align="left"  width="600px"><sub>Scale value by which to enlarge or shrink the simulation meshes with respect to the world's origin.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Include Mesh Export</sub></b></td>
+    <td align="left"  width="600px"><sub>Select the fluid surface, fluid particles, and whitewater foam/bubble/spray/dust meshes that will be exported. If the surface, fluid particles, or whitewater features are disabled, any enabled meshes in this section will be ignored.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Export Velocity</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable to include velocity data in the Alembic export. This data will be available under the <i>velocity</i> vertex attribute of the Alembic export and can be used for motion blur rendering. Velocity attributes for the surface and/or whitewater are required to be baked before export. Tip: to verify that the Alembic export contains a velocity attribute, this data can be viewed in the Blender Spreadsheet Editor after importing the Alembic file.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Export Color</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable to include color data in the Alembic export. This data will be available under the <i>color</i> face corner attribute of the Alembic export and can be used for motion blur rendering. Color attributes are only supported for the fluid surface mesh and are required to be baked before export. Tip: to verify that the Alembic export contains a color attribute, this data can be viewed in the Blender Spreadsheet Editor after importing the Alembic file.</sub></td>
+  </tr>
+</table>
 
-## How to export to Alembic: Manual Method
+## How to import an Alembic file
 
-_**Warning:** The Blender Alembic Exporter can suffer from instability and incorrect mesh export due to the [[same issue that can result in incorrect or unstable renders|Helper-Menu-Settings#why-render-from-the-command-line]]. We recommend using the automatic method in the above topic to ensure a stable and correct export._
+Use the **File > Import > FLIP Fluids Alembic (.abc)** operator to import and set up an Alembic cache. This operator automatically sets up the import with geometry node modifiers for rendering the simulation meshes and transferring enabled velocity/color attributes. 
 
-The FLIP Fluids simulation meshes can be exported through the Blender topbar with **_Blender > File > Export > Alembic (.abc)_**.
+If the velocity or color attributes were enabled in the export, these attributes can be used in a shader or geometry nodes with the **flip_velocity** and **flip_color** vertex attribute names. These attributes are also available in the Alembic import under the **velocity** and **color** attribute names, but these cannot be used directly in a shader or geometry nodes as these are special internal attributes for Blender.
 
-![image](https://user-images.githubusercontent.com/4285191/211090411-1eaeafc1-0f4b-41a8-a053-85544d9b0f77.png)
-
-**Tip:** Often you will only want the simulation surface or whitewater meshes exported and to ignore the other scene objects. This can be done by selecting the objects you want exported and enabling **Only Selected Objects** in the Alembic Export Settings.
-
-![image](https://user-images.githubusercontent.com/4285191/211090303-85ea9bd7-250d-44b2-8455-c5717d2dac28.png)
+<img width="1302" height="713" alt="image" src="https://github.com/user-attachments/assets/2f475567-d977-415d-941a-e2bac7538598" />
 
 ## Important Notes and Known Issues
 
 There are known issues and limitations in Blender that can affect Alembic export of simulation meshes:
 
-- The Alembic exporter is not able to export generic attributes, so most of the attributes generated by the FLIP Fluids addon attributes will not be exported ([[Attribute documentation|Domain-Attributes-and-Data-Settings]]). The Alembic exporter currently only supports exporting the _velocity_ attribute for usage in motion blur rendering and this attribute must be named exactly as ```velocity``` on the mesh to be exported. The FLIP Fluids Alembic export tool will automatically set up the velocity attribute for export if enabled. A developer task discussion for adding generic attribute export features can be found on the Blender tracker here: [Alembic/USD Attribute Export #101092](https://projects.blender.org/blender/blender/issues/101092).
+- The Alembic exporter is not able to export generic attributes, so most of the attributes generated by the FLIP Fluids addon attributes will not be exported ([[Attribute documentation|Domain-Attributes-and-Data-Settings]]). 
+    - Blender's Alembic exporter currently only supports exporting the _velocity_ attribute for usage in motion blur rendering, and the _color_ attribute for shading. 
+    - Exporting the color attribute is currently affected by a bug ([issue #99293](https://projects.blender.org/blender/blender/issues/99293)) which will result in the color attribute only exporting for the fluid surface mesh. Due to this bug, it is not possible to export the color attribute for the fluid particles.
+    - A developer task discussion for adding generic attribute export features can be found on the Blender tracker here: [Alembic/USD Attribute Export #101092](https://projects.blender.org/blender/blender/issues/101092).
 - Alembic is a time-based format and has no concept of frames or framerate. This means that simulation meshes are exported at time values in seconds instead of frame values. To ensure correct playback when importing an Alembic file, the import scene framerate must match the export scene frame rate ([see Blender Manual](https://docs.blender.org/manual/en/latest/files/import_export/alembic.html#handling-time)).
+- If you receive warnings during export similar to `WARN (io.alembic): ... update_bounding_box: Bounding box is null!`, these can be ignored. These are harmless warnings generated by Blender that one of the meshes contains no geometry and a null bounding box, which is common for simulation meshes.
 
 ## Alembic export for use in other software
 
@@ -43,26 +74,3 @@ A common problem with exporting FLIP Fluids whitewater meshes is that some third
 
 If you would like to test Alembic export using the FLIP Fluids addon in your workflow, [try our free demo](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Demo-Addon).
 
-## Rendering Alembic Whitewater
-
-The whitewater Alembic meshes are vertex-only meshes where each vertex represents the location of a particle. When rendering a FLIP Fluids simulation, the addon will automatically set up whitewater rendering. An important note for rendering the Alembic whitewater meshes is that you will need to set up particle rendering manually since the addon does not have control over these objects.
-
-### Rendering Using Point Clouds
-
-In Blender 3.1 or later, vertex meshes can be converted to a new Point Cloud object type as an alternative to instancing. Rending point clouds greatly improves render efficiency in both render time and resource requirements compared to instancing, and also improves render stability. This will allow you to render a much larger amount of whitewater particles that requires less time to render and less memory requirements compared to instancing. Another benefit of Point Clouds is that the viewport can remain responsive when there are a large number of particles.
-
-See the [[Domain Attributes > Whitewater Point Clouds|Domain-Attributes-and-Data-Settings#whitewater-point-clouds]] topic for more information.
-
-Basic point cloud setup:
-
-![image](https://user-images.githubusercontent.com/4285191/216837147-28d15b59-217b-44c2-9737-89420b87e27d.png)
-
-### Rendering Using Instancing
-
-This particle rendering method uses instancing to place icospheres (or another object) over the mesh vertices.
-
-Blender Documentation for how to instance particles over an object vertices can be found here: https://docs.blender.org/manual/en/latest/scene_layout/object/properties/instancing/verts.html
-
-Basic instancing setup:
-
-![image](https://user-images.githubusercontent.com/4285191/216836808-f6d30b4c-eb4e-4540-a222-3a6bd1630a1b.png)
