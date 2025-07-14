@@ -9,7 +9,9 @@ The Alembic (.abc) format is designed for storing animated simulation data and i
 
 Use the **File > Export > FLIP Fluids Alembic (.abc)** operator to automatically set up the Alembic export and to ensure a stable and correct export of the simulations. This operator also adds optimizations that can speed up the export process compared to using the default Blender Alembic exporter, and works around current bugs in Blender that affect export correctness and stability.
 
-<img alt="image" src="https://github.com/user-attachments/assets/4e0ac3da-bef7-4db6-a802-b3d593beaf46" />
+<img width="496" height="556" alt="image" src="https://github.com/user-attachments/assets/e332bdf1-b751-4531-9399-55368946feff" />
+
+<img width="764" height="517" alt="image" src="https://github.com/user-attachments/assets/bfdb34e7-51c2-4c94-b87b-cdff1e6b835f" />
 
 <table>
   <tr>
@@ -53,7 +55,9 @@ Use the **File > Import > FLIP Fluids Alembic (.abc)** operator to import and se
 
 If the velocity or color attributes were enabled in the export, these attributes can be used in a shader or geometry nodes with the **flip_velocity** and **flip_color** vertex attribute names. These attributes are also available in the Alembic import under the **velocity** and **color** attribute names, but these cannot be used directly in a shader or geometry nodes as these are special internal attributes for Blender.
 
-<img alt="image" src="https://github.com/user-attachments/assets/2f475567-d977-415d-941a-e2bac7538598" />
+<img width="516" height="570" alt="image" src="https://github.com/user-attachments/assets/16fc5af4-600d-4677-b5c3-d019b362072f" /> 
+
+<img width="513" height="678" alt="image" src="https://github.com/user-attachments/assets/d7fd22a2-f681-4469-bac7-a2fe0d5203a8" />
 
 ## Important Notes and Known Issues
 
