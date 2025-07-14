@@ -38,13 +38,13 @@ Attributes allow for the creation of interesting effects. For example, you can s
 
 Surface attributes are generated on the vertices of the fluid surface mesh. The options to generate surface attributes are located in the [[Domain > FLIP Fluid Surface > Geometry Attributes|Domain-Surface-Settings#surface-geometry-attributes]] panel with the exception of the variable viscosity attribute which can be enabled in the [[Domain > FLIP Fluid World > Viscosity|Domain-World-Settings#viscosity]] panel.
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/21090c2a-3953-496e-9075-efa8f96ed6c9)
+<img width="533" height="759" alt="image" src="https://github.com/user-attachments/assets/61be6e81-2dbb-4a9f-b35c-be0a9d52290f" />
 
 ### Velocity Based Attributes
 
 This set of attributes are based on and derived from the fluid velocity data within the simulation. 
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/25d00eb1-fcca-4879-a383-c19696cb5e9d)
+<img width="521" height="130" alt="image" src="https://github.com/user-attachments/assets/2af001be-7abf-4420-9738-6ad95e97811c" />
 
 <table>
   <tr>
@@ -72,16 +72,12 @@ This section enables generation of the color attribute as well as parameters to 
 **Related Documentation**
 - [[Mixbox Installation and Usage Guide|Mixbox-Installation-and-Uninstallation]]
 
-![image](https://user-images.githubusercontent.com/4285191/189220409-d2ff5140-e3a1-4a37-a26f-d15707aadc9d.png)
+<img width="514" height="155" alt="image" src="https://github.com/user-attachments/assets/ebb6a690-91ef-49a4-865b-08981fb7bbf1" />
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Color Attributes</sub></b></td>
     <td align="left"  width="600px"><sub>Generate fluid color attributes for the fluid surface. Each Inflow/Fluid object can be set to assign color to the generated fluid. After baking, the color values (RGB, each in range 0.0 - 1.0) can be accessed in Blender using the name <b><i>flip_color</i></b>. If using in a Cycles Attribute Node, this attribute can be accessed from the <b><i>Color</i></b> output.<br></sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Color Attribute Smoothing</sub></b></td>
-    <td align="left"  width="600px"><sub>Amount of smoothing when transferring the age attribute to the surface mesh. Higher values result in smoother attribute transitions at the cost of simulation performance. The smoothing value represents the search radius for nearby particles in number of voxels.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Enable Mixing</sub></b></td>
@@ -90,10 +86,6 @@ This section enables generation of the color attribute as well as parameters to 
   <tr>
     <td align="right" width="200"><b><sub>Mix Rate</sub></b></td>
     <td align="left"  width="600px"><sub>Controls how quickly particles will absorb color from nearby particles. Higher values will cause colors to mix and spread more quickly. Lower values will cause colors to mix and spread more slowly. Changing this value from the default is not often needed.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Mix Radius</sub></b></td>
-    <td align="left"  width="600px"><sub>Radius in which a particle can absorb color from nearby particles. Increasing this value can result in smoother mixing transitions at the cost of simulation performance. This value is the search radius of nearby particles in number of voxels. Changing this value from the default is not often needed.</sub></td>
   </tr>
 <tr>
     <td align="right" width="200"><b><sub>Mixing Mode</sub></b></td>
@@ -107,7 +99,7 @@ This section enables generation of the color attribute as well as parameters to 
 
 ### Other Attributes
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/d178afa5-c390-4bb1-99df-d100cf931dab)
+<img width="517" height="121" alt="image" src="https://github.com/user-attachments/assets/151732f0-0380-49f0-9686-6bd9975c1fc9" />
 
 <table>
  <tr>
