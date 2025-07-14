@@ -15,9 +15,7 @@
     + [Command Line Animation Render](#command-line-animation-render)
     + [Command Line Frame Render](#command-line-frame-render)
     + [Command Line Alembic Export](#command-line-alembic-export)
-      - [Command Line Alembic Export Additional Notes](#command-line-alembic-export-additional-notes)
     + [Command Line Tools Additional Notes](#command-line-tools-additional-notes)
-      - [Linux Support](#linux-support)
   * [Geometry Node Tools (Initialize Motion Blur)](#geometry-node-tools)
   * [Measure Object Speed Tool](#measure-object-speed-tool)
   * [Beginner Tips](#beginner-tips)
@@ -428,55 +426,9 @@ This issue can be highly dependent on the system. Some artists will experience t
 
 ### Command Line Alembic Export
 
-The Alembic (.abc) format is designed for storing animated simulation data and is the best format to export a FLIP Fluids addon simulation. Exporting to Alembic can be useful for archiving simulation data or for submitting jobs to render farms that do not support the FLIP Fluids addon.
+The Command Line Alembic import and export tools have moved to the **File > Import/Export > FLIP Fluids Alembic (.abc)** operators. For more info, refer to [[Alembic Export Support|Alembic-Export-Support]].
 
-The Blender Alembic Exporter can suffer from instability and incorrect mesh export due to the same issue described in the above [Why render from the command line](#why-render-from-the-command-line) topic. Use the command line Alembic export tool to ensure a stable and correct export. This tool automatically sets up the simulation meshes for export and can also export the [[surface velocity|Domain-Attributes-and-Data-Settings#velocity-based-attributes]], [[whitewater velocity|Domain-Attributes-and-Data-Settings#whitewater-attributes]], and [[fluid particle velocity|Domain-Attributes-and-Data-Settings#fluid-particle-attributes]] attributes for motion blur rendering. This tool also adds optimizations that can speed up the export process compared to using the default Blender Alembic exporter.
-
-Related topic: [[Alembic Export Support|Alembic-Export-Support]]
-
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/2d8da7c1-7456-4eb8-975c-4f9fc3fad00b)
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Launch Alembic Export</sub></b></td>
-    <td align="left"  width="600px"><sub>Automatically launch a new command line window and start the Alembic export. You will need to save your .blend file before running this operator. Any unsaved changes will not take effect in the command line export. After launching the export task, you may close Blender and the exporter will keep running. The command line window will display info about the export and the progress of the export.<br>
-<b><i>Notes:</i></b> Depending on system security settings, this automatic command line export feature may be considered a security risk and may not start. If this is the case, see the documentation below on copying the export command and starting the command line export manually.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Copy Alembic Export Command</sub></b></td>
-    <td align="left"  width="600px"><sub>Click to copy the command line Alembic export command to your system clipboard. After copying the command, you may paste this into your system's command line window to start the export task. You will need to save your .blend file before running this command.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Mesh Export</sub></b></td>
-    <td align="left"  width="600px"><sub>Select the fluid surface, fluid particles, and whitewater foam/bubble/spray/dust meshes that will be exported. If the surface, fluid particles, or whitewater features are disabled, any enabled meshes in this section will be ignored.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Export Velocity</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable to include velocity data in the Alembic export. This data will be available under the <i>velocity</i> attribute of the Alembic export and can be used for motion blur rendering. Velocity attributes for the surface and/or whitewater are required to be baked before export. Tip: to verify that the Alembic export contains a velocity attribute, this data can be viewed in the Blender Spreadsheet Editor after importing the Alembic file.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Scale</sub></b></td>
-    <td align="left"  width="600px"><sub>Scale value by which to enlarge or shrink the simulation meshes with respect to the world's origin.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Frame Range Mode</sub></b></td>
-    <td align="left"  width="600px"><sub>Frame range to use for Alembic export.<br>
-<b>Timeline</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Use the start and end frame range from the timeline.<br>
-<b>Custom</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Use a custom start and end frame range.</sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Alembic Output</sub></b></td>
-    <td align="left"  width="600px"><sub>Set the output path for the Alembic file. Remember to save the Blend file before running the export operator for any changes to take effect.</sub></td>
-  </tr>
-</table>
-
-#### Command Line Alembic Export Additional Notes
-
-Exporting the simulation with velocity data requires the addon to be able to remove any geometry node motion blur setups and to be able to add its own Alembic velocity export geometry node setups. This tool will work best if you use the [[Initialize Motion Blur|Helper-Menu-Settings#geometry-node-tools]] tool to set up motion blur. If the motion blur set up is created manually or uses a custom node group, this tool is not guaranteed to work correctly and you may be required to manually remove the geometry node groups.
-
-Blender's Alembic exporter can only export _Mesh_ type data for simulation meshes. If you have any custom geometry node groups that convert the meshes to another data type, such as Point Clouds or Volumes, you will be required to remove these node groups manually before using the export tool.
+<img width="496" height="556" alt="image" src="https://github.com/user-attachments/assets/15c64bb5-3fcf-4db4-9a39-7c2fc20bca6e" />
 
 ### Command Line Tools Additional Notes
 
