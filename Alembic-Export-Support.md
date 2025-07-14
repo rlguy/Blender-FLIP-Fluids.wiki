@@ -9,6 +9,8 @@ The Alembic (.abc) format is designed for storing animated simulation data and i
 
 Use the **File > Export > FLIP Fluids Alembic (.abc)** operator to automatically set up the Alembic export and to ensure a stable and correct export of the simulations. This operator also adds optimizations that can speed up the export process compared to using the default Blender Alembic exporter, and works around current bugs in Blender that affect export correctness and stability.
 
+**Note:** In FLIP Fluids version 1.8.3 and earlier, this export operator is located in the **FLIP Fluids sidebar > Command Line Tools > Alembic Export** menu.
+
 <img width="496" height="556" alt="image" src="https://github.com/user-attachments/assets/e332bdf1-b751-4531-9399-55368946feff" />
 
 <img width="764" height="517" alt="image" src="https://github.com/user-attachments/assets/bfdb34e7-51c2-4c94-b87b-cdff1e6b835f" />
