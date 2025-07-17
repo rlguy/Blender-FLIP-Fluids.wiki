@@ -1,4 +1,5 @@
 - **[Stable Releases](#stable-releases)**
+  * [version 1.8.4 (Jul 17 2025)](#version-184-jul-17-2025)
   * [version 1.8.4 (Jul 14 2025)](#version-184-jul-14-2025)
   * [version 1.8.3 (Mar 23 2025)](#version-183-mar-23-2025)
   * [version 1.8.2 (Oct 18 2024)](#version-182-oct-18-2024)
@@ -42,6 +43,13 @@
 
 
 ## Stable Releases
+
+### version 1.8.4 (Jul 17 2025)
+- FLIP Fluids 1.8.4 adds a hotfix to correct a severe bug in the recent [[FLIP Fluids 1.8.4 (2025-07-14)|Release-Notes#version-184-jul-14-2025]] release that can result in frequent render crashes and can prevent materials from being applied to the simulation. If you have installed the recent FLIP Fluids 1.8.4 release, please update to this new version and restart Blender.
+- Compatibility Notes:
+    - FLIP Fluids 1.8.4 is officially supported in Blender 4.1 to Blender 4.5.
+- Bug Fix: Fixed bug that could result in frequent render crashes and prevent applying materials when applying workaround for [issue #71908](https://projects.blender.org/blender/blender/issues/71908).
+- Bug Fix: Fixed UI bug where the _Command Line Tools > Bake > Render After Bake_ menu could be missing a _Skip rendered frames_ option.
 
 ### version 1.8.4 (Jul 14 2025)
 - FLIP Fluids 1.8.4 includes many improvements, smaller features, and bug fixes, as well as official compatibility support for Blender 4.5 LTS.
