@@ -105,9 +105,10 @@ Issues and errors related to installing the FLIP Fluids addon are rare, but may 
 
 ### Installation Error Messages
 
-This section will detail possible error messages and you may encounter during installation or uninstallation of the FLIP Fluids addon, and their solutions. The solution for most error messages during installation/uninstallation is to **Restart Blender and try again**.
+This section will detail possible error messages and you may encounter during installation or uninstallation of the FLIP Fluids addon, and their solutions. The solution for most error messages during installation/uninstallation is to **Restart Blender and try again**. 
 
-_There are no known installation error messages at this time. If you receive an error message that is unable to be solved by restarting Blender, Please contact us at support[at]flipfluids.com_
+- **Antivirus Warnings:** As long as the FLIP Fluids addon was downloaded from an official source ([[Marketplaces|Official-Marketplaces-of-the-FLIP-Fluids-Addon]] | [[Demo | FLIP-Fluids-Demo-Addon]] | [Demo Releases](https://github.com/rlguy/Blender-FLIP-Fluids/releases)), the files are safe to use and warnings from your antivirus software will be false-positive detections. When new simulation engine files are added to the addon, such as executables or libraries, this can sometimes trigger false-positive warnings in antivirus software in the first few days of a new release. These warnings are usually resolved shortly in an antivirus update. 
+    - **Solution:** Add the file or location to your antivirus exclusion list. If possible, report a false-positive detection to your antivirus software to help speed up resolving these warnings.
 
 ### Contact Us
 
