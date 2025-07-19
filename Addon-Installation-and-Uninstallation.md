@@ -9,8 +9,6 @@
     + [Installation Error Messages](#installation-error-messages)
     + [Contact Us](#contact-us)
 - [Uninstallation Instructions](#uninstallation-instructions)
-  * [Uninstalling Extension Addons](#uninstalling-extension-addons)
-  * [Uninstalling Legacy Addons](#uninstalling-legacy-addons)
 - [Updating the FLIP Fluids Addon](#updating-the-flip-fluids-addon)
 
 # Installation Instructions
@@ -118,21 +116,6 @@ Are you experiencing issues related to installing the FLIP Fluids addon? Do not 
 
 Uninstalling the FLIP Fluids addon is similar to uninstalling other addons in Blender. It is important to uninstall any previous versions of the FLIP Fluids addon before installing a new version. Only one version of the FLIP Fluids addon should be installed at any time.
 
-In Blender 4.2 and later, there are two supported addon formats: _**Extension**_ and _**Legacy**_.
-- _**Extension**_ addons are the new recommended format in Blender 4.2 and later. FLIP Fluids 1.8.1+ or FLIP Fluids Demo 0.8.1+ are extension addons.
-- _**Legacy**_ addons are the older addon format in Blender 4.1 and earlier. FLIP Fluids 1.8.0 or FLIP Fluids Demo 0.8.0 and earlier versions are legacy addons.
-- The uninstallation process contains small differences depending on whether the installed addon is an Extension or Legacy addon.
-    - [[Uninstalling Extension addons|Addon-Installation-and-Uninstallation#uninstalling-extension-addons]]
-    - [[Uninstalling Legacy addons|Addon-Installation-and-Uninstallation#uninstalling-extension-addons]]
-
-To determine the installed addon format type:
-1. Open the Blender addon preferences menu (_**Edit > Preferences > Add-ons**_) and search for _**FLIP Fluids**_
-2. The addon format will be displayed in the _**Type**_ field.
-
-![image](https://github.com/user-attachments/assets/643164a2-6516-49ce-9f39-bf92bdf28885)
-
-## Uninstalling Extension Addons
-
 1. Open or Restart Blender.
 2. Open the Blender extension preferences menu (**Edit > Preferences > Get Extensions**).
 3. Search for **FLIP Fluids** to locate the addon.
@@ -140,18 +123,7 @@ To determine the installed addon format type:
 
 ![image](https://github.com/user-attachments/assets/5bbffa16-31c9-41fb-b752-d1629bb26485)
 
-The FLIP Fluids extension addon has now been uninstalled.
-
-## Uninstalling Legacy Addons
-
-1. Open or Restart Blender.
-2. Open the Blender addon preferences menu (**Edit > Preferences > Add-ons**).
-3. Search for **FLIP Fluids** to locate the addon.
-4. Click the **_Uninstall_** operator.
-
-![image](https://github.com/user-attachments/assets/314cf768-69b5-47b2-86e3-02e35f608587)
-
-The FLIP Fluids legacy addon has now been uninstalled.
+The FLIP Fluids addon has now been uninstalled.
 
 # Updating the FLIP Fluids Addon
 
