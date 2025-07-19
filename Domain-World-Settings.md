@@ -56,8 +56,13 @@ Use **Absolute mode** to first set a known physical size for your domain and the
 Here is an example workflow. Let's say you have a boat model in your scene and that it is not modeled to the scale of 1 Blender Unit = 1 meter, but you know the boat should be 36 meters long in real life. Here's how you can use Absolute and Relative scaling in your workflow:
 
 1. Create a domain and size the length of your domain to match the length of the boat model
+<img width="1100" alt="image" src="https://github.com/user-attachments/assets/eaae0f1a-af0c-4747-b742-2920e656ff5e" />
+
 2. Using **Absolute mode**, set the domain length to 36 meters
-3. Switch to **Relative mode** and expand the domain to the size of your liking
+<img width="1100" alt="image" src="https://github.com/user-attachments/assets/108b77dd-859c-4f04-af03-3378b948856f" />
+
+3. Switch to **Relative mode** and then expand the domain to the size of your liking
+<img width="1100" alt="image" src="https://github.com/user-attachments/assets/7101d7b7-7ab9-43c6-8dcd-24e90f255442" />
 
 Now that you have set the Absolute scale and switched to Relative scale, the domain will always have a consistent scale when resizing your domain where your boat is always simulated as 36.0 meters long. So easy!
 
