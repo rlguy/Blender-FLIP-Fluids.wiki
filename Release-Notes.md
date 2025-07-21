@@ -53,6 +53,7 @@
 
 ### version 1.8.4 (Jul 14 2025)
 - FLIP Fluids 1.8.4 includes many improvements, smaller features, and bug fixes, as well as official compatibility support for Blender 4.5 LTS.
+- Video Overview: https://youtu.be/lF4dUHr3fMg
 - Compatibility Notes:
     - FLIP Fluids 1.8.4 is officially supported in Blender 4.1 to Blender 4.5.
     - Blender 5.0: At this moment there are no known compatibility issues specific to Blender 5.0 Alpha, but this could change as Blender 5.0 develops ([Blender 5.0 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/655)). 
