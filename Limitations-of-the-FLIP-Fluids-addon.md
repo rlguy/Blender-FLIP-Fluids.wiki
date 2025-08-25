@@ -42,6 +42,7 @@ Tips:
 - If using a FLIP-based simulator in an effect where volume loss can be noticeable, a workaround can be to continuously emit fluid throughout the animation to hide the fact that the volume is decreasing.
 - It is also possible that the volume of fluid can increase over time. Our [[Particle Sheeting Feature|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#sheeting-effects]] is an artificial simulation technique that helps create large thin splashes by adding more fluid to the simulation.
 - If you require volume to be preserved over time, a particle-based simulation method such as SPH (Smoothed Particle Hydrodynamics) may be more suitable. The [Blender particle system fluids](https://docs.blender.org/manual/en/latest/physics/particles/emitter/physics/fluid.html) and [B3FX Studios' FluidLab addon](https://blendermarket.com/products/fluidlab) are based on the SPH method and is able to preserve volume.
+- If you are creating the effect of fluid sloshing around in a container, there can be ways to 'fake' the effect without using a full liquid simulation tool. See this [Fake Liquid - Simulation Nodes in Blender 3.6](https://www.youtube.com/watch?v=4Lcwb7g3888) lesson by Erindale for an example.
 
 ## Usage in Scientific or Engineering simulations
 
