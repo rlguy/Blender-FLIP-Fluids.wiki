@@ -29,8 +29,8 @@ This section will detail our current support/business hours, and support status.
 
 | |  |
 | ------------- | ------------- |
-| **Support Status** | Delayed |
-| **Response Time** | 3 Business Days - Away for Blender Conference 2025 until September 23rd |
+| **Support Status** | Normal |
+| **Response Time** | 1 Business Day |
 
 ## Reporting Bugs and Issues
 
