@@ -35,7 +35,6 @@ There may be marketplace events where the addon is available at a discount sale 
     - ["Simulate All the Things!" Bundle](https://superhivemarket.com/bundles/simulate-all-the-things). 
         - Full Bundle, 8 products, $169 USD (36% discount)
         - Wet Pack, 3 products, $79 USD (33% discount)
-- [23% off on Superhive](https://superhivemarket.com/products/flipfluids?ref=2685) during October 29th 9:00am (CT) for 24 hours.
 - Subscribe to Superhive newsletters for more marketplace sale events during October 21st - 31st.
 
 <!--
