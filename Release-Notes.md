@@ -40,7 +40,7 @@
   * [version 1.0.2 (May 16 2018)](#version-102-may-16-2018)
   * [version 1.0.1 (May 04 2018)](#version-101-may-04-2018)
 - **[Experimental Releases (deprecated)](#experimental-releases)**
-- [Version Compatibility Table (Older Versions - FLIP Fluids 1.0.1 to 1.7.5)](#version-compatibility-table--older-versions---flip-fluids-101-to-175-)
+- [Version Compatibility Table (Older Versions - FLIP Fluids 1.0.1 to 1.7.5)](#version-compatibility-table-older-versions---flip-fluids-101-to-175)
 - [Related Topics](#related-topics)
 
 ## Version Compatibility Table
@@ -58,6 +58,7 @@
 | <sub>1.8.1</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |
 | <sub>1.8.0</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |     |
 
+For older versions, see this table [here](#version-compatibility-table-older-versions---flip-fluids-101-to-175).
 
 ## Stable Releases
 
@@ -1217,6 +1218,10 @@
 Legacy Experimental Release Notes can be viewed [[here|Legacy-Experimental-Release-Notes]].
 
 ## Version Compatibility Table (Older Versions - FLIP Fluids 1.0.1 to 1.7.5)
+
+- Y axis represents FLIP Fluids addon versions, X axis represents Blender versions.
+- The checkmarks (✅) highlight FLIP Fluids addon versions compatible with Blender versions.
+- If the table width does not fully display, scroll horizontally on your device.
 
 |        | <sub>2.79</sub> | <sub>2.80</sub> | <sub>2.81</sub>  | <sub>2.82</sub> | <sub>2.83</sub> | <sub>2.90</sub> | <sub>2.91</sub> | <sub>2.92</sub> | <sub>2.93</sub> | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> |
 |---     |---   |---   |---    |---   |---   |---   |---   |---   |---   |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
