@@ -1,4 +1,6 @@
+- **[Version Compatibility Table](#version-compatibility-table)**
 - **[Stable Releases](#stable-releases)**
+  * [version 1.8.5 (Nov 18 2025)](#version-185-nov-18-2025)
   * [version 1.8.4 (Jul 17 2025)](#version-184-jul-17-2025)
   * [version 1.8.4 (Jul 14 2025)](#version-184-jul-14-2025)
   * [version 1.8.3 (Mar 23 2025)](#version-183-mar-23-2025)
@@ -38,11 +40,32 @@
   * [version 1.0.2 (May 16 2018)](#version-102-may-16-2018)
   * [version 1.0.1 (May 04 2018)](#version-101-may-04-2018)
 - **[Experimental Releases (deprecated)](#experimental-releases)**
-- **[Version Compatibility Table](#version-compatibility-table)**
+- [Version Compatibility Table (Older Versions - FLIP Fluids 1.0.1 to 1.7.5)](#version-compatibility-table--older-versions---flip-fluids-101-to-175-)
 - [Related Topics](#related-topics)
+
+## Version Compatibility Table
+
+- Y axis represents FLIP Fluids addon versions, X axis represents Blender versions.
+- The checkmarks (✅) highlight FLIP Fluids addon versions compatible with Blender versions.
+- If the table width does not fully display, scroll horizontally on your device.
+
+|        | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> | <sub>4.3</sub> | <sub>4.4</sub> | <sub>4.5</sub> | <sub>5.0</sub> |
+|---     |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
+| <sub>1.8.5</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> |
+| <sub>1.8.4</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |
+| <sub>1.8.3</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |     |
+| <sub>1.8.2</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |     |
+| <sub>1.8.1</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |
+| <sub>1.8.0</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |     |
 
 
 ## Stable Releases
+
+### version 1.8.5 (Nov 18 2025)
+- FLIP Fluids 1.8.5 includes many improvements, geometry node features, bug fixes, and official compatibility support for Blender 5.0.
+- Compatibility Notes:
+    - FLIP Fluids 1.8.5 is officially supported in Blender 4.5 to Blender 5.0.
+- **Full release notes coming soon!**
 
 ### version 1.8.4 (Jul 17 2025)
 - FLIP Fluids 1.8.4 adds a hotfix to correct a severe bug in the recent [[FLIP Fluids 1.8.4 (2025-07-14)|Release-Notes#version-184-jul-14-2025]] release that can result in frequent render crashes and can prevent materials from being applied to the simulation. If you have installed the recent FLIP Fluids 1.8.4 release, please update to this new version and restart Blender.
@@ -1193,24 +1216,7 @@
 
 Legacy Experimental Release Notes can be viewed [[here|Legacy-Experimental-Release-Notes]].
 
-## Version Compatibility Table
-
-- Y axis represents FLIP Fluids addon versions, X axis represents Blender versions.
-- The checkmarks (✅) highlight FLIP Fluids addon versions compatible with Blender versions.
-- If the table width does not fully display, scroll horizontally on your device.
-
-|        | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> | <sub>4.3</sub> | <sub>4.4</sub> | <sub>4.5</sub> | <sub>5.0</sub> |
-|---     |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
-| <sub>1.8.4</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |
-| <sub>1.8.3</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |     |
-| <sub>1.8.2</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |     |
-| <sub>1.8.1</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |
-| <sub>1.8.0</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |     |
-
-
-
-
-### Older Versions - FLIP Fluids 1.0.1 to 1.7.5
+## Version Compatibility Table (Older Versions - FLIP Fluids 1.0.1 to 1.7.5)
 
 |        | <sub>2.79</sub> | <sub>2.80</sub> | <sub>2.81</sub>  | <sub>2.82</sub> | <sub>2.83</sub> | <sub>2.90</sub> | <sub>2.91</sub> | <sub>2.92</sub> | <sub>2.93</sub> | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> |
 |---     |---   |---   |---    |---   |---   |---   |---   |---   |---   |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
