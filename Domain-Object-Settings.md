@@ -81,7 +81,7 @@ The many domain settings are split into tabbed panels, each with their own docum
 
 The fluid surface and whitewater meshes are loaded into Blender from the simulation cache and are stored in the _**FLIPMeshes**_ collection.
 
-![image](https://user-images.githubusercontent.com/4285191/189239978-c4e42d7c-fd30-4cbf-88b1-e3bf2c515e65.png)
+<img width="499" height="321" alt="image" src="https://github.com/user-attachments/assets/9357d6de-69ff-4619-947d-6841a0d69d69" />
 
 <table>
   <tr>
