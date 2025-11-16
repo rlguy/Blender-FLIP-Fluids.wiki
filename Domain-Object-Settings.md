@@ -22,9 +22,9 @@ Need help with how to create a FLIP Fluid Domain? Take a look at our getting sta
 
 # Domain Settings Panels
 
-The many domain settings are split into collapsible panels, each with their own documentation page. The domain settings can be also viewed in a _Tabbed View Mode_ by enabling the [[FLIP Fluids Preferences > Tabbed Domain Settings|Preferences-Menu-Settings#tabbed-domain-settings]] option.
+The many domain settings are split into tabbed panels, each with their own documentation page.
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/ec0fc5d3-4fe7-4b39-bcde-b0bcf267a17b)
+<img width="490" height="423" alt="image" src="https://github.com/user-attachments/assets/143880a7-0599-4b5b-b879-b220c2a91a74" />
 
 <table>
   <tr>
@@ -53,7 +53,7 @@ The many domain settings are split into collapsible panels, each with their own 
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-Attributes-and-Data-Settings">Attributes</a></sub></b></td>
-    <td align="left"  width="600px"><sub>Generate simulation attributes for the fluid surface and whitewater particles for use in rendering and in Geometry Nodes. The attribute options are not contained in their own panel and are instead located across multiple panels: Surface Settings, Whitewater Settings, and World (Viscosity) Settings.</sub></td>
+    <td align="left"  width="600px"><sub>Generate simulation attributes for the fluid surface and whitewater particles for use in rendering and in Geometry Nodes. The attribute options are not contained in their own panel and are instead located across multiple panels: Surface Settings, Particle Settings, Whitewater Settings, and World (Viscosity) Settings.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub><a href="Domain-World-Settings">World Settings</a></sub></b></td>
@@ -87,6 +87,10 @@ The fluid surface and whitewater meshes are loaded into Blender from the simulat
   <tr>
     <td align="right" width="200"><b><sub>fluid_surface</sub></b></td>
     <td align="left"  width="600px"><sub>Triangle meshes representing the fluid surface will be stored in this object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>fluid_particles</sub></b></td>
+    <td align="left"  width="600px"><sub>Vertex only meshes representing the simulation fluid particles will be stored in this object.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>whitewater_foam</sub></b></td>
