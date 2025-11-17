@@ -19,10 +19,12 @@ This page documents the domain settings for the **FLIP Fluid World** panel. The 
 - [Surface Tension](#surface-tension)
 - [Sheeting Effects](#sheeting-effects)
   * [Side effects that affect sheeting](#side-effects-that-affect-sheeting)
+- [Variable Density](#variable-density)
+  * [Variable Density Notes](#variable-density-notes)
 - [Boundary Friction](#boundary-friction)
   * [Side effects that affect friction](#side-effects-that-affect-friction)
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/efc2cb32-53f7-42ad-b1af-21e19c255f89)
+<img width="532" height="432" alt="image" src="https://github.com/user-attachments/assets/f8f0b0c8-4a89-484e-a5d0-373b0e13375a" />
 
 # World Size
 
@@ -202,7 +204,7 @@ Viscosity in this simulator is a value that controls the liquid's resistance to 
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Variable Viscosity</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable the variable viscosity solver for mixed viscosity simulations. After enabling, each Fluid/Inflow object can be set to assign a viscosity value to the generated fluid. When enabled, viscosity value attributes will also be generated for the fluid surface. After baking, the viscosity values can be accessed in a Cycles Attribute Node with the name <b>flip_viscosity</b> from the <i>Fac</i> output. See the additional notes on variable viscosity for important information about this feature.</sub></td>
+    <td align="left"  width="600px"><sub>Enable the variable viscosity solver for mixed viscosity simulations. After enabling, each Fluid/Inflow object can be set to assign a viscosity value to the generated fluid. When enabled, viscosity value attributes will also be generated for the fluid surface. After baking, the viscosity values can be accessed in an Attribute Node with the name <b>flip_viscosity</b> from the <i>Fac</i> output. See the additional notes on variable viscosity for important information about this feature.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Viscosity</sub></b></td>
@@ -220,7 +222,6 @@ Viscosity in this simulator is a value that controls the liquid's resistance to 
 
 ## Variable Viscosity Notes
 
-- This feature is currently affected by a bug in Blender and is hidden by default. Unhide this feature by enabling the _Developer Tools_ option in the addon preferences. See the [[Preferences > Developer Tools documentation|Preferences-Menu-Settings#developer-tools]] for more information on how to enable this feature, the features affected by this bug, and how to work around this issue.
 - Variable viscosity simulations can put a lot of additional stress on the viscosity solver that 'solves' the fluid viscosity equations. When the solver becomes too stressed, it can fail. It is normal and okay for the solver to fail infrequently and is sometimes unavoidable. However, if the solver fails frequently and on multiple consecutive frames, this can indicate that the simulation is too complex for the current settings and can result in an unstable simulation. The solution to reduce solver failures is to increase the number of simulation substeps during a frame ([What are substeps?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other)).
 - Symptoms of an unstable viscosity simulation can be stuttering fluid motion, viscosity not being applied, fluid suspended in air, or other unexpected behavior.
 - The status of the viscosity solver can be viewed in the [[Domain > Stats > Solver Stats|Domain-Stats-Settings#cache-solver-stats]] info panel. 
@@ -286,6 +287,30 @@ The Sheeting Effects feature fills in gaps between fluid particles to help prese
 ## Side effects that affect sheeting
 
 There are other simulation settings that can affect the amount of sheeting during a simulation when this feature is enabled. In general, settings that can increase the frequency of simulation calculations such as resolution, frame rate, speed/timescale, and substeps can result in higher sheeting strength experienced compared to simulations running at a lower frequency of calculations. For more information on settings that affect the frequency of simulation calculations, see this topic: [[Scene Troubleshooting: Fluid behavior changes when changing Frame Rate, Speed, or Substeps|Scene-Troubleshooting#fluid-behaviour-changes-when-changing-frame-rate-speed-or-substeps]].
+
+# Variable Density
+
+The variable density solver can be used to create mixed density liquids that float or sink.
+
+<img width="481" height="115" alt="image" src="https://github.com/user-attachments/assets/a57f8c92-3de8-4bcb-8dee-58619a24e8d3" />
+
+<table>
+    <td align="right" width="200"><b><sub>Enable Variable Density</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable the variable density solver for mixed density simulations. After enabling, each Fluid/Inflow object can be set to assign a density value to the generated fluid. When enabled, density value attributes will also be generated for the fluid surface and fluid particles. After baking, the viscosity values can be accessed in an Attribute Node with the name <b>flip_density</b> from the <i>Fac</i> output. See the additional notes on variable density for important information about this feature.</sub></td>
+  </tr>
+</table>
+
+## Variable Density Notes
+
+- This feature is not suitable for immiscible liquids that are insoluble and do not mix together, such as oil and water. Variable density simulations using this feature will not separate as cleanly into distinct layers like immiscible liquids would.
+- The [[fluid particles|Domain-Particle-Settings]] feature can be useful for visualizing variable density simulations, such as by shading or hiding particles based on their density value.
+- For single density simulations, the density value is not available and specifying a density value is not needed. The liquid in this simulator is simulated in a vacuum and does not support two-way obstacle coupling. In these conditions, the motion of the fluid will be the exactly the same no matter what density value would be chosen. 
+- Variable density simulations can put some additional stress on the pressure solver that 'solves' the fluid pressure equations. When the solver becomes too stressed, it can fail. It is normal and okay for the solver to fail infrequently and is sometimes unavoidable. However, if the solver fails frequently and on multiple consecutive frames, this can indicate that the simulation is too complex for the current settings and can result in an unstable simulation. The solution to reduce solver failures is to increase the number of simulation substeps during a frame ([What are substeps?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Advanced-Settings#what-are-substeps-and-how-do-the-min-max-and-cfl-parameters-relate-to-each-other)).
+    - Symptoms of an unstable variable density simulation can be fluid 'pops' or 'explosions', fluid collapsing in on itself, or other unexpected behavior.
+    - The status of the pressure solver can be viewed in the [[Domain > Stats > Solver Stats|Domain-Stats-Settings#cache-solver-stats]] info panel. 
+    - See the [[Stats > Additional Solver Notes|Domain-Stats-Settings#additional-solver-notes]] topic for more information and how to diagnose and resolve issues related to solver stress and solver failures.
+    - <img width="835" height="169" alt="image" src="https://github.com/user-attachments/assets/1338221b-12d6-486d-b976-75dc31df065d" />
+
 
 # Boundary Friction
 
