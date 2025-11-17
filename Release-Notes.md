@@ -67,11 +67,11 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
 - Compatibility Notes:
     - FLIP Fluids 1.8.5 is officially supported in Blender 4.5 to Blender 5.0.
     - Blender 5.1: At this moment there are no known compatibility issues specific to Blender 5.1 Alpha, but this could change as Blender 5.1 develops ([Blender 5.1 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/660)).
-- Added: Variable density solver feature to _Domain > World_ panel for mixed density liquids that float or sink.
+- Added: Variable density solver feature to _Domain > World_ panel for mixed density liquids that float or sink ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#variable-density)).
     - After enabling, each Fluid/Inflow object can be set to assign a density value to the generated fluid.
     - After baking, the density attribute values can be accessed from an Attribute Node with the name _flip\_density_ from the Fac output.
     - Tip: Rendering fluid particles shaded or hidden based on density can be useful for visualizing variable density simulations.
-- Added: Various geometry node features for customizing the fluid surface, fluid particles, and whitewater simulation meshes.
+- Added: Various geometry node features for customizing the fluid surface, fluid particles, and whitewater simulation meshes ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Object-Settings#geometry-nodes-modifiers)).
     - These features can be found in the _FF\_GeometryNodes_ modifier on the fluid surface, particles, and whitewater simulation meshes.
     - New Fluid Surface Modifier Features:
         - _Motion Blur > Apply Simulation Time/World Scale_ - Automatically scale motion blur according to the baked simulation time and/or world scale for consistent screenspace motion blur. If applying simulation time scale to motion blur, you will no longer need to manually animate motion blur scale with the time scale for slowmotion effects. This feature will only take effect if the simulation was baked in the current addon version or later.
