@@ -90,7 +90,7 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
         - _Particle > Particle Display Mode_ - Settings for how to display and render the particles.
             - _None_ - Display the particles as raw vertices.
             - _Point Cloud_ - Display the particles as a Point Cloud type object. This is the most performant method to render and display particles in Blender.
-            - _Instancing_ - Display the particles with object instances. This is the least performant method tender and display particles in Blender, but offers more customizations over the shape. Try to limit the amount of particles rendered using this method to avoid performance issues.
+            - _Instancing_ - Display the particles with object instances. This is the least performant method to render and display particles in Blender, but offers more customizations over the shape. Try to limit the amount of particles rendered using this method to avoid performance issues.
         - Point Cloud and Instancing Options:
             - _Particle Scale_ - Object scale of particles in Blender Units.
             - _Particle Scale Multiplier_ - Multiply particle scale by this value. Useful for precision scaling for small particle sizes.
