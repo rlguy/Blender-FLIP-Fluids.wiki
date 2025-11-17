@@ -4,7 +4,7 @@ Need help with how to create a FLIP Fluid Domain? Take a look at our getting sta
 
 - [Domain Object Requirements](#domain-object-requirements)
 - [Domain Settings Panels](#domain-settings-panels)
-- [Cache Meshes](#cache-meshes)
+- [Simulation Meshes](#simulation-meshes)
 - [Notes and Tips](#notes-and-tips)
   * [I am new to FLIP Fluids or fluid simulation, how do I start learning what all of these settings do?](#i-am-new-to-the-flip-fluids-addon-or-fluid-simulation-how-do-i-start-learning-what-all-of-these-settings-do)
     + [But there are so many domain settings! Which ones should I use?](#but-there-are-so-many-domain-settings-which-ones-should-i-use)
@@ -77,9 +77,9 @@ The many domain settings are split into tabbed panels, each with their own docum
   </tr>
 </table>
 
-# Cache Meshes
+# Simulation Meshes
 
-The fluid surface and whitewater meshes are loaded into Blender from the simulation cache and are stored in the _**FLIPMeshes**_ collection.
+The fluid surface, fluid particle, and whitewater meshes are loaded into Blender from the simulation cache and are stored in the _**FLIPMeshes**_ collection.
 
 <img width="499" height="321" alt="image" src="https://github.com/user-attachments/assets/9357d6de-69ff-4619-947d-6841a0d69d69" />
 
@@ -112,8 +112,15 @@ The fluid surface and whitewater meshes are loaded into Blender from the simulat
 
 **Simulation Mesh Notes**
 * The _whitewater_foam_, _whitewater_bubble_, _whitewater_spray_, and _whitewater_dust_ objects will only be present if the whitewater simulation feature is enabled. See [[Domain Whitewater Settings|Domain-Whitewater-Settings]].
-* To keep a persistent copy of a loaded frame mesh in your .blend file, you may simply duplicate the loaded mesh (SHIFT+D) to create a separate Blender object. This can be useful for still rendering and for editing a single mesh that won't be reloaded from the simulation cache. Alternatively, you may also export the frame mesh to one of [Blender's supported export formats](https://docs.blender.org/manual/en/latest/files/import_export.html) and import back into a Blend file.
+* To keep a persistent copy of a loaded frame mesh in your .blend file, you may simply duplicate the loaded mesh (SHIFT+D) to create a separate Blender object. This can be useful for still rendering and for editing a single mesh that won't be reloaded from the simulation cache. Alternatively, you may also export the frame mesh to one of [Blender's supported export formats](https://docs.blender.org/manual/en/latest/files/import_export/index.html) and import back into a Blend file.
 * To export an animated simulation for archiving simulations, for exporting to other software, or for sending to a render farm, use Blender's Alembic exporter. See [[Alembic Export Support|Alembic-Export-Support]].
+
+## Geometry Nodes Modifiers
+
+The fluid surface, whitewater, and fluid particle simulation meshes are initialized with geometry node modifiers that can be used to customize the display and render of the simulation. These modifiers can be found in the Modifier Properties panel (wrench icon) are prefixed with the name _FF\_GeometryNodes_.
+
+<img width="1656" height="675" alt="image" src="https://github.com/user-attachments/assets/1f9f598d-8d05-4a4e-b74c-e5a7b6183a6b" />
+
 
 # Notes and Tips
 
