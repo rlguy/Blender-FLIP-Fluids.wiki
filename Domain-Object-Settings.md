@@ -119,7 +119,7 @@ The fluid surface, fluid particle, and whitewater meshes are loaded into Blender
 
 The fluid surface, whitewater, and fluid particle simulation meshes are initialized with geometry node modifiers that can be used to customize the display and render of the simulation. These modifiers can be found in the Modifier Properties panel (wrench icon) are prefixed with the name _FF\_GeometryNodes_.
 
-<img width="1656" height="675" alt="image" src="https://github.com/user-attachments/assets/1f9f598d-8d05-4a4e-b74c-e5a7b6183a6b" />
+<img width="1656" alt="image" src="https://github.com/user-attachments/assets/1f9f598d-8d05-4a4e-b74c-e5a7b6183a6b" />
 
 
 # Notes and Tips
