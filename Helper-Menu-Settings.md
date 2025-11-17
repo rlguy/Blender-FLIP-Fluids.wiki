@@ -452,7 +452,7 @@ This section contains operations related to geometry nodes. These features requi
 - [[Domain Attributes Documentation|Domain-Attributes-and-Data-Settings]].
 - For details on what this operator does and how to set up motion blur rendering manually, refer to the [[Basic Motion Blur example scene|Example-Scene-Descriptions#1_basic_motion_blurblend]].
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/f89eb0fa-4296-4dae-a940-36ddcb0e1edb)
+<img width="460" height="118" alt="image" src="https://github.com/user-attachments/assets/2fb35ac8-4b88-4a5a-8f4b-f633e3ff7ca6" />
 
 <table>
   <tr>
@@ -464,6 +464,10 @@ This section contains operations related to geometry nodes. These features requi
   <tr>
     <td align="right" width="200"><b><sub>Toggle Motion Blur Rendering ON/OFF</sub></b></td>
     <td align="left"  width="600px"><sub>Toggle Motion blur rendering for the simulation meshes on or off. This operator will enable or disable the simulation mesh object and geometry node settings for motion blur rendering.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Update Geometry Nodes Modifiers</sub></b></td>
+    <td align="left"  width="600px"><sub>Use this operator to update the fluid surface, fluid particle, and whitewater geometry node modifiers to the current addon version. This operator will transfer older modifier settings to the updated modifier where possible to closely match the previous result. This operator will not delete existing FF_GeometryNode modifiers or datablocks to avoid data loss. Existing modifiers will be renamed with a BACKUP prefix and disabled from the modifier stack. This backup can be removed when no longer needed.</sub></td>
   </tr>
 </table>
 
