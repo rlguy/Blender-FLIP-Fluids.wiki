@@ -12,7 +12,6 @@ This page documents the current simulation attributes that can be generated for 
     + [Built-In Fluid Particle Attributes](#built-in-fluid-particle-attributes)
     + [Fluid Particle Attribute Limitations](#fluid-particle-attribute-limitations)
   * [Whitewater Attributes](#whitewater-attributes)
-    + [Whitewater Point Clouds](#whitewater-point-clouds)
 - [How to Use Attributes](#how-to-use-attributes)
   * [Motion Blur Rendering: Automatic Setup](#motion-blur-rendering-automatic-setup)
   * [Vortex Fluid Enhancements Shader](#vortex-fluid-enhancements-shader)
@@ -27,7 +26,7 @@ Attributes allow for the creation of interesting effects. For example, you can s
 
 - Attribute rendering is currently supported in both the Cycles and Eevee renderer. However, motion blur rendering is only supported in the Cycles renderer. Attributes are not supported on volumetric materials.
 - Motion blur will not be visible in the viewport render mode and is only supported in full image or animation renders.
-- Attribute rendering for whitewater particles are only supported on Blender Point Cloud object types. See the [[Whitewater Point Clouds|Domain-Attributes-and-Data-Settings#whitewater-point-clouds]] topic below for more information.
+- Attribute rendering for fluid particles and whitewater particles are only supported on Blender Point Cloud and Mesh object types. The object type is set to Point Cloud by default and can be configured in the fluid particle or whitewater geometry nodes modifier ([[See Geometry Node Modifiers documentation|Domain-Object-Settings#geometry-nodes-modifiers|]]).
 - A current bug in Blender can cause frequent render crashes or incorrect renders when using attribute features. Rendering form the command line is necessary to fully prevent these issues.
     - The FLIP Fluids sidebar helper menu contains [[command line tool operators|Helper-Menu-Settings#command-line-tools]] to help you automatically launch a command line render:
     - ![command_line_tools](https://user-images.githubusercontent.com/4285191/188955742-cfbd8fe2-325b-49d6-af20-506ae46382c7.jpg)
@@ -198,31 +197,17 @@ Whitewater attributes are generated on the vertices of the whitewater meshes. Th
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Generate Velocity Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate 3D vector velocity attributes for the whitewater particles. After baking, the velocity vectors (in m/s) can be accessed in Blender using the name <b><i>flip_velocity</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output. Export this attribute if motion blur rendering is required. Not supported on instanced particles, only supported on point clouds.</sub></td>
+    <td align="left"  width="600px"><sub>Generate 3D vector velocity attributes for the whitewater particles. After baking, the velocity vectors (in m/s) can be accessed in Blender using the name <b><i>flip_velocity</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Vector</i></b> output. Export this attribute if motion blur rendering is required. Not supported on instanced particles by default - convert instances to a Mesh object type by realizing instances.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Generate ID Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate stable ID attributes for the whitewater particles. After baking, the ID values can be accessed in Blender using the name <b><i>flip_id</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. Use where consistent particle attributes are needed between frames, such as for varying particle size or varying color. Not supported on instanced particles, only supported on point clouds.</sub></td>
+    <td align="left"  width="600px"><sub>Generate stable ID attributes for the whitewater particles. After baking, the ID values can be accessed in Blender using the name <b><i>flip_id</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. Use where consistent particle attributes are needed between frames, such as for varying particle size or varying color. Not supported on instanced particles by default - convert instances to a Mesh object type by realizing instances.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Generate Lifetime Attributes</sub></b></td>
-    <td align="left"  width="600px"><sub>Generate lifetime attributes for the whitewater particles. After baking, the lifetime values can be accessed in Blender using the name <b><i>flip_lifetime</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. The lifetime of a particle starts with a value determined by the whitewater simulator and counts down to 0.0. When the lifetime of a particle reaches 0.0, it will be removed from the simulation. Not supported on instanced particles, only supported on point clouds.</sub></td>
+    <td align="left"  width="600px"><sub>Generate lifetime attributes for the whitewater particles. After baking, the lifetime values can be accessed in Blender using the name <b><i>flip_lifetime</i></b>. If using in an Attribute Node, this attribute can be accessed from the <b><i>Fac</i></b> output. The lifetime of a particle starts with a value determined by the whitewater simulator and counts down to 0.0. When the lifetime of a particle reaches 0.0, it will be removed from the simulation. Not supported on instanced particles by default - convert instances to a Mesh object type by realizing instances.</sub></td>
   </tr>
 </table>
-
-### Whitewater Point Clouds
-
-Attributes for whitewater particles are only supported with Blender Point Cloud objects, which are available in Blender 3.1 or later. The FLIP Fluids addon whitewater meshes can be converted to a point cloud using the [Mesh to Points](https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/mesh/mesh_to_points.html) geometry node. At the moment, only spherical points are supported when using point clouds.
-
-The Point Cloud object type will also make rendering many points much more efficient in terms of render speed and memory usage, and viewport performance compared to default whitewater particle instancing.
-
-**Related Documentation**
-- See the [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] for basic Blend file setups and how to use attributes on whitewater particles.
-- Whitewater Point Clouds can also be set up automatically with the [[Initialize Motion Blur operator|Helper-Menu-Settings#geometry-node-tools]] operator in the FLIP Fluids Helper sidebar menu. If you do not wish to render with motion blur, you may disable velocity attribute, disable motion blur rendering, or set the motion blur scale to 0.
-
-**Particle scale and materials note:** Once the whitewater meshes have been converted to point cloud objects, the geometry node group's particle scale/radius/materials will override the FLIP Fluids whitewater particle scale settings and material settings. To change the whitewater particle scale/radius or materials, adjust the settings in the geometry node modifier or in the geometry node group.
-
-![whitewater_particle_scale](https://user-images.githubusercontent.com/4285191/188954302-cf74ec2e-3d5f-40fb-af98-d4e0f6de322f.jpg)
 
 # How to Use Attributes
 
