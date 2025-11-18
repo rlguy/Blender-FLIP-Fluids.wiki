@@ -26,7 +26,7 @@ There are no differences in the product between marketplaces. On all marketplace
 
 ### Are there any price differences between marketplaces?
 
-The base price of the FLIP Fluids addon across all marketplaces is $76 USD. Marketplaces may charge an additional tax depending on your location.
+The base price of the FLIP Fluids addon across all marketplaces is $89 USD. Marketplaces may charge an additional tax depending on your location.
 
 There may be marketplace events where the addon is available at a discount sale price for a limited time.
 
