@@ -199,13 +199,11 @@ By default, whitewater particles are rendered as Point Cloud objects that are ge
 
 ![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/43996bb8-b8c1-4e38-83a4-36ce510a05bf)
 
-For more settings, see the Geometry Node modifier on the _whitewater\_foam_, _whitewater\_bubble_, _whitewater\_spray_, _whitewater\_dust_ objects.
+For more settings, see the [[Geometry Node modifiers|Domain-Object-Settings#geometry-nodes-modifiers]] on the _whitewater\_foam_, _whitewater\_bubble_, _whitewater\_spray_, _whitewater\_dust_ objects.
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/7166f270-8eb5-4252-acad-87f36ccb2ee0)
+<img width="528" height="576" alt="image" src="https://github.com/user-attachments/assets/259736fd-d0f8-4005-b2ba-f65927863896" />
 
 **Custom Geometry Node Notes:** If you would like to customize the geometry node setup, we do not recommend directly editing the geometry nodes modifier created by the FLIP Fluids addon. Instead, a new geometry nodes modifier should be added to the bottom of the modifier stack.
-
-**EEVEE Support Notes:** The EEVEE render engine does not current support rendering Point Cloud objects. For rendering particles in EEVEE, use the **Enable Particle Instancing** option to convert the whitewater meshes to instanced icospheres. However, rendering a large amount of particles in EEVEE can be very slow and use more resources compared to the Cycles render engine.
 
 **Related Topics:** 
 
