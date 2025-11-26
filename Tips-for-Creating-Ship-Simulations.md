@@ -39,7 +39,6 @@ These types of effects often require simulating a high amount of physics detail,
 * The default **[[FLIP Fluid Whitewater settings|Domain-Whitewater-Settings]]** are usually good for this scale of simulation. You will usually just need to change a few settings to generate more or less foam: **[[Scene Troubleshooting: Simulation not generating enough whitewater|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Scene-Troubleshooting#simulation-not-generating-enough-whitewater-foambubblespray]]**.
     * You may want to disable the _Enable Emission Near Domain Boundary_ option in the **[[Whitewater Advanced Settings|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Whitewater-Settings#whitewater-emission-settings]]**. This will prevent whitewater from being generated near the edges of the domain.
 * If combining the simulation with a larger plane, or if compositing the simulation into video, you may want to enable the _Remove Mesh Near Boundary_ option in the **[[FLIP Fluid Surface panel|Domain-Surface-Settings#meshing-against-boundary]]**. This will generate a surface mesh without the sides and bottom of the domain which can make it easier to blend.
-    * For an example workflow on how to combine a FLIP Fluids simulation with a larger ocean plane, see this tutorial series by Tom Allen: [**Ocean Modifier plus FLIP fluid sim equals greatness!**](https://www.youtube.com/watch?v=8_aPHD9qe74&list=PL4yF0Jhb_TK4B0mIKuO_xflj_D9XLpOVU)
 
 ## Adding extra detail to the fluid surface
 
