@@ -31,6 +31,7 @@ The base price of the FLIP Fluids addon across all marketplaces is $89 USD. Mark
 There may be marketplace events where the addon is available at a discount sale price for a limited time.
 
 **Current Sales: Black Friday 2025** 
+- [25% off on Superhive](https://superhivemarket.com/products/flipfluids?ref=2685) during November 28th - December 3rd.
 - [30% off on FlippedNormals](https://flippednormals.com/product/the-flip-fluids-addon-for-blender-16173?dst=4DxRZXXT) during November 24th - December 3rd.
 
 <!--
