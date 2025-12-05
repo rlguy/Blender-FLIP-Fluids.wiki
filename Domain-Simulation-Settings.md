@@ -132,7 +132,7 @@ This section displays information about your simulation grid and contains toolti
     <td align="left"  width="600px"><sub>Displays the physical size of the domain on the X/Y/Z axis in meters. The physical size is controlled by the <b>World Scale</b> settings. Setting an appropriate scale can be an important factor for realistic motion and speed of your simulated fluid. Liquid in a glass of water will ripple more quickly than compared to water in a swimming pool, for example.</sub></td>
   </tr>
   <tr>
-    <td align="right" width="200"><b><sub>Voxels Size</sub></b></td>
+    <td align="right" width="200"><b><sub>Voxel Size</sub></b></td>
     <td align="left"  width="600px"><sub>Displays the physical size of a single voxel. A voxel is always a 3D cube with equal width on each side. You can think of a voxel as being the 3D version of a 2D image pixel. In an image, the pixel size is the minimum amount of detail that can be resolved or seen in the picture. In the domain, the size of a voxel is the minimum amount of physics detail that can be resolved in the simulation, such as the smallest droplets and ripples, or the thinnest splashes.</sub></td>
   </tr>
   <tr>
