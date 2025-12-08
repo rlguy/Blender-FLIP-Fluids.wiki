@@ -64,6 +64,7 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
 
 ### version 1.8.5 (Nov 18 2025)
 - FLIP Fluids 1.8.5 includes many improvements, geometry node features, a variable density solver, bug fixes, and official compatibility support for Blender 5.0.
+- Video Overview: https://youtu.be/3XghoDDRwbc
 - Compatibility Notes:
     - FLIP Fluids 1.8.5 is officially supported in Blender 4.5 to Blender 5.0.
     - Blender 5.1: At this moment there are no known compatibility issues specific to Blender 5.1 Alpha, but this could change as Blender 5.1 develops ([Blender 5.1 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/660)).
