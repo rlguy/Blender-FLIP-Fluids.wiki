@@ -152,8 +152,8 @@ Preferences related to the FLIP Fluids sidebar [[Command Line Tools|Helper-Menu-
 ### Customize your own alarm sound
 
 You can replace the sound file with your own custom alarm sound:
-- Navigate to your Blender addons folder. The location of the addon files can be found in the _Addon Info > File_ section above.
-- Place your sound file in the ```addons/flip_fluids_addon/resources/sounds/alarm/``` directory.
+- Navigate to your Blender addons folder. The exact location of the addon files can be found in the _Addon Info > File_ section above.
+- Place your sound file in the ```extensions/user_default/flip_fluids_addon/resources/sounds/alarm/``` directory.
     - Not all file formats and encodings have been tested and support may be limited. Use the Ogg or Wav format if possible.
 - Edit the ```sound_data.json``` file with a text editor and set the **filename** and **length** (in seconds).
 
