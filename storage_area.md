@@ -107,5 +107,65 @@ https://github.com/user-attachments/assets/4fccce32-2707-4be7-8570-94eb1608b42c
 <!-- fluidparticles-cubes.mp4 -->
 https://github.com/user-attachments/assets/f79e27ae-af10-443d-9ce2-a93f3cfa22d8
 
+<!-- fluidparticles-uid-spheres.mp4 -->
+https://github.com/user-attachments/assets/d49d9300-b598-40df-b128-35ada6a57108
+
+<!-- forcefield-breakdancer.mp4 -->
+https://github.com/user-attachments/assets/9b7df6b5-94df-4f8a-997a-12044758c220
+
+<!-- surfacetension-soapbubble.mp4 -->
+https://github.com/user-attachments/assets/cf228154-1248-4c74-a493-123d0187f05c
+
+<!-- viscosity-buckle-and-coil-fluidsparticles.mp4 -->
+https://github.com/user-attachments/assets/dd241858-f406-4fde-985c-164c929cff4d
+
+<!-- viscosity-caramel-chocolate.mp4 -->
+https://github.com/user-attachments/assets/532dcc21-90d9-4545-8ff0-496033a571af
+
+<!-- viscosity-variable.mp4 -->
+https://github.com/user-attachments/assets/bd39cf52-c861-4f71-8cd7-4d0c2306c0cb
+
+<!-- water-and-obstacles.mp4 -->
+https://github.com/user-attachments/assets/7ccc1828-a7b7-4821-a3cd-36b27ef8ad54
+
+<!-- whitewater-beach-scene.mp4 -->
+https://github.com/user-attachments/assets/a138f5d5-4a27-4f43-9af5-97ade3fbeb6d
+
+<!-- whitewater-trex-scene.mp4 -->
+https://github.com/user-attachments/assets/3f19b66e-5b06-419c-a468-e421ff272a87
+
+<!-- whitewater-whale-scene.mp4 -->
+https://github.com/user-attachments/assets/6bf91501-b2af-400b-955d-226b304268fb
+
+<!-- cmd-bake-and-render.mp4 -->
+https://github.com/user-attachments/assets/f7f9e866-6f5d-49a6-949f-91fa9350963c
+
+<!-- realistic-and-creative-liquid-effects-mixed.mp4 -->
+https://github.com/user-attachments/assets/7d0a22fb-7f70-4b72-9740-7ada01cd3fb5
+
+<!-- viscosity-mixed.mp4 -->
+https://github.com/user-attachments/assets/e3d52510-42b3-4f5e-b60f-6edc9017774f
+
+<!-- forcefields-mixed.mp4 -->
+https://github.com/user-attachments/assets/0f6a34a2-7c34-4ccc-b5e2-4ebc4ded3666
+
+<!-- whitewater-mixed.mp4 -->
+https://github.com/user-attachments/assets/d33807e4-1c20-47a5-b63c-18659c8690bb
+
+<!-- compositing-mixed.mp4 -->
+https://github.com/user-attachments/assets/9808b60d-8ef8-4bff-bdc9-c2e76d93d51e
+
+<!-- surfacetension-mixed.mp4 -->
+https://github.com/user-attachments/assets/3e7b1fdf-7854-4691-a10e-018099fe35f9
+
+<!-- fluidparticles-mixed.mp4 -->
+https://github.com/user-attachments/assets/4f929465-723b-43a3-8dc4-033c6fc8a6a3
+
+<!-- colormixing-mixed.mp4 -->
+https://github.com/user-attachments/assets/0c9a5063-d35d-47d9-80a6-f90df75c74f4
+
+<!-- debugging-mix.mp4 -->
+https://github.com/user-attachments/assets/7a0924ae-7391-4577-ac67-4881890903ae
+
 </details>
 
