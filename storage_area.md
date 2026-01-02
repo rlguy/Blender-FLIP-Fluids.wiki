@@ -1,7 +1,7 @@
 Area for common file storage. Not an actual Wiki page.
 
 <details closed>
-<summary>Storage</summary>
+<summary>Storage Category 1</summary>
 
 <!-- terrain_slowmo_flow.mp4 -->
 https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/ebc23bad-3b84-4574-a687-1e757e88670b
@@ -95,6 +95,17 @@ https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/d0529d32-6a46-4b6a-b
 
 <!-- mixbox_blue_yellow_example.mp4 -->
 https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/b30e148f-53fd-4795-852d-56adeb484d1c
+
+</details>
+
+<details closed>
+<summary>Storage Category 2</summary>
+
+<!-- colormixing.mp4 -->
+https://github.com/user-attachments/assets/4fccce32-2707-4be7-8570-94eb1608b42c
+
+<!-- fluidparticles-cubes.mp4 -->
+https://github.com/user-attachments/assets/f79e27ae-af10-443d-9ce2-a93f3cfa22d8
 
 </details>
 
