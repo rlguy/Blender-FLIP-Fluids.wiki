@@ -88,7 +88,7 @@ The bake simulation operators (Start, resume, and reset simulation) are a copy o
 
 ## Prepare Geometry Tools
 
-This section contains an operator to help automate the process of preparing a collection of complex geometry for use in simulation, such as collections from [Blender Kit](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa0FueFpUZkowLWhreEpLSUtUSmFsUlZiZ3YwZ3xBQ3Jtc0ttWmxLVWJ1ZFpkNWpzRjVOMHZ1bnJaYTJlOEtFSUlGZjFhUHNaV1JodlpaVjVpTU16X2ZfN19LcTdUblBiSS1mWVdhclNEUnA4NXRXZi0tcFdQWFBOOHh6aldULVNKZVhmeVJGSVlXV1Zab0JoQ203bw&q=https%3A%2F%2Fwww.blenderkit.com%2Fr%2Fblenderphysics&v=6o4UI7Km-rg) for example. The **FLIP Fluids Remesh Collection** operator optionally converts all objects in a collection to the Blender Mesh type object, applies object modifiers, joins the objects into a single mesh, and finally adds a [Remesh Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/remesh.html) to generate a single manifold mesh.
+This section contains an operator to help automate the process of preparing a collection of complex geometry for use in simulation, such as collections from [Blender Kit](https://www.blenderkit.com/r/blenderphysics) for example. The **FLIP Fluids Remesh Collection** operator optionally converts all objects in a collection to the Blender Mesh type object, applies object modifiers, joins the objects into a single mesh, and finally adds a [Remesh Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/remesh.html) to generate a single manifold mesh.
 
 Learn how to effectively use this feature in our [Mastering Geometry Import episode (Timestamp 10:36)](https://youtu.be/6o4UI7Km-rg?t=636).
 
