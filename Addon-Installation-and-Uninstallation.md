@@ -103,7 +103,7 @@ Issues and errors related to installing the FLIP Fluids addon are rare, but may 
 
 ### Installation Error Messages
 
-This section will detail possible error messages and you may encounter during installation or uninstallation of the FLIP Fluids addon, and their solutions. The solution for most error messages during installation/uninstallation is to **Restart Blender and try again**. 
+This section will detail possible error messages that you may encounter during installation or uninstallation of the FLIP Fluids addon, and their solutions. The solution for most error messages during installation/uninstallation is to **Restart Blender and try again**. 
 
 - `ImportError: numpy.core.multiarray failed to import` or `TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'`
     - **Reason for error:** Another addon has incorrectly modified your Blender installation and is resulting in missing features. This type of issue can also affect other addons and other Blender functionality. If you had imported your Blender preferences/addons from an older version or had installed/imported addons that are not compatible with the current version of Blender, this can be the cause of the issue.
