@@ -69,6 +69,8 @@ This section contains settings to control what areas of the domain or which port
 
 Settings to control weather or not the surface that touches the domain boundary walls will be meshed.
 
+This feature can also be enabled/disabled after the simulation is baked in the [[fluid surface geometry nodes modifier|Domain-Object-Settings#meshing]].
+
 ![image](https://github.com/user-attachments/assets/bcc09092-1921-4628-8b03-c0de73faca7a)
 
 <table>
