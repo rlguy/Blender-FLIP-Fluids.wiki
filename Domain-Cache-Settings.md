@@ -6,7 +6,7 @@ This page documents the domain settings for the **FLIP Fluid Cache** panel.
   * [Current Cache Directory](#current-cache-directory)
   * [Link Existing Exported Geometry](#link-existing-exported-geometry)
   * [Cache Operators](#cache-operators)
-    + [Moving, renaming, and copying the cache](#moving--renaming--and-copying-the-cache)
+    + [Moving, renaming, and copying the cache](#moving-renaming-and-copying-the-cache)
   * [Crash Protection Features](#crash-protection-features)
     + [Closing Blender while a simulation is running](#closing-blender-while-a-simulation-is-running)
   * [File and Data Protection Features](#file-and-data-protection-features)
