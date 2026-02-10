@@ -121,7 +121,7 @@ Since the start of the FLIP Fluids addon project, we have taken data protection 
 
 As of FLIP Fluids version 1.0.9a (Feb 3, 2021), we have added an automatic filesystem protection feature into the addon to help detect bugs related to human and development error when accessing your filesystem, and to help prevent data loss. This filesystem protection layer acts as a _double check_ in our file operations to enforce that we are only interacting with your files according to a set of rules:
 - All file removal operations must pass through this layer which detects bugs related to human/development error.
-- Enforces that files can only be deleted within the current cache directory, the FLIP Fluids addon scripts directory, or installed FLIP Fluids Preset Library paths.
+- Enforces that files can only be deleted within the current cache directory, the FLIP Fluids addon scripts directory, installed FLIP Fluids Preset Library paths, or installed FLIP Fluids Mixbox plugin path.
 - Enforces that directories cannot be deleted recursively (ex: files within subdirectories of a directory cannot be deleted). This helps prevents data loss in the case that you accidentally set the cache directory to an already existing location (such as the root of your filesystem).
 - Enforces that files can only be deleted if they contain an extension contained in a whitelist of extensions used by the FLIP Fluids addon.
     - Extension whitelist: .backup, .bat, .bbox, .bin, .blend, .bobj, .cpp, .data, .ffd, .ffp3, .fpd, .h, .info, .md, .png, .preset, .sh, .sim, .sqlite3, .state, .txt, .wwi, .wwf, .wwp
