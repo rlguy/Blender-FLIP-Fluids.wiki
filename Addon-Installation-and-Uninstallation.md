@@ -1,5 +1,3 @@
-### _This addon installation guide is for **Blender 4.2+** and **FLIP Fluids 1.8.1+** or **FLIP Fluids Demo 0.8.1+**. For installation in earlier versions of Blender, [[click here|Addon-Installation-and-Uninstallation-(Blender-2.8-‐-4.1)]]._
-
 - [Installation Instructions](#installation-instructions)
   * [Quick Installation Instructions](#quick-installation-instructions)
   * [Detailed Installation Instructions](#detailed-installation-instructions)
@@ -12,8 +10,6 @@
 - [Updating the FLIP Fluids Addon](#updating-the-flip-fluids-addon)
 
 # Installation Instructions
-
-_This addon installation guide is for **Blender 4.2+** and **FLIP Fluids 1.8.1+** or **FLIP Fluids Demo 0.8.1+**. For installation in earlier versions of Blender, [[click here|Addon-Installation-and-Uninstallation-(Blender-2.8-‐-4.1)]]._
 
 Installing the FLIP Fluids addon is similar to installing other addon extensions in Blender. You will need the FLIP Fluids addon installation file to proceed with the installation. This file can be found in the product downloads and is a zip file. Blender addon zip files are installed directly and should not be extracted before installation.
 
