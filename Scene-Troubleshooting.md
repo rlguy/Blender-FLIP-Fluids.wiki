@@ -20,6 +20,7 @@ This document will detail common scene and simulation problems and how they can 
 * [[Difficulty achieving small scale fluid effects with small World Size|Scene-Troubleshooting#difficulty-achieving-small-scale-fluid-effects-with-small-world-size]]
 * [[Simulation meshes are not appearing in the viewport and/or render|Scene-Troubleshooting#simulation-meshes-are-not-appearing-in-the-viewport-andor-render]]
 * [[Simulation does not render with motion blur|Scene-Troubleshooting#simulation-does-not-render-with-motion-blur]]
+* [[Baking errors: sqlite3 OperationalError type errors|Scene-Troubleshooting#baking-errors-sqlite3-operationalerror-type-errors]]
 
 ---
 
@@ -250,3 +251,21 @@ Setting up motion blur rendering is a bit more involved than just enabling motio
 
 See this topic for how to quickly set up your simulation for motion blur rendering: [[Domain Attribute and Data Settings > Motion Blur Rendering: Automatic Setup|Domain-Attributes-and-Data-Settings#motion-blur-rendering-automatic-setup]].
 
+---
+
+### Baking errors: SQLite3 OperationalError type errors
+
+Possible error messages during simulation baking:
+- `sqlite3.OperationalError: attempt to write a readonly database`
+- `sqlite3.OperationalError: database is locked`
+- `sqlite3.OperationalError: unable to open database file`
+
+**Reason for error:** The addon requires managing and updating a database of geometry that is located in the simulation cache. These types of SQLite3 Operational Errors are rare and indicate that the addon has encountered an issue when attempting to accessing this database file. These types of errors are typically triggered when another system process is accessing or locking the database file, or when transferring the simulation cache to another system or OS that is running a different Blender version.
+
+**Possible Solutions:**
+- Ensure that the [[simulation cache directory|Domain-Cache-Settings#current-cache-directory]] is not located inside of a network storage or cloud storage folder (ex: Dropbox, Google Drive, OneDrive, iCloud Drive, Backblaze). Network or cloud storage applications may lock files in the cache directory during backup procedures, preventing the addon from accessing and updating the database file.
+- Antivirus software may also lock files in the cache directory. If this is the case, try setting the cache directory to a location that is not being managed by antivirus software, or add a location to the antivirus allowlist.
+- These types of errors can also be triggered when setting the cache directory to a location where Blender does not have permissions to write or modify files. If this is the case, try setting the cache directory to another location.
+- If these errors are occurring after transferring the simulation cache to another system, this could indicate an issue related to a different OS or Blender version. The database file format may not always be compatible when transferring to another system or OS. If this is the case, deleting the cache or database file can be a solution:
+    - To reset the cache and also delete the geometry database, enable the [[Domain > Cache > Free export files|Domain-Cache-Settings#cache-operators]] option and use the cache _Reset_ or _Free_ operator. If the addon is not able to delete the cache due to file access issues, manually delete the cache directory through your filesystem. Note: this will also delete the baked simulation.
+    - To delete the geometry database file without deleting the baked simulation, manually delete the `cache_directory/export` directory through your filesystem.
