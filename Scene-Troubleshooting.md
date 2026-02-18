@@ -20,7 +20,6 @@ This document will detail common scene and simulation problems and how they can 
 * [[Difficulty achieving small scale fluid effects with small World Size|Scene-Troubleshooting#difficulty-achieving-small-scale-fluid-effects-with-small-world-size]]
 * [[Simulation meshes are not appearing in the viewport and/or render|Scene-Troubleshooting#simulation-meshes-are-not-appearing-in-the-viewport-andor-render]]
 * [[Simulation does not render with motion blur|Scene-Troubleshooting#simulation-does-not-render-with-motion-blur]]
-* [[Export to Alembic cache is not exporting animated meshes|Scene-Troubleshooting#export-to-alembic-cache-is-not-exporting-animated-meshes]]
 
 ---
 
@@ -251,12 +250,3 @@ Setting up motion blur rendering is a bit more involved than just enabling motio
 
 See this topic for how to quickly set up your simulation for motion blur rendering: [[Domain Attribute and Data Settings > Motion Blur Rendering: Automatic Setup|Domain-Attributes-and-Data-Settings#motion-blur-rendering-automatic-setup]].
 
----
-
-### Export to Alembic cache is not exporting animated meshes
-
-Short answers: 
-- Fluid surface and whitewater meshes must contain a modifier for Blender recognize these objects as animated meshes for export.
-- In Blender 2.8x or later, the Blender interface must be locked during export to prevent crashes (**Blender > Render > Lock Interface**).
-
-For full details, see this documentation topic: **[[Alembic Export Support|Alembic-Export-Support]]**.
