@@ -49,14 +49,16 @@
 - The checkmarks (✅) highlight FLIP Fluids addon versions compatible with Blender versions.
 - If the table width does not fully display, scroll horizontally on your device.
 
-|        | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> | <sub>4.3</sub> | <sub>4.4</sub> | <sub>4.5</sub> | <sub>5.0</sub> |
-|---     |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
-| <sub>1.8.5</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> |
-| <sub>1.8.4</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |
-| <sub>1.8.3</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |     |
-| <sub>1.8.2</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |     |
-| <sub>1.8.1</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |
-| <sub>1.8.0</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |     |
+
+|        | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> | <sub>4.3</sub> | <sub>4.4</sub> | <sub>4.5</sub> | <sub>5.0</sub> | <sub>5.1</sub> |
+|---     |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
+| <sub>1.8.5</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |
+| <sub>1.8.4</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |
+| <sub>1.8.3</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |     |     |
+| <sub>1.8.2</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |     |     |
+| <sub>1.8.1</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |     |
+| <sub>1.8.0</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |     |     |
+
 
 For older versions, see this table [here](#version-compatibility-table-older-versions---flip-fluids-101-to-175).
 
@@ -66,7 +68,7 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
 - FLIP Fluids 1.8.5 includes many improvements, geometry node features, a variable density solver, bug fixes, and official compatibility support for Blender 5.0.
 - Video Overview: https://youtu.be/3XghoDDRwbc
 - Compatibility Notes:
-    - FLIP Fluids 1.8.5 is officially supported in Blender 4.5 to Blender 5.0.
+    - FLIP Fluids 1.8.5 is officially supported in Blender 4.5 to Blender 5.1.
     - Blender 5.1: At this moment there are no known compatibility issues specific to Blender 5.1 Alpha, but this could change as Blender 5.1 develops ([Blender 5.1 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/660)).
 - Added: Variable density solver feature to _Domain > World_ panel for mixed density liquids that float or sink ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-World-Settings#variable-density)).
     - After enabling, each Fluid/Inflow object can be set to assign a density value to the generated fluid.
