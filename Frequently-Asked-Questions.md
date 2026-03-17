@@ -38,7 +38,6 @@ See the [Official Marketplaces FAQ](https://github.com/rlguy/Blender-FLIP-Fluids
 Yes! All future version updates for the product are provided at no extra cost when purchased through any of the [supported marketplace platforms](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon): 
  - [Superhive (_formerly Blender Market_)](https://superhivemarket.com/products/flipfluids?ref=2685)
  - [Gumroad](https://flipfluids.gumroad.com/l/flipfluids)
- - [FlippedNormals](https://flippednormals.com/product/the-flip-fluids-addon-for-blender-16173?dst=4DxRZXXT).
 
 ***
 
