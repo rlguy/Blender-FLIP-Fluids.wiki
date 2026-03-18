@@ -6,7 +6,7 @@ We have been notified that the FlippedNormals marketplace will be closing on Mar
 
 Purchasing the FLIP Fluids Addon entitles you to lifetime updates. Product downloads on FlippedNormals will become unavailable after April 30th when the platform fully shuts down.
 
-To ensure that you can continue to receive product updates, we will transfer your purchase to your choice of [Superhive (formerly Blender Market)](https://superhivemarket.com/products/flipfluids?ref=2685) or [Gumroad](https://flipfluids.gumroad.com/l/flipfluids), free of charge.
+To ensure that you can continue to receive product updates, we will transfer your purchase to [Superhive (formerly Blender Market)](https://superhivemarket.com/products/flipfluids?ref=2685), free of charge.
 
 # FlippedNormals Marketplace Transfer Instructions
 
