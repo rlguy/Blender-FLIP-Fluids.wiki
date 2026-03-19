@@ -1,6 +1,6 @@
 # The FlippedNormals Marketplace is Closing
 
-We have been notified that the FlippedNormals marketplace will be closing on March 31st. For the last 7 years, FlippedNormals has been a platform where we have sold the FLIP Fluids Addon. We are sad to say goodbye to the platform and the wonderful staff that has helped us through the years.
+We have been notified that the FlippedNormals marketplace will be closing on March 31st. For the last 6 years, FlippedNormals has been a platform where we have sold the FLIP Fluids Addon. We are sad to say goodbye to the platform and the wonderful staff that has helped us through the years.
 
 # What does this mean for FlippedNormals customers?
 
