@@ -84,7 +84,7 @@ Source code files will state their license at the top of the file. Assets will i
 
     The Superhive Market is looking for feedback. If you do contact the marketplace, please do so politely and respectfully. Read more:    
     - [The Blender Creator Economy is Breaking. Let’s Start Talking About It.](https://autotroph.com/the-blender-creator-economy-is-breaking-lets-start-talking-about-it)
-    - [Reddit Discussions: Can we talk about the Blender creator economy?](https://reddit.com/r/blender/comments/1rjtavg/can_we_talk_about_the_blender_creator_economy/)
+    - [Reddit Discussion: Can we talk about the Blender creator economy?](https://reddit.com/r/blender/comments/1rjtavg/can_we_talk_about_the_blender_creator_economy/)
 
     
 
