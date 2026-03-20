@@ -2,11 +2,11 @@ The purpose of this page is to provide responses to questions that we are freque
 
 - [Where can I buy the FLIP Fluids addon?](Frequently-Asked-Questions#where-can-i-buy-the-flip-fluids-addon)
 - [How do I download the FLIP Fluids addon?](Frequently-Asked-Questions#how-do-i-download-the-flip-fluids-addon-product-files)
-- [Are future version updates free?](Frequently-Asked-Questions#are-future-version-updates-free)
 - [Can the FLIP Fluids addon be installed on multiple systems?](Frequently-Asked-Questions#can-the-flip-fluids-addon-be-installed-on-multiple-systems)
 - [How do I update the FLIP Fluids addon to a new version?](Frequently-Asked-Questions#how-do-i-update-the-flip-fluids-addon-to-a-new-version)
 - [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
 - [How is the FLIP Fluids addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
+- [Are future version updates free?](Frequently-Asked-Questions#are-future-version-updates-free)
 - [What is the difference between Blender's Mantaflow fluid simulator and the FLIP Fluids addon?](Frequently-Asked-Questions#what-is-the-difference-between-blenders-mantaflow-fluid-simulator-and-the-flip-fluids-addon)
 - [Is the FLIP Fluids addon still being developed?](Frequently-Asked-Questions#is-the-flip-fluids-addon-still-being-developed)
 - [What are the limitations of the FLIP Fluids addon?](Frequently-Asked-Questions#what-are-the-limitations-of-the-flip-fluids-addon)
@@ -30,14 +30,6 @@ See the [Official Marketplaces of the FLIP Fluids Addon](https://github.com/rlgu
 ### How do I download the FLIP Fluids addon product files?
 
 See the [Official Marketplaces FAQ](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon#how-do-i-download-the-flip-fluids-addon-product-files) for how to download the FLIP Fluids addon product files.
-
-***
-
-### Are future version updates free?
-
-Yes! All future version updates for the product are provided at no extra cost when purchased through any of the [supported marketplace platforms](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon): 
- - [Superhive (_formerly Blender Market_)](https://superhivemarket.com/products/flipfluids?ref=2685)
- - [Gumroad](https://flipfluids.gumroad.com/l/flipfluids)
 
 ***
 
@@ -75,6 +67,26 @@ The FLIP Fluids addon and content uses multiple licenses: **GPL**, **MIT**, and 
 - The fluid engine is licensed under the **MIT license**.
 - Some addon and product content will be using a **Standard Royalty Free** license. This license may cover content such as media (images/textures/videos), Blend files, materials, presets.
 Source code files will state their license at the top of the file. Assets will include a license file and information in their containing directory.
+
+***
+
+### Are future version updates free?
+
+~Yes! All future version updates for the product are provided at no extra cost when purchased through any of the [supported marketplace platforms](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon):~
+ - ~[Superhive (_formerly Blender Market_)](https://superhivemarket.com/products/flipfluids?ref=2685)~
+ - ~[Gumroad](https://flipfluids.gumroad.com/l/flipfluids)~
+
+    **Update March 20 2026:** Due to uncertainty in a marketplace policy, we cannot currently guarantee that all updates to the FLIP Fluids addon will be free. We want to be honest and transparent about a current situation that is unfolding.
+
+    Since May 2018 our policy has been that all future update to the FLIP Fluids addon are included in the initial purchase. This business model doesn't work for all creators, but it has worked well and has been sustainable for us. If it were completely up to us, we would continue to offer lifetime updates.   
+
+    However, a possible marketplace policy may change this. The Superhive market is considering implementing a mandatory 1 year support period, where you will receive product updates and support for 1 year, and afterwards extend the support period for a fee. This policy is being created with good intentions with the goal to foster a sustainable economic ecosystem for all Blender product creators. This policy is still undergoing revisions and solid details are not yet available. We will keep you updated.
+
+    The Superhive Market is looking for feedback. If you do contact the marketplace, please do so politely and respectfully. Read more:    
+    - [The Blender Creator Economy is Breaking. Let’s Start Talking About It.](https://autotroph.com/the-blender-creator-economy-is-breaking-lets-start-talking-about-it)
+    - [Reddit Discussions: Can we talk about the Blender creator economy?](https://reddit.com/r/blender/comments/1rjtavg/can_we_talk_about_the_blender_creator_economy/)
+
+    
 
 ***
 
