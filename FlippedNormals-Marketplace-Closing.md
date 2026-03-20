@@ -4,7 +4,7 @@ The FlippedNormals marketplace will be closing on March 31st 2026. For the last 
 
 # What does this mean for FlippedNormals customers?
 
-Purchasing the FLIP Fluids Addon entitles you to lifetime updates. Product downloads on FlippedNormals will become unavailable after April 30th 2026 when the platform fully shuts down.
+Purchasing the FLIP Fluids Addon entitles you to future updates. Product downloads on FlippedNormals will become unavailable after April 30th 2026 when the platform fully shuts down.
 
 To ensure that you can continue to receive product updates, we will transfer your purchase to [Superhive (formerly Blender Market)](https://superhivemarket.com/products/flipfluids?ref=2685), free of charge.
 
@@ -12,6 +12,6 @@ To ensure that you can continue to receive product updates, we will transfer you
 
 Use our Market Transfer form to send us your transfer details: https://flipfluids.com/market-transfer/
 
-This transfer offer will expire on December 31st, 2026. Please be patient while awaiting a response - we may be processing a large amount of requests.
+This transfer offer will expire on December 31st, 2026. Please be patient while awaiting a response - we may be processing a large amount of requests ([[business hours|Technical-Support-Guidelines#support-and-development-hours]]).
 
 Thank You for supporting us on FlippedNormals!
