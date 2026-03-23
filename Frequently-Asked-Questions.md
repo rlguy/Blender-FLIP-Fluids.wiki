@@ -7,6 +7,8 @@ The purpose of this page is to provide responses to questions that we are freque
 - [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
 - [How is the FLIP Fluids addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
 - [Are future version updates free?](Frequently-Asked-Questions#are-future-version-updates-free)
+- [Why is the FLIP Fluids addon no longer available for purchase on the FlippedNormals marketplace?](Frequently-Asked-Questions#why-is-the-flip-fluids-addon-no-longer-available-for-purchase-on-the-flippednormals-marketplace)
+- [Why is the FLIP Fluids addon no longer available for purchase on the Gumroad marketplace?](Frequently-Asked-Questions#why-is-the-flip-fluids-addon-no-longer-available-for-purchase-on-the-gumroad-marketplace)
 - [What is the difference between Blender's Mantaflow fluid simulator and the FLIP Fluids addon?](Frequently-Asked-Questions#what-is-the-difference-between-blenders-mantaflow-fluid-simulator-and-the-flip-fluids-addon)
 - [Is the FLIP Fluids addon still being developed?](Frequently-Asked-Questions#is-the-flip-fluids-addon-still-being-developed)
 - [What are the limitations of the FLIP Fluids addon?](Frequently-Asked-Questions#what-are-the-limitations-of-the-flip-fluids-addon)
@@ -84,7 +86,21 @@ The Superhive Market is looking for feedback. If you do contact the marketplace,
 - [The Blender Creator Economy is Breaking. Let’s Start Talking About It.](https://autotroph.com/the-blender-creator-economy-is-breaking-lets-start-talking-about-it)
 - [Reddit Discussion: Can we talk about the Blender creator economy?](https://reddit.com/r/blender/comments/1rjtavg/can_we_talk_about_the_blender_creator_economy/)
 
-    
+***
+
+### Why is the FLIP Fluids addon no longer available for purchase on the FlippedNormals marketplace?
+
+As of April 2026, the FlippedNormals marketplace has shut down.
+
+**Existing Customers:** Refer to this page for how to transfer your FLIP Fluids addon license to the Superhive marketplace (formerly Blender Market): [[FlippedNormals Marketplace Transfer Instructions|FlippedNormals-Marketplace-Closing]]
+
+***
+
+### Why is the FLIP Fluids addon no longer available for purchase on the Gumroad marketplace?
+
+As of March 2026, sales on the Gumroad marketplace have been temporarily paused due to issues on the platform. We have tried to resolve these issues over the past few months, but have not had success in contacting human support on the Gumroad platform. We hope to re-open the [Gumroad product page](https://flipfluids.gumroad.com/l/flipfluids) for sales once these issues are resolved.
+
+**Existing Customers:** No action is required. You will always have access to the product files and updates through your [Gumroad Library](https://gumroad.com/help/article/199-how-do-i-access-my-purchase.html).
 
 ***
 
