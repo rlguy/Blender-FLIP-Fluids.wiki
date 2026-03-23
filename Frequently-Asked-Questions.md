@@ -98,7 +98,7 @@ As of April 2026, the FlippedNormals marketplace has shut down.
 
 ### Why is the FLIP Fluids addon no longer available for purchase on the Gumroad marketplace?
 
-As of March 2026, sales on the Gumroad marketplace have been temporarily paused due to issues on the platform. We have tried to resolve these issues over the past few months, but have not had success in contacting human support on the Gumroad platform. We hope to re-open the [Gumroad product page](https://flipfluids.gumroad.com/l/flipfluids) for sales once these issues are resolved.
+As of March 2026, sales on the Gumroad marketplace have been temporarily paused due to technical issues on the platform. We are in the process of resolving these issues with support, but have not yet had success. We hope to re-open the [Gumroad product page](https://flipfluids.gumroad.com/l/flipfluids) for sales once these issues are resolved.
 
 **Existing Customers:** No action is required. You will always have access to the product files and updates through your [Gumroad Library](https://gumroad.com/help/article/199-how-do-i-access-my-purchase.html).
 
