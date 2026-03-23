@@ -2,11 +2,9 @@ This page will detail the official marketplaces that sell the **FLIP Fluids addo
 
 ## Where to buy the FLIP Fluids addon
 
-The FLIP Fluids addon is available on the following Marketplaces:
+The FLIP Fluids addon is currently available on the following Marketplaces:
 
 - **Superhive (_formerly Blender Market_):** [https://superhivemarket.com/products/flipfluids](https://superhivemarket.com/products/flipfluids?ref=2685)
-- **Gumroad:** https://flipfluids.gumroad.com/l/flipfluids
-- ~**FlippedNormals:** [https://flippednormals.com/product/the-flip-fluids-addon-for-blender-16173](https://flippednormals.com/product/the-flip-fluids-addon-for-blender-16173?dst=4DxRZXXT)~ - Marketplace Closing March 31st 2026
 
 ## Frequently Asked Questions
 
@@ -16,8 +14,7 @@ Refer to these marketplace help topics depending on where you have purchased the
 
 - **Superhive (_formerly Blender Market_):** [How to Find and Download Your Purchases](https://support.superhivemarket.com/article/16-how-to-find-retrieve-purchases)
 - **Gumroad:** [How do I access my purchase?](https://gumroad.com/help/article/199-how-do-i-access-my-purchase.html)
-- **FlippedNormals:** [How do I access my purchases?](https://help.flippednormals.com/article/40-how-do-i-access-my-purchases)
-    - The FlippedNormals Marketplace is closing on March 31st 2026. [[See this page for how to access the product after closing|FlippedNormals-Marketplace-Closing]].
+- **FlippedNormals:** The FlippedNormals marketplace has closed. [[See this page for how to transfer your product license to the Superhive marketplace|FlippedNormals-Marketplace-Closing]].
 
 Related topic: [What is available in the current product downloads?](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/FLIP-Fluids-Downloads)
 
