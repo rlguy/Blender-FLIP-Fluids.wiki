@@ -1,5 +1,6 @@
 - **[Version Compatibility Table](#version-compatibility-table)**
 - **[Stable Releases](#stable-releases)**
+  * [version 1.8.6 (Mar 26 2026)](#version-186-mar-26-2026)
   * [version 1.8.5 (Nov 18 2025)](#version-185-nov-18-2025)
   * [version 1.8.4 (Jul 17 2025)](#version-184-jul-17-2025)
   * [version 1.8.4 (Jul 14 2025)](#version-184-jul-14-2025)
@@ -52,6 +53,7 @@
 
 |        | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> | <sub>4.3</sub> | <sub>4.4</sub> | <sub>4.5</sub> | <sub>5.0</sub> | <sub>5.1</sub> |
 |---     |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
+| <sub>1.8.6</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |
 | <sub>1.8.5</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |
 | <sub>1.8.4</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |
 | <sub>1.8.3</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |     |     |
@@ -63,6 +65,48 @@
 For older versions, see this table [here](#version-compatibility-table-older-versions---flip-fluids-101-to-175).
 
 ## Stable Releases
+
+### version 1.8.6 (Mar 26 2026)
+- **Preliminary Release Notes**
+- FLIP Fluids 1.8.5 includes improved Blender 5.1 support, USD export support, as well as bug fixes and improvements.
+- Video Overview: [Video Available Soon]
+- Compatibility Notes:
+    - FLIP Fluids 1.8.6 is officially supported in Blender 4.5 to Blender 5.2.
+    - Blender 5.2: At this moment there are no known compatibility issues specific to Blender 5.2 Alpha, but this could change as Blender 5.2 develops ([Blender 5.2 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/664)).
+- Added: Universal Scene Description (USD) export support ([Documentation Placeholder]).
+    - USD is now the recommended export format over Alembic as USD supports more features and full FLIP Fluids export compatibility.
+    - A FLIP Fluids simulation can be exported with the _File > Export > FLIP Fluids Universal Scene Description (.usd*)_ operator.
+    - A FLIP Fluids simulation can be imported back into Blender with the _File > Import > FLIP Fluids Universal Scene Description (.usd*)_.
+- Added: _FLIP Fluids Preferences > General > Enable Linux Flatpak Compatibility_ option to improve support for Linux Flatpak installations of Blender ([Documentation Placeholder]).
+- Added: _Domain > World > Friction_ value can now be set per side of domain.
+- Added: _Color and Mixing Attributes > Mixbox > Enable Grayscale Mixing_ mode option to avoid color biases when mixing black, white, or shades of grey.
+- Added: Object modifiers can now be ignored within the simulation by including the text _FF\_SIM\_DISABLE_ within the modifier name or node group name.
+- Added: Various FF_GeometryNodes modifier features ([Documentation Placeholder]):
+    - Fluid Particle and Whitewater _Random Rotation_ and _Align to Velocity Vector_ on/off options are now factors on [0.0, 1.0] that control the amount of rotation.
+    - Fluid Particle and Whitewater now contain a _Displace > Store Transition Mask Attribute_ option that will add a _flip\_transition\_mask_ to match the surface attribute of the same name when the _FF\_GeometryNodesSurface > Flatten Mesh Near Domain Boundary_ feature is enabled.
+    - Fluid Particle and Whitewater now contain a _Displace > Scale Particles With Transition Mask_ setting to scale particles towards this value according to the transition mask attribute.
+    - Fluid Particle and Whitewater feature to duplicate and randomize particle positions within a distribution radius.
+- Added: AVIF video file support to command line tools in Blender 5.1+.
+- Improvement: The Mixbox plugin is now installed to a `flip_fluids_mixbox_plugin` directory next to the `flip_fluids_addon` installation directory so that Mixbox does not need to be re-installed every time the addon is updated.
+- Improvement: _Shift+A > FLIP Fluids > Quick Liquid_ operators will now select the FLIP Domain as the active object after the operator completes.
+- Improvement: Added _Domain > World > Sheeting Effects_ support for _Source ID_ attribute. All attributes are now supported when using the Sheeting Effects feature.
+- Improvement: Added upscaling support for the _Source ID_ attribute when resuming a simulation at a higher resolution. All attributes are now supported when using the resolution upscaling feature.
+- Improvement: Command line render operators now launch with additional performance logging information in Blender 5.0+.
+- Bug Fix: Various fixes to the FF_GeometryNodes modifiers:
+    - Fixed issue where FluidParticle and Whitewater collection instancing would offset the instances if the collection objects were not set at the world origin.
+    - Fixed FluidParticle and Whitewater divide-by-zero glitch when _Random Bias_ scaling was set to 0.
+    - Improved Surface _Flatten Mesh Near Domain Boundary_ geometry nodes feature.
+    - Fixed issue where _FLIP Fluids Sidebar > Geometry Node Tools > Update Geometry Node Modifiers_ operator may not transfer all settings from the older modifier.
+    - Fixed issue where _FLIP Fluids Sidebar > Geometry Node Tools > Update Geometry Node Modifiers_ operator may reorder and break the modifier stack.
+- Bug Fix: Misc harmless Blender 5.1+ warnings.
+- Bug Fix: Fixed issue where a new FLIP Domain could not be created after deleting a FLIP Domain without purging the old domain object from the Blend file.
+- Bug Fix: Fixed issue where domain could run compatibility update routine multiple times when opening Blend file in newer addon versions.
+- Bug Fix: Fixed misc errors when opening a Blend file created in the FLIP Fluids Demo in the full version.
+- Bug Fix: Added workaround to issue where a Particle System object on the domain could prevent keyframed display/render settings from taking effect during the render. Initializing a FLIP Domain will now remove any Particle System modifiers on the domain object ([Issue #71908)](https://projects.blender.org/blender/blender/issues/71908)).
+- Bug Fix: Fixed issue where fluid particle densities may not be correctly transferred to new particles when using the _Domain > World > Sheeting Effects_ feature.
+- Bug Fix: Fixed issue where fluid particle attributes may not be upscaled correctly when resuming the simulation at a higher resolution if the corresponding surface attribute was disabled.
+- Removed: Attribute and persistent data warning popups have been removed to avoid user confusion and to remove clutter the UI. These warnings originally served the purpose of notifying the user to render from the command line when using certain features. Certain features do increase the chance of render instabilities, but we recommended to always render from the command line to avoid issues ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#why-render-from-the-command-line)).
+- Removed: The _FLIP Fluids Preferences > Enable Extra Features_ option that was enabled by default has been removed as it is no longer needed - all features are now enabled.
 
 ### version 1.8.5 (Nov 18 2025)
 - FLIP Fluids 1.8.5 includes many improvements, geometry node features, a variable density solver, bug fixes, and official compatibility support for Blender 5.0.
