@@ -252,7 +252,7 @@ Refer to the [[Fluid Surface Modifier Motion Blur|Domain-Object-Settings#motion-
 
 ### Particles
 
-<img width="1357" alt="image" src="https://github.com/user-attachments/assets/6b4e950e-2289-47a5-9822-0944621558c5" />
+<img width="1357" height="337" alt="image" src="https://github.com/user-attachments/assets/80a2f272-3074-4e91-ab43-f68e68a5fefe" />
 
 <table>
   <tr>
@@ -307,11 +307,11 @@ The following options are supported when the particle display mode is set to _In
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Randomize Instance Rotation</sub></b></td>
-    <td align="left"  width="600px"><sub>Apply a random rotation for each particle instance.</sub></td>
+    <td align="left"  width="600px"><sub>Amount of random rotation for each particle instance.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Align Instance to Velocity</sub></b></td>
-    <td align="left"  width="600px"><sub>Align instance Z axis to the particle velocity vector. Requires enabling the FLIP Velocity attribute before baking.</sub></td>
+    <td align="left"  width="600px"><sub>Amount of alignment of the instance Z axis to the particle velocity vector. Requires enabling the FLIP Velocity attribute before baking.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Shade Smooth Instances</sub></b></td>
@@ -323,13 +323,43 @@ The following options are supported when the particle display mode is set to _In
   </tr>
 </table>
 
-### Displace
+### Duplicate and Randomize Particles
 
-<img width="459" height="60" alt="image" src="https://github.com/user-attachments/assets/dfa5f263-09e0-4b25-8990-883eedab207f" />
+Duplicate and randomize particles within a radius.
+
+<img width="562" height="120" alt="image" src="https://github.com/user-attachments/assets/574231c2-1bcd-4c3d-aa2b-8161b5bb9b49" />
 
 <table>
+  <tr>
+    <td align="right" width="200"><b><sub>Num Duplicates</sub></b></td>
+    <td align="left"  width="600px"><sub>Number of particle duplicates to add to the geometry.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Distribution Radius</sub></b></td>
+    <td align="left"  width="600px"><sub>Randomly distribute duplicates within this radius around the original point.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Distribution Radius Multiplier</sub></b></td>
+    <td align="left"  width="600px"><sub>Multiply <i>Distribution Radius</i> by this value. Use for precision adjustments to the distribution radius.</sub></td>
+  </tr>
+</table>
+
+### Displace
+
+<img width="556" height="108" alt="image" src="https://github.com/user-attachments/assets/6085536f-3448-4b27-918f-86f10c8af6fd" />
+
+<table>
+  <tr>
     <td align="right" width="200"><b><sub>Match Flattened Surface Displacement</sub></b></td>
     <td align="left"  width="600px"><sub>If the <b>Surface Modifier > Flatten Mesh Near Domain Boundary</b> option is enabled, apply the same displacement to the particle Z level.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Store Transition Mask Attribute</sub></b></td>
+    <td align="left"  width="600px"><sub>Store transition mask as a <i>flip_transition_mask</i> named attribute if the <i>FF_GeometryNodesSurface > Flatten Mesh Near Domain Boundary > Store Transition Mask Attribute</i> is enabled. Values are in range [0.0, 1.0] where 0.0 is fully flattened and 1.0 is no flattening.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Scale Particles With Transition Mask</sub></b></td>
+    <td align="left"  width="600px"><sub>Scale particles towards this scale factor according to the transition mask attribute. Example: Set to 0.0 to scale down particles near the domain boundary, which can be useful for compositing or blending a simulation into a larger ocean plane. Requires matching flattened surface displacement and storing particle transition mask attribute.</sub></td>
   </tr>
 </table>
 
