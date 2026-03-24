@@ -67,7 +67,7 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
 ## Stable Releases
 
 ### version 1.8.6 (Mar 26 2026)
-- FLIP Fluids 1.8.5 includes improved Blender 5.1 support, USD export support, as well as bug fixes and improvements.
+- FLIP Fluids 1.8.6 includes improved Blender 5.1 support, USD export support, as well as bug fixes and improvements.
 - Video Overview: [Video Available Soon]
 - Compatibility Notes:
     - FLIP Fluids 1.8.6 is officially supported in Blender 4.5 to Blender 5.2.
