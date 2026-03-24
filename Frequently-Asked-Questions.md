@@ -137,7 +137,11 @@ Export of a FLIP Fluids addon simulation to Unreal Engine is only partially supp
 > From: [Unreal Engine 5.0 Documentation > Alembic File Importer > Importing Alembic Files](https://docs.unrealengine.com/5.0/en-US/alembic-file-importer-in-unreal-engine/)  
 > _**Warning:** Currently, Unreal Engine only supports meshes containing three and four-sided polygons. Your Alembic data will fail to load if your geometry contains any polygons with greater than four sides, or if your geometry is made from NURBS or SubDiv surfaces._
 
-Related Topic: [[Alembic Export Support > Alembic export for use in other software|Alembic-Export-Support#alembic-export-for-use-in-other-software]]
+FLIP Fluids simulations can also be exported to the Universal Scene Description (.usdc) format. However, importing into Unreal Engine has not yet been tested and the level of support is unknown. As USD is a generic container for storing scene data, you may be required to develop your own pipeline for transferring USD files from Blender to Unreal Engine. See [Unreal Engine 5.0 Documentation > Universal Scene Description in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/universal-scene-description-in-unreal-engine).
+
+Related Topics: 
+- [[Alembic Export Support > Alembic export for use in other software|Alembic-Export-Support#alembic-export-for-use-in-other-software]]
+- [[USD Export Support > USD export for use in other software|USD-Export-Support#usd-export-for-use-in-other-software]]
 
 ***
 
