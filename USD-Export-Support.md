@@ -1,6 +1,6 @@
 The Universal Scene Description (USD, .usdc) format is designed for storing generic scene data and is the preferred format to export a FLIP Fluids addon simulation. Exporting to USD can be useful for archiving simulation data or for submitting jobs to render farms that do not support the FLIP Fluids addon.
 
-FLIP Fluids simulations can also be [[exported to the Alembic (.abc) format|Alembic-Export-Support]], however, exporting to USD is preferred as Blender's exporter supports more features and full FLIP Fluids export compatibility.
+FLIP Fluids simulations can also be [[exported to the Alembic (.abc) format|Alembic-Export-Support]], however, exporting to USD is preferred as Blender's USD exporter supports more features and full FLIP Fluids export compatibility.
 
 - [How to export to a USD file](#how-to-export-to-a-usd-file)
 - [How to import a USD file](#how-to-import-a-USD-file)
