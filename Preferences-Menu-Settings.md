@@ -5,14 +5,11 @@ This documentation topic will detail the settings, info, and links in the FLIP F
 - [General Preferences](#general-preferences)
   * [UI Options](#ui-options)
     + [Tabbed Domain Settings](#tabbed-domain-settings)
-    + [Display Documentation Links](#display-documentation-links)
     + [FLIP Fluids Helper Menu](#flip-fluids-helper-menu)
   * [Command Line Tools](#command-line-tools)
   * [Sounds](#sounds)
     + [Customize your own alarm sound](#customize-your-own-alarm-sound)
   * [Experimental and Extra Features](#experimental-and-extra-features)
-    + [Developer Tools](#developer-tools)
-    + [Engine Mode](#engine-mode)
     + [Save Blender Installation and Simulation Info to Blend File](#save-blender-installation-and-simulation-info-to-blend-file)
     + [Technical Support Tools](#technical-support-tools)
   * [Warnings and Errors](#warnings-and-errors)
@@ -68,13 +65,13 @@ This section is common to all addons and displays information about the installe
 
 The **General** tab displays the main preferences settings of the FLIP Fluids addon.
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/6f4f2304-d6d1-4110-bd74-4ddd5e410192)
+<img width="721" height="466" alt="image" src="https://github.com/user-attachments/assets/770ddf6b-42fd-4c4a-bca7-44baacdcd83b" />
 
 ## UI Options
 
 UI options to control how to display the Domain settings, documentation links, and the FLIP Fluids sidebar Helper Menu.
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/81a32d20-aeab-47a5-9ba1-d2f057661fe7)
+<img width="387" height="81" alt="image" src="https://github.com/user-attachments/assets/75e35ccf-5d08-4358-afb0-5a3ec904754e" />
 
 ### Tabbed Domain Settings
 
@@ -89,21 +86,12 @@ The simulation _Domain_ object contains many settings to customize and control t
   </tr>
 </table>
 
-### Display Documentation Links
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Display Documentation Links in UI</sub></b></td>
-    <td align="left"  width="600px"><sub>Display relevant documentation and troubleshooting links in the UI. Documentation links will open in your default web browser. Reading the documentation links will help you understand common fluid simulation concepts and help you master the addon!</sub></td>
-  </tr>
-</table>
-
 ### FLIP Fluids Helper Menu
 
 The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators and settings to enhance your workflow. The Helper Menu can be found in the FLIP Fluids tab within Blender's sidebar area in the 3d viewport (expand with the hotkey '**N**').
 
 ![flip_fluids_sidebar](https://user-images.githubusercontent.com/4285191/188979556-0786cad3-574c-4ca9-9c15-181e9c5a0688.jpg)  
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/875a05df-b9c8-412e-ba61-d1c9b26bc736)
+<img width="387" height="81" alt="image" src="https://github.com/user-attachments/assets/729f598b-35b3-49c7-a081-d031cde4a30b" />
 
 <table>
   <tr>
@@ -121,12 +109,17 @@ The [[FLIP Fluids Helper Menu|Helper-Menu-Settings]] contains helpful operators 
 
 Preferences related to the FLIP Fluids sidebar [[Command Line Tools|Helper-Menu-Settings#command-line-tools]].
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/8b11cd7f-0220-4c6b-bd61-fdc91f5a47a6)
+<img width="384" height="96" alt="image" src="https://github.com/user-attachments/assets/ff13b8f4-709b-423a-bc54-11855722d492" />
 
 <table>
     <tr>
     <td align="right" width="200"><b><sub>Autosave Blend file before launching command line operators</sub></b></td>
     <td align="left"  width="600px"><sub>Command line operators require the Blend file to be saved for changes to take effect in the command line process. If enabled, the Blend file will be automatically saved when using command line operators so that manual saving is not necessary. Enabling this option is recommended to prevent accidental render issues.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Linux Flatpak Compatibility</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, command line tools will launch Blender using the <flatpak run org.blender.Blender> command instead of using Blender's binary path. This option is only relevant and supported on Linux OS.<br>
+<b>Notes and Limitations:</b> Due to the sandboxed nature of Flatpak installations of Blender, full command line tools compatibility may not be possible without additional system configurations. Command line tool operators rely on accessing either the <i>gnome-termal</i> and <i>sh</i>, or <i>xterm</i> programs within Blender in order to automatically launch the generated shell scripts. Due to sandboxing, it may not be possible to access these programs within Blender. In these cases where cmd features are not supported within a Flatpak installation, it will be required to use the copy command operators and manually paste the command into a terminal. Some cmd features will require access to the <i>flatpak</i> program in order to launch Blender instances, which may not be possible due to sandboxing. Permissions to access the <i>flatpak</i> program will be required to use these features.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Re-launch Bake After Crash</sub></b></td>
@@ -161,51 +154,7 @@ You can replace the sound file with your own custom alarm sound:
 
 ## Experimental and Extra Features
 
-![image](https://github.com/user-attachments/assets/24b6d286-6fc7-44c0-a104-378bf86e9fe6)
-
-### Developer Tools
-
-#### Enable Extra Features
-
-This is a deprecated option to enable/disable features that are affected by a current stability bug in Blender ([T88811 (03-jun-2021)](https://developer.blender.org/T88811)).
-
-The original purpose of this option was to disable features to help prevent triggering a Blender instability bug related to attributes and geometry nodes. Now that attributes and geometry nodes have become more deeply integrated into the addon, this option can no longer avoid these issues and has become irrelevant. In later development, this option will likely be removed entirely.
-
-To avoid this bug, rendering from the command line will be necessary and for complete render stability. The FLIP Fluids sidebar helper menu contains command line tools to help you automatically set up and launch a command line render ([read more](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools)).
-
-### Engine Mode
-
-The FLIP Fluids addon contains two versions of the simulation engine:
-1. **The Debug Engine**: This engine is slightly slower, but is able to generate errors that may be helpful to us if you are experiencing a sudden crash during simulation.
-2. **The Release Engine (default)**: This engine is faster, about 10% - 15% faster than the debug engine for medium to large simulations. However, this version of the engine may be unable to generate any errors after a simulation crash. If you are experiencing a persistent simulation crash at the same point in a simulation, this is likely a bug and you may be able to generate an error message by switching to the debug engine. You may also send us a .blend file that reproduces the crash to support[at]flipfluids.com and we would be glad to check it out!
-
-Our FLIP Fluids simulation engine is incredibly stable and simulation crashes unrelated to hardware issues are quite rare. You will likely never need to switch to debug mode - this setting is mainly for the developers.
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Engine Debug Mode</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable to switch to using the debug version of the engine. When disabled, the faster release mode of the engine will be used. This value must be set before starting or resuming a bake.</sub></td>
-  </tr>
-</table>
-
-<!--
-### Allow Addon Directory Renaming
-
-- Enables functionality to rename the addon folder from the default ```flip_fluids_addon``` name in the Blender addons directory.
-- For advanced installation only. Can result in errors or incorrect behavior if misused.
-- Directory name must not include special characters, including periods ('.').
-- Can be used to install multiple versions of the FLIP Fluids addon alongside each other.
-    - It is very important that only one version of the addon is ever enabled at any time, or errors and incorrect behavior can result.
-    - To switch between versions, first disable the current version, enable the desired version, and either restart Blender or reload the .blend file.
-
-<table>
-  <tr>
-    <td align="right" width="200"><b><sub>Allow Addon Directory Renaming</sub></b></td>
-    <td align="left"  width="600px"><sub>Enable to allow renaming of the default FLIP Fluids addon folder name.</sub></td>
-  </tr>
-</table>
-
--->
+<img width="374" height="73" alt="image" src="https://github.com/user-attachments/assets/e13c42d4-e0fd-49a6-81ff-51f75a74c12a" />
 
 ### Save Blender Installation and Simulation Info to Blend File
 
@@ -217,19 +166,9 @@ This option enables features used by the developers to assist in technical suppo
 
 ## Warnings and Errors
 
-Some features of the FLIP Fluids addon may be affected by current bugs in Blender. If these features are detected as being used, an info box containing information, workarounds, and links will be displayed in the addon UI. These options can be enabled to dismiss these warning or errors and prevent them from being displayed.
-
-![warnings_and_errors](https://user-images.githubusercontent.com/4285191/188988865-6117ccb2-4be0-4868-b0b8-560d44ad299e.jpg)
+<img width="720" height="70" alt="image" src="https://github.com/user-attachments/assets/b4adbf67-c172-4c9c-a4e5-177d5d831e56" />
 
 <table>
-  <tr>
-    <td align="right" width="200"><b><sub>Dismiss render crash bug warnings</sub></b></td>
-    <td align="left"  width="600px"><sub>Dismiss warnings in UI when features are enabled that can trigger a bug in Blender (<a href="https://developer.blender.org/T88811">T88811</a>) that can cause frequent render crashes or incorrect renders. The workaround to this issue is to render from the command line. See the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools">FLIP Fluids sidebar helper menu for tools to help automatically launch a cmd render.</a></sub></td>
-  </tr>
-  <tr>
-    <td align="right" width="200"><b><sub>Dismiss persistent data warnings</sub></b></td>
-    <td align="left"  width="600px"><sub>Dismiss warning in the UI when the Cycles Persistent Data option is enabled. This render option is not compatible with the simulation meshes and can cause render crashes, incorrect renders, or static renders. The workaround to this issue is to render from the command line. See the <a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Helper-Menu-Settings#command-line-tools">FLIP Fluids sidebar helper menu for tools to help automatically launch a cmd render.</sub></td>
-  </tr>
 <tr>
     <td align="right" width="200"><b><sub>Dismiss 'Export Animated Mesh' parented relation hint</sub></b></td>
     <td align="left"  width="600px"><sub>Dismiss hints about enabling the 'Export Animated Mesh' option in the FLIP object type UI when parented relations are detected. The 'Export Animated Mesh' option is required for any animation that is more complex than just keyframed loc/rot/scale or F-Curves, such as parented relations, armatures, animated modifiers, deformable meshes, etc. This option is not needed for static objects.</sub></td>
