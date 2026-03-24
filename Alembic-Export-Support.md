@@ -1,4 +1,6 @@
-The Alembic (.abc) format is designed for storing animated simulation data and is the best format to export a FLIP Fluids addon simulation. Exporting to Alembic can be useful for archiving simulation data or for submitting jobs to render farms that do not support the FLIP Fluids addon.
+The Alembic (.abc) format is designed for storing animated simulation data and is one of the supported formats to export a FLIP Fluids addon simulation. Exporting to Alembic can be useful for archiving simulation data or for submitting jobs to render farms that do not support the FLIP Fluids addon.
+
+FLIP Fluids simulations can also be [[exported to the Universal Scene Description (.usdc) format|USD-Export-Support]]. USD is the preferred export format as Blender's USD exporter supports more features and full FLIP Fluids export compatibility.
 
 - [How to export to an Alembic file](#how-to-export-to-an-alembic-file)
 - [How to import an Alembic file](#how-to-import-an-alembic-file)
@@ -8,8 +10,6 @@ The Alembic (.abc) format is designed for storing animated simulation data and i
 ## How to export to an Alembic file
 
 Use the **File > Export > FLIP Fluids Alembic (.abc)** operator to automatically set up the Alembic export and to ensure a stable and correct export of the simulations. This operator also adds optimizations that can speed up the export process compared to using the default Blender Alembic exporter, and works around current bugs in Blender that affect export correctness and stability.
-
-**Note:** In FLIP Fluids version 1.8.3 and earlier, this export operator is located in the **FLIP Fluids sidebar > Command Line Tools > Alembic Export** menu.
 
 <img width="496" height="556" alt="image" src="https://github.com/user-attachments/assets/e332bdf1-b751-4531-9399-55368946feff" />
 
