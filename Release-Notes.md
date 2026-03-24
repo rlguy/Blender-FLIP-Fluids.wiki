@@ -73,15 +73,15 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
 - Compatibility Notes:
     - FLIP Fluids 1.8.6 is officially supported in Blender 4.5 to Blender 5.2.
     - Blender 5.2: At this moment there are no known compatibility issues specific to Blender 5.2 Alpha, but this could change as Blender 5.2 develops ([Blender 5.2 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/664)).
-- Added: Universal Scene Description (USD) export support ([Documentation Placeholder]).
+- Added: Universal Scene Description (USD) export support ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/USD-Export-Support)).
     - USD is now the recommended export format over Alembic as USD supports more features and full FLIP Fluids export compatibility.
     - A FLIP Fluids simulation can be exported with the _File > Export > FLIP Fluids Universal Scene Description (.usd*)_ operator.
     - A FLIP Fluids simulation can be imported back into Blender with the _File > Import > FLIP Fluids Universal Scene Description (.usd*)_.
-- Added: _FLIP Fluids Preferences > General > Enable Linux Flatpak Compatibility_ option to improve support for Linux Flatpak installations of Blender ([Documentation Placeholder]).
+- Added: _FLIP Fluids Preferences > General > Enable Linux Flatpak Compatibility_ option to improve support for Linux Flatpak installations of Blender ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Preferences-Menu-Settings#command-line-tools)).
 - Added: _Domain > World > Friction_ value can now be set per side of domain.
 - Added: _Color and Mixing Attributes > Mixbox > Enable Grayscale Mixing_ mode option to avoid color biases when mixing black, white, or shades of grey.
 - Added: Object modifiers can now be ignored within the simulation by including the text _FF\_SIM\_DISABLE_ within the modifier name or node group name.
-- Added: Various FF_GeometryNodes modifier features ([Documentation Placeholder]):
+- Added: Various FF_GeometryNodes modifier features ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Object-Settings#geometry-nodes-modifiers)):
     - Fluid Particle and Whitewater _Random Rotation_ and _Align to Velocity Vector_ on/off options are now factors on [0.0, 1.0] that control the amount of rotation.
     - Fluid Particle and Whitewater now contain a _Displace > Store Transition Mask Attribute_ option that will add a _flip\_transition\_mask_ to match the surface attribute of the same name when the _FF\_GeometryNodesSurface > Flatten Mesh Near Domain Boundary_ feature is enabled.
     - Fluid Particle and Whitewater now contain a _Displace > Scale Particles With Transition Mask_ setting to scale particles towards this value according to the transition mask attribute.
