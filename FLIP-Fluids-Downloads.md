@@ -1,4 +1,4 @@
-_Last updated November 18th, 2025_
+_Last updated March 26th, 2025_
 
 This document will detail the current FLIP Fluids product downloads available on the [marketplace where you have purchased the FLIP Fluids addon](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon).
 
@@ -11,11 +11,11 @@ This document will detail the current FLIP Fluids product downloads available on
 
 <table>
   <tr>
-    <td width="40%"><sub><b>README_v1.8.5.html</b></sub></td>
+    <td width="40%"><sub><b>README_v1.8.6.html</b></sub></td>
     <td><sub>Contains info and links about the FLIP Fluids addon.</sub></td>
   </tr>
   <tr>
-    <td><sub><b>FLIP_Fluids_addon_1.8.5_release_(2025-11-18).zip</b></sub></td>
+    <td><sub><b>FLIP_Fluids_addon_1.8.6_release_(2026-03-26).zip</b></sub></td>
     <td><sub>Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 4.5 to Blender 5.0.</sub></td>
   </tr>
   <tr>
