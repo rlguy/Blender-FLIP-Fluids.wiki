@@ -15,6 +15,7 @@
     + [Command Line Animation Render](#command-line-animation-render)
     + [Command Line Frame Render](#command-line-frame-render)
     + [Command Line Alembic Export](#command-line-alembic-export)
+    + [Command Line USD Export](#command-line-usd-export)
     + [Command Line Tools Additional Notes](#command-line-tools-additional-notes)
   * [Geometry Node Tools (Initialize Motion Blur)](#geometry-node-tools)
   * [Measure Object Speed Tool](#measure-object-speed-tool)
@@ -323,7 +324,7 @@ This issue can be highly dependent on the system. Some artists will experience t
 
 ---
 
-![image](https://github.com/user-attachments/assets/0062c352-4dc3-441a-9527-94bbb2e92295)
+<img width="510" height="663" alt="image" src="https://github.com/user-attachments/assets/87da6f2d-50f8-499c-8a26-bad3e74c2d76" />
 
 ### Command Line Bake
 
@@ -424,11 +425,13 @@ This issue can be highly dependent on the system. Some artists will experience t
   </tr>
  </table>
 
+### Command Line USD Export
+
+The Command Line USD import and export can also be accessed from the **File > Import/Export > FLIP Fluids Universal Scene Description (.usd\*)** operators. For more info, refer to [[USD Export Support|USD-Export-Support]].
+
 ### Command Line Alembic Export
 
-The Command Line Alembic import and export tools have moved to the **File > Import/Export > FLIP Fluids Alembic (.abc)** operators. For more info, refer to [[Alembic Export Support|Alembic-Export-Support]].
-
-<img width="496" height="556" alt="image" src="https://github.com/user-attachments/assets/15c64bb5-3fcf-4db4-9a39-7c2fc20bca6e" />
+The Command Line Alembic import and export can also be accessed from the **File > Import/Export > FLIP Fluids Alembic (.abc)** operators. For more info, refer to [[Alembic Export Support|Alembic-Export-Support]].
 
 ### Command Line Tools Additional Notes
 
