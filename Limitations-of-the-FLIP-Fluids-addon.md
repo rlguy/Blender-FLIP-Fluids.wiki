@@ -56,9 +56,11 @@ For simulation systems targeted for use in scientific and engineering, check out
 
 The FLIP Fluids addon and simulator is only designed to be installed and run within Blender. Installing into and using within other software outside of Blender is not supported.
 
-Fluid simulation output can be exported from Blender for use in other software by using Blender's Alembic exporter. However, there may be compatibility issues upon import into other software. Not all software will support the Alembic structure that Blender imports. See this topic for more information [[Alembic Export Support > Alembic export for use in other software|Alembic-Export-Support#alembic-export-for-use-in-other-software]].
+Fluid simulation output can be exported from Blender for use in other software by using Blender's Universal Scene Description (USD) or Alembic exporter. However, there may be compatibility issues upon import into other software. Not all software will support the Alembic or USD structure that Blender exports. See these topics for more information: 
+- [[Alembic Export Support > Alembic export for use in other software|Alembic-Export-Support#alembic-export-for-use-in-other-software]].
+- [[USD Export Support > USD export for use in other software|USD-Export-Support#usd-export-for-use-in-other-software]].
 
-If you would like to test Alembic export using the FLIP Fluids addon in your workflow, [[try our free demo|FLIP-Fluids-Demo-Addon]].
+If you would like to test USD or Alembic export using the FLIP Fluids addon in your workflow, [[try our free demo|FLIP-Fluids-Demo-Addon]].
 
 ## Motion Blur Support
 
