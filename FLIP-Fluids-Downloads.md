@@ -16,7 +16,7 @@ This document will detail the current FLIP Fluids product downloads available on
   </tr>
   <tr>
     <td><sub><b>FLIP_Fluids_addon_1.8.6_release_(2026-03-26).zip</b></sub></td>
-    <td><sub>Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 4.5 to Blender 5.0.</sub></td>
+    <td><sub>Installation file for the current stable release of the FLIP Fluids addon. Supported in Blender 4.5 to Blender 5.1.</sub></td>
   </tr>
   <tr>
     <td><sub><b>Mixbox.plugin</b></sub></td>
