@@ -70,7 +70,7 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
 - FLIP Fluids 1.8.6 includes improved Blender 5.1 support, USD export support, as well as bug fixes and improvements.
 - Video Overview: [Video Available Soon]
 - Compatibility Notes:
-    - FLIP Fluids 1.8.6 is officially supported in Blender 4.5 to Blender 5.2.
+    - FLIP Fluids 1.8.6 is officially supported in Blender 4.5 to Blender 5.1.
     - Blender 5.2: At this moment there are no known compatibility issues specific to Blender 5.2 Alpha, but this could change as Blender 5.2 develops ([Blender 5.2 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/664)).
 - Added: Universal Scene Description (USD) export support ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/USD-Export-Support)).
     - USD is now the recommended export format over Alembic as USD supports more features and full FLIP Fluids export compatibility.
