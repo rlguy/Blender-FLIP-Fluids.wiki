@@ -5,10 +5,10 @@ Need help with how to create a FLIP Fluid Domain? Take a look at our getting sta
 - [Domain Object Requirements](#domain-object-requirements)
 - [Domain Settings Panels](#domain-settings-panels)
 - [Simulation Meshes](#simulation-meshes)
-    * [Geometry Nodes Modifiers](#geometry-nodes-modifiers)
-      * [Fluid Surface Geometry Nodes Modifier](#fluid-surface-geometry-nodes-modifier)
-      * [Fluid Particle and Whitewater Geometry Nodes Modifier](#fluid-particle-and-whitewater-geometry-nodes-modifier)
-      * [Fluid Particle Geometry Nodes Modifier](#fluid-particle-geometry-nodes-modifier)
+- [Geometry Nodes Modifiers](#geometry-nodes-modifiers)
+  * [Fluid Surface Geometry Nodes Modifier](#fluid-surface-geometry-nodes-modifier)
+  * [Fluid Particle and Whitewater Geometry Nodes Modifier](#fluid-particle-and-whitewater-geometry-nodes-modifier)
+  * [Fluid Particle Geometry Nodes Modifier](#fluid-particle-geometry-nodes-modifier)
 - [Notes and Tips](#notes-and-tips)
   * [I am new to FLIP Fluids or fluid simulation, how do I start learning what all of these settings do?](#i-am-new-to-the-flip-fluids-addon-or-fluid-simulation-how-do-i-start-learning-what-all-of-these-settings-do)
     + [But there are so many domain settings! Which ones should I use?](#but-there-are-so-many-domain-settings-which-ones-should-i-use)
@@ -119,7 +119,7 @@ The fluid surface, fluid particle, and whitewater meshes are loaded into Blender
 * To keep a persistent copy of a loaded frame mesh in your .blend file, you may simply duplicate the loaded mesh (SHIFT+D) to create a separate Blender object. This can be useful for still rendering and for editing a single mesh that won't be reloaded from the simulation cache. Alternatively, you may also export the frame mesh to one of [Blender's supported export formats](https://docs.blender.org/manual/en/latest/files/import_export/index.html) and import back into a Blend file.
 * To export an animated simulation for archiving simulations, for exporting to other software, or for sending to a render farm, use Blender's USD or Alembic exporter. See [[USD Export Support|USD-Export-Support]] and [[Alembic Export Support|Alembic-Export-Support]].
 
-## Geometry Nodes Modifiers
+# Geometry Nodes Modifiers
 
 The fluid surface, whitewater, and fluid particle simulation meshes are initialized with geometry node modifiers that can be used to customize the display and render of the simulation. These modifiers can be found in the Modifier Properties panel (wrench icon) are prefixed with the name _FF\_GeometryNodes_.
 
@@ -127,9 +127,9 @@ The fluid surface, whitewater, and fluid particle simulation meshes are initiali
 
 <img width="1656" alt="image" src="https://github.com/user-attachments/assets/1f9f598d-8d05-4a4e-b74c-e5a7b6183a6b" />
 
-## Fluid Surface Geometry Nodes Modifier
+# Fluid Surface Geometry Nodes Modifier
 
-### Motion Blur
+## Motion Blur
 
 Rendering the simulation with motion blur requires additional configuration outside of this geometry nodes modifier. To automatically set up the simulation for motion blur rendering, use the [[FLIP Fluids Sidebar > Geometry Node Tools > Initialize Motion Blur operator|Helper-Menu-Settings#geometry-node-tools]].
 
@@ -154,7 +154,7 @@ Rendering the simulation with motion blur requires additional configuration outs
   </tr>
 </table>
 
-### Meshing
+## Meshing
 
 <img width="527" height="440" alt="image" src="https://github.com/user-attachments/assets/afadb22a-c991-4167-afcb-ef2cec267d9d" />
 
@@ -165,7 +165,7 @@ Rendering the simulation with motion blur requires additional configuration outs
   </tr>
 </table>
 
-#### Remove Mesh Near Domain Boundary
+### Remove Mesh Near Domain Boundary
 
 <img width="595" height="261" alt="image" src="https://github.com/user-attachments/assets/b603f544-e0b0-4f08-96d1-7ff77815aaf9" />
 
@@ -184,14 +184,26 @@ Rendering the simulation with motion blur requires additional configuration outs
   </tr>
 </table>
 
-#### Flatten Mesh Near Domain Boundary
+#### Should I enable this feature in the domain settings or in geometry nodes?
+
+Removing parts of the surface mesh near the domain boundary can either be enabled in the _[[Domain > Surface > Meshing Against Boundary settings|Domain-Surface-Settings#meshing-against-boundary]]_ or in the _FF\_GeometryNodesSurface_ modifier. Each method has advantages and disadvantages.
+
+**Enabling in Domain Settings:**
+- **Pros:** When enabling in the domain settings, this feature is computed inside of the simulator and is quick to process. This reduces the simulation cache size as there is less geometry to store. Less geometry to load will result in quicker playback.
+- **Cons:** These settings must be enabled before baking the simulation and the results are permanently baked into the surface mesh. Any changes to these settings will require re-baking the simulation.
+
+**Enabling in Geometry Nodes:**
+- **Pros:** When enabling in the geometry nodes modifies, this feature is computed as a post-processing effect after baking the simulation and is more flexible. You can enable, disable, and change settings at any time.
+- **Cons:** The simulation cache size will be larger as the full surface geometry needs to be stored. More geometry to load will result in slower playback and there is also a small performance penalty to computing this feature inside of geometry nodes.
+
+### Flatten Mesh Near Domain Boundary
 
 <img width="1082" height="259" alt="image" src="https://github.com/user-attachments/assets/c0856a7f-fe17-4665-87ff-3c48770d3507" />
 
 <table>
   <tr>
     <td align="right" width="200"><b><sub>Flatten Mesh Near Domain Boundary</sub></b></td>
-    <td align="left"  width="600px"><sub>Flatten the surface mesh towards a water level near the edges of the domain boundary. Useful for compositing or combining the surface mesh into a larger ocean plane. This feature should be used in combination with the <i>Remove Mesh Near Domain Boundary</i> feature, using geometry nodes or domain settings.</sub></td>
+    <td align="left"  width="600px"><sub>Flatten the surface mesh towards a water level near the edges of the domain boundary. By default, whitewater and fluid particles will also be displaced to match the flattened surface (<a href="https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Object-Settings/_edit#displace">See particle Displace settings</a>). Useful for compositing or combining the surface mesh into a larger ocean plane. This feature should be used in combination with the <i>Remove Mesh Near Domain Boundary</i> feature, using geometry nodes or domain settings.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Water Level Mode</sub></b></td>
@@ -207,7 +219,7 @@ Rendering the simulation with motion blur requires additional configuration outs
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Transition Width</sub></b></td>
-    <td align="left"  width="600px"><sub>Width of the smoothed flattening transition.</sub></td>
+    <td align="left"  width="600px"><sub>Width of the smoothed flattening transition.<br><b>Tip:</b> For best results, the surface mesh should not have any overlapping splashes inside of the transition width. For correct displacement, the surface should be a single layer of mesh geometry inside of the transition width.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Store Displacement Attribute</sub></b></td>
@@ -219,17 +231,17 @@ Rendering the simulation with motion blur requires additional configuration outs
   </tr>
 </table>
 
-#### Compositing
+## Compositing
 
 These parameters are used as part of the [[Compositing Tools|Compositing-Tools]] feature set.
 
 <img width="513" height="84" alt="image" src="https://github.com/user-attachments/assets/fc41b029-5e21-4e5f-9f5c-6f8e04d15d9d" />
 
-## Fluid Particle and Whitewater Geometry Nodes Modifier
+# Fluid Particle and Whitewater Geometry Nodes Modifier
 
 The fluid particles and whitewater share some of the same geometry nodes features. The following features are supported on both the fluid particle and whitewater meshes.
 
-### Material
+## Material
 
 A quirk of Blender's geometry nodes system is that a material needs to be specified within the node group when the geometry type changes. For fluid and whitewater particles, the geometry type may change between Vertices, Point Clouds, and Instances depending on the modifier settings. When the geometry type changes, the resulting geometry will not automatically inherit the material set in the simulation mesh material properties, which is why these modifier settings are needed.
 
@@ -246,11 +258,11 @@ A quirk of Blender's geometry nodes system is that a material needs to be specif
   </tr>
 </table>
 
-### Motion Blur
+## Motion Blur
 
 Refer to the [[Fluid Surface Modifier Motion Blur|Domain-Object-Settings#motion-blur]] documentation.
 
-### Particles
+## Particles
 
 <img width="1357" height="337" alt="image" src="https://github.com/user-attachments/assets/80a2f272-3074-4e91-ab43-f68e68a5fefe" />
 
@@ -323,7 +335,7 @@ The following options are supported when the particle display mode is set to _In
   </tr>
 </table>
 
-### Duplicate and Randomize Particles
+## Duplicate and Randomize Particles
 
 Duplicate and randomize particles within a radius.
 
@@ -344,7 +356,7 @@ Duplicate and randomize particles within a radius.
   </tr>
 </table>
 
-### Displace
+## Displace
 
 <img width="556" height="108" alt="image" src="https://github.com/user-attachments/assets/6085536f-3448-4b27-918f-86f10c8af6fd" />
 
@@ -363,7 +375,7 @@ Duplicate and randomize particles within a radius.
   </tr>
 </table>
 
-### Lifetime Based Particle Scaling
+## Lifetime Based Particle Scaling
 
 This feature requires enabling the fluid particle and/or whitewater Lifetime attributes ([[See Attributes Documentation|Domain-Attributes-and-Data-Settings]]).
 
@@ -394,17 +406,17 @@ This feature requires enabling the fluid particle and/or whitewater Lifetime att
   </tr>
 </table>
 
-### Compositing
+## Compositing
 
 These parameters are used as part of the [[Compositing Tools|Compositing-Tools]] feature set.
 
 <img width="451" height="112" alt="image" src="https://github.com/user-attachments/assets/13882ff5-06fb-4bf9-9a84-cf9663d3a5ea" />
 
-## Fluid Particle Geometry Nodes Modifier
+# Fluid Particle Geometry Nodes Modifier
 
 The following features are supported only on the fluid particle simulation meshes.
 
-### Age Based Particle Scaling
+## Age Based Particle Scaling
 
 Scaling particle based on age requires enabling the fluid particle Age attribute ([[See Attributes Documentation|Domain-Attributes-and-Data-Settings]]).
 
@@ -435,7 +447,7 @@ Scaling particle based on age requires enabling the fluid particle Age attribute
   </tr>
 </table>
 
-### Filter Particles by Source ID
+## Filter Particles by Source ID
 
 Filtering particles based on Source ID requires enabling the fluid particle Source ID attribute ([[See Attributes Documentation|Domain-Attributes-and-Data-Settings]]).
 
