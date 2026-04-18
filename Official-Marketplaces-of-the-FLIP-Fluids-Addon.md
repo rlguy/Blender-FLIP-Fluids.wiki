@@ -20,7 +20,7 @@ Related topic: [What is available in the current product downloads?](https://git
 
 ### Are there any product differences between marketplaces?
 
-There are no differences in the product between marketplaces. On all marketplaces you will receive the same product, which includes the FLIP Fluids addon, supplementary files, support, and access to all future updates.
+There are no differences in the product between marketplaces. On all marketplaces you will receive the same product, which includes the FLIP Fluids addon, supplementary files, and support.
 
 ### Are there any price differences between marketplaces?
 
