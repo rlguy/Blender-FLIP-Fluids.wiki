@@ -173,7 +173,7 @@ Force field weights control the amount of influence that force field objects hav
   <tr>
     <td align="right" width="200"><b><sub>Whitewater Foam</sub></b></td>
     <td align="left"  width="600px"><sub>Force field object weight for the whitewater foam particles. <br>
-<b>Note:</b> This setting currently has no effect on the simulation and is just a placeholder setting. The movement of foam particles is controlled solely by the motion of the fluid surface. Force fields and gravity currently have no effect on foam particles, but this could be changes in future development.</sub></td>
+<b>Note:</b> This setting currently has no effect on the simulation and is just a placeholder setting. The movement of foam particles is controlled solely by the motion of the fluid surface. Force fields and gravity currently have no effect on foam particles, but this could change in future development.</sub></td>
   </tr>
   <tr>
     <td align="right" width="200"><b><sub>Whitewater Bubble</sub></b></td>
