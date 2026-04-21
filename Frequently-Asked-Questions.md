@@ -74,17 +74,17 @@ Source code files will state their license at the top of the file. Assets will i
 
 ### Are future version updates free?
 
-~Yes! All future version updates for the product are provided at no extra cost.~
+#### Licenses purchased before May 12 2026
 
-**Update March 20 2026:** Due to uncertainty in a marketplace policy, we cannot currently guarantee that all updates to the FLIP Fluids addon will be free. We want to be honest and transparent about a current situation that is unfolding.
+If you had purchased a FLIP Fluids addon license before May 12 2026, all future version updates for the product are provided at no extra cost.
 
-Since May 2018 our policy has been that all future update to the FLIP Fluids addon are included in the initial purchase. This business model doesn't work for all creators, but it has worked well and has been sustainable for us. If it were completely up to us, we would continue to offer lifetime updates.   
+#### Licenses purchased on or after May 12 2026
 
-However, a possible marketplace policy may change this. The Superhive market is considering implementing a mandatory 1 year support period, where you will receive product updates and support for 1 year, and afterwards extend the support period for a fee. This policy is being created with good intentions with the goal to foster a sustainable economic ecosystem for all Blender product creators. This policy is still undergoing revisions and solid details are not yet available. We will keep you updated.
+If you had purchased a FLIP Fluids addon license on May 12 2026 or after, future updates will be available according to the Superhive Marketplace "Support Period" policy. Future updates will be provided during a 12-month support period window where afterwards, you may choose to purchase a new Support Period at a discount off the current price of the addon.
 
-The Superhive Market is looking for feedback. If you do contact the marketplace, please do so politely and respectfully. Read more: 
-- [The Blender Creator Economy is Breaking. Let’s Start Talking About It.](https://autotroph.com/the-blender-creator-economy-is-breaking-lets-start-talking-about-it)
-- [Reddit Discussion: Can we talk about the Blender creator economy?](https://reddit.com/r/blender/comments/1rjtavg/can_we_talk_about_the_blender_creator_economy/)
+The upcoming Support Period policy is still a work-in-progress and full details have not yet been announced by the marketplace. We will keep you updated as we receive more details.
+
+For more information, see [Superhive Market: Support Period FAQs For Customers](https://support.superhivemarket.com/article/330-support-period-faqs-customers).
 
 ***
 
