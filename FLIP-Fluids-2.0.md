@@ -14,7 +14,9 @@
 
 As was mentioned in the last development video, we had been working on a new project to expand the simulation and visual effects capabilities of Blender. We have now been developing this project for a bit over two years and we want to share more details with you about this project.
 
-Beginning in May 2021 we had started a complete re-write and re-design of both the liquid simulation engine and FLIP Fluids addon. This project will be released as a free update to the FLIP Fluids addon and we are currently naming this project **FLIP Fluids 2.0**.
+Beginning in May 2021 we had started a complete re-write and re-design of both the liquid simulation engine and FLIP Fluids addon. This project will be released as a ~free update to the FLIP Fluids addon~* and we are currently naming this project **FLIP Fluids 2.0**.
+
+> \***Update April 21 2026:** Due to a change in marketplace policy, whether FLIP Fluids 2.0 will be included as a free update will depend when a FLIP Fluids addon license was purchased. In short, licenses purchased before May 12 2026 will include FLIP Fluids 2.0 as a free update. Purchases on or after May 12 2026 will adopt the Superhive Market "Support Period" policy. Read more here: [[FAQ: Are future version updates free?|Frequently-Asked-Questions#are-future-version-updates-free]]
 
 This is an ongoing project and there are still a lot of unknowns to us for what some aspects of this project will become. We will only be updating you with details on our solid plans for this project. We won't be speaking on features that are currently in an experimental stage or features that may not end up working out in the end in order to avoid disappointment if we are unable to reach those goals.
 
@@ -113,7 +115,3 @@ With a sparse domain, you can create a domain box as large as you want and you w
 A sparse domain doesn't just improve memory usage. There are also huge performance and speed benefits. A dense domain requires traversing a large memory footprint. Accessing memory in RAM is slow, and if there is a lot of empty space, the CPU can spend a long time waiting until there is a piece of fluid to operate on.
 
 With a sparse domain, the simulator is only focusing on areas where the fluid exists. This reduces the amount of RAM accesses and also helps keep more relevant fluid data in the CPU cache. CPU cache memory is so much faster to access compared to RAM, and efficient cache usage results in less CPU downtime and increased CPU utilization.
-
-
-
-
