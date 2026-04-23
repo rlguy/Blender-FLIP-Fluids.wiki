@@ -22,6 +22,8 @@ This section will detail a few interesting use cases for enabling this setting.
 
 When this option is disabled, spawned fluid immediately begins dropping to the ground due to gravity. This speed may be too fast, producing too much fluid for the effect you want to achieve. By enabling this option and setting a low inflow velocity, you can force the fluid to emit from the inflow more slowly.
 
+**Tip:** The liquid can still flow out of the inflow even when set at (0, 0, 0) velocity. To slow down the stream further, increasing the [[Domain > Advanced > Min Substeps|Domain-Advanced-Settings#frame-substeps]] value can help by enforcing the constrained velocity more frequently.
+
 <p align="center"><img width="600px" src="http://rlguy.com/blender_flip_fluids/images/constrain_fluid_velocity_enabled_vs_disabled.jpg"></p>
 
 ### Pushing Around Fluid When Submerged
