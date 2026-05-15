@@ -50,6 +50,9 @@ If you are new to FLIP Fluids or Blender 2.8+, start with this series!
 <tr>
 <td width="45%"><a href="https://youtu.be/-gj8AEX_3-8"><b>Quick Tip: Wetmaps in Blender – Super Fast Setup for Realistic Surfaces</b></a></td><td>Learn how to create wetmaps in Blender using the FLIP Fluids addon in just a few steps! Perfect for adding realistic wetness effects like moisture stains, water trails, or surface darkening.</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/AWVAomoHEbQ"><b>Re: Novation ArchViz 3D Challenge - Architectural Pool Simulation</b></a></td><td>In this tutorial, we build a compact pool scene in Blender for the <a href="https://3dmodels.org/de/re-novation/">Re: Novation ArchViz 3D Challenge</a> and show how the FLIP Fluids Addon can be used in an architectural visualization workflow.<td></td>
+</tr>
 </table>
 
 Please subscribe to our [FLIP Fluids YouTube Channel](https://www.youtube.com/c/flipfluids)!
