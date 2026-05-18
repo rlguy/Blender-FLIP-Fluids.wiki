@@ -53,6 +53,9 @@ If you are new to FLIP Fluids or Blender 2.8+, start with this series!
 <tr>
 <td width="45%"><a href="https://youtu.be/AWVAomoHEbQ"><b>Re: Novation ArchViz 3D Challenge - Architectural Pool Simulation</b></a></td><td>In this tutorial, we build a compact pool scene in Blender for the <a href="https://3dmodels.org/de/re-novation/">Re: Novation ArchViz 3D Challenge</a> and show how the FLIP Fluids Addon can be used in an architectural visualization workflow.<td></td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtube.com/shorts/4IOLsLYEMWU"><b>Quick Tip: Bubbles Inside Viscous Slime</b></a></td><td>In this Quick Tip video, we show how to simulate a viscous slime-like fluid with internal bubbles using the fluid particles feature.</td>
+</tr>
 </table>
 
 Please subscribe to our [FLIP Fluids YouTube Channel](https://www.youtube.com/c/flipfluids)!
