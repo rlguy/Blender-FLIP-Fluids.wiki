@@ -230,6 +230,8 @@ Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attrib
 
 This guide will provide instructions for how to quickly set up your simulation for motion blur rendering. [Watch the video guide on YouTube: How to Use Motion Blur in the FLIP Fluids Addon](https://youtu.be/pUOPlN45U30?si=-cCRmiX4wuq4jjrG).
 
+_**Note**_: Liquid motion blur rendering is currently only supported in the Cycles renderer. The EEVEE renderer does not support the type of motion blur required for rendering liquids.
+
 Setting up motion blur rendering is a bit more involved than just enabling motion blur in the render settings. Motion blur rendering requires a geometry node setup on the fluid surface, fluid particles, and whitewater particles, and will require a workaround for stable rendering due to an open bug in Blender ([T88811 03-jun-2021](https://developer.blender.org/T88811)). The FLIP Fluids addon contains tools to help you automatically set up motion blur rendering and for starting a stable render. 
 
 1. In the FLIP Fluids sidebar menu, activate the [[Initialize Motion Blur operator|Helper-Menu-Settings#geometry-node-tools]]. This operator enables all options necessary for motion blur rendering and generates the geometry node groups on the fluid surface mesh and whitewater meshes if the whitewater feature is enabled.
