@@ -29,8 +29,8 @@ This section will detail our current support/business hours, and support status.
 
 | |  |
 | ------------- | ------------- |
-| **Support Status** | Delayed - Spring holidays until June 3rd |
-| **Response Time** | 3 Business Days |
+| **Support Status** | Normal |
+| **Response Time** | 1 Business Day |
 
 ## Reporting Bugs and Issues
 
