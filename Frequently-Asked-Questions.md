@@ -76,7 +76,9 @@ Source code files will state their license at the top of the file. Assets will i
 
 #### Licenses purchased before Superhive Support Periods
 
-If you had purchased a FLIP Fluids addon license before **June 22 2026**, all future version updates for the product are provided at no extra cost. No Support Period purchase is required.
+If you had purchased a FLIP Fluids addon license before **June 22 2026**, all future version updates for the product are provided at no extra cost. 
+
+No Support Period purchase is required. No additional action is required. You will always have access to the product files and updates through your account downloads.
 
 #### Licenses purchased after Superhive Support Periods
 
