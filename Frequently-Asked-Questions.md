@@ -74,15 +74,13 @@ Source code files will state their license at the top of the file. Assets will i
 
 ### Are future version updates free?
 
-#### Licenses purchased before Superhive Support Periods (Date TBA)
+#### Licenses purchased before Superhive Support Periods
 
-If you had purchased a FLIP Fluids addon license before Superhive Support Periods launch, all future version updates for the product are provided at no extra cost.
+If you had purchased a FLIP Fluids addon license before **June 22 2026**, all future version updates for the product are provided at no extra cost. No Support Period purchase is required.
 
-#### Licenses purchased on or after Superhive Support Periods (Date TBA)
+#### Licenses purchased after Superhive Support Periods
 
-If you had purchased a FLIP Fluids addon license after Superhive Support Periods launch, future updates will be available according to the Superhive Marketplace "Support Period" policy. Future updates will be provided during a 12-month support period window where afterwards, you may choose to purchase a new Support Period at a discount off the current price of the addon.
-
-The upcoming Support Period policy is still a work-in-progress and full details and a launch date have not yet been announced by the marketplace. We will keep you updated as we receive more details.
+If you had purchased a FLIP Fluids addon license on **June 22 2026** or after, future updates will be available according to the Superhive Marketplace "Support Period" policy. Updates will be provided during a 12-month support period window where afterwards, you may choose to purchase a new Support Period at 25% of the current price of the addon.
 
 For more information, see [Superhive Market: Support Period FAQs For Customers](https://support.superhivemarket.com/article/330-support-period-faqs-customers).
 
