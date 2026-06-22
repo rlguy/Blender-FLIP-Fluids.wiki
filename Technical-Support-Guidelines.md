@@ -13,7 +13,7 @@ The purpose of these guidelines is to streamline the process of reporting bugs/i
 
 ## Support and Development Hours
 
-This section will detail our current support/business hours, and support status. Our typical response time is within 1 business day, but this may be extended briefly in periods of high support volume, during development breaks, or during vacations. Times listed are in the [Pacific Time (PT)](https://time.is/PT) zone. If you send us a message before opening, you will typically receive a response on the same day.
+This section will detail our current support/business hours, and support status. Our typical response time is within 1 - 2 business days, but this may be extended briefly in periods of high support volume, during development breaks, or during holidays. Times listed are in the [Pacific Time (PT)](https://time.is/PT) zone. If you send us a message before opening, you will often receive a response on the same day.
 
 |  |  |
 | ------------- | ------------- |
@@ -30,7 +30,7 @@ This section will detail our current support/business hours, and support status.
 | |  |
 | ------------- | ------------- |
 | **Support Status** | Normal |
-| **Response Time** | 1 Business Day |
+| **Response Time** | 1 - 2 Business Days |
 
 ## Reporting Bugs and Issues
 
