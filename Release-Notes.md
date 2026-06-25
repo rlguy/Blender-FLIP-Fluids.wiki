@@ -1,5 +1,6 @@
 - **[Version Compatibility Table](#version-compatibility-table)**
 - **[Stable Releases](#stable-releases)**
+  * [version 1.8.7 (Jul 14 2026)](#version-187-jul-14-2026)
   * [version 1.8.6 (Mar 26 2026)](#version-186-mar-26-2026)
   * [version 1.8.5 (Nov 18 2025)](#version-185-nov-18-2025)
   * [version 1.8.4 (Jul 17 2025)](#version-184-jul-17-2025)
@@ -51,20 +52,30 @@
 - If the table width does not fully display, scroll horizontally on your device.
 
 
-|        | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> | <sub>4.3</sub> | <sub>4.4</sub> | <sub>4.5</sub> | <sub>5.0</sub> | <sub>5.1</sub> |
-|---     |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
-| <sub>1.8.6</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |
-| <sub>1.8.5</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |
-| <sub>1.8.4</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |
-| <sub>1.8.3</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |     |     |
-| <sub>1.8.2</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |     |     |
-| <sub>1.8.1</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |     |
-| <sub>1.8.0</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |     |     |
+|        | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> | <sub>4.3</sub> | <sub>4.4</sub> | <sub>4.5</sub> | <sub>5.0</sub> | <sub>5.1</sub> | <sub>5.2</sub> |
+|---     |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
+| <sub>1.8.7</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub> |
+| <sub>1.8.6</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |
+| <sub>1.8.5</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |
+| <sub>1.8.4</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |
+| <sub>1.8.3</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |     |     |     |
+| <sub>1.8.2</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |     |     |     |
+| <sub>1.8.1</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |     |     |
+| <sub>1.8.0</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |     |     |     |
 
 
 For older versions, see this table [here](#version-compatibility-table-older-versions---flip-fluids-101-to-175).
 
 ## Stable Releases
+
+### version 1.8.7 (Jul 14 2026)
+- **Full release notes will be available upon release**
+- FLIP Fluids 1.8.7 includes new geometry node features, bug fixes, improvements, and official Blender 5.2 LTS support.
+- Video Overview: [Placeholder]
+- Compatibility Notes:
+    - FLIP Fluids 1.8.7 is officially supported in Blender 4.5 to Blender 5.2.
+    - For best compatibility, latest bug fixes, and full feature set, Blender 5.2 is recommended.
+    - Blender 5.3: At this moment there are no known compatibility issues specific to Blender 5.3 Alpha, but this could change as Blender 5.3 develops ([Blender 5.3 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/666)).
 
 ### version 1.8.6 (Mar 26 2026)
 - FLIP Fluids 1.8.6 includes improved Blender 5.1 support, USD export support, as well as bug fixes and improvements.
