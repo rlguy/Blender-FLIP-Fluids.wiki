@@ -95,7 +95,7 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
 - Improvement: Reduced render memory usage when motion blur is disabled or the _flip\_velocity_ attribute does not exist.
 - Improvement: _FF\_GeometryNodes_ instancing features will now inherit smooth/flat shading the instance object when the _Shade Smooth Instances_ option is disabled.
 - Bug Fix: Fixed memory limitations that would trigger _std::length_ baking errors when running simulations with too large of a resolution or when simulating too many fluid or whitewater particles. There is now no limit to how heavy of a simulation can be run, other than hardware or time limits.
-- Bug Fix: Fixed _<AttributeError: 'NoneType' object has no attribute 'name'>_ baking error if an object contains an uninitialized geometry nodes modifier with no set node group.
+- Bug Fix: Fixed _<AttributeError: 'NoneType' object has no attribute 'name'>_ baking error if an object contains an uninitialized geometry nodes modifier with no set node group ([Issue #667](https://github.com/rlguy/Blender-FLIP-Fluids/issues/667)).
 - Bug Fix: Fixed _<NameError: name 'get\_enabled\_features\_affected\_by\_T88811' is not defined>_ error that could be triggered during render, resulting in an incomplete render setup.
 - Bug Fix: Fixed _<WARNING fileselect\_add: 'directory' expected a string with a 'DIR\_PATH' subtype>_ that could be triggered when installing an existing preset library location.
 - Bug Fix: Fixed DivideByZero errors that could be triggered when operating on a domain that had not been fully initialized.
