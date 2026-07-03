@@ -40,7 +40,7 @@ Refer to this topic on CPU usage and performance information: [[Performance Note
 
 #### Symptoms
 
-- Crashes before or after a frame renders
+- Crashes before, during, or after a frame renders
 - Incorrect object transforms (location/rotation/scale)
 - Very large whitewater particles (icospheres)
 - Rendering artifacts, animation flickering, incorrect shading
