@@ -70,7 +70,6 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
 
 
 ### version 1.8.7 (Jul 14 2026)
-- **Preliminary release notes. Full release notes will be available upon release**
 - FLIP Fluids 1.8.7 includes new geometry node features, bug fixes, improvements, and official Blender 5.2 LTS support.
 - Video Overview: [Placeholder]
 - Compatibility Notes:
