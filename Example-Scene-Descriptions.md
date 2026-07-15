@@ -18,22 +18,13 @@ On this page you will find details about the example scenes included with the **
   - [curve_guide_force_field.blend](#curve_guide_force_fieldblend)
   - [stairstep_ocean.blend](#stairstep_oceanblend)
   - [boat_race.blend](#boat_raceblend)
-- [Camera Tracked Footage Examples](#camera-tracked-footage-examples)
-  - [stairstep_tracked_footage.blend](#stairstep_tracked_footageblend)
-- [Attribute and Motion Blur Examples](#attribute-and-motion-blur-examples)
-  - [Basic Setups](#basic-setups)
-    - [0_basic_pointcloud.blend](#0_basic_pointcloudblend)
-    - [1_basic_motion_blur.blend](#1_basic_motion_blurblend)
-    - [2_velocity_shader.blend](#2_velocity_shaderblend)
-    - [3_id_random_point_size.blend](#3_id_random_point_sizeblend)
-    - [4_lifetime_based_point_size.blend](#4_lifetime_based_point_sizeblend)
-  - [Full Setups](#full-setups)
-    - [surface_age.blend](#surface_ageblend)
-    - [surface_color.blend](#surface_colorblend)
-    - [surface_velocity.blend](#surface_velocityblend)
-    - [surface_vorticity.blend](#surface_vorticityblend)
-    - [whitewater_lifetime.blend](#whitewater_lifetimeblend)
-    - [whitewater_velocity.blend](#whitewater_velocityblend)
+- [Attribute Examples](#attribute-examples)
+  - [surface_age.blend](#surface_ageblend)
+  - [surface_color.blend](#surface_colorblend)
+  - [surface_velocity.blend](#surface_velocityblend)
+  - [surface_vorticity.blend](#surface_vorticityblend)
+  - [whitewater_lifetime.blend](#whitewater_lifetimeblend)
+  - [whitewater_velocity.blend](#whitewater_velocityblend)
 - [Test Case Examples](#test-case-examples)
   - [cascading_water_feature.blend](#cascading_water_featureblend)
   - [fluid_in_an_invisible_box.blend](#fluid_in_an_invisible_boxblend)
@@ -404,149 +395,11 @@ Due to the high final resolution of 800, 32 GB of RAM is recommended to run this
 </sub></td>
 </table>
 
-# Camera Tracked Footage Examples
+# Attribute Examples
 
-The following scenes supply camera tracked footage and scale models so that you can experiment with compositing!
+The following scenes provide simple for how to use Blender's attribute features for geometry node and shading customizations.
 
-## stairstep_tracked_footage.blend
-
-<table>
-<tr>
-<td width="60%" valign="top">
-
-Added by popular request!<br>
-
-In this example scene, a staircase is modeled to scale to match camera tracked footage of a real life staircase. A fluid simulation is then run and composited over the camera tracked footage. In the animation, fluid spreads along the surface of the stairwell and up walls before a strange force pulls and pushes around the fluid.<br>
-
-<table>
-<tr><th><sub>Resolution</sub></th><td><sub>420</sub></td><td rowspan="4"><img src="https://user-images.githubusercontent.com/4285191/223811463-9fae4eb2-a93b-474e-a21c-aa6f1469cc9a.png"></td></tr>
-<tr><th><sub>Bake Time (Intel i7-7700)</sub></th><td><sub>10h45m</sub></td></tr>
-<tr><th><sub>Bake Time (Intel i9-13900K)</sub></th><td><sub>2h45m</sub></td></tr>
-<tr><th><sub>Estimated Cache Size</sub></th><td><sub>18.9GB</sub></td></tr>
-<tr><td colspan="5" align="center"><sub><i>Intel Core i7-7700 CPU: Base Freq 3.60GHz, Max Freq 4.20GHz, 8 threads<br> Intel Core i9-13900K CPU: Base Freq 3.00GHz, Max Freq 5.80GHz, 32 threads</i></sub></sub></td></tr>
-</table>
-
-</sub></td>
-<td width="60%" valign="top">
-<img src="http://rlguy.com/blender_flip_fluids/images/force_field_example-camera_tracked_steps.jpg">
-<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523727-02e50f07-de82-4438-a035-f9714e542788.mp4">Example Render</a></p>
-</sub></td>
-</table>
-
-# Attribute and Motion Blur Examples
-
-The following scenes provide simple and quick demonstrations for how to use Blender's recent attribute features in applications such as motion blur rendering, attribute based shading, and for use in geometry nodes. The features used in these example files require an installation of Blender 3.1 or later.
-
-## Basic Setups
-
-These scenes provide minimal and basic setups that contain detailed notes - useful for learning the fundamentals of how to use attributes in Blender! These scenes focus on attribute setups for whitewater particles, but the same concepts apply to the liquid surface.
-
-Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Settings]] for more information on attributes and the FLIP Fluids addon.
-
-### 0_basic_pointcloud.blend
-
-<table>
-<tr>
-<td width="60%" valign="top">
-
-<p>This example .blend file demonstrates a basic set up for converting
-the whitewater simulation meshes to pointcloud objects using a
-geometry node group.</p>
-
-<p>Blender 3.1's new pointcloud object type make rendering many points
-much more efficient in both render speed and memory usage compared
-to default particle instancing. Pointclouds will allow you to render
-more particles than you ever could before.</p>
-
-<p>Pointclouds also add support motion blur and attribute rendering,
-allowing for interesting effects.</p>
-
-</sub></td>
-<td width="60%" valign="top">
-<img src="http://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/0_basic_pointcloud_thumbnail.jpg">
-</sub></td>
-</table>
-
-### 1_basic_motion_blur.blend
-
-<table>
-<tr>
-<td width="60%" valign="top">
-<p>This example .blend file demonstrates a basic motion blur set up
-for both the fluid surface and whitewater particles using geometry
-nodes. This type of motion blur is only available for the Cycles
-render engine.</p>
-</td>
-<td width="60%" valign="top">
-<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/1_basic_motion_blur_thumbnail.jpg">
-<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523837-030665a9-b29d-4f3f-a5f2-ac1724ade497.mp4">Example Render</a></p>
-</sub></td>
-</table>
-
-### 2_velocity_shader.blend
-
-<table>
-<tr>
-<td width="60%" valign="top">
-<p>This example .blend file demonstrates a basic velocity based shader set 
-up for whitewater particles using attributes. This type of feature is 
-only available for the Cycles render engine.</p>
-
-<p>In addition to the velocity based shader, the velocity is also used
-to render the particles with motion blur.</p>
-</td>
-<td width="60%" valign="top">
-<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/2_whitewater_velocity_attribute_thumbnail.jpg">
-<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265523937-521058fe-7376-4e20-93eb-a5a0223e82cc.mp4">Example Render</a></p>
-</sub></td>
-</table>
-
-### 3_id_random_point_size.blend
-
-<table>
-<tr>
-<td width="60%" valign="top">
-<p>This example .blend file demonstrates a basic geometry node set up
-for randomizing particle sizes using a FLIP ID attribute. This 
-Attribute is also used in a shader to randomize particle color. 
-This type of feature is only available for the Cycles render engine.</p>
-</td>
-<td width="60%" valign="top">
-<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/3_whitewater_id_attribute_thumbnail.jpg">
-<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265524023-7be86973-2128-45d4-8782-bc0e7fa0bb8d.mp4">Example Render</a></p>
-</sub></td>
-</table>
-
-### 4_lifetime_based_point_size.blend
-
-<table>
-<tr>
-<td width="60%" valign="top">
-<p>This example .blend file demonstrates a basic geometry node set up
-for using the FLIP Lifetime attribute to scale down particles before
-they despawn.</p>
-
-<p>The lifetime attribute values are the time remaining before a particle 
-is removed from the simulation. When the lifetime value reaches 0.0, 
-the particle is removed. This attribute is also used in a shader to 
-change the color of the particle as its lifetime progresses. This type 
-of feature is only available for the Cycles render engine.</p>
-</td>
-<td width="60%" valign="top">
-<img src="https://rlguy.com/blender_flip_fluids/images/attribute_example_scenes/4_whitewater_lifetime_attribute_thumbnail.jpg">
-<p align="center"><a href="https://github-production-user-asset-6210df.s3.amazonaws.com/4285191/265524115-5f2eb201-7250-4a52-9b5c-7ce749aa1b69.mp4">Example Render</a></p>
-</sub></td>
-</table>
-
-## Full Setups
-
-Scenes from our **2021 - 2022 FLIP Fluids Addon Development Video ([beginning at timestamp 7:06](https://youtu.be/icoPAy2BEYE?t=426))**.
-
-These scenes provide full render setups and more complex node groups that expand on the concepts within our basic attribute examples. For notes on the basics of attributes, refer to the _Basic Setups_ example scenes.
-
-Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Settings]] for more information on attributes and the FLIP Fluids addon.
-
-### surface_age.blend
+## surface_age.blend
 
 <table>
 <tr>
@@ -570,7 +423,7 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 </sub></td>
 </table>
 
-### surface_color.blend
+## surface_color.blend
 
 <table>
 <tr>
@@ -595,7 +448,7 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 </sub></td>
 </table>
 
-### surface_velocity.blend
+## surface_velocity.blend
 
 <table>
 <tr>
@@ -620,7 +473,7 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 </sub></td>
 </table>
 
-### surface_vorticity.blend
+## surface_vorticity.blend
 
 <table>
 <tr>
@@ -645,7 +498,7 @@ Refer to the [[Domain Attribute Documentation|Domain-Attributes-and-Data-Setting
 </sub></td>
 </table>
 
-### whitewater_lifetime.blend
+## whitewater_lifetime.blend
 
 <table>
 <tr>
@@ -671,7 +524,7 @@ the particle is removed. In this shader, whitewater particles transition from bl
 </sub></td>
 </table>
 
-### whitewater_velocity.blend
+## whitewater_velocity.blend
 
 <table>
 <tr>
