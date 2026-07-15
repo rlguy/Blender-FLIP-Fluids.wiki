@@ -77,7 +77,7 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
     - For best compatibility, latest bug fixes, and full feature set, Blender 5.2 is recommended.
     - Blender 5.3: At this moment there are no known compatibility issues specific to Blender 5.3 Alpha, but this could change as Blender 5.3 develops ([Blender 5.3 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/666)).
 - Added: Implemented cache loading optimizations. Playback is now 3x - 9x faster, with higher performance gains for larger amounts of geometry.
-- Added: _FLIP Outflow > Gradual Outflow_ options to gradually remove fluid from an outflow as an alternative to immediately removing and fluid that enters the outflow.
+- Added: _FLIP Outflow > Gradual Outflow_ options to gradually remove fluid from an outflow as an alternative to immediately removing any fluid that enters the outflow.
 - Added: A 3D UVW texture coordinate attribute to the fluid surface and fluid particles. This attribute stores initial particle UVW coordinates at the time that the fluid particles is spawned. This attribute can be accessed within an Attribute Node with the name _flip\_uvw_ from the Vector output. Can be used for basic texture projection effects.
 - Added: _FF\_GeometryNodesFluidParticles_ features for filtering particles based on attribute values. Modifier contains settings to:
     - Delete particles outside of a Min/Max Velocity, Speed, and Vorticity Range, or outside of a color tolerance.
