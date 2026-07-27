@@ -1,5 +1,6 @@
 - **[Version Compatibility Table](#version-compatibility-table)**
 - **[Stable Releases](#stable-releases)**
+  * [version 1.8.8 (Jul 27 2026)](#version-188-jul-27-2026)
   * [version 1.8.7 (Jul 14 2026)](#version-187-jul-14-2026)
   * [version 1.8.6 (Mar 26 2026)](#version-186-mar-26-2026)
   * [version 1.8.5 (Nov 18 2025)](#version-185-nov-18-2025)
@@ -54,6 +55,7 @@
 
 |        | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> | <sub>4.3</sub> | <sub>4.4</sub> | <sub>4.5</sub> | <sub>5.0</sub> | <sub>5.1</sub> | <sub>5.2</sub> |
 |---     |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
+| <sub>1.8.8</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub> |
 | <sub>1.8.7</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub> |
 | <sub>1.8.6</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |
 | <sub>1.8.5</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |
@@ -68,6 +70,15 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
 
 ## Stable Releases
 
+### version 1.8.8 (Jul 27 2026)
+- FLIP Fluids 1.8.8 is a small update to add fixes to critical and recently reported issues.
+- Compatibility Notes:
+    - FLIP Fluids 1.8.8 is officially supported in Blender 4.5 to Blender 5.2.
+    - For best compatibility, latest bug fixes, and full feature set, Blender 5.2 is recommended.
+    - Blender 5.3: At this moment there are no known compatibility issues specific to Blender 5.3 Alpha, but this could change as Blender 5.3 develops 
+- Bug Fix: Fixed issue where FLIP Domain object could be deleted if a collection containing the domain object was excluded from the view layer.
+- Bug Fix: Fixed issue that could trigger a crash when entering edit mode while a FLIP Domain object is selected.
+- Change: Standard shaders have been re-added to the FLIP Fluids Preset Library package (v1.4.6).
 
 ### version 1.8.7 (Jul 14 2026)
 - FLIP Fluids 1.8.7 includes new geometry node features, bug fixes, improvements, and official Blender 5.2 LTS support.
