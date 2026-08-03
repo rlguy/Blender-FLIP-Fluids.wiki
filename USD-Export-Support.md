@@ -55,7 +55,7 @@ Use the **File > Import > FLIP Fluids Universal Scene Description (.usd\*)** ope
 
 There are known issues and limitations in Blender that can affect USD export of simulation meshes:
 
-- A current bug in Blender is resulting in the entire USD export being stored in RAM. If the FLIP Fluids cache is larger than the amount of system RAM, the export will run out of memory before completion. This issue has been reported and confirmed here, and a fix appears to be in development: [#156402](https://projects.blender.org/blender/blender/issues/156402).
+- **Blender 5.2 or later** is recommended for USD export. Earlier versions of Blender contain an issue that can require a large amount of memory during export ([#156402](https://projects.blender.org/blender/blender/issues/156402)).
 - The USD exporter will export the simulation geometry based on what is loaded into the viewport and is not aware of any render display settings. To ensure that the simulation is fully exported, set the [[viewport display/visibility settings|Domain-Display-Settings]] to load the **_Final_** version of the mesh.
 - Blender's USD exporter can only export _Mesh_ type data for the fluid surface and _Point Cloud_ type data for the fluid and whitewater particles. If you have any custom geometry node modifiers that convert the objects to another data type, you will be required to remove these modifiers manually before using the export tool.
 - The USD exporter supports exporting generic attributes and all FLIP Fluids addon attributes. If you have custom geometry node modifiers that add attributes to the simulation objects, these will automatically be exported.
