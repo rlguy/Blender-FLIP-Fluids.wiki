@@ -214,4 +214,4 @@ Info and links about the FLIP Fluids addon and our social media pages.
 - [[Recommended Documentation Topics|home#the-most-important-documentation-topics]]
 - [FLIP Fluids Homepage](https://flipfluids.com/)
 - [Facebook](https://www.facebook.com/FLIPFluids/) | [Twitter](https://twitter.com/FLIPFluids) | [Instagram](https://www.instagram.com/flip.fluids) | [YouTube](https://www.youtube.com/FLIPFluids)
-- [Discord Sever](https://discord.gg/FLIPFluids)
+- [Discord Sever](https://discord.gg/bNQPjmgt6k)
