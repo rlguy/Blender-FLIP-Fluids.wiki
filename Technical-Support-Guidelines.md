@@ -9,7 +9,7 @@ On this page you will find information and guidelines for how to request technic
 The purpose of these guidelines is to streamline the process of reporting bugs/issues, troubleshooting scene issues, requesting features, and submitting questions/comments so that we have all of the necessary information in your request in order to help you as quickly as possible. Before requesting support, please read through the relevant guidelines. If your request for technical support does not adhere to the guidelines, your request may take longer to fulfill.
 
 - Check out our video on [Tips for Effective FLIP Fluids Support in Blender](https://youtu.be/tZegjrdYJts).
-- Come join us for discussion, help, resources, and news on the FLIP Fluids Discord server: https://discord.gg/FLIPFluids
+- Come join us for discussion, help, resources, and news on the FLIP Fluids Discord server: https://discord.gg/bNQPjmgt6k
 
 ## Support and Development Hours
 
