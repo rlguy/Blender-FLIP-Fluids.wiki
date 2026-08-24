@@ -20,4 +20,4 @@ Want to try the FLIP Fluids addon before buying the [full marketplace product](h
 
 ### Have any questions?
 
-Feel free to send us a message on any of the [official marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon), or send us an email at support@flipfluids.com, or join the [FLIP Fluids Discord server](https://discord.gg/FLIPFluids). We're always glad to help!
+Feel free to send us a message on any of the [official marketplaces](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Official-Marketplaces-of-the-FLIP-Fluids-Addon), or send us an email at support@flipfluids.com, or join the [FLIP Fluids Discord server](https://discord.gg/bNQPjmgt6k). We're always glad to help!
