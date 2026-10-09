@@ -26,7 +26,7 @@ Attributes allow for the creation of interesting effects. For example, you can s
 
 ## Compatibility Notes
 
-- Attribute rendering is currently supported in both the Cycles and Eevee renderer. However, motion blur rendering is only supported in the Cycles renderer. Attributes are not supported on volumetric materials.
+- Attribute rendering is currently supported in both the Cycles and Eevee renderer. However, motion blur rendering is only supported in the Cycles renderer.
 - Motion blur will not be visible in the viewport render mode and is only supported in full image or animation renders.
 - Attribute rendering for fluid particles and whitewater particles are only supported on Blender Point Cloud and Mesh object types. The object type is set to Point Cloud by default and can be configured in the fluid particle or whitewater geometry nodes modifier ([[See Geometry Node Modifiers documentation|Domain-Object-Settings#geometry-nodes-modifiers|]]).
 - A current bug in Blender can cause frequent render crashes or incorrect renders when using attribute features. Rendering form the command line is necessary to fully prevent these issues.
@@ -213,7 +213,7 @@ Whitewater attributes are generated on the vertices of the whitewater meshes. Th
 
 # How to Use Attributes
 
-Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] provide simple and quick demonstrations for how to use Blender's attribute features in applications such as motion blur rendering, attribute based shading, and for use in geometry nodes. The basic setups example scenes contains detailed notes.
+Our [[Attribute Example Scenes|Example-Scene-Descriptions#attribute-examples]] provide simple and quick demonstrations for how to use Blender's attribute features in applications such as motion blur rendering, attribute based shading, and for use in geometry nodes.
 
 **Video Guides**
 - [Beyond Fluid Simulation: Mastering Attributes in Blender | FLIP Fluids Complete Guide](https://youtu.be/p7QVGpBRLjY)
