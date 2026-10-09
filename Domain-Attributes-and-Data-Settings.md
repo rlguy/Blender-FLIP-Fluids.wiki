@@ -22,6 +22,8 @@ An attribute in the FLIP Fluids addon can be thought of as an extra layer of dat
 
 Attributes allow for the creation of interesting effects. For example, you can shade the liquid based on fluid speed, use the velocity attribute for motion blur rendering, use the ID attribute to randomize whitewater particle size, use the lifetime attribute to fade out whitewater particles as they despawn, and much more.
 
+- **Video Guide:** [Beyond Fluid Simulation: Mastering Attributes in Blender | FLIP Fluids Complete Guide](https://youtu.be/p7QVGpBRLjY)
+
 ## Compatibility Notes
 
 - Attribute rendering is currently supported in both the Cycles and Eevee renderer. However, motion blur rendering is only supported in the Cycles renderer. Attributes are not supported on volumetric materials.
@@ -214,6 +216,7 @@ Whitewater attributes are generated on the vertices of the whitewater meshes. Th
 Our [[Attribute and Motion Blur Example Scenes|Example-Scene-Descriptions#attribute-and-motion-blur-examples]] provide simple and quick demonstrations for how to use Blender's attribute features in applications such as motion blur rendering, attribute based shading, and for use in geometry nodes. The basic setups example scenes contains detailed notes.
 
 **Video Guides**
+- [Beyond Fluid Simulation: Mastering Attributes in Blender | FLIP Fluids Complete Guide](https://youtu.be/p7QVGpBRLjY)
 - Overview of simulation attributes: **2021 - 2022 FLIP Fluids Addon Development Video ([beginning at timestamp 7:06](https://youtu.be/icoPAy2BEYE?t=426))**.
 - [FLIP Fluids: Installing and Using Mixbox Color Blending Features](Example-Scene-Descriptions#attribute-and-motion-blur-examples).
 - Olav3D Tutorials: [[3.2] Blender Tutorial: Mixing Paint Colors With FLIP Fluids](https://youtu.be/_uG6qUYGyBE).
