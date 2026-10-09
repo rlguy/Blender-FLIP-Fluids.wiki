@@ -56,6 +56,9 @@ If you are new to FLIP Fluids or Blender 2.8+, start with this series!
 <tr>
 <td width="45%"><a href="https://youtube.com/shorts/4IOLsLYEMWU"><b>Quick Tip: Bubbles Inside Viscous Slime</b></a></td><td>In this Quick Tip video, we show how to simulate a viscous slime-like fluid with internal bubbles using the fluid particles feature.</td>
 </tr>
+<tr>
+<td width="45%"><a href="https://youtu.be/p7QVGpBRLjY"><b>Beyond Fluid Simulation: Mastering Attributes in Blender</b></a></td><td>In this new FLIP Fluids Complete Guide, we explore one of the most powerful features of the addon: the Attributes System. We start with the fundamentals and gradually move into more advanced techniques, showing how Attributes can dramatically expand what's possible with fluid simulations in Blender.</td>
+</tr>
 </table>
 
 Please subscribe to our [FLIP Fluids YouTube Channel](https://www.youtube.com/c/flipfluids)!
