@@ -1,5 +1,6 @@
 - **[Version Compatibility Table](#version-compatibility-table)**
 - **[Stable Releases](#stable-releases)**
+  * [version 1.8.9 (Nov 10 2026)](#version-189-nov-10-2026)
   * [version 1.8.8 (Jul 27 2026)](#version-188-jul-27-2026)
   * [version 1.8.7 (Jul 14 2026)](#version-187-jul-14-2026)
   * [version 1.8.6 (Mar 26 2026)](#version-186-mar-26-2026)
@@ -50,32 +51,45 @@
 
 - Y axis represents FLIP Fluids addon versions, X axis represents Blender versions.
 - The checkmarks (✅) highlight FLIP Fluids addon versions compatible with Blender versions.
+- For the latest features, bug fixes, and improvements, the highest supporter Blender version is recommended.
 - If the table width does not fully display, scroll horizontally on your device.
 
-
-|        | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> | <sub>4.3</sub> | <sub>4.4</sub> | <sub>4.5</sub> | <sub>5.0</sub> | <sub>5.1</sub> | <sub>5.2</sub> |
-|---     |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
-| <sub>1.8.8</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub> |
-| <sub>1.8.7</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub> |
-| <sub>1.8.6</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |
-| <sub>1.8.5</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |
-| <sub>1.8.4</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |
-| <sub>1.8.3</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |     |     |     |
-| <sub>1.8.2</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |     |     |     |
-| <sub>1.8.1</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |     |     |
-| <sub>1.8.0</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |     |     |     |
+|        | <sub>3.0</sub> | <sub>3.1</sub> | <sub>3.2</sub> | <sub>3.3</sub> | <sub>3.4</sub> | <sub>3.5</sub> | <sub>3.6</sub> | <sub>4.0</sub> | <sub>4.1</sub> | <sub>4.2</sub> | <sub>4.3</sub> | <sub>4.4</sub> | <sub>4.5</sub> | <sub>5.0</sub> | <sub>5.1</sub> | <sub>5.2</sub> | <sub>5.3</sub> |
+|---     |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |---  |
+| <sub>1.8.9</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub> |
+| <sub>1.8.8</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub> |
+| <sub>1.8.7</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub> |
+| <sub>1.8.6</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |
+| <sub>1.8.5</sub>   |     |     |     |     |     |     |     |     |      |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |
+| <sub>1.8.4</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |
+| <sub>1.8.3</sub>  |     |     |     |     |     |     |     |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  |     |     |     |     |     |
+| <sub>1.8.2</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> |     |     |     |     |     |     |
+| <sub>1.8.1</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> |     |     |     |     |     |     |     |
+| <sub>1.8.0</sub>  |     | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  | <sub>✅</sub> | <sub>✅</sub> | <sub>✅</sub>  | <sub>✅</sub>  |     |     |     |     |     |     |     |     |
 
 
 For older versions, see this table [here](#version-compatibility-table-older-versions---flip-fluids-101-to-175).
 
 ## Stable Releases
 
+### version 1.8.9 (Nov 10 2026)
+- **[Placeholder for upcoming FLIP Fluids 1.8.9 release notes]**
+- FLIP Fluids 1.8.9 includes new geometry node features, bug fixes, improvements, and full Blender 5.3 support.
+- Compatibility Notes:
+    - FLIP Fluids 1.8.9 is officially supported in Blender 4.5 to Blender 5.3.
+    - For best compatibility, latest bug fixes, and full feature set, Blender 5.3 is recommended.
+    - Blender 5.4: At this moment there are no known compatibility issues specific to Blender 5.4 Alpha, but this could change as Blender 5.4 develops ([Blender 5.4 Support](https://github.com/rlguy/Blender-FLIP-Fluids/issues/669)).
+    - **macOS & Blender Compatibility Notice**
+        - **FLIP Fluids 1.8.9** is the final release to support **Blender 4.5 LTS** and **Apple Intel** systems.
+        - **FLIP Fluids 1.9.0+** requires **Apple Silicon** running **macOS 13 (Ventura)** or later (matching [Blender 5.0+ minimum requirements](https://www.blender.org/download/requirements/)).
+- **[Placeholder for upcoming FLIP Fluids 1.8.9 release notes]**
+
 ### version 1.8.8 (Jul 27 2026)
 - FLIP Fluids 1.8.8 is a small update to add fixes to critical and recently reported issues.
 - Compatibility Notes:
     - FLIP Fluids 1.8.8 is officially supported in Blender 4.5 to Blender 5.2.
     - For best compatibility, latest bug fixes, and full feature set, Blender 5.2 is recommended.
-    - Blender 5.3: At this moment there are no known compatibility issues specific to Blender 5.3 Alpha, but this could change as Blender 5.3 develops 
+    - Blender 5.3: At this moment there are no known compatibility issues specific to Blender 5.3 Alpha, but this could change as Blender 5.3 develops
 - Bug Fix: Fixed issue where FLIP Domain object could be deleted if a collection containing the domain object was excluded from the view layer.
 - Bug Fix: Fixed issue that could trigger a crash when entering edit mode while a FLIP Domain object is selected.
 - Change: Standard shaders have been re-added to the FLIP Fluids Preset Library package (v1.4.6).
