@@ -133,7 +133,7 @@ The fluid surface, whitewater, and fluid particle simulation meshes are initiali
 
 Rendering the simulation with motion blur requires additional configuration outside of this geometry nodes modifier. To automatically set up the simulation for motion blur rendering, use the [[FLIP Fluids Sidebar > Geometry Node Tools > Initialize Motion Blur operator|Helper-Menu-Settings#geometry-node-tools]].
 
-<img width="516" height="135" alt="image" src="https://github.com/user-attachments/assets/c3c66648-164a-47e6-9804-5cd6f60239f1" />
+<img alt="image" src="https://github.com/user-attachments/assets/c3c66648-164a-47e6-9804-5cd6f60239f1" />
 
 <table>
   <tr>
