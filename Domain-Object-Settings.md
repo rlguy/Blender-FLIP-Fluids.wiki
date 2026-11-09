@@ -264,7 +264,7 @@ Refer to the [[Fluid Surface Modifier Motion Blur|Domain-Object-Settings#motion-
 
 ## Particles
 
-<img width="1357" height="337" alt="image" src="https://github.com/user-attachments/assets/80a2f272-3074-4e91-ab43-f68e68a5fefe" />
+<img alt="image" src="https://github.com/user-attachments/assets/80a2f272-3074-4e91-ab43-f68e68a5fefe" />
 
 <table>
   <tr>
