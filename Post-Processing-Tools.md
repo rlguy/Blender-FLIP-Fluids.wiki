@@ -16,9 +16,9 @@ The **Bind Fluid Particle UVW Attributes** feature binds UVW texture coordinates
 
 Each entry in the list generates a UVW attribute on the fluid particles. You can read that attribute by name in a shader, in Geometry Nodes, or in the Spreadsheet Editor. Adding several entries with different Bind Frames lets you blend, transition, or reassemble textures at set frames in the simulation.
 
-<img width="543" height="355" alt="image" src="https://github.com/user-attachments/assets/8897e7a1-416b-477a-8e21-c7ba52d23ce7" />
+**Video Guide:** [FLIP Fluids Complete Guide (timestamp 26:45)](https://youtu.be/p7QVGpBRLjY?&t=1605)
 
-[Todo: Insert images, animation examples, Blend file examples, and guide links]
+<img width="543" height="355" alt="image" src="https://github.com/user-attachments/assets/8897e7a1-416b-477a-8e21-c7ba52d23ce7" />
 
 ## Before You Start
 
