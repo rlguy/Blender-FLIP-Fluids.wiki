@@ -21,6 +21,7 @@
   * [Measure Object Speed Tool](#measure-object-speed-tool)
   * [Beginner Tips](#beginner-tips)
   * [Disable Addon](#disable-addon)
+  * [Post-Processing Tools](#post-processing-tools)
   * [Compositing Tools](#compositing-tools)
   * [Viewport Display Operators](#viewport-display-operators)
     + [Simulation Visibility](#simulation-visibility)
@@ -525,6 +526,10 @@ While the addon is disabled, all functionality will be disabled. To continue usi
 What are the Compositing Tools? The Compositing Tools are designed to simplify the process of combining simulated/rendered FLIP Fluids animations with real-world video footage. Refer to the [[Compositing Tools|Compositing-Tools]] pages for guides and how to get started.
 
 ![image](https://github.com/user-attachments/assets/df3f36d3-05a9-459c-b66b-babff4815756)
+
+## Post-Processing Tools
+
+Refer to the [[Post Processing Tools|Post-Processing-Tools]] page.
 
 ## Viewport Display Operators
 
