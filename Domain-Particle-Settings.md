@@ -63,6 +63,5 @@ Refer to [[Domain > Display > Fluid Particle Display and Render|Domain-Display-S
 
 This submenu contains options to enable exporting simulation attributes for the fluid particles. After baking, these attributes can then be accessed in a shader, in a geometry node network, or in other areas of Blender. Refer to the [[Attributes and Data|Domain-Attributes-and-Data-Settings]] documentation for more information.
 
-These features are currently affected by a bug in Blender and are hidden by default. Unhide this feature by enabling the _Developer Tools_ option in the addon preferences. See the [[Preferences > Developer Tools documentation|Preferences-Menu-Settings#developer-tools]] for more information on how to enable this feature, the features affected by this bug, and how to work around this issue.
+<img width="467" height="505" alt="image" src="https://github.com/user-attachments/assets/96e1da92-3d81-4da8-88c5-b4432a3a6546" />
 
-![image](https://github.com/rlguy/Blender-FLIP-Fluids/assets/4285191/2c8864c0-64d0-4314-b6f0-8357fac0b463)
