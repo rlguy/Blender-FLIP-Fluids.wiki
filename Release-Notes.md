@@ -73,7 +73,6 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
 ## Stable Releases
 
 ### version 1.8.9 (Nov 10 2026)
-- **[Placeholder for upcoming FLIP Fluids 1.8.9 release notes]**
 - FLIP Fluids 1.8.9 includes new geometry node features, bug fixes, improvements, and full Blender 5.3 support.
 - Compatibility Notes:
     - FLIP Fluids 1.8.9 is officially supported in Blender 4.5 to Blender 5.3.
@@ -82,7 +81,28 @@ For older versions, see this table [here](#version-compatibility-table-older-ver
     - **macOS & Blender Compatibility Notice**
         - **FLIP Fluids 1.8.9** is the final release to support **Blender 4.5 LTS** and **Apple Intel** systems.
         - **FLIP Fluids 1.9.0+** requires **Apple Silicon** running **macOS 13 (Ventura)** or later (matching [Blender 5.0+ minimum requirements](https://www.blender.org/download/requirements/)).
-- **[Placeholder for upcoming FLIP Fluids 1.8.9 release notes]**
+- Added: _Sidebar > Post-Processing Tools > Bind Fluid Particle UVW Attributes_ feature to bind UVW texture coordinates to fluid particles at a specific frame. At the target frame, the coordinates are forced to align perfectly, reconstructs a continuous, undistorted 3D texture across the particles ([Documentation](https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Post-Processing-Tools#bind-fluid-particle-uvw-attributes)).
+- Added: _FF\_GeometryNodes_ modifier features for converting fluid particles and whitewater to a volume for use in a _Principled Volume_ shader or other volume based shaders.
+    - Blender 5.3 is required to use this feature. To enable this feature for Blend files created in older versions of Blender, use the _Sidebar > Geometry Node Tools > Update Geometry Node Modifiers_ operator.
+    - Blend file examples for converting particles to volume and rendering volume attributes can be found in the product files Example Scenes package (`example_scenes/attributes/particle_to_volume_*.blend`).
+- Bug Fix: Fixed issue where _FF\_GeometryNodesSurface modifier > Enable Motion Blur_ option would allow the user to set the option as a field input which could trigger errors and incorrect renders.
+- Bug Fix: Fixed USD export issue that could result in particles not exporting.
+- Bug Fix: Fixed USD export issue where UVW attribute could not be disabled form the FLIP Fluids USD Export operator settings.
+- Bug Fix: Fixed issue where the Blender System Console may show irrelevant errors or warnings during render.
+- Bug Fix: Fixed unregistration errors during Blender shutdown.
+- Bug Fix: Fixed debug drawing errors that could result in point/line size not taking effect in Blender 4.5.
+- Bug Fix: Fixed bug where switching between a FLIP Fluids scene and another scene could result in removal of simulation mesh materials materials.
+- Bug Fix: Fixed issue where a material added to the simulation meshes could switch to another material in the Blend file when restarting Blender.
+- Improvement: Improved performance of cache mesh and attribute loading during playback.
+- Improvement: Various simulation performance improvements.
+- Change: The _'Domain > Particles > Attributes > Reuse UIDs_ option is now disabled by default so that each particle will have a unique ID across the entire simulation - easier to use within geometry nodes or shading.
+- UI: Various UI fixes/adjustments for Blender 5.3.
+- UI: Simulation baking now displays as a progress bar while the simulation is running.
+- UI: Added missing tooltips displaying as "_todo_".
+- UI: Updated Discord server link in preferences menu (https://discord.gg/bNQPjmgt6k).
+- Building/Compiling:
+    - Added preliminary support for the Microsoft Visual C++ (MSVC) compiler.
+    - Beginning with FLIP Fluids 1.9.0, MSVC will become the recommended compiler over MinGW on Windows OS.
 
 ### version 1.8.8 (Jul 27 2026)
 - FLIP Fluids 1.8.8 is a small update to add fixes to critical and recently reported issues.
