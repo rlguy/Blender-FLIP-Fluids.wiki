@@ -13,7 +13,7 @@ The purpose of these guidelines is to streamline the process of reporting bugs/i
 
 ## Support and Development Hours
 
-This section will detail our current support/business hours, and support status. Our typical response time is within 1 - 2 business days, but this may be extended briefly in periods of high support volume, during development breaks, or during holidays. Times listed are in the [Pacific Time (PT)](https://time.is/PT) zone. If you send us a message before opening, you will often receive a response on the same day.
+This section will detail our current support/business hours, and support status. Our typical response time is within 1 - 2 business days, but this may be extended briefly in periods of high support volume, during development breaks, or during holidays. Times listed are in the [Pacific Time (PCT)](https://time.is/PCT) zone. If you send us a message before opening, you will often receive a response on the same day.
 
 |  |  |
 | ------------- | ------------- |
@@ -24,8 +24,8 @@ This section will detail our current support/business hours, and support status.
 
 |  |  |
 | ------------- | ------------- |
-| **Holidays 2025:** | Jan 1, 2, 3, Feb 3, 17, Mar 3, Apr 7, 18, 21, May 5, 19, Jun 2, Jul 1, 7, Aug 1, 4, Sep 1, 30, Oct 6, 13, Nov 3, 11, Dec 1, 24, 25, 26, 31 |
 | **Holidays 2026:** | Jan 1, Feb 2, 16, Mar 2, Apr 1, 3, 6, May 1, 18, Jun 1, Jul 1, 2, Aug 3, 4, Sep 1, 7, Oct 1, 12, Nov 2, 11, Dec 1, 24, 25, 26, 31 |
+| **Holidays 2027:** | Jan 1, Feb 1, 15, Mar 1, 26, 29, Apr 3, May 3, 24, Jun 7, Jul 1, 5, Aug 2, 3, Sep 6, 7, 30, Oct 4, 11, Nov 1, 11, Dec 6, 24, 27, 28, 31 |
 
 | |  |
 | ------------- | ------------- |
