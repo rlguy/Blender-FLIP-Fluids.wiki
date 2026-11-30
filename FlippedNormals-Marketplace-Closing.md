@@ -2,6 +2,8 @@
 
 The FlippedNormals marketplace will be closing on March 31st 2026. For the last 6 years, FlippedNormals has been a platform where we have sold the FLIP Fluids Addon. We are sad to say goodbye to the platform and the wonderful staff that has helped us through the years.
 
+[FAQ - FlippedNormals Marketplace Closing Down](https://help.flippednormals.com/article/130-flippednormals-marketplace-closing-down-faq)
+
 # What does this mean for FlippedNormals customers?
 
 Product downloads on FlippedNormals will become unavailable after April 30th 2026 when the platform fully shuts down.
